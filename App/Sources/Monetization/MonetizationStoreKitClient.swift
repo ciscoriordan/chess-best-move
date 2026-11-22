@@ -144,11 +144,12 @@ extension Error {
 
 @MainActor
 final class MonetizationLiveStoreKitClient: MonetizationStoreKitClient {
+    private let analytics: PurchaseAnalytics?
     private var productsByID: [String: Product] = [:]
     /// Transactions handed out and not finished yet, by transaction id.
     private var unfinished: [UInt64: StoreKit.Transaction] = [:]
 
-    init() {}
+    init(analytics: PurchaseAnalytics? = nil) { self.analytics = analytics }
 
     func loadProducts(_ identifiers: [String]) async throws -> [MonetizationLoadedProduct] {
         let products = try await Product.products(for: identifiers)
@@ -169,11 +170,13 @@ final class MonetizationLiveStoreKitClient: MonetizationStoreKitClient {
         }
         guard let product = productsByID[productID] else { throw MonetizationStoreKitFailure.productUnavailable }
         let result: Product.PurchaseResult
+        let options: Set<Product.PurchaseOption> = analytics?.accountToken.map { [.appAccountToken($0)] } ?? []
         if let scene = Self.activeWindowScene {
-            result = try await product.purchase(confirmIn: scene)
+            result = try await product.purchase(confirmIn: scene, options: options)
         } else {
-            result = try await product.purchase()
+            result = try await product.purchase(options: options)
         }
+        if case .success(let verification) = result { analytics?.record(verification) }
         switch result {
         case .success(.verified(let transaction)):
             unfinished[transaction.id] = transaction
@@ -194,6 +197,7 @@ final class MonetizationLiveStoreKitClient: MonetizationStoreKitClient {
         var result: [MonetizationTransactionFacts] = []
         for await verification in StoreKit.Transaction.currentEntitlements {
             if case .verified(let transaction) = verification {
+                analytics?.record(verification)
                 result.append(Self.facts(transaction))
             }
         }
@@ -204,6 +208,7 @@ final class MonetizationLiveStoreKitClient: MonetizationStoreKitClient {
         var result: [MonetizationTransactionFacts] = []
         for await verification in StoreKit.Transaction.all {
             if case .verified(let transaction) = verification {
+                analytics?.record(verification)
                 result.append(Self.facts(transaction))
             }
         }
@@ -214,6 +219,7 @@ final class MonetizationLiveStoreKitClient: MonetizationStoreKitClient {
         var result: [MonetizationTransactionFacts] = []
         for await verification in StoreKit.Transaction.unfinished {
             if case .verified(let transaction) = verification {
+                analytics?.record(verification)
                 unfinished[transaction.id] = transaction
                 result.append(Self.facts(transaction))
             }
@@ -230,6 +236,7 @@ final class MonetizationLiveStoreKitClient: MonetizationStoreKitClient {
                         continue
                     }
                     self?.unfinished[transaction.id] = transaction
+                    self?.analytics?.record(verification)
                     continuation.yield(Self.facts(transaction))
                 }
                 continuation.finish()

@@ -1599,6 +1599,20 @@
     "source": "depth %lld",
     "translation": "profundidad %1$lld"
   },
+  "27a630cfeab731824158": {
+    "baseLocale": "es",
+    "baseReviewSHA256": "aa9d705956c05e675fe29d4b0871644403f09e17e0cc493b4b418747c118f33f",
+    "evidence": [
+      "https://support.apple.com/es-mx/HT209055",
+      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
+      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
+    ],
+    "generatedBy": "scripts/localization/seed_spanish_latam.py",
+    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
+    "reviewedAt": "2026-11-22T03:18:00.578207+00:00",
+    "source": "Chess Best Next Move analyzes positions with Stockfish, a free and open-source chess engine by the Stockfish developers. It runs on your %@; screenshots and positions are never uploaded.",
+    "translation": "Chess Best Next Move analiza las posiciones con Stockfish, un motor de ajedrez libre y de código abierto creado por los desarrolladores de Stockfish. Se ejecuta en tu %1$@; las capturas y las posiciones nunca se suben."
+  },
   "27da7b0048ff3dc508e3": {
     "baseLocale": "es",
     "baseReviewSHA256": "845b3ef481eacb230d2f6786ebdbfb12ea0dbb424b246121494a1bd1f6c71206",
@@ -3440,6 +3454,20 @@
     "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
     "source": "Side to move",
     "translation": "Turno"
+  },
+  "52ab2dd9749c1a504fde": {
+    "baseLocale": "es",
+    "baseReviewSHA256": "f8603ff62127df114c79a76b0be29519c7709b3744d7ec947785d63c22c86cc3",
+    "evidence": [
+      "https://support.apple.com/es-mx/HT209055",
+      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
+      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
+    ],
+    "generatedBy": "scripts/localization/seed_spanish_latam.py",
+    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
+    "reviewedAt": "2026-11-22T03:18:00.578207+00:00",
+    "source": "Runs on your %@: works offline, screenshots are never uploaded",
+    "translation": "Funciona en tu %1$@, sin conexión. Las capturas nunca se suben"
   },
   "52cf195b4cfbd0ddd891": {
     "baseLocale": "es",
@@ -5428,20 +5456,6 @@
     "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
     "source": "Screenshot",
     "translation": "Captura de pantalla"
-  },
-  "83be255c0607833366c6": {
-    "baseLocale": "es",
-    "baseReviewSHA256": "e5474f0ed74759b2473bf8f3cb9e74bbb0d008fdec62d56c471527963a50eea8",
-    "evidence": [
-      "https://support.apple.com/es-mx/HT209055",
-      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
-      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
-    ],
-    "generatedBy": "scripts/localization/seed_spanish_latam.py",
-    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
-    "reviewedAt": "2026-11-05T13:29:31.688226+00:00",
-    "source": "Chess Best Next Move analyzes positions with Stockfish, a free and open-source chess engine by the Stockfish developers. It runs on your %@; nothing is uploaded.",
-    "translation": "Chess Best Next Move analiza las posiciones con Stockfish, un motor de ajedrez libre y de código abierto creado por los desarrolladores de Stockfish. Se ejecuta en tu %1$@; no se sube nada."
   },
   "83c681f5761337efd935": {
     "baseLocale": "es",
@@ -7704,20 +7718,6 @@
     "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
     "source": "15 Analyses",
     "translation": "15 análisis"
-  },
-  "bd3b1f004f60708da28e": {
-    "baseLocale": "es",
-    "baseReviewSHA256": "59138814be20bd6d34262f39aa0ed1324b5d0243cc10d7d394b7b791f0967969",
-    "evidence": [
-      "https://support.apple.com/es-mx/HT209055",
-      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
-      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
-    ],
-    "generatedBy": "scripts/localization/seed_spanish_latam.py",
-    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
-    "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
-    "source": "Runs on your %@: works offline, nothing is uploaded",
-    "translation": "Funciona en tu %1$@, sin conexión. No se sube nada"
   },
   "bddf56c6be7dbafbbacd": {
     "baseLocale": "es",

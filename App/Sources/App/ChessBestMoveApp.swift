@@ -22,6 +22,7 @@ struct ChessBestMoveApp: App {
         if AppLaunch.current.startsStore {
             model.store.start()
             WatchPhoneBridge.shared.start(app: model)
+            PurchaseAnalytics.shared.start()
         }
         #if DEBUG
         Logger(subsystem: "com.motomatic.chessbestmove", category: "launch")
@@ -42,6 +43,9 @@ struct ChessBestMoveApp: App {
                 // (App/Sources/App/ShareImport.swift). It enters the flow where a Photos
                 // import does.
                 .receivesSharedImages(app: model)
+                .onChange(of: scenePhase) { _, phase in
+                    if phase == .active { PurchaseAnalytics.shared.start() }
+                }
                 .task(id: scenePhase) {
                     // Loads the recognition model in the background shortly after the first
                     // frame, so the first import does not wait for it (AppModel).

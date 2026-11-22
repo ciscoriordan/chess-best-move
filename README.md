@@ -48,6 +48,16 @@ New users receive three free analyses before optional purchases. The October lau
 has ended; existing production customers keep earned unlimited access and paid purchases.
 Sandbox installs use the normal purchase flow without a promotion override.
 
+From version 1.0.46, App Store installs report purchases to Motomatic LLC's own server, so the
+developer can see which Apple Ads campaigns and keywords lead to purchases
+(`App/Sources/Analytics/PurchaseAnalytics.swift`). The app sends a random identifier it creates,
+Apple's signed records of the download and of each purchase, and an Apple Ads attribution token.
+It reads no advertising identifier and shows no tracking prompt. TestFlight, sandbox, simulator
+and Xcode builds send nothing, and a build without the `PurchaseAnalyticsURL` key in
+`project.yml` sends nothing at all. Screenshots, positions, moves and analysis results never
+leave the device, and recognition, the engine, the Watch app, the widget and the share extension
+make no network requests.
+
 Website: <https://chessbestmove.app/>
 
 Chess Best Move is free software, licensed under the GNU General Public License version 3. See
@@ -114,6 +124,7 @@ App/
                               App/           entry point, navigation, settings, shared copy
                               DesignSystem/  color, type and spacing tokens, shared components
                               Monetization/  StoreKit 2 store, analysis credits, purchase screens
+                              Analytics/     first-party purchase analytics (App Store builds only)
                               Capture/       image import, recognition, check position, editor
                               Analysis/      engine control, best-move arrow, result screen
                               Settings/      settings and license screens

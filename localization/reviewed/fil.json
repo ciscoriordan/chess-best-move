@@ -686,6 +686,13 @@
     "source": "depth %lld",
     "translation": "lalim %lld"
   },
+  "27a630cfeab731824158": {
+    "origin": "manual",
+    "reason": "Owner decision, November 21, 2026: App Store versions send purchase records and Apple Ads attribution, so \"nothing is uploaded\" became untrue. Rewritten by hand to say screenshots (and, for the engine note, positions) are never uploaded; kept the locale's existing terminology and format arguments.",
+    "reviewedAt": "2026-11-22T03:17:53.286801+00:00",
+    "source": "Chess Best Next Move analyzes positions with Stockfish, a free and open-source chess engine by the Stockfish developers. It runs on your %@; screenshots and positions are never uploaded.",
+    "translation": "Gamit ng Chess Best Next Move ang Stockfish, isang libre at open-source na chess engine mula sa mga developer nito. Tumatakbo ito sa %@ mo at hindi kailanman ina-upload ang mga screenshot at posisyon."
+  },
   "27da7b0048ff3dc508e3": {
     "nameUpdatedAt": "2026-11-05T13:29:31.638179+00:00",
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",
@@ -1473,6 +1480,13 @@
     "reviewedAt": "2026-11-04",
     "source": "Side to move",
     "translation": "Sino ang titira"
+  },
+  "52ab2dd9749c1a504fde": {
+    "origin": "manual",
+    "reason": "Owner decision, November 21, 2026: App Store versions send purchase records and Apple Ads attribution, so \"nothing is uploaded\" became untrue. Rewritten by hand to say screenshots (and, for the engine note, positions) are never uploaded; kept the locale's existing terminology and format arguments.",
+    "reviewedAt": "2026-11-22T03:17:53.286801+00:00",
+    "source": "Runs on your %@: works offline, screenshots are never uploaded",
+    "translation": "Tumatakbo sa %@ mo: gumagana offline at hindi kailanman ina-upload ang mga screenshot"
   },
   "52cf195b4cfbd0ddd891": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",

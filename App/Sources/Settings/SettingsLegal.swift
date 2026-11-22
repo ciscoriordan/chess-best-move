@@ -139,7 +139,7 @@ enum SettingsLegal {
     static func engineIntroduction(deviceName: String) -> String {
         String(localized: """
         Chess Best Next Move analyzes positions with Stockfish, a free and open-source chess engine by \
-        the Stockfish developers. It runs on your \(deviceName); nothing is uploaded.
+        the Stockfish developers. It runs on your \(deviceName); screenshots and positions are never uploaded.
         """)
     }
 }

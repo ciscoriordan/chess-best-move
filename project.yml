@@ -42,7 +42,7 @@ settings:
     # Declarations are nonisolated unless annotated; the app's contracts spell out
     # @MainActor explicitly.
     SWIFT_DEFAULT_ACTOR_ISOLATION: nonisolated
-    MARKETING_VERSION: "1.0.45"
+    MARKETING_VERSION: "1.0.46"
     CURRENT_PROJECT_VERSION: "1"
     ENABLE_USER_SCRIPT_SANDBOXING: YES
     LOCALIZATION_PREFERS_STRING_CATALOGS: YES
@@ -121,6 +121,11 @@ targets:
         ITSAppUsesNonExemptEncryption: false
         SKIncludeConsumableInAppPurchaseHistory: true
         NSPhotoLibraryUsageDescription: "Chess Best Next Move reads your most recent screenshot to find the chessboard in it. Analysis runs on your device. If you request it from your Apple Watch, a cropped result is sent to your paired Watch."
+        # First-party purchase analytics (App/Sources/Analytics/PurchaseAnalytics.swift). The
+        # client stays inactive without this key, and only App Store (production) installs send
+        # anything, to Motomatic LLC's own server. If you distribute a changed version of this
+        # app, remove this key or point it at a server of your own.
+        PurchaseAnalyticsURL: "https://chess-best-move-analytics.ciscoriordan.workers.dev"
         # The share extension writes the shared image into the app group container and opens the
         # app at chessbestmove://shared-image?id=<uuid> (ShareExtension/Shared/ShareInbox.swift).
         # A custom URL scheme is registered nowhere but here.

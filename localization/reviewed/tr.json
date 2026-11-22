@@ -827,6 +827,13 @@
     "source": "depth %lld",
     "translation": "derinlik %1$lld"
   },
+  "27a630cfeab731824158": {
+    "origin": "manual",
+    "reason": "Owner decision, November 21, 2026: App Store versions send purchase records and Apple Ads attribution, so \"nothing is uploaded\" became untrue. Rewritten by hand to say screenshots (and, for the engine note, positions) are never uploaded; kept the locale's existing terminology and format arguments.",
+    "reviewedAt": "2026-11-22T03:17:53.286801+00:00",
+    "source": "Chess Best Next Move analyzes positions with Stockfish, a free and open-source chess engine by the Stockfish developers. It runs on your %@; screenshots and positions are never uploaded.",
+    "translation": "Chess Best Next Move, konumları Stockfish geliştiricilerinin özgür ve açık kaynaklı satranç motoru Stockfish ile analiz eder. Analiz %1$@ aygıtınızda çalışır; ekran görüntüleri ve konumlar asla yüklenmez."
+  },
   "27da7b0048ff3dc508e3": {
     "nameUpdatedAt": "2026-11-05T13:29:31.638179+00:00",
     "origin": "manual",
@@ -1772,6 +1779,13 @@
     "reviewedAt": "2026-10-15T02:35:54.897274+00:00",
     "source": "Side to move",
     "translation": "Hamle sırası"
+  },
+  "52ab2dd9749c1a504fde": {
+    "origin": "manual",
+    "reason": "Owner decision, November 21, 2026: App Store versions send purchase records and Apple Ads attribution, so \"nothing is uploaded\" became untrue. Rewritten by hand to say screenshots (and, for the engine note, positions) are never uploaded; kept the locale's existing terminology and format arguments.",
+    "reviewedAt": "2026-11-22T03:17:53.286801+00:00",
+    "source": "Runs on your %@: works offline, screenshots are never uploaded",
+    "translation": "%1$@ aygıtınızda çalışır: çevrimdışı kullanılabilir, ekran görüntüleri asla yüklenmez"
   },
   "52cf195b4cfbd0ddd891": {
     "origin": "manual-reviewed",

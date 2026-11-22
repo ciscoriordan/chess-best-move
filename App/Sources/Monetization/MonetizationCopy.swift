@@ -25,7 +25,7 @@ enum MonetizationCopy {
     static func benefits(deviceName: String) -> [String] {
         [
             String(localized: "Analyze every new screenshot and position, with no limit"),
-            String(localized: "Runs on your \(deviceName): works offline, nothing is uploaded"),
+            String(localized: "Runs on your \(deviceName): works offline, screenshots are never uploaded"),
             String(localized: "Works on every device signed in to your Apple Account"),
         ]
     }

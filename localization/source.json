@@ -797,6 +797,13 @@
     "key": "depth %lld",
     "source": "depth %lld"
   },
+  "27a630cfeab731824158": {
+    "catalog": "Localizable",
+    "comment": "",
+    "index": 0,
+    "key": "Chess Best Next Move analyzes positions with Stockfish, a free and open-source chess engine by the Stockfish developers. It runs on your %@; screenshots and positions are never uploaded.",
+    "source": "Chess Best Next Move analyzes positions with Stockfish, a free and open-source chess engine by the Stockfish developers. It runs on your %@; screenshots and positions are never uploaded."
+  },
   "27da7b0048ff3dc508e3": {
     "catalog": "Localizable",
     "comment": "",
@@ -894,13 +901,6 @@
     "index": 0,
     "key": "Suggested move: ",
     "source": "Suggested move: "
-  },
-  "2ba49e535edce8b78cd1": {
-    "catalog": "Localizable",
-    "comment": "",
-    "index": 0,
-    "key": "%.1f of %lld seconds",
-    "source": "%1$.1f of %2$lld seconds"
   },
   "2c078b492eb43806e746": {
     "catalog": "Localizable",
@@ -1441,13 +1441,6 @@
     "key": "No legal moves: checkmate or stalemate.",
     "source": "No legal moves: checkmate or stalemate."
   },
-  "42aac1e10880972ccede": {
-    "catalog": "WatchLocalizable",
-    "comment": "",
-    "index": 0,
-    "key": "Words",
-    "source": "Words"
-  },
   "42d647f647364baa0089": {
     "catalog": "Localizable",
     "comment": "",
@@ -1713,6 +1706,13 @@
     "index": 0,
     "key": "Side to move",
     "source": "Side to move"
+  },
+  "52ab2dd9749c1a504fde": {
+    "catalog": "Localizable",
+    "comment": "",
+    "index": 0,
+    "key": "Runs on your %@: works offline, screenshots are never uploaded",
+    "source": "Runs on your %@: works offline, screenshots are never uploaded"
   },
   "52cf195b4cfbd0ddd891": {
     "catalog": "WatchLocalizable",
@@ -2707,13 +2707,6 @@
     "index": 0,
     "key": "Screenshot",
     "source": "Screenshot"
-  },
-  "83be255c0607833366c6": {
-    "catalog": "Localizable",
-    "comment": "",
-    "index": 0,
-    "key": "Chess Best Next Move analyzes positions with Stockfish, a free and open-source chess engine by the Stockfish developers. It runs on your %@; nothing is uploaded.",
-    "source": "Chess Best Next Move analyzes positions with Stockfish, a free and open-source chess engine by the Stockfish developers. It runs on your %@; nothing is uploaded."
   },
   "83c681f5761337efd935": {
     "catalog": "Localizable",
@@ -3842,13 +3835,6 @@
     "key": "15 Analyses",
     "source": "15 Analyses"
   },
-  "bd3b1f004f60708da28e": {
-    "catalog": "Localizable",
-    "comment": "",
-    "index": 0,
-    "key": "Runs on your %@: works offline, nothing is uploaded",
-    "source": "Runs on your %@: works offline, nothing is uploaded"
-  },
   "bddf56c6be7dbafbbacd": {
     "catalog": "Localizable",
     "comment": "",
@@ -4947,13 +4933,6 @@
     "index": 0,
     "key": "Pieces",
     "source": "Pieces"
-  },
-  "fe806933a05728e48292": {
-    "catalog": "Localizable",
-    "comment": "",
-    "index": 0,
-    "key": "Words",
-    "source": "Words"
   },
   "ff58679170268d0c0c5f": {
     "catalog": "Localizable",

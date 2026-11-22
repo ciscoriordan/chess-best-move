@@ -36,7 +36,7 @@ enum MonetizationFeature {
         }
         #endif
         return MonetizationStoreService(
-            client: MonetizationLiveStoreKitClient(),
+            client: MonetizationLiveStoreKitClient(analytics: .shared),
             launchCohort: MonetizationLaunchCohort(vault: MonetizationKeychainVault())
         )
     }

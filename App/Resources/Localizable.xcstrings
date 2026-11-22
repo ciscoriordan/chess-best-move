@@ -244,6 +244,7 @@
       }
     },
     "%.1f of %lld seconds": {
+      "extractionState": "stale",
       "localizations": {
         "de": {
           "stringUnit": {
@@ -11571,6 +11572,7 @@
       "shouldTranslate": false
     },
     "Chess Best Next Move analyzes positions with Stockfish, a free and open-source chess engine by the Stockfish developers. It runs on your %@; nothing is uploaded.": {
+      "extractionState": "stale",
       "localizations": {
         "de": {
           "stringUnit": {
@@ -11624,6 +11626,64 @@
           "stringUnit": {
             "state": "translated",
             "value": "Chess Best Next Move, konumları Stockfish geliştiricilerinin özgür ve açık kaynaklı satranç motoru Stockfish ile analiz eder. Analiz %1$@ aygıtınızda çalışır; hiçbir şey yüklenmez."
+          }
+        }
+      }
+    },
+    "Chess Best Next Move analyzes positions with Stockfish, a free and open-source chess engine by the Stockfish developers. It runs on your %@; screenshots and positions are never uploaded.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chess Best Next Move analysiert Stellungen mit Stockfish, einer freien, quelloffenen Schachengine des Stockfish-Entwicklerteams. Sie läuft auf deinem %1$@; Screenshots und Stellungen werden nie hochgeladen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chess Best Next Move analiza las posiciones con Stockfish, un motor de ajedrez libre y de código abierto creado por los desarrolladores de Stockfish. Se ejecuta en tu %1$@; las capturas y las posiciones nunca se suben."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chess Best Next Move analiza las posiciones con Stockfish, un motor de ajedrez libre y de código abierto creado por los desarrolladores de Stockfish. Se ejecuta en tu %1$@; las capturas y las posiciones nunca se suben."
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gamit ng Chess Best Next Move ang Stockfish, isang libre at open-source na chess engine mula sa mga developer nito. Tumatakbo ito sa %@ mo at hindi kailanman ina-upload ang mga screenshot at posisyon."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chess Best Next Move analyse les positions à l’aide de Stockfish, un moteur d’échecs libre et open source développé par l’équipe Stockfish. Il fonctionne sur votre %1$@ ; les captures d’écran et les positions ne sont jamais envoyées."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chess Best Next Move, Stockfish डेवलपरों के मुफ़्त और ओपन सोर्स शतरंज इंजन Stockfish से स्थितियों का विश्लेषण करता है। यह आपके %@ पर चलता है। स्क्रीनशॉट और स्थितियाँ कभी अपलोड नहीं होतीं।"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chess Best Next Move analizza le posizioni con Stockfish, un motore scacchistico libero e open source realizzato dagli sviluppatori di Stockfish. Funziona sul tuo %1$@; screenshot e posizioni non vengono mai caricati online."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Chess Best Next Move analisa posições com o Stockfish, um motor de xadrez gratuito e de código aberto desenvolvido pela equipe do Stockfish. Ele é executado no seu %1$@; capturas de tela e posições nunca são enviadas."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chess Best Next Move, konumları Stockfish geliştiricilerinin özgür ve açık kaynaklı satranç motoru Stockfish ile analiz eder. Analiz %1$@ aygıtınızda çalışır; ekran görüntüleri ve konumlar asla yüklenmez."
           }
         }
       }
@@ -25231,6 +25291,7 @@
       }
     },
     "Runs on your %@: works offline, nothing is uploaded": {
+      "extractionState": "stale",
       "localizations": {
         "de": {
           "stringUnit": {
@@ -25284,6 +25345,64 @@
           "stringUnit": {
             "state": "translated",
             "value": "%1$@ aygıtınızda çalışır: çevrimdışı kullanılabilir, hiçbir şey yüklenmez"
+          }
+        }
+      }
+    },
+    "Runs on your %@: works offline, screenshots are never uploaded": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Läuft auf deinem %1$@: funktioniert offline, Screenshots werden nie hochgeladen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Funciona en tu %1$@, sin conexión. Las capturas nunca se suben"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Funciona en tu %1$@, sin conexión. Las capturas nunca se suben"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tumatakbo sa %@ mo: gumagana offline at hindi kailanman ina-upload ang mga screenshot"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fonctionne sur votre %1$@, même hors ligne. Les captures ne sont jamais envoyées"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "आपके %@ पर चलता है: ऑफ़लाइन काम करता है, स्क्रीनशॉट कभी अपलोड नहीं होते"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Funziona sul tuo %1$@: anche offline, gli screenshot non vengono mai caricati"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Funciona no seu %1$@, mesmo offline. As capturas nunca são enviadas"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ aygıtınızda çalışır: çevrimdışı kullanılabilir, ekran görüntüleri asla yüklenmez"
           }
         }
       }
@@ -36030,6 +36149,7 @@
       }
     },
     "Words": {
+      "extractionState": "stale",
       "localizations": {
         "de": {
           "stringUnit": {
