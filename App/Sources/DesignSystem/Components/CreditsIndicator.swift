@@ -29,11 +29,16 @@ struct CreditsIndicator: View {
             Button(action: onOpenPaywall) { content }
                 .buttonStyle(.plain)
                 .accessibilityHint(Self.hint)
+                // The App Store capture harness opens the paywall here and checks that the
+                // indicator is gone once Pro is bought (scripts/release/ScreenshotTests.swift).
+                .accessibilityIdentifier(Self.accessibilityID)
         }
     }
 
     /// Said in every state, because the button is there in every state.
     static let hint = String(localized: "Opens purchase options")
+
+    static let accessibilityID = "credits.indicator"
 
     private var isExhausted: Bool { freeRemaining <= 0 && purchasedRemaining <= 0 }
 
