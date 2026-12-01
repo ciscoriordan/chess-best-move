@@ -184,10 +184,10 @@ struct CaptureEditorBoard: View {
             .accessibilityAction { model.select(square) }
             .accessibilityActions {
                 if lowConfidence {
-                    Button("Mark as correct") { model.confirm(square) }
+                    Button("Mark as Correct") { model.confirm(square) }
                 }
                 if model.piece(at: square) != nil {
-                    Button("Remove piece") { model.remove(at: square) }
+                    Button("Remove Piece") { model.remove(at: square) }
                 }
             }
     }

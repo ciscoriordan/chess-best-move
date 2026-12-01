@@ -291,7 +291,7 @@ enum AnalysisLongerSearchCopy {
     static let confirmed = String(localized: "A longer search still prefers this move.")
     static let proOffer = String(localized: "More thinking found a better move. The quick result is still shown. Pro unlocks the improvement.")
 
-    static let showIt = String(localized: "Show better move")
+    static let showIt = String(localized: "Show Better Move")
     static let showItHint = String(localized: "Puts that move in the badge. Nothing is spent.")
     static let seePro = String(localized: "See Pro")
     static let seeProHint = String(localized: "Opens purchase options.")

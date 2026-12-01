@@ -62,6 +62,13 @@
     "key": "No analyses left.",
     "source": "No analyses left."
   },
+  "032e5a15d90e7646611b": {
+    "catalog": "Localizable",
+    "comment": "",
+    "index": 0,
+    "key": "Keep Editing",
+    "source": "Keep Editing"
+  },
   "03b0f6bbda9b26e2d5ee": {
     "catalog": "Localizable",
     "comment": "",
@@ -90,13 +97,6 @@
     "key": "on %@",
     "source": "on %@"
   },
-  "0432c8166b79eca1bdcf": {
-    "catalog": "Localizable",
-    "comment": "",
-    "index": 0,
-    "key": "Use latest screenshot",
-    "source": "Use latest screenshot"
-  },
   "054616e04fd8e84ede0c": {
     "catalog": "Localizable",
     "comment": "",
@@ -117,13 +117,6 @@
     "index": 0,
     "key": "Take a screenshot of the position.",
     "source": "Take a screenshot of the position."
-  },
-  "05eac7f98e3ccc543eec": {
-    "catalog": "Localizable",
-    "comment": "",
-    "index": 0,
-    "key": "Compare with your screenshot",
-    "source": "Compare with your screenshot"
   },
   "0677621edf693ea299fb": {
     "catalog": "Localizable",
@@ -215,13 +208,6 @@
     "index": 0,
     "key": "For the best result",
     "source": "For the best result"
-  },
-  "0adf6846feb83dc0dce5": {
-    "catalog": "Localizable",
-    "comment": "",
-    "index": 0,
-    "key": "Set up the position by hand",
-    "source": "Set up the position by hand"
   },
   "0b6254ff69bc66a58cb3": {
     "catalog": "Localizable",
@@ -391,13 +377,6 @@
     "key": "GNU General Public License v3 (Full Text)",
     "source": "GNU General Public License v3 (Full Text)"
   },
-  "1375dd906e7683041219": {
-    "catalog": "Localizable",
-    "comment": "",
-    "index": 0,
-    "key": "Switch side to move",
-    "source": "Switch side to move"
-  },
   "13f64ede233d78bcaf52": {
     "catalog": "WatchLocalizable",
     "comment": "",
@@ -566,6 +545,13 @@
     "key": "Find the best move with ${applicationName}",
     "source": "${applicationName} find best move"
   },
+  "1dfb3aeac731011a1347": {
+    "catalog": "Localizable",
+    "comment": "",
+    "index": 0,
+    "key": "Show the Recognized Board",
+    "source": "Show the Recognized Board"
+  },
   "1e457ffc8d678b8b888f": {
     "catalog": "Localizable",
     "comment": "",
@@ -705,13 +691,6 @@
     "index": 0,
     "key": "piece.knight",
     "source": "knight"
-  },
-  "24704a2e10a4939717d9": {
-    "catalog": "Localizable",
-    "comment": "",
-    "index": 0,
-    "key": "Keep editing",
-    "source": "Keep editing"
   },
   "2482418fee77ecbc2dcf": {
     "catalog": "Localizable",
@@ -866,13 +845,6 @@
     "index": 0,
     "key": "Keeps %@ as recognized",
     "source": "Keeps %@ as recognized"
-  },
-  "2a2163c5a7ce0a527d6e": {
-    "catalog": "Localizable",
-    "comment": "",
-    "index": 0,
-    "key": "Analyze sample screenshot",
-    "source": "Analyze sample screenshot"
   },
   "2a4ec2b732f672fa9a87": {
     "catalog": "Localizable",
@@ -1203,6 +1175,13 @@
     "key": "Optional: create a separate shortcut named Chess Action Button. Add Get Current App, then an If action that compares the current app’s Name with the name of your board app. Inside If, add Run Shortcut and choose Analyze my chess screenshot without the Wait action. Leave Otherwise empty. Assign Chess Action Button to the Action button. It will do nothing in other apps, rather than return to the button’s previous function.",
     "source": "Optional: create a separate shortcut named Chess Action Button. Add Get Current App, then an If action that compares the current app’s Name with the name of your board app. Inside If, add Run Shortcut and choose Analyze my chess screenshot without the Wait action. Leave Otherwise empty. Assign Chess Action Button to the Action button. It will do nothing in other apps, rather than return to the button’s previous function."
   },
+  "3ab788dc9efe79eaa771": {
+    "catalog": "Localizable",
+    "comment": "",
+    "index": 0,
+    "key": "Analyze Sample Screenshot",
+    "source": "Analyze Sample Screenshot"
+  },
   "3b74d45b4ec6d3cea58e": {
     "catalog": "Localizable",
     "comment": "",
@@ -1223,13 +1202,6 @@
     "index": 0,
     "key": "You're offline. Connect to the internet and try again.",
     "source": "You're offline. Connect to the internet and try again."
-  },
-  "3c0b229567dbc18d1c7e": {
-    "catalog": "Localizable",
-    "comment": "",
-    "index": 0,
-    "key": "Choose another image",
-    "source": "Choose another image"
   },
   "3c0ce43317d218badeb0": {
     "catalog": "Localizable",
@@ -1483,6 +1455,13 @@
     "key": "%lld analyses for %@. One-time purchase, not a subscription. They never expire.",
     "source": "%1$lld analyses for %2$@. One-time purchase, not a subscription. They never expire."
   },
+  "46d04966f6850a78668b": {
+    "catalog": "Localizable",
+    "comment": "",
+    "index": 0,
+    "key": "Choose Another Image",
+    "source": "Choose Another Image"
+  },
   "46ea13be918e93565ceb": {
     "catalog": "WatchLocalizable",
     "comment": "",
@@ -1497,19 +1476,19 @@
     "key": "Moving…",
     "source": "Moving…"
   },
-  "473117d968771f650279": {
+  "4751a140c214370167ed": {
     "catalog": "Localizable",
     "comment": "",
     "index": 0,
-    "key": "See options",
-    "source": "See options"
+    "key": "Remove Piece",
+    "source": "Remove Piece"
   },
-  "47eb3f70e727e37a31e5": {
+  "48472222ea39617f8bb3": {
     "catalog": "Localizable",
     "comment": "",
     "index": 0,
-    "key": "Stop move animation",
-    "source": "Stop move animation"
+    "key": "Use Latest Screenshot",
+    "source": "Use Latest Screenshot"
   },
   "4865cf2cfedfe285c1bd": {
     "catalog": "Localizable",
@@ -1657,6 +1636,13 @@
     "index": 0,
     "key": "%@ added here taken back.",
     "source": "%@ added here taken back."
+  },
+  "502b7eca89962c0207bb": {
+    "catalog": "Localizable",
+    "comment": "",
+    "index": 0,
+    "key": "Play Move Animation",
+    "source": "Play Move Animation"
   },
   "5047829ca0c669a496fa": {
     "catalog": "Localizable",
@@ -1826,13 +1812,6 @@
     "key": "Find the best move with ${applicationName}",
     "source": "Find the best move with ${applicationName}"
   },
-  "59b08c926afefbd9033c": {
-    "catalog": "Localizable",
-    "comment": "",
-    "index": 0,
-    "key": "Set up the one-step Shortcut",
-    "source": "Set up the one-step Shortcut"
-  },
   "5a0c146da5f59124de16": {
     "catalog": "AppShortcuts",
     "comment": "",
@@ -1867,13 +1846,6 @@
     "index": 0,
     "key": "Fix the Position",
     "source": "Fix the Position"
-  },
-  "5af2b2c44d2a15f6caaf": {
-    "catalog": "Localizable",
-    "comment": "",
-    "index": 0,
-    "key": "Allow full access in Settings",
-    "source": "Allow full access in Settings"
   },
   "5b4d0c120adf8cbd2262": {
     "catalog": "Localizable",
@@ -2274,6 +2246,13 @@
     "key": "The file may be damaged, too small, or in a format this app can't open.",
     "source": "The file may be damaged, too small, or in a format this app can't open."
   },
+  "6c4efb32ce0c9f51af9a": {
+    "catalog": "Localizable",
+    "comment": "",
+    "index": 0,
+    "key": "Switch Side to Move",
+    "source": "Switch Side to Move"
+  },
   "6cb943ee731f603b7374": {
     "catalog": "Localizable",
     "comment": "",
@@ -2330,6 +2309,13 @@
     "key": "A longer search that keeps running after the answer, up to 2 minutes.",
     "source": "A longer search that keeps running after the answer, up to 2 minutes."
   },
+  "70fc9c034ee26e003b77": {
+    "catalog": "Localizable",
+    "comment": "",
+    "index": 0,
+    "key": "Mark as Correct",
+    "source": "Mark as Correct"
+  },
   "7126cbfe690ae7fcd3bc": {
     "catalog": "Localizable",
     "comment": "",
@@ -2364,13 +2350,6 @@
     "index": 0,
     "key": "Chess engine",
     "source": "Chess engine"
-  },
-  "734cdf0fd11085c1d6b8": {
-    "catalog": "Localizable",
-    "comment": "",
-    "index": 0,
-    "key": "Think longer: %@",
-    "source": "Think longer: %@"
   },
   "737a2cbd406241db1b05": {
     "catalog": "Localizable",
@@ -2554,13 +2533,6 @@
     "key": "%@ is ahead by %@ pawns",
     "source": "%1$@ is ahead by %2$@ pawns"
   },
-  "7ca1370fea0e853a5760": {
-    "catalog": "Localizable",
-    "comment": "",
-    "index": 0,
-    "key": "Choose another screenshot",
-    "source": "Choose another screenshot"
-  },
   "7cbf387c84cfcbdfe369": {
     "catalog": "Localizable",
     "comment": "",
@@ -2574,13 +2546,6 @@
     "index": 0,
     "key": "1 analysis",
     "source": "1 analysis"
-  },
-  "7d7152b92164b2b1d7ae": {
-    "catalog": "Localizable",
-    "comment": "",
-    "index": 0,
-    "key": "Run again: %@",
-    "source": "Run again: %@"
   },
   "7e4d22971b5986575357": {
     "catalog": "Localizable",
@@ -2652,12 +2617,12 @@
     "key": "Nothing in your screenshot says who is to move: no highlighted last move and no clock. Check the side to move.",
     "source": "Nothing in your screenshot says who is to move: no highlighted last move and no clock. Check the side to move."
   },
-  "81e800f8b77b003b3d93": {
+  "81f73575043a79927118": {
     "catalog": "Localizable",
     "comment": "",
     "index": 0,
-    "key": "Show the recognized board",
-    "source": "Show the recognized board"
+    "key": "Stop Move Animation",
+    "source": "Stop Move Animation"
   },
   "820c3bc2222a7d0281d3": {
     "catalog": "Localizable",
@@ -2694,12 +2659,12 @@
     "key": "Finds the best move in a screenshot of a chess position. Pass a screenshot, or choose one from Photos when Chess Best Next Move opens.",
     "source": "Finds the best move in a screenshot of a chess position. Pass a screenshot, or choose one from Photos when Chess Best Next Move opens."
   },
-  "83255acd3979ce312e51": {
+  "831ac2523dd1535cb351": {
     "catalog": "Localizable",
     "comment": "",
     "index": 0,
-    "key": "Show better move",
-    "source": "Show better move"
+    "key": "Looks Right",
+    "source": "Looks Right"
   },
   "832bd01668310a53e09a": {
     "catalog": "Localizable",
@@ -2974,13 +2939,6 @@
     "key": "Check",
     "source": "Check"
   },
-  "90e63fb23a464450e98d": {
-    "catalog": "Localizable",
-    "comment": "",
-    "index": 0,
-    "key": "Try again",
-    "source": "Try again"
-  },
   "912113e1b96740a5a48d": {
     "catalog": "Localizable",
     "comment": "",
@@ -3085,13 +3043,6 @@
     "index": 0,
     "key": "Invalid position: ",
     "source": "Invalid position: "
-  },
-  "96818e33a487daa23f19": {
-    "catalog": "Localizable",
-    "comment": "",
-    "index": 0,
-    "key": "Switch to the player at the bottom",
-    "source": "Switch to the player at the bottom"
   },
   "96f42601047b145aabba": {
     "catalog": "Localizable",
@@ -3254,6 +3205,13 @@
     "key": "The app reads the board and finds the best move.",
     "source": "The app reads the board and finds the best move."
   },
+  "9e780715634c3939a922": {
+    "catalog": "Localizable",
+    "comment": "",
+    "index": 0,
+    "key": "Think Longer: %@",
+    "source": "Think Longer: %@"
+  },
   "9eeb44a68fb0da0bdb2a": {
     "catalog": "Localizable",
     "comment": "",
@@ -3351,6 +3309,13 @@
     "index": 0,
     "key": "Think longer: 10 s",
     "source": "Think longer: 10 s"
+  },
+  "a3eba77f151a7836f040": {
+    "catalog": "Localizable",
+    "comment": "",
+    "index": 0,
+    "key": "Try Again",
+    "source": "Try Again"
   },
   "a5b36aede10d2667dc0f": {
     "catalog": "Localizable",
@@ -3548,13 +3513,6 @@
     "key": "Rook",
     "source": "Rook"
   },
-  "ae4aadc6ad2c0e168da6": {
-    "catalog": "WatchLocalizable",
-    "comment": "",
-    "index": 0,
-    "key": "Try again",
-    "source": "Try again"
-  },
   "aec9c15441247fed8fd6": {
     "catalog": "WatchLocalizable",
     "comment": "",
@@ -3632,12 +3590,12 @@
     "key": "%lld years",
     "source": "%lld years"
   },
-  "b220f7834976d35be904": {
+  "b2882b47d84f37eb1630": {
     "catalog": "Localizable",
     "comment": "",
     "index": 0,
-    "key": "Looks right",
-    "source": "Looks right"
+    "key": "Set Up the Position by Hand",
+    "source": "Set Up the Position by Hand"
   },
   "b2c6ef07f853d793100a": {
     "catalog": "Localizable",
@@ -3744,6 +3702,13 @@
     "key": "each %@",
     "source": "each %@"
   },
+  "b97bdedcb6d5fded120f": {
+    "catalog": "Localizable",
+    "comment": "",
+    "index": 0,
+    "key": "Show Better Move",
+    "source": "Show Better Move"
+  },
   "b994f52449076e53aedb": {
     "catalog": "Localizable",
     "comment": "",
@@ -3779,12 +3744,12 @@
     "key": "New chess screenshot found. Tap Analyze to continue. Individual analyses are used only after you tap.",
     "source": "New chess screenshot found. Tap Analyze to continue. Individual analyses are used only after you tap."
   },
-  "bc23a29e879ef7873e2b": {
-    "catalog": "Localizable",
+  "bc12bdfca63cb6bf4358": {
+    "catalog": "WatchLocalizable",
     "comment": "",
     "index": 0,
-    "key": "Manage subscription",
-    "source": "Manage subscription"
+    "key": "Try Again",
+    "source": "Try Again"
   },
   "bc33f7c195058e337012": {
     "catalog": "Localizable",
@@ -3905,13 +3870,6 @@
     "key": "No previous purchases found.",
     "source": "No previous purchases found."
   },
-  "c144fb8884421f3d176c": {
-    "catalog": "Localizable",
-    "comment": "",
-    "index": 0,
-    "key": "Remove piece",
-    "source": "Remove piece"
-  },
   "c15d40f71f35d8603532": {
     "catalog": "Localizable",
     "comment": "",
@@ -4010,6 +3968,13 @@
     "key": "Check Position",
     "source": "Check Position"
   },
+  "c692561f04f48391ef19": {
+    "catalog": "Localizable",
+    "comment": "",
+    "index": 0,
+    "key": "Run Again: %@",
+    "source": "Run Again: %@"
+  },
   "c70520fbb95d0976c4d6": {
     "catalog": "Localizable",
     "comment": "",
@@ -4051,6 +4016,13 @@
     "index": 0,
     "key": "One-Step Shortcut",
     "source": "One-Step Shortcut"
+  },
+  "c99df402a1f78bf033f0": {
+    "catalog": "Localizable",
+    "comment": "",
+    "index": 0,
+    "key": "Compare with Your Screenshot",
+    "source": "Compare with Your Screenshot"
   },
   "ca45c5be79c65d1ec084": {
     "catalog": "Localizable",
@@ -4142,6 +4114,13 @@
     "index": 0,
     "key": "Their move",
     "source": "Their move"
+  },
+  "cf2ab26f35bbea370d30": {
+    "catalog": "Localizable",
+    "comment": "",
+    "index": 0,
+    "key": "Allow Full Access in Settings",
+    "source": "Allow Full Access in Settings"
   },
   "cf56d85cb6c1a8735408": {
     "catalog": "WatchLocalizable",
@@ -4479,13 +4458,6 @@
     "key": "Unlimited analyses, billed yearly",
     "source": "Unlimited analyses, billed yearly"
   },
-  "e099114a73c997cdcc25": {
-    "catalog": "Localizable",
-    "comment": "",
-    "index": 0,
-    "key": "Play move animation",
-    "source": "Play move animation"
-  },
   "e0a41bca7bc6a1d87a52": {
     "catalog": "Localizable",
     "comment": "",
@@ -4619,6 +4591,13 @@
     "key": "%@ added. %lld purchased now.",
     "source": "%1$@ added. %2$lld purchased now."
   },
+  "e7eeecc28dfdc97a452c": {
+    "catalog": "Localizable",
+    "comment": "",
+    "index": 0,
+    "key": "Choose Another Screenshot",
+    "source": "Choose Another Screenshot"
+  },
   "e9883fc5680190638e5f": {
     "catalog": "Localizable",
     "comment": "",
@@ -4745,6 +4724,13 @@
     "key": "Step %lld: %@",
     "source": "Step %1$lld: %2$@"
   },
+  "f27f1e6ed774791bc639": {
+    "catalog": "Localizable",
+    "comment": "",
+    "index": 0,
+    "key": "Switch to the Player at the Bottom",
+    "source": "Switch to the Player at the Bottom"
+  },
   "f2d1a1e8e9c4f06348a0": {
     "catalog": "WatchLocalizable",
     "comment": "",
@@ -4779,6 +4765,13 @@
     "index": 0,
     "key": "Board Style",
     "source": "Board Style"
+  },
+  "f45dffd45c7cb6c39c54": {
+    "catalog": "Localizable",
+    "comment": "",
+    "index": 0,
+    "key": "See Options",
+    "source": "See Options"
   },
   "f4d54f15444739ad54a6": {
     "catalog": "Localizable",
@@ -4835,13 +4828,6 @@
     "index": 0,
     "key": " Something in your screenshot covers the other marked squares.",
     "source": " Something in your screenshot covers the other marked squares."
-  },
-  "f915d77f25defa06bbbe": {
-    "catalog": "Localizable",
-    "comment": "",
-    "index": 0,
-    "key": "Mark as correct",
-    "source": "Mark as correct"
   },
   "f94df632c7953eb8b752": {
     "catalog": "Localizable",

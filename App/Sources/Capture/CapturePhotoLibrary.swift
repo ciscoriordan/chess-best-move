@@ -5,7 +5,7 @@ import os
 import Photos
 import UIKit
 
-/// PhotoKit access for Home's "Use latest screenshot" and for the new-screenshot row that the
+/// PhotoKit access for Home's "Use Latest Screenshot" and for the new-screenshot row that the
 /// Analysis result and Check position show (design.md 9.4).
 ///
 /// Every function is nonisolated, and the PhotoKit completion handlers are created here

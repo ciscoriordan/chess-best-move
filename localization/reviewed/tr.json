@@ -62,6 +62,13 @@
     "source": "No analyses left.",
     "translation": "Analiz hakkınız kalmadı."
   },
+  "032e5a15d90e7646611b": {
+    "origin": "manual",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Keep Editing",
+    "translation": "Düzenlemeye devam et"
+  },
   "03b0f6bbda9b26e2d5ee": {
     "origin": "manual",
     "reason": "Manual Turkish translation; reviewed for chess meaning, grammar, Apple terminology, and format arguments.",
@@ -595,6 +602,13 @@
     "reviewedAt": "2026-10-15T02:35:05.637378+00:00",
     "source": "${applicationName} find best move",
     "translation": "${applicationName} en iyi hamleyi bul"
+  },
+  "1dfb3aeac731011a1347": {
+    "origin": "manual",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Show the Recognized Board",
+    "translation": "Tanınan tahtayı göster"
   },
   "1e457ffc8d678b8b888f": {
     "origin": "manual",
@@ -1262,6 +1276,13 @@
     "source": "Optional: create a separate shortcut named Chess Action Button. Add Get Current App, then an If action that compares the current app’s Name with the name of your board app. Inside If, add Run Shortcut and choose Analyze my chess screenshot without the Wait action. Leave Otherwise empty. Assign Chess Action Button to the Action button. It will do nothing in other apps, rather than return to the button’s previous function.",
     "translation": "İsteğe bağlı: Satranç Eylem Düğmesi adlı ayrı bir kestirme oluşturun. Şu Anki Uygulamayı Al eylemini ekleyin, ardından geçerli uygulamanın Ad değerini tahta uygulamanızın adıyla karşılaştıran bir Eğer eylemi ekleyin. Eğer bölümüne Kestirmeyi Çalıştır eylemini ekleyip Bekle eylemi içermeyen Satranç ekran görüntümü analiz et kestirmesini seçin. Aksi Takdirde bölümünü boş bırakın. Satranç Eylem Düğmesi kestirmesini Eylem düğmesine atayın. Diğer uygulamalarda düğmenin önceki işlevine dönmek yerine hiçbir şey yapmaz."
   },
+  "3ab788dc9efe79eaa771": {
+    "origin": "manual",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Analyze Sample Screenshot",
+    "translation": "Örnek ekran görüntüsünü analiz et"
+  },
   "3b74d45b4ec6d3cea58e": {
     "origin": "manual",
     "reason": "Manual Turkish translation; reviewed for chess meaning, grammar, Apple terminology, and format arguments.",
@@ -1548,6 +1569,13 @@
     "source": "%1$lld analyses for %2$@. One-time purchase, not a subscription. They never expire.",
     "translation": "%2$@ karşılığında %1$lld analiz. Abonelik değil, tek seferlik satın alımdır. Süreleri dolmaz."
   },
+  "46d04966f6850a78668b": {
+    "origin": "manual",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Choose Another Image",
+    "translation": "Başka görüntü seç"
+  },
   "46ea13be918e93565ceb": {
     "origin": "manual-reviewed",
     "reason": "Reviewed history, saved-result reuse, clearer deeper-search feedback, Watch errors, and move-playback copy for meaning, chess terminology, target-language capitalization, placeholders, and compact layout.",
@@ -1568,11 +1596,25 @@
     "source": "See options",
     "translation": "Seçenekleri gör"
   },
+  "4751a140c214370167ed": {
+    "origin": "manual",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Remove Piece",
+    "translation": "Taşı kaldır"
+  },
   "47eb3f70e727e37a31e5": {
     "reason": "Authored and reviewed for repeating chess move playback: distinguish the initial position, movement and resulting position; preserve concise interface wording and the tap-to-stop action.",
     "reviewedAt": "2026-10-23T06:07:06.240406+00:00",
     "source": "Stop move animation",
     "translation": "Hamle animasyonunu durdur"
+  },
+  "48472222ea39617f8bb3": {
+    "origin": "manual",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Use Latest Screenshot",
+    "translation": "Son ekran görüntüsünü kullan"
   },
   "4865cf2cfedfe285c1bd": {
     "origin": "manual",
@@ -1730,6 +1772,13 @@
     "reviewedAt": "2026-10-15T02:35:54.897269+00:00",
     "source": "%@ added here taken back.",
     "translation": "Burada eklenen %1$@ geri alındı."
+  },
+  "502b7eca89962c0207bb": {
+    "origin": "manual-reviewed",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Play Move Animation",
+    "translation": "Hamleyi canlandır"
   },
   "5047829ca0c669a496fa": {
     "origin": "manual",
@@ -2354,6 +2403,13 @@
     "source": "The file may be damaged, too small, or in a format this app can't open.",
     "translation": "Dosya hasarlı, çok küçük veya bu uygulamanın açamadığı bir biçimde olabilir."
   },
+  "6c4efb32ce0c9f51af9a": {
+    "origin": "manual",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:57:37.701228+00:00",
+    "source": "Switch Side to Move",
+    "translation": "Hamle sırasını değiştir"
+  },
   "6cb943ee731f603b7374": {
     "origin": "manual",
     "reason": "Manual Turkish translation; reviewed for chess meaning, grammar, Apple terminology, and format arguments.",
@@ -2409,6 +2465,13 @@
     "reviewedAt": "2026-10-15T02:36:48.351877+00:00",
     "source": "A longer search that keeps running after the answer, up to 2 minutes.",
     "translation": "Yanıt geldikten sonra devam eden, en fazla 2 dakikalık daha uzun bir arama."
+  },
+  "70fc9c034ee26e003b77": {
+    "origin": "manual",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Mark as Correct",
+    "translation": "Doğru olarak işaretle"
   },
   "7126cbfe690ae7fcd3bc": {
     "origin": "manual",
@@ -2749,6 +2812,12 @@
     "source": "Show the recognized board",
     "translation": "Tanınan tahtayı göster"
   },
+  "81f73575043a79927118": {
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Stop Move Animation",
+    "translation": "Hamle animasyonunu durdur"
+  },
   "820c3bc2222a7d0281d3": {
     "origin": "manual",
     "reason": "Manual Turkish translation; reviewed for chess meaning, grammar, Apple terminology, and format arguments.",
@@ -2785,6 +2854,13 @@
     "reviewedAt": "2026-10-15T02:35:54.897253+00:00",
     "source": "Finds the best move in a screenshot of a chess position. Pass a screenshot, or choose one from Photos when Chess Best Next Move opens.",
     "translation": "Bir satranç konumunun ekran görüntüsünde en iyi hamleyi bulur. Bir ekran görüntüsü iletin veya Chess Best Next Move açıldığında Fotoğraflar’dan bir görüntü seçin."
+  },
+  "831ac2523dd1535cb351": {
+    "origin": "manual",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:57:37.701228+00:00",
+    "source": "Looks Right",
+    "translation": "Doğru görünüyor"
   },
   "83255acd3979ce312e51": {
     "origin": "manual-reviewed",
@@ -3389,6 +3465,13 @@
     "source": "The app reads the board and finds the best move.",
     "translation": "Uygulama tahtayı okur ve en iyi hamleyi bulur."
   },
+  "9e780715634c3939a922": {
+    "origin": "manual",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Think Longer: %@",
+    "translation": "Daha uzun düşün: %1$@"
+  },
   "9eeb44a68fb0da0bdb2a": {
     "origin": "manual",
     "reason": "Manual Turkish translation; reviewed for chess meaning, grammar, Apple terminology, and format arguments.",
@@ -3493,6 +3576,13 @@
     "reviewedAt": "2026-10-15T02:36:48.352027+00:00",
     "source": "Think longer: 10 s",
     "translation": "Daha uzun düşün: 10 sn"
+  },
+  "a3eba77f151a7836f040": {
+    "origin": "manual-reviewed",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Try Again",
+    "translation": "Tekrar dene"
   },
   "a5b36aede10d2667dc0f": {
     "origin": "manual",
@@ -3793,6 +3883,13 @@
     "source": "Looks right",
     "translation": "Doğru görünüyor"
   },
+  "b2882b47d84f37eb1630": {
+    "origin": "manual",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Set Up the Position by Hand",
+    "translation": "Konumu elle oluşturun"
+  },
   "b2c6ef07f853d793100a": {
     "origin": "manual",
     "reason": "Manual Turkish translation; reviewed for chess meaning, grammar, Apple terminology, and format arguments.",
@@ -3898,6 +3995,13 @@
     "source": "each %@",
     "translation": "her %1$@"
   },
+  "b97bdedcb6d5fded120f": {
+    "origin": "manual-reviewed",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Show Better Move",
+    "translation": "Daha iyi hamleyi göster"
+  },
   "b994f52449076e53aedb": {
     "origin": "manual",
     "reason": "Manual Turkish translation; reviewed for chess meaning, grammar, Apple terminology, and format arguments.",
@@ -3932,6 +4036,13 @@
     "reviewedAt": "2026-10-15T02:38:08.607137+00:00",
     "source": "New chess screenshot found. Tap Analyze to continue. Individual analyses are used only after you tap.",
     "translation": "Yeni satranç ekran görüntüsü bulundu. Devam etmek için Analiz et’e dokunun. Tekil analiz hakları yalnızca dokunduktan sonra kullanılır."
+  },
+  "bc12bdfca63cb6bf4358": {
+    "origin": "manual-reviewed",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Try Again",
+    "translation": "Tekrar dene"
   },
   "bc23a29e879ef7873e2b": {
     "origin": "manual",
@@ -4180,6 +4291,13 @@
     "source": "Check Position",
     "translation": "Konumu kontrol et"
   },
+  "c692561f04f48391ef19": {
+    "origin": "manual",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Run Again: %@",
+    "translation": "Yeniden çalıştır: %1$@"
+  },
   "c70520fbb95d0976c4d6": {
     "origin": "manual",
     "reason": "Manual Turkish translation; reviewed for chess meaning, grammar, Apple terminology, and format arguments.",
@@ -4221,6 +4339,13 @@
     "reviewedAt": "2026-10-15T02:38:08.607181+00:00",
     "source": "One-Step Shortcut",
     "translation": "Tek adımlı kestirme"
+  },
+  "c99df402a1f78bf033f0": {
+    "origin": "manual",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Compare with Your Screenshot",
+    "translation": "Ekran görüntünüzle karşılaştırın"
   },
   "ca45c5be79c65d1ec084": {
     "origin": "manual",
@@ -4321,6 +4446,13 @@
     "reviewedAt": "2026-10-15T02:38:08.607190+00:00",
     "source": "Their move",
     "translation": "Diğer oyuncunun hamlesi"
+  },
+  "cf2ab26f35bbea370d30": {
+    "origin": "manual",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Allow Full Access in Settings",
+    "translation": "Ayarlar’dan tam erişime izin ver"
   },
   "cf56d85cb6c1a8735408": {
     "origin": "manual-reviewed",
@@ -4477,8 +4609,8 @@
   },
   "d6083f8052ed2dac745a": {
     "origin": "manual",
-    "reason": "Manual Turkish translation; reviewed for chess meaning, grammar, Apple terminology, and format arguments.",
-    "reviewedAt": "2026-10-15T02:38:08.607213+00:00",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
     "source": "Set Up the One-Step Shortcut",
     "translation": "Tek adımlı kestirmeyi ayarlayın"
   },
@@ -4803,6 +4935,13 @@
     "source": "%1$@ added. %2$lld purchased now.",
     "translation": "%1$@ eklendi. Satın alınan toplam: %2$lld."
   },
+  "e7eeecc28dfdc97a452c": {
+    "origin": "manual",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Choose Another Screenshot",
+    "translation": "Başka ekran görüntüsü seç"
+  },
   "e9883fc5680190638e5f": {
     "reason": "Reviewed after the owner requested English title case for playback labels. The translation preserves the established capitalization convention of this language.",
     "reviewedAt": "2026-10-23T14:07:00.185451+00:00",
@@ -4881,8 +5020,8 @@
   },
   "eef8340673b1d4365cc5": {
     "origin": "manual",
-    "reason": "Manual Turkish translation; reviewed for chess meaning, grammar, Apple terminology, and format arguments.",
-    "reviewedAt": "2026-10-15T02:38:08.607269+00:00",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
     "source": "Manage Subscription",
     "translation": "Aboneliği yönet"
   },
@@ -4928,6 +5067,13 @@
     "source": "Step %1$lld: %2$@",
     "translation": "%1$lld. adım: %2$@"
   },
+  "f27f1e6ed774791bc639": {
+    "origin": "manual",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Switch to the Player at the Bottom",
+    "translation": "Alttaki oyuncuya geç"
+  },
   "f2d1a1e8e9c4f06348a0": {
     "origin": "manual-reviewed",
     "reason": "Reviewed history, saved-result reuse, clearer deeper-search feedback, Watch errors, and move-playback copy for meaning, chess terminology, target-language capitalization, placeholders, and compact layout.",
@@ -4962,6 +5108,13 @@
     "reviewedAt": "2026-10-15T02:38:08.607281+00:00",
     "source": "Board Style",
     "translation": "Tahta stili"
+  },
+  "f45dffd45c7cb6c39c54": {
+    "origin": "manual",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "See Options",
+    "translation": "Seçenekleri gör"
   },
   "f4d54f15444739ad54a6": {
     "origin": "manual",

@@ -189,7 +189,7 @@ struct CheckPositionView: View {
     /// orientation or the side to move, what to check here (design.md 9.5). The doubt is said
     /// next to the controls that settle it, not in the summary below.
     ///
-    /// This screen shows no "Switch to the player at the bottom" link (design.md 9.4): it is
+    /// This screen shows no "Switch to the Player at the Bottom" link (design.md 9.4): it is
     /// already the screen where the user settles the side to move, and the chip is the control.
     private func chips(_ summary: CaptureCheckPositionSummary) -> some View {
         let side = snapshot.position.sideToMove
@@ -558,7 +558,7 @@ struct CaptureCastlingOption: Identifiable, Hashable, Sendable {
 }
 
 /// The validation list (design.md 9.6): blocking issues in `danger`, "No legal moves" in
-/// `ink2`, and an inline "Switch side to move" for a side in check that is not to move.
+/// `ink2`, and an inline "Switch Side to Move" for a side in check that is not to move.
 struct CaptureIssueList: View {
     let issues: [PositionIssue]
     let position: Position
@@ -584,7 +584,7 @@ struct CaptureIssueList: View {
                         .foregroundStyle(blocking ? Palette.danger : Palette.ink2)
                         .accessibilityElement(children: .combine)
                         if issue == .sideNotToMoveInCheck {
-                            TextLink(String(localized: "Switch side to move"), action: switchSideToMove)
+                            TextLink(String(localized: "Switch Side to Move"), action: switchSideToMove)
                                 .padding(.leading, symbolSize + Spacing.s2)
                         }
                     }

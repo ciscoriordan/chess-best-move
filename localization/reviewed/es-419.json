@@ -125,6 +125,20 @@
     "source": "No analyses left.",
     "translation": "No quedan análisis."
   },
+  "032e5a15d90e7646611b": {
+    "baseLocale": "es",
+    "baseReviewSHA256": "86cd856c7575fb1dd9281b9d4e2a9d80824821081d1119e1809b1a7c642b9aeb",
+    "evidence": [
+      "https://support.apple.com/es-mx/HT209055",
+      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
+      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
+    ],
+    "generatedBy": "scripts/localization/seed_spanish_latam.py",
+    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
+    "reviewedAt": "2026-12-01T02:55:03.717842+00:00",
+    "source": "Keep Editing",
+    "translation": "Seguir editando"
+  },
   "03b0f6bbda9b26e2d5ee": {
     "baseLocale": "es",
     "baseReviewSHA256": "d5478f52400a4acf4ebb5297852e6537c02b96e21fa5c8bdc788fead0812ec0a",
@@ -181,20 +195,6 @@
     "source": "on %@",
     "translation": "el %1$@"
   },
-  "0432c8166b79eca1bdcf": {
-    "baseLocale": "es",
-    "baseReviewSHA256": "5d945b416c86e86ac986fa58aaeaa79aead3e71fa599a38159fa66244cdb3ac0",
-    "evidence": [
-      "https://support.apple.com/es-mx/HT209055",
-      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
-      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
-    ],
-    "generatedBy": "scripts/localization/seed_spanish_latam.py",
-    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
-    "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
-    "source": "Use latest screenshot",
-    "translation": "Usar última captura"
-  },
   "054616e04fd8e84ede0c": {
     "baseLocale": "es",
     "baseReviewSHA256": "ab7425867affce74e4be52ea594f0ed3d1374c737e22bf5b5efb8e51fc4a7e18",
@@ -236,20 +236,6 @@
     "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
     "source": "Take a screenshot of the position.",
     "translation": "Toma una captura de pantalla de la posición."
-  },
-  "05eac7f98e3ccc543eec": {
-    "baseLocale": "es",
-    "baseReviewSHA256": "cae1c91ce23d4e25f6271b968064ace29bd3ac106204cb3c3b47ec6c1fd3d6f6",
-    "evidence": [
-      "https://support.apple.com/es-mx/HT209055",
-      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
-      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
-    ],
-    "generatedBy": "scripts/localization/seed_spanish_latam.py",
-    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
-    "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
-    "source": "Compare with your screenshot",
-    "translation": "Compáralo con tu captura de pantalla"
   },
   "0677621edf693ea299fb": {
     "baseLocale": "es",
@@ -432,20 +418,6 @@
     "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
     "source": "For the best result",
     "translation": "Para obtener el mejor resultado"
-  },
-  "0adf6846feb83dc0dce5": {
-    "baseLocale": "es",
-    "baseReviewSHA256": "8ba71c40d4fb1022bba38a0526676123b456cc5b29cb4703c14143c07da32805",
-    "evidence": [
-      "https://support.apple.com/es-mx/HT209055",
-      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
-      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
-    ],
-    "generatedBy": "scripts/localization/seed_spanish_latam.py",
-    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
-    "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
-    "source": "Set up the position by hand",
-    "translation": "Configura la posición manualmente"
   },
   "0b6254ff69bc66a58cb3": {
     "baseLocale": "es",
@@ -782,20 +754,6 @@
     "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
     "source": "GNU General Public License v3 (Full Text)",
     "translation": "Licencia Pública General de GNU v3 (texto completo)"
-  },
-  "1375dd906e7683041219": {
-    "baseLocale": "es",
-    "baseReviewSHA256": "89f8e9862b975382b23b534fac4f43268881f6f94ff4f84179c191df8376781b",
-    "evidence": [
-      "https://support.apple.com/es-mx/HT209055",
-      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
-      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
-    ],
-    "generatedBy": "scripts/localization/seed_spanish_latam.py",
-    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
-    "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
-    "source": "Switch side to move",
-    "translation": "Cambiar turno"
   },
   "13f64ede233d78bcaf52": {
     "baseLocale": "es",
@@ -1137,6 +1095,20 @@
     "source": "${applicationName} find best move",
     "translation": "${applicationName}, busca la mejor jugada"
   },
+  "1dfb3aeac731011a1347": {
+    "baseLocale": "es",
+    "baseReviewSHA256": "9f7214fd6deccc65b807cf9396015d17d97f3dc12b2c71e156b62ddd1bed1ca3",
+    "evidence": [
+      "https://support.apple.com/es-mx/HT209055",
+      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
+      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
+    ],
+    "generatedBy": "scripts/localization/seed_spanish_latam.py",
+    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
+    "reviewedAt": "2026-12-01T02:55:03.717842+00:00",
+    "source": "Show the Recognized Board",
+    "translation": "Mostrar el tablero reconocido"
+  },
   "1e457ffc8d678b8b888f": {
     "baseLocale": "es",
     "baseReviewSHA256": "91cfbb56d899969bc5e4810e49335baa74d5a5716e585ae75f7caddc03990668",
@@ -1416,20 +1388,6 @@
     "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
     "source": "knight",
     "translation": "caballo"
-  },
-  "24704a2e10a4939717d9": {
-    "baseLocale": "es",
-    "baseReviewSHA256": "ed010688726f5af1f7640013671794cd79b6af16fbed02218a994121b6ebc3a6",
-    "evidence": [
-      "https://support.apple.com/es-mx/HT209055",
-      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
-      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
-    ],
-    "generatedBy": "scripts/localization/seed_spanish_latam.py",
-    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
-    "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
-    "source": "Keep editing",
-    "translation": "Seguir editando"
   },
   "2482418fee77ecbc2dcf": {
     "baseLocale": "es",
@@ -1743,20 +1701,6 @@
     "source": "Keeps %@ as recognized",
     "translation": "Mantiene %1$@ tal como se reconoció"
   },
-  "2a2163c5a7ce0a527d6e": {
-    "baseLocale": "es",
-    "baseReviewSHA256": "2f6527acca2cb6bebeb250fb8216362dc703fe9d7146c1281e7b4c4bceefb16e",
-    "evidence": [
-      "https://support.apple.com/es-mx/HT209055",
-      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
-      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
-    ],
-    "generatedBy": "scripts/localization/seed_spanish_latam.py",
-    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
-    "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
-    "source": "Analyze sample screenshot",
-    "translation": "Analizar captura de ejemplo"
-  },
   "2a4ec2b732f672fa9a87": {
     "baseLocale": "es",
     "baseReviewSHA256": "cfbf866c054740e4d419e27f257670b9a10aed6aaf8de93f176a3914a1a2254b",
@@ -1812,20 +1756,6 @@
     "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
     "source": "Suggested move: ",
     "translation": "Jugada sugerida: "
-  },
-  "2ba49e535edce8b78cd1": {
-    "baseLocale": "es",
-    "baseReviewSHA256": "a08b3eff53160eaabc7f8c9f8005536d355b09132346718b2999f1bbe8f6e5a1",
-    "evidence": [
-      "https://support.apple.com/es-mx/HT209055",
-      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
-      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
-    ],
-    "generatedBy": "scripts/localization/seed_spanish_latam.py",
-    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
-    "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
-    "source": "%1$.1f of %2$lld seconds",
-    "translation": "%1$.1f de %2$lld segundos"
   },
   "2c078b492eb43806e746": {
     "baseLocale": "es",
@@ -2429,6 +2359,20 @@
     "source": "Optional: create a separate shortcut named Chess Action Button. Add Get Current App, then an If action that compares the current app’s Name with the name of your board app. Inside If, add Run Shortcut and choose Analyze my chess screenshot without the Wait action. Leave Otherwise empty. Assign Chess Action Button to the Action button. It will do nothing in other apps, rather than return to the button’s previous function.",
     "translation": "Opcional: crea un atajo independiente llamado «Botón de acción de ajedrez». Agrega «Obtener app actual» y, a continuación, una acción «Si» que compare el nombre de la aplicación actual con el nombre de tu app de ajedrez. Dentro de «Si», agrega «Ejecutar atajo» y selecciona «Analiza mi captura de ajedrez» sin la acción «Esperar». Deja «Si no» en blanco. Asigna «Botón de acción de ajedrez» al botón «Acción». No hará nada en otras apps; tampoco recuperará la función anterior del botón."
   },
+  "3ab788dc9efe79eaa771": {
+    "baseLocale": "es",
+    "baseReviewSHA256": "b290c0b07dcc343b7f6f839526b89d6f28dfa635f72280f7ad9a0b7924194a69",
+    "evidence": [
+      "https://support.apple.com/es-mx/HT209055",
+      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
+      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
+    ],
+    "generatedBy": "scripts/localization/seed_spanish_latam.py",
+    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
+    "reviewedAt": "2026-12-01T02:55:03.717842+00:00",
+    "source": "Analyze Sample Screenshot",
+    "translation": "Analizar captura de ejemplo"
+  },
   "3b74d45b4ec6d3cea58e": {
     "baseLocale": "es",
     "baseReviewSHA256": "a1f292f6c6ca88172c9923ace342d2619eb45e5aac14087e12f166bc4fc577fc",
@@ -2470,20 +2414,6 @@
     "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
     "source": "You're offline. Connect to the internet and try again.",
     "translation": "Estás sin conexión. Conéctate a Internet e inténtalo de nuevo."
-  },
-  "3c0b229567dbc18d1c7e": {
-    "baseLocale": "es",
-    "baseReviewSHA256": "c280340e4f223665e3cbf3ec4b87e03fc35fcb2036c36cdddb76643dee36a92e",
-    "evidence": [
-      "https://support.apple.com/es-mx/HT209055",
-      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
-      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
-    ],
-    "generatedBy": "scripts/localization/seed_spanish_latam.py",
-    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
-    "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
-    "source": "Choose another image",
-    "translation": "Elige otra imagen"
   },
   "3c0ce43317d218badeb0": {
     "baseLocale": "es",
@@ -2905,20 +2835,6 @@
     "source": "No legal moves: checkmate or stalemate.",
     "translation": "No hay jugadas legales: jaque mate o tablas por ahogado."
   },
-  "42aac1e10880972ccede": {
-    "baseLocale": "es",
-    "baseReviewSHA256": "5772144c61db2f83ae11369e5bb70b47e27cfc55f3c62e1efc8c96467bca5a38",
-    "evidence": [
-      "https://support.apple.com/es-mx/HT209055",
-      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
-      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
-    ],
-    "generatedBy": "scripts/localization/seed_spanish_latam.py",
-    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
-    "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
-    "source": "Words",
-    "translation": "Palabras"
-  },
   "42d647f647364baa0089": {
     "baseLocale": "es",
     "baseReviewSHA256": "34c80f0a6fbcc944a8b32a380b1a03212c3d33c0907dbbb2381c6f96a0e6e6c8",
@@ -3003,6 +2919,20 @@
     "source": "%1$lld analyses for %2$@. One-time purchase, not a subscription. They never expire.",
     "translation": "%1$lld análisis por %2$@. Compra única, sin suscripción. No caducan."
   },
+  "46d04966f6850a78668b": {
+    "baseLocale": "es",
+    "baseReviewSHA256": "c0b56ba0b0cc67f827065891206a9268f7627deefbd87034ff7e98186cca6a42",
+    "evidence": [
+      "https://support.apple.com/es-mx/HT209055",
+      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
+      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
+    ],
+    "generatedBy": "scripts/localization/seed_spanish_latam.py",
+    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
+    "reviewedAt": "2026-12-01T02:55:03.717842+00:00",
+    "source": "Choose Another Image",
+    "translation": "Elige otra imagen"
+  },
   "46ea13be918e93565ceb": {
     "baseLocale": "es",
     "baseReviewSHA256": "754345e1c7d73ee9f5c4a3cec3782aff75937a593e614893af79adcbd2b047b6",
@@ -3031,9 +2961,9 @@
     "source": "Moving…",
     "translation": "Moviendo…"
   },
-  "473117d968771f650279": {
+  "4751a140c214370167ed": {
     "baseLocale": "es",
-    "baseReviewSHA256": "35b42d0e2e248c8f4ae94147f088e5d50720ccab09ffc1bbea7f3cb51aa9b4fa",
+    "baseReviewSHA256": "8fa05d1d8e71fdd9e5ed931b93fa1d7d042eeeb090b5e079b3d416be6bb10c9f",
     "evidence": [
       "https://support.apple.com/es-mx/HT209055",
       "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
@@ -3041,13 +2971,13 @@
     ],
     "generatedBy": "scripts/localization/seed_spanish_latam.py",
     "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
-    "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
-    "source": "See options",
-    "translation": "Ver opciones"
+    "reviewedAt": "2026-12-01T02:55:03.717842+00:00",
+    "source": "Remove Piece",
+    "translation": "Eliminar pieza"
   },
-  "47eb3f70e727e37a31e5": {
+  "48472222ea39617f8bb3": {
     "baseLocale": "es",
-    "baseReviewSHA256": "ccdefbf419e8f7e574d303fc2223f0756bc90b3628d487d536e438d391898a14",
+    "baseReviewSHA256": "1528ec148f396e469925652e19bba154705080e62c8002cb6f8892b15961cf85",
     "evidence": [
       "https://support.apple.com/es-mx/HT209055",
       "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
@@ -3055,9 +2985,9 @@
     ],
     "generatedBy": "scripts/localization/seed_spanish_latam.py",
     "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
-    "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
-    "source": "Stop move animation",
-    "translation": "Detener la animación de la jugada"
+    "reviewedAt": "2026-12-01T02:55:03.717842+00:00",
+    "source": "Use Latest Screenshot",
+    "translation": "Usar última captura"
   },
   "4865cf2cfedfe285c1bd": {
     "baseLocale": "es",
@@ -3356,6 +3286,20 @@
     "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
     "source": "%@ added here taken back.",
     "translation": "Se han retirado los %1$@ agregados aquí."
+  },
+  "502b7eca89962c0207bb": {
+    "baseLocale": "es",
+    "baseReviewSHA256": "3236fac164e36105f88d1630fd9f7c990c728ceacab0f7dc24eaa65b63b9b76b",
+    "evidence": [
+      "https://support.apple.com/es-mx/HT209055",
+      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
+      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
+    ],
+    "generatedBy": "scripts/localization/seed_spanish_latam.py",
+    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
+    "reviewedAt": "2026-12-01T02:55:03.717842+00:00",
+    "source": "Play Move Animation",
+    "translation": "Animar la jugada"
   },
   "5047829ca0c669a496fa": {
     "baseLocale": "es",
@@ -3693,20 +3637,6 @@
     "source": "Find the best move with ${applicationName}",
     "translation": "Busca la mejor jugada con ${applicationName}"
   },
-  "59b08c926afefbd9033c": {
-    "baseLocale": "es",
-    "baseReviewSHA256": "6b22531950fecfd06e891ea08ae5757305101c47fc9973730397efed229f3953",
-    "evidence": [
-      "https://support.apple.com/es-mx/HT209055",
-      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
-      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
-    ],
-    "generatedBy": "scripts/localization/seed_spanish_latam.py",
-    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
-    "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
-    "source": "Set up the one-step Shortcut",
-    "translation": "Configurar el atajo de un solo paso"
-  },
   "5a0c146da5f59124de16": {
     "baseLocale": "es",
     "baseReviewSHA256": "e7097b6237faf821ece371224c86774a1157d3603404cb8191a37bb09f716d0f",
@@ -3776,20 +3706,6 @@
     "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
     "source": "Fix the Position",
     "translation": "Corregir la posición"
-  },
-  "5af2b2c44d2a15f6caaf": {
-    "baseLocale": "es",
-    "baseReviewSHA256": "4811015538ef481c330fd1e443f5ace03996fe8cd3abe1c85508a9dd54797ade",
-    "evidence": [
-      "https://support.apple.com/es-mx/HT209055",
-      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
-      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
-    ],
-    "generatedBy": "scripts/localization/seed_spanish_latam.py",
-    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
-    "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
-    "source": "Allow full access in Settings",
-    "translation": "Permitir acceso completo en Configuración"
   },
   "5b4d0c120adf8cbd2262": {
     "baseLocale": "es",
@@ -4589,6 +4505,20 @@
     "source": "The file may be damaged, too small, or in a format this app can't open.",
     "translation": "Es posible que el archivo esté dañado, sea demasiado pequeño o tenga un formato que esta aplicación no pueda abrir."
   },
+  "6c4efb32ce0c9f51af9a": {
+    "baseLocale": "es",
+    "baseReviewSHA256": "bbe16e9ad64d454f01d50aa2c2626c5cdd8f1a7fd99f3e5855ce35fc7adc25d0",
+    "evidence": [
+      "https://support.apple.com/es-mx/HT209055",
+      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
+      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
+    ],
+    "generatedBy": "scripts/localization/seed_spanish_latam.py",
+    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
+    "reviewedAt": "2026-12-01T02:57:37.767361+00:00",
+    "source": "Switch Side to Move",
+    "translation": "Cambiar turno"
+  },
   "6cb943ee731f603b7374": {
     "baseLocale": "es",
     "baseReviewSHA256": "057c43261d68f0cf2675607f0f4bc852eab9f64ddf50ef8425dfe64794d20a4b",
@@ -4701,6 +4631,20 @@
     "source": "A longer search that keeps running after the answer, up to 2 minutes.",
     "translation": "Una búsqueda más larga que sigue ejecutándose tras la respuesta, hasta 2 minutos."
   },
+  "70fc9c034ee26e003b77": {
+    "baseLocale": "es",
+    "baseReviewSHA256": "4490506585bd157a207f4f46cc1524accbd0ff5cc783fc6f1a8516642e79894d",
+    "evidence": [
+      "https://support.apple.com/es-mx/HT209055",
+      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
+      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
+    ],
+    "generatedBy": "scripts/localization/seed_spanish_latam.py",
+    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
+    "reviewedAt": "2026-12-01T02:55:03.717842+00:00",
+    "source": "Mark as Correct",
+    "translation": "Marcar como correcto"
+  },
   "7126cbfe690ae7fcd3bc": {
     "baseLocale": "es",
     "baseReviewSHA256": "9adc875fe7974a54514be59b31f5d643e54615f1a8596451bb708616128fa0c6",
@@ -4770,20 +4714,6 @@
     "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
     "source": "Chess engine",
     "translation": "Motor de ajedrez"
-  },
-  "734cdf0fd11085c1d6b8": {
-    "baseLocale": "es",
-    "baseReviewSHA256": "e27eeeba09261f3b813529704117bd7e954d4fdb58f7af2272e0c27f9404c1ef",
-    "evidence": [
-      "https://support.apple.com/es-mx/HT209055",
-      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
-      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
-    ],
-    "generatedBy": "scripts/localization/seed_spanish_latam.py",
-    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
-    "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
-    "source": "Think longer: %@",
-    "translation": "Analizar más tiempo: %1$@"
   },
   "737a2cbd406241db1b05": {
     "baseLocale": "es",
@@ -5149,20 +5079,6 @@
     "source": "%1$@ is ahead by %2$@ pawns",
     "translation": "Las %1$@ tienen una ventaja de %2$@ peones"
   },
-  "7ca1370fea0e853a5760": {
-    "baseLocale": "es",
-    "baseReviewSHA256": "a46227b1f1f3716c0ed598cdfa7be30b6d94a61737a2aa8cd1b77ce00deaba13",
-    "evidence": [
-      "https://support.apple.com/es-mx/HT209055",
-      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
-      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
-    ],
-    "generatedBy": "scripts/localization/seed_spanish_latam.py",
-    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
-    "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
-    "source": "Choose another screenshot",
-    "translation": "Elige otra captura de pantalla"
-  },
   "7cbf387c84cfcbdfe369": {
     "baseLocale": "es",
     "baseReviewSHA256": "3d58701207ff0a226549ef32ecc5e6dd316b0f7393c959edaeb048197b912348",
@@ -5190,20 +5106,6 @@
     "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
     "source": "1 analysis",
     "translation": "1 análisis"
-  },
-  "7d7152b92164b2b1d7ae": {
-    "baseLocale": "es",
-    "baseReviewSHA256": "50af308acb6965c64d211209b92834738c8cf1cb1ddd01339eec6a716d6d255b",
-    "evidence": [
-      "https://support.apple.com/es-mx/HT209055",
-      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
-      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
-    ],
-    "generatedBy": "scripts/localization/seed_spanish_latam.py",
-    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
-    "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
-    "source": "Run again: %@",
-    "translation": "Repetir: %1$@"
   },
   "7e4d22971b5986575357": {
     "baseLocale": "es",
@@ -5345,9 +5247,9 @@
     "source": "Nothing in your screenshot says who is to move: no highlighted last move and no clock. Check the side to move.",
     "translation": "En tu captura de pantalla no se indica quién debe mover: no aparece resaltada la última jugada ni se ve el reloj. Revisa qué bando debe mover."
   },
-  "81e800f8b77b003b3d93": {
+  "81f73575043a79927118": {
     "baseLocale": "es",
-    "baseReviewSHA256": "6c6968f3f728d90313d2ee26ba5a0701fe581616d61cae818b82fce4afd8f7e5",
+    "baseReviewSHA256": "fbd2b59a0b3404364981994a7645d8f3e9e3d77dd40dd8157fbf9a588ca59879",
     "evidence": [
       "https://support.apple.com/es-mx/HT209055",
       "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
@@ -5355,9 +5257,9 @@
     ],
     "generatedBy": "scripts/localization/seed_spanish_latam.py",
     "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
-    "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
-    "source": "Show the recognized board",
-    "translation": "Mostrar el tablero reconocido"
+    "reviewedAt": "2026-12-01T02:55:03.717842+00:00",
+    "source": "Stop Move Animation",
+    "translation": "Detener animación del movimiento"
   },
   "820c3bc2222a7d0281d3": {
     "baseLocale": "es",
@@ -5429,9 +5331,9 @@
     "source": "Finds the best move in a screenshot of a chess position. Pass a screenshot, or choose one from Photos when Chess Best Next Move opens.",
     "translation": "Busca la mejor jugada en una captura de pantalla de una posición de ajedrez. Pasa una captura de pantalla o elige una de «Fotos» cuando se abra «Chess Best Next Move»."
   },
-  "83255acd3979ce312e51": {
+  "831ac2523dd1535cb351": {
     "baseLocale": "es",
-    "baseReviewSHA256": "bfa37955a18f79483bba72dc4a372e5ea0a26bd9f47294c5ced89ca55ce14c9d",
+    "baseReviewSHA256": "ae4d06dd92b390307a724f74078a5ac68eb124e57aeea651480ebfddfbde3eea",
     "evidence": [
       "https://support.apple.com/es-mx/HT209055",
       "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
@@ -5439,9 +5341,9 @@
     ],
     "generatedBy": "scripts/localization/seed_spanish_latam.py",
     "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
-    "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
-    "source": "Show better move",
-    "translation": "Mostrar la jugada mejor"
+    "reviewedAt": "2026-12-01T02:57:37.767361+00:00",
+    "source": "Looks Right",
+    "translation": "Se ve bien"
   },
   "832bd01668310a53e09a": {
     "baseLocale": "es",
@@ -5989,20 +5891,6 @@
     "source": "Check",
     "translation": "Jaque"
   },
-  "90e63fb23a464450e98d": {
-    "baseLocale": "es",
-    "baseReviewSHA256": "5928a2d3628f52f88bc767e91e32c65587e3d79f09d896aafc928a0b76de96ad",
-    "evidence": [
-      "https://support.apple.com/es-mx/HT209055",
-      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
-      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
-    ],
-    "generatedBy": "scripts/localization/seed_spanish_latam.py",
-    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
-    "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
-    "source": "Try again",
-    "translation": "Reintentar"
-  },
   "912113e1b96740a5a48d": {
     "baseLocale": "es",
     "baseReviewSHA256": "e8fcb8012ff6d4c27924eb73868d36abb809f53e0d34fd10fc2686bd3e2f6645",
@@ -6212,20 +6100,6 @@
     "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
     "source": "Invalid position: ",
     "translation": "Posición no válida: "
-  },
-  "96818e33a487daa23f19": {
-    "baseLocale": "es",
-    "baseReviewSHA256": "de5368c2b068fb822a00b4673fecfe1f65bdb569f349fe70d8cb8151b77013ad",
-    "evidence": [
-      "https://support.apple.com/es-mx/HT209055",
-      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
-      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
-    ],
-    "generatedBy": "scripts/localization/seed_spanish_latam.py",
-    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
-    "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
-    "source": "Switch to the player at the bottom",
-    "translation": "Pasar al jugador de la parte inferior"
   },
   "96f42601047b145aabba": {
     "baseLocale": "es",
@@ -6553,6 +6427,20 @@
     "source": "The app reads the board and finds the best move.",
     "translation": "La app reconoce el tablero y encuentra la mejor jugada."
   },
+  "9e780715634c3939a922": {
+    "baseLocale": "es",
+    "baseReviewSHA256": "c98d631fb2ac40290f827bd21ea3790900d8130a62d2cd02aa9eacfd7c51e71b",
+    "evidence": [
+      "https://support.apple.com/es-mx/HT209055",
+      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
+      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
+    ],
+    "generatedBy": "scripts/localization/seed_spanish_latam.py",
+    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
+    "reviewedAt": "2026-12-01T02:55:03.717842+00:00",
+    "source": "Think Longer: %@",
+    "translation": "Analizar más tiempo: %1$@"
+  },
   "9eeb44a68fb0da0bdb2a": {
     "baseLocale": "es",
     "baseReviewSHA256": "10bb1a4a0ac485b73e258f5bd7969f5fe39c004eef6c57d13c63d81f80170319",
@@ -6748,6 +6636,20 @@
     "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
     "source": "Think longer: 10 s",
     "translation": "Piensa más tiempo: 10 s"
+  },
+  "a3eba77f151a7836f040": {
+    "baseLocale": "es",
+    "baseReviewSHA256": "8cb177f8c8d993b04b18a0a118b7730c065eb555f1c9e32729f9ccc5210e265c",
+    "evidence": [
+      "https://support.apple.com/es-mx/HT209055",
+      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
+      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
+    ],
+    "generatedBy": "scripts/localization/seed_spanish_latam.py",
+    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
+    "reviewedAt": "2026-12-01T02:55:03.717842+00:00",
+    "source": "Try Again",
+    "translation": "Reintentar"
   },
   "a5b36aede10d2667dc0f": {
     "baseLocale": "es",
@@ -7141,20 +7043,6 @@
     "source": "Rook",
     "translation": "Torre"
   },
-  "ae4aadc6ad2c0e168da6": {
-    "baseLocale": "es",
-    "baseReviewSHA256": "5928a2d3628f52f88bc767e91e32c65587e3d79f09d896aafc928a0b76de96ad",
-    "evidence": [
-      "https://support.apple.com/es-mx/HT209055",
-      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
-      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
-    ],
-    "generatedBy": "scripts/localization/seed_spanish_latam.py",
-    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
-    "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
-    "source": "Try again",
-    "translation": "Reintentar"
-  },
   "aec9c15441247fed8fd6": {
     "baseLocale": "es",
     "baseReviewSHA256": "39256c56095c42250439039b2c44971c21dcda17dd492f70a7142de4101394f7",
@@ -7309,9 +7197,9 @@
     "source": "%lld years",
     "translation": "%1$lld años"
   },
-  "b220f7834976d35be904": {
+  "b2882b47d84f37eb1630": {
     "baseLocale": "es",
-    "baseReviewSHA256": "fa1b5499ebdcf97dfdb65f671f5eab0d9e8ae778f9432b1b3dfbc858985f9801",
+    "baseReviewSHA256": "75faf0c8bdacb48a2bae37e6e68d7763e984d7f37db78330ce50f355cfd3ca46",
     "evidence": [
       "https://support.apple.com/es-mx/HT209055",
       "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
@@ -7319,9 +7207,9 @@
     ],
     "generatedBy": "scripts/localization/seed_spanish_latam.py",
     "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
-    "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
-    "source": "Looks right",
-    "translation": "Se ve bien"
+    "reviewedAt": "2026-12-01T02:55:03.717842+00:00",
+    "source": "Set Up the Position by Hand",
+    "translation": "Configura la posición manualmente"
   },
   "b2c6ef07f853d793100a": {
     "baseLocale": "es",
@@ -7537,6 +7425,20 @@
     "source": "each %@",
     "translation": "cada %1$@"
   },
+  "b97bdedcb6d5fded120f": {
+    "baseLocale": "es",
+    "baseReviewSHA256": "e70647bccffe101bac0677b09a833d81a75dd6a58ba70cd98119e717a2d42926",
+    "evidence": [
+      "https://support.apple.com/es-mx/HT209055",
+      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
+      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
+    ],
+    "generatedBy": "scripts/localization/seed_spanish_latam.py",
+    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
+    "reviewedAt": "2026-12-01T02:55:03.717842+00:00",
+    "source": "Show Better Move",
+    "translation": "Mostrar la jugada mejor"
+  },
   "b994f52449076e53aedb": {
     "baseLocale": "es",
     "baseReviewSHA256": "9ff9f82979fb8120fae5977b2cb78d16e3fb3124d6f91029e60be5f38caaef14",
@@ -7607,9 +7509,9 @@
     "source": "New chess screenshot found. Tap Analyze to continue. Individual analyses are used only after you tap.",
     "translation": "Se encontró una nueva captura de ajedrez. Toca «Analizar» para continuar. Los análisis individuales solo se utilizan después de que toques."
   },
-  "bc23a29e879ef7873e2b": {
+  "bc12bdfca63cb6bf4358": {
     "baseLocale": "es",
-    "baseReviewSHA256": "63b8994af3737874ec50b441d81d2c787dc9f437f723f7a0a279a30f9da34abd",
+    "baseReviewSHA256": "8cb177f8c8d993b04b18a0a118b7730c065eb555f1c9e32729f9ccc5210e265c",
     "evidence": [
       "https://support.apple.com/es-mx/HT209055",
       "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
@@ -7617,9 +7519,9 @@
     ],
     "generatedBy": "scripts/localization/seed_spanish_latam.py",
     "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
-    "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
-    "source": "Manage subscription",
-    "translation": "Administrar la suscripción"
+    "reviewedAt": "2026-12-01T02:55:03.717842+00:00",
+    "source": "Try Again",
+    "translation": "Reintentar"
   },
   "bc33f7c195058e337012": {
     "baseLocale": "es",
@@ -7859,20 +7761,6 @@
     "source": "No previous purchases found.",
     "translation": "No se encontraron compras anteriores."
   },
-  "c144fb8884421f3d176c": {
-    "baseLocale": "es",
-    "baseReviewSHA256": "cf7e3c1d31b77873c65242908d6f6684d51528cad2bbd90db363329fafecd05a",
-    "evidence": [
-      "https://support.apple.com/es-mx/HT209055",
-      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
-      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
-    ],
-    "generatedBy": "scripts/localization/seed_spanish_latam.py",
-    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
-    "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
-    "source": "Remove piece",
-    "translation": "Eliminar pieza"
-  },
   "c15d40f71f35d8603532": {
     "baseLocale": "es",
     "baseReviewSHA256": "6bfa1a7a44bb6ca11dd26f14e3a58c958c19563c50a04968b9527104ddf82e38",
@@ -8069,6 +7957,20 @@
     "source": "Check Position",
     "translation": "Revisar posición"
   },
+  "c692561f04f48391ef19": {
+    "baseLocale": "es",
+    "baseReviewSHA256": "c6cf61ab0e08c9fa5ec78b910b8d810684be9c230e5ed6f08f11843786ffc1e0",
+    "evidence": [
+      "https://support.apple.com/es-mx/HT209055",
+      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
+      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
+    ],
+    "generatedBy": "scripts/localization/seed_spanish_latam.py",
+    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
+    "reviewedAt": "2026-12-01T02:55:03.717842+00:00",
+    "source": "Run Again: %@",
+    "translation": "Repetir: %1$@"
+  },
   "c70520fbb95d0976c4d6": {
     "baseLocale": "es",
     "baseReviewSHA256": "3df6cd12463243dbe62092188dc2bc785c3d59a4debd905131356c4bac57f2f9",
@@ -8152,6 +8054,20 @@
     "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
     "source": "One-Step Shortcut",
     "translation": "Atajo de un solo paso"
+  },
+  "c99df402a1f78bf033f0": {
+    "baseLocale": "es",
+    "baseReviewSHA256": "de3a307144bf1b84f5c8dfcef8f1be05b8d72f32815df621ade2d8fa2dc5775f",
+    "evidence": [
+      "https://support.apple.com/es-mx/HT209055",
+      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
+      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
+    ],
+    "generatedBy": "scripts/localization/seed_spanish_latam.py",
+    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
+    "reviewedAt": "2026-12-01T02:55:03.717842+00:00",
+    "source": "Compare with Your Screenshot",
+    "translation": "Compáralo con tu captura de pantalla"
   },
   "ca45c5be79c65d1ec084": {
     "baseLocale": "es",
@@ -8334,6 +8250,20 @@
     "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
     "source": "Their move",
     "translation": "Su jugada"
+  },
+  "cf2ab26f35bbea370d30": {
+    "baseLocale": "es",
+    "baseReviewSHA256": "44c688296bd73451ee7f657c1ea5f0067e9f958c800e5fd40a724bfcda463481",
+    "evidence": [
+      "https://support.apple.com/es-mx/HT209055",
+      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
+      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
+    ],
+    "generatedBy": "scripts/localization/seed_spanish_latam.py",
+    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
+    "reviewedAt": "2026-12-01T02:55:03.717842+00:00",
+    "source": "Allow Full Access in Settings",
+    "translation": "Permitir acceso completo en «Configuración»"
   },
   "cf56d85cb6c1a8735408": {
     "baseLocale": "es",
@@ -8653,7 +8583,7 @@
     ],
     "generatedBy": "scripts/localization/seed_spanish_latam.py",
     "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
-    "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
+    "reviewedAt": "2026-12-01T02:55:03.717842+00:00",
     "source": "Set Up the One-Step Shortcut",
     "translation": "Configurar el atajo de un solo paso"
   },
@@ -9007,20 +8937,6 @@
     "source": "Unlimited analyses, billed yearly",
     "translation": "Análisis ilimitados, facturación anual"
   },
-  "e099114a73c997cdcc25": {
-    "baseLocale": "es",
-    "baseReviewSHA256": "34de2c5f15777fc2206557d0459ea36383a80e66911f2d0f9d1cdd6a27d8bbc5",
-    "evidence": [
-      "https://support.apple.com/es-mx/HT209055",
-      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
-      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
-    ],
-    "generatedBy": "scripts/localization/seed_spanish_latam.py",
-    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
-    "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
-    "source": "Play move animation",
-    "translation": "Animar la jugada"
-  },
   "e0a41bca7bc6a1d87a52": {
     "baseLocale": "es",
     "baseReviewSHA256": "f43e16d705b3d69a5e3ca64253a02e88b65e15bb7d9e8073f48b0c8f776ebb6c",
@@ -9287,6 +9203,20 @@
     "source": "%1$@ added. %2$lld purchased now.",
     "translation": "Se han agregado %1$@. Ahora hay %2$lld análisis comprados."
   },
+  "e7eeecc28dfdc97a452c": {
+    "baseLocale": "es",
+    "baseReviewSHA256": "d8700e50efa5725d6cac70682a43a15b0d43c22517659ba1a80e120f567adbb4",
+    "evidence": [
+      "https://support.apple.com/es-mx/HT209055",
+      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
+      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
+    ],
+    "generatedBy": "scripts/localization/seed_spanish_latam.py",
+    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
+    "reviewedAt": "2026-12-01T02:55:03.717842+00:00",
+    "source": "Choose Another Screenshot",
+    "translation": "Elige otra captura de pantalla"
+  },
   "e9883fc5680190638e5f": {
     "baseLocale": "es",
     "baseReviewSHA256": "62b254ea547c0c2cb238730ccd5b5228e3ce6e01675669fc3b48995c1171e5ee",
@@ -9451,7 +9381,7 @@
     ],
     "generatedBy": "scripts/localization/seed_spanish_latam.py",
     "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
-    "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
+    "reviewedAt": "2026-12-01T02:55:03.717842+00:00",
     "source": "Manage Subscription",
     "translation": "Administrar la suscripción"
   },
@@ -9539,6 +9469,20 @@
     "source": "Step %1$lld: %2$@",
     "translation": "Paso %1$lld: %2$@"
   },
+  "f27f1e6ed774791bc639": {
+    "baseLocale": "es",
+    "baseReviewSHA256": "ea1d68efbd118f3cfd46b327553c286c883b012b44704eba5622b2de39ea2fad",
+    "evidence": [
+      "https://support.apple.com/es-mx/HT209055",
+      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
+      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
+    ],
+    "generatedBy": "scripts/localization/seed_spanish_latam.py",
+    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
+    "reviewedAt": "2026-12-01T02:55:03.717842+00:00",
+    "source": "Switch to the Player at the Bottom",
+    "translation": "Pasar al jugador de la parte inferior"
+  },
   "f2d1a1e8e9c4f06348a0": {
     "baseLocale": "es",
     "baseReviewSHA256": "5a244aa119fc9f9775392f804f9b4b2bc4f072f0e90a2118cadfb15e4f5c2371",
@@ -9608,6 +9552,20 @@
     "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
     "source": "Board Style",
     "translation": "Estilo del tablero"
+  },
+  "f45dffd45c7cb6c39c54": {
+    "baseLocale": "es",
+    "baseReviewSHA256": "8fe282717f3899acec678648ffa56dd087401eb8c289af70416c6e37a85dcd71",
+    "evidence": [
+      "https://support.apple.com/es-mx/HT209055",
+      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
+      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
+    ],
+    "generatedBy": "scripts/localization/seed_spanish_latam.py",
+    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
+    "reviewedAt": "2026-12-01T02:55:03.717842+00:00",
+    "source": "See Options",
+    "translation": "Ver opciones"
   },
   "f4d54f15444739ad54a6": {
     "baseLocale": "es",
@@ -9720,20 +9678,6 @@
     "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
     "source": " Something in your screenshot covers the other marked squares.",
     "translation": " Hay algo en tu captura de pantalla que tapa las otras casillas marcadas."
-  },
-  "f915d77f25defa06bbbe": {
-    "baseLocale": "es",
-    "baseReviewSHA256": "d85f3688e7b33aaa5a821095afaf60571e1bad217f3ffcfc19463448c83148b2",
-    "evidence": [
-      "https://support.apple.com/es-mx/HT209055",
-      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
-      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
-    ],
-    "generatedBy": "scripts/localization/seed_spanish_latam.py",
-    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
-    "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
-    "source": "Mark as correct",
-    "translation": "Marcar como correcto"
   },
   "f94df632c7953eb8b752": {
     "baseLocale": "es",
@@ -9916,20 +9860,6 @@
     "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
     "source": "Pieces",
     "translation": "Piezas"
-  },
-  "fe806933a05728e48292": {
-    "baseLocale": "es",
-    "baseReviewSHA256": "5772144c61db2f83ae11369e5bb70b47e27cfc55f3c62e1efc8c96467bca5a38",
-    "evidence": [
-      "https://support.apple.com/es-mx/HT209055",
-      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
-      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
-    ],
-    "generatedBy": "scripts/localization/seed_spanish_latam.py",
-    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
-    "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
-    "source": "Words",
-    "translation": "Palabras"
   },
   "ff58679170268d0c0c5f": {
     "baseLocale": "es",

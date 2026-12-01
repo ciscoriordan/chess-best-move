@@ -46,7 +46,7 @@ enum MonetizationCopy {
     static let privacyPolicy = String(localized: "Privacy Policy")
     static let purchasesRestored = String(localized: "Purchases restored.")
     static let nothingToRestore = String(localized: "No previous purchases found.")
-    static let tryAgain = String(localized: "Try again")
+    static let tryAgain = String(localized: "Try Again")
 
     static let waitingForApprovalTitle = String(localized: "Waiting for approval")
     static let waitingForApprovalWithBoard =
@@ -63,7 +63,7 @@ enum MonetizationCopy {
     }
     static let subscriptionStillActiveBody =
         String(localized: "Apple doesn't cancel it for you. Cancel it in your subscriptions to stop the renewals.")
-    static let manageSubscription = String(localized: "Manage subscription")
+    static let manageSubscription = String(localized: "Manage Subscription")
     /// Apple's sheet refused to open and the App Store took the reader to their subscriptions
     /// instead. Said, not silent, because the app went to the background: this is the line the
     /// reader finds when they come back, and it names what happened.
@@ -99,7 +99,7 @@ enum MonetizationCopy {
     // MARK: Result screen
 
     static let lastFreeAnalysis = String(localized: "That was your last free analysis.")
-    static let seeOptions = String(localized: "See options")
+    static let seeOptions = String(localized: "See Options")
     /// The sentence the last-free-analysis banner carries: the notice and what a tap does. The
     /// whole strip is one control, so the two parts are one string (monetization.md 4.1).
     static var lastFreeAnalysisBanner: String { String(localized: "\(lastFreeAnalysis) \(seeOptions)") }
@@ -107,7 +107,7 @@ enum MonetizationCopy {
     /// own label is the sentence rather than a verb.
     static let seeOptionsHint = String(localized: "Double tap to see the purchase options.")
     static func switchToYearlyTitle(price: String) -> String {
-        String(localized: "Switch to yearly: \(price)/year")
+        String(localized: "Switch to Yearly: \(price)/year")
     }
     static func switchToYearlyBody(perWeek: String) -> String {
         String(localized: "About \(perWeek) a week. The change starts at your next renewal.")
@@ -206,7 +206,7 @@ enum MonetizationCopy {
     }
 }
 
-/// What the app says after a tap on "Manage subscription", wherever it is offered: Settings'
+/// What the app says after a tap on "Manage Subscription", wherever it is offered: Settings'
 /// PURCHASES card, the plan screen behind the Plan row, and the primary button of the paywall's
 /// "your subscription is still active" screen (design.md 9.7 and 9.8).
 ///

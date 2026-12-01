@@ -171,9 +171,10 @@ struct BoardMovePlaybackView: View {
 /// A bundled-font chess symbol, shared with the Watch move label. It is never an emoji.
 struct ChessPieceSymbol: View {
     let piece: String
+    var color: Color = .primary
     var body: some View {
         Canvas { context, size in
-            PlaybackPieceOutlines.draw(piece, in: CGRect(origin: .zero, size: size), context: &context, monochrome: .primary)
+            PlaybackPieceOutlines.draw(piece, in: CGRect(origin: .zero, size: size), context: &context, monochrome: color)
         }
         .aspectRatio(1, contentMode: .fit)
         .accessibilityHidden(true)

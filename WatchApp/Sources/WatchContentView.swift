@@ -87,7 +87,7 @@ struct WatchContentView: View {
             get: { model.failure != nil },
             set: { if !$0, let id = failure?.id { model.dismissError(id: id) } }
         ), presenting: failure) { failure in
-            Button("Try again") {
+            Button("Try Again") {
                 model.retry(dismissing: failure.id)
             }
             Button("Close", role: .cancel) { model.dismissError(id: failure.id) }
@@ -169,10 +169,6 @@ struct WatchContentView: View {
                 .frame(width: 88, height: 88)
                 .frame(maxWidth: .infinity)
             moveLabel
-            if model.showsCompletedMove, model.reply?.stealthMode == true {
-                Text("Stealth Mode").font(.caption2).foregroundStyle(.secondary)
-                    .frame(maxWidth: .infinity)
-            }
         } else if let reply = model.reply {
             Text(reply.status == .checkmate ? LocalizedStringKey("Checkmate") : LocalizedStringKey("Stalemate")).font(.headline)
         }
@@ -180,8 +176,9 @@ struct WatchContentView: View {
 
     private var moveLabel: some View {
         HStack(alignment: .center, spacing: 6) {
-            if let piece = model.reply?.playback?.steps.first?.moving.first?.piece {
-                ChessPieceSymbol(piece: piece).frame(width: moveSymbolSize, height: moveSymbolSize)
+            if let piece = model.reply?.moveSymbolPiece {
+                ChessPieceSymbol(piece: piece, color: ink)
+                    .frame(width: moveSymbolSize, height: moveSymbolSize)
             }
             if let text = model.moveDisplayFormat.text(words: model.reply?.moveDescription, notation: model.reply?.san) {
                 Text(verbatim: text)

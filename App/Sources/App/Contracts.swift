@@ -463,7 +463,7 @@ enum AnalysisOrigin: String, Sendable, Hashable, Codable {
     case recognition
     /// A recognized or paid board changed in the position editor.
     case editor
-    /// A board set up by hand ("Set up the position by hand", or the editor's Start position
+    /// A board set up by hand ("Set Up the Position by Hand", or the editor's Start position
     /// or Clear board).
     case handSetup
     /// A board that arrived through the Find Best Move App Shortcut.
@@ -608,7 +608,7 @@ enum RestoreOutcome: Sendable, Hashable {
     case failed(String)
 }
 
-/// What a tap on "Manage subscription" did.
+/// What a tap on "Manage Subscription" did.
 ///
 /// It is a returned value rather than a log line because the outcome is the only thing the
 /// reader has to go on: `AppStore.showManageSubscriptions(in:)` throws for an Apple Account with
@@ -699,7 +699,7 @@ enum PaywallTrigger: String, Sendable, Hashable, Codable {
     case settings
     /// The one-time "Switch to yearly" card for weekly subscribers.
     case switchToYearly
-    /// "That was your last free analysis." "See options".
+    /// "That was your last free analysis." "See Options".
     case lastFreeAnalysisNotice
     /// The longer-search notice on a free tier: a deeper search found a different move, and
     /// showing it is what Pro adds (design.md section 16, monetization.md 4.10). It offers Pro
@@ -757,7 +757,7 @@ enum DownsellOutcome: Sendable, Hashable {
 
 // Further Monetization entry points other features may use (App/Sources/Monetization/):
 //   struct LastFreeAnalysisNotice: View { init(session: AnalysisSession) }
-//       "That was your last free analysis." + "See options"; draws nothing unless `session`
+//       "That was your last free analysis." + "See Options"; draws nothing unless `session`
 //       spent the last free analysis and no credit or Pro remains (monetization.md 4.1).
 //   struct SwitchToYearlyCard: View { init() }
 //       The one-time card for weekly subscribers; draws nothing unless

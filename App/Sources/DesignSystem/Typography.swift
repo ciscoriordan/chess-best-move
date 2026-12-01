@@ -333,7 +333,7 @@ extension View {
             Text("No Board Found").typography(.title)
             Text("Yearly").typography(.headline)
             Text(AppCopy.homeIntro).typography(.body)
-            Text("Think longer: 10 s").typography(.button)
+            Text("Think Longer: 10 s").typography(.button)
             Text("Knight takes f7, check").typography(.callout)
             Text("This didn't use a free analysis.").typography(.caption)
             Text("Best move").typography(.label)

@@ -307,8 +307,8 @@ private struct AnalysisScreen: View {
         .accessibilityAction { if canPlayMove { playMove() } else { togglePeek() } }
         .accessibilityActions {
             if canPlayMove {
-                if playback == nil { Button("Play move animation") { playMove() } }
-                else { Button("Stop move animation") { playMove() } }
+                if playback == nil { Button("Play Move Animation") { playMove() } }
+                else { Button("Stop Move Animation") { playMove() } }
             }
             peekAction
         }
@@ -788,10 +788,10 @@ private struct AnalysisActionBar: View {
                             .buttonStyle(.textLink)
                     }
                 case .interrupted:
-                    Button("Run again: \(model.runThinkTime.label)") { model.runAgain() }
+                    Button("Run Again: \(model.runThinkTime.label)") { model.runAgain() }
                         .buttonStyle(.textLink)
                 case .failed:
-                    Button("Try again") { model.runAgain() }
+                    Button("Try Again") { model.runAgain() }
                         .buttonStyle(.textLink)
                 default:
                     EmptyView()
@@ -803,7 +803,7 @@ private struct AnalysisActionBar: View {
                     chooseAnotherScreenshot
                 case .waitingForApproval:
                     // An approval starts this board's analysis by itself.
-                    PrimaryButton(String(localized: "See options")) { model.analyzeAfterPaywall() }
+                    PrimaryButton(String(localized: "See Options")) { model.analyzeAfterPaywall() }
                         .accessibilityHint("Opens purchase options.")
                     chooseAnotherScreenshot
                 case .authorized:
@@ -816,7 +816,7 @@ private struct AnalysisActionBar: View {
     }
 
     private var chooseAnotherScreenshot: some View {
-        Button("Choose another screenshot") { model.newAnalysis() }
+        Button("Choose Another Screenshot") { model.newAnalysis() }
             .buttonStyle(.textLink)
             .accessibilityHint("Opens the start screen to choose a screenshot.")
             .accessibilityIdentifier("analysis.newScreenshot")

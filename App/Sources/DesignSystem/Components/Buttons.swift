@@ -185,13 +185,13 @@ struct TextLink: View {
     VStack(alignment: .leading, spacing: Spacing.s3) {
         PrimaryButton("Analyze", systemImage: "sparkle.magnifyingglass") {}
         PrimaryButton("Analyze") {}.disabled(true)
-        SecondaryButton("Choose another image") {}
+        SecondaryButton("Choose Another Image") {}
         HStack {
             SecondaryButton("New", dense: true) {}
             Spacer()
         }
         HStack(spacing: Spacing.s2) {
-            TextLink("Restore purchases") {}
+            TextLink("Restore Purchases") {}
             Text("·").foregroundStyle(Palette.ink3)
             TextLink("Terms") {}
             Text("·").foregroundStyle(Palette.ink3)

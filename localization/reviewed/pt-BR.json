@@ -53,6 +53,12 @@
     "source": "No analyses left.",
     "translation": "Não restam análises."
   },
+  "032e5a15d90e7646611b": {
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Keep Editing",
+    "translation": "Continuar editando"
+  },
   "03b0f6bbda9b26e2d5ee": {
     "reason": "Read against the English source; corrected chess, Apple, and analysis wording where needed.",
     "reviewedAt": "2026-10-15T02:25:47.494669+00:00",
@@ -528,6 +534,13 @@
     "reviewedAt": "2026-10-15T02:24:17.435531+00:00",
     "source": "${applicationName} find best move",
     "translation": "${applicationName}, encontre o melhor lance"
+  },
+  "1dfb3aeac731011a1347": {
+    "origin": "deepl-reviewed",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Show the Recognized Board",
+    "translation": "Mostrar o tabuleiro reconhecido"
   },
   "1e457ffc8d678b8b888f": {
     "reason": "Editorial review of the DeepL draft: chess terminology, Apple interface language, or runtime-value grammar.",
@@ -1149,6 +1162,12 @@
     "source": "Optional: create a separate shortcut named Chess Action Button. Add Get Current App, then an If action that compares the current app’s Name with the name of your board app. Inside If, add Run Shortcut and choose Analyze my chess screenshot without the Wait action. Leave Otherwise empty. Assign Chess Action Button to the Action button. It will do nothing in other apps, rather than return to the button’s previous function.",
     "translation": "Opcional: crie um atalho separado chamado “Botão de Ação de Xadrez”. Adicione “Obter App Atual” e, em seguida, uma ação “Se” que compare o nome do aplicativo atual com o nome do seu app de xadrez. Dentro da ação “Se”, adicione “Executar atalho” e escolha “Analise minha captura de xadrez” sem a ação “Esperar”. Deixe “Caso contrário” em branco. Atribua o “Botão de Ação de Xadrez” ao botão de ação. Ele não fará nada em outros aplicativos, em vez de retornar à função anterior do botão."
   },
+  "3ab788dc9efe79eaa771": {
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Analyze Sample Screenshot",
+    "translation": "Analisar captura de exemplo"
+  },
   "3b74d45b4ec6d3cea58e": {
     "origin": "deepl-reviewed",
     "reason": "Read against the English source; corrected chess, Apple terminology, preserved access, and action descriptions.",
@@ -1425,6 +1444,13 @@
     "source": "%1$lld analyses for %2$@. One-time purchase, not a subscription. They never expire.",
     "translation": "%1$lld análises por %2$@. Compra única, sem assinatura. Não expiram."
   },
+  "46d04966f6850a78668b": {
+    "origin": "deepl-reviewed",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Choose Another Image",
+    "translation": "Escolha outra imagem"
+  },
   "46ea13be918e93565ceb": {
     "origin": "manual-reviewed",
     "reason": "Reviewed history, saved-result reuse, clearer deeper-search feedback, Watch errors, and move-playback copy for meaning, chess terminology, target-language capitalization, placeholders, and compact layout.",
@@ -1445,11 +1471,24 @@
     "source": "See options",
     "translation": "Veja as opções"
   },
+  "4751a140c214370167ed": {
+    "origin": "deepl-reviewed",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Remove Piece",
+    "translation": "Remova a peça"
+  },
   "47eb3f70e727e37a31e5": {
     "reason": "Authored and reviewed for repeating chess move playback: distinguish the initial position, movement and resulting position; preserve concise interface wording and the tap-to-stop action.",
     "reviewedAt": "2026-10-23T06:07:06.232601+00:00",
     "source": "Stop move animation",
     "translation": "Parar animação da jogada"
+  },
+  "48472222ea39617f8bb3": {
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Use Latest Screenshot",
+    "translation": "Usar captura mais recente"
   },
   "4865cf2cfedfe285c1bd": {
     "origin": "deepl-reviewed",
@@ -1600,6 +1639,13 @@
     "reviewedAt": "2026-10-15T02:24:17.435531+00:00",
     "source": "%@ added here taken back.",
     "translation": "As %1$@ adicionadas aqui foram removidas."
+  },
+  "502b7eca89962c0207bb": {
+    "origin": "manual-reviewed",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Play Move Animation",
+    "translation": "Animar a jogada"
   },
   "5047829ca0c669a496fa": {
     "origin": "deepl-reviewed",
@@ -2210,6 +2256,12 @@
     "source": "The file may be damaged, too small, or in a format this app can't open.",
     "translation": "O arquivo pode estar corrompido, ser muito pequeno ou estar em um formato que este aplicativo não consegue abrir."
   },
+  "6c4efb32ce0c9f51af9a": {
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:57:37.701228+00:00",
+    "source": "Switch Side to Move",
+    "translation": "Trocar a vez de jogar"
+  },
   "6cb943ee731f603b7374": {
     "origin": "deepl-reviewed",
     "reason": "Read against the English source; corrected chess, Apple terminology, preserved access, and action descriptions.",
@@ -2263,6 +2315,13 @@
     "reviewedAt": "2026-10-15T02:37:51.569093+00:00",
     "source": "A longer search that keeps running after the answer, up to 2 minutes.",
     "translation": "Uma pesquisa mais longa que continua em execução após a resposta, por até 2 minutos."
+  },
+  "70fc9c034ee26e003b77": {
+    "origin": "deepl-reviewed",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Mark as Correct",
+    "translation": "Marcar como correto"
   },
   "7126cbfe690ae7fcd3bc": {
     "origin": "deepl-reviewed",
@@ -2595,6 +2654,12 @@
     "source": "Show the recognized board",
     "translation": "Mostrar o tabuleiro reconhecido"
   },
+  "81f73575043a79927118": {
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Stop Move Animation",
+    "translation": "Parar animação da jogada"
+  },
   "820c3bc2222a7d0281d3": {
     "origin": "deepl-reviewed",
     "reason": "Read against the English source; corrected chess, Apple terminology, preserved access, and action descriptions.",
@@ -2630,6 +2695,13 @@
     "reviewedAt": "2026-10-15T02:54:10.077131+00:00",
     "source": "Finds the best move in a screenshot of a chess position. Pass a screenshot, or choose one from Photos when Chess Best Next Move opens.",
     "translation": "Encontra o melhor lance em uma captura de tela de uma posição de xadrez. Passe uma captura de tela ou escolha uma no aplicativo Fotos quando o Chess Best Next Move for aberto."
+  },
+  "831ac2523dd1535cb351": {
+    "origin": "deepl-reviewed",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:57:37.701228+00:00",
+    "source": "Looks Right",
+    "translation": "Parece correto"
   },
   "83255acd3979ce312e51": {
     "origin": "manual-reviewed",
@@ -3219,6 +3291,12 @@
     "source": "The app reads the board and finds the best move.",
     "translation": "O aplicativo analisa o tabuleiro e encontra o melhor lance."
   },
+  "9e780715634c3939a922": {
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Think Longer: %@",
+    "translation": "Analisar por mais tempo: %1$@"
+  },
   "9eeb44a68fb0da0bdb2a": {
     "reason": "Editorial review of the DeepL draft: chess terminology, Apple interface language, or runtime-value grammar.",
     "reviewedAt": "2026-10-15T02:24:17.435531+00:00",
@@ -3320,6 +3398,13 @@
     "reviewedAt": "2026-10-15T02:38:36.146147+00:00",
     "source": "Think longer: 10 s",
     "translation": "Pense por mais tempo: 10 s"
+  },
+  "a3eba77f151a7836f040": {
+    "origin": "manual-reviewed",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Try Again",
+    "translation": "Tentar novamente"
   },
   "a5b36aede10d2667dc0f": {
     "reason": "Editorial review of the DeepL draft: chess terminology, Apple interface language, or runtime-value grammar.",
@@ -3607,6 +3692,12 @@
     "source": "Looks right",
     "translation": "Parece correto"
   },
+  "b2882b47d84f37eb1630": {
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Set Up the Position by Hand",
+    "translation": "Configure a posição manualmente"
+  },
   "b2c6ef07f853d793100a": {
     "origin": "deepl-reviewed",
     "reason": "Read against the English source; corrected chess, Apple terminology, preserved access, and action descriptions.",
@@ -3712,6 +3803,13 @@
     "source": "each %@",
     "translation": "a cada %1$@"
   },
+  "b97bdedcb6d5fded120f": {
+    "origin": "manual-reviewed",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Show Better Move",
+    "translation": "Mostrar a jogada melhor"
+  },
   "b994f52449076e53aedb": {
     "reason": "Editorial review of the DeepL draft: chess terminology, Apple interface language, or runtime-value grammar.",
     "reviewedAt": "2026-10-15T02:24:17.435531+00:00",
@@ -3744,6 +3842,13 @@
     "reviewedAt": "2026-10-15T02:38:56.540063+00:00",
     "source": "New chess screenshot found. Tap Analyze to continue. Individual analyses are used only after you tap.",
     "translation": "Nova captura de xadrez encontrada. Toque em “Analisar” para continuar. As análises individuais são utilizadas somente após você tocar."
+  },
+  "bc12bdfca63cb6bf4358": {
+    "origin": "manual-reviewed",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Try Again",
+    "translation": "Tentar novamente"
   },
   "bc23a29e879ef7873e2b": {
     "origin": "deepl-reviewed",
@@ -3984,6 +4089,12 @@
     "source": "Check Position",
     "translation": "Verificar posição"
   },
+  "c692561f04f48391ef19": {
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Run Again: %@",
+    "translation": "Repetir: %1$@"
+  },
   "c70520fbb95d0976c4d6": {
     "origin": "deepl-reviewed",
     "reason": "Read against the English source; corrected chess, Apple terminology, preserved access, and action descriptions.",
@@ -4024,6 +4135,12 @@
     "reviewedAt": "2026-10-15T02:38:56.540108+00:00",
     "source": "One-Step Shortcut",
     "translation": "Atalho de uma etapa"
+  },
+  "c99df402a1f78bf033f0": {
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Compare with Your Screenshot",
+    "translation": "Compare com sua captura de tela"
   },
   "ca45c5be79c65d1ec084": {
     "origin": "deepl-reviewed",
@@ -4122,6 +4239,13 @@
     "reviewedAt": "2026-10-15T02:38:56.540119+00:00",
     "source": "Their move",
     "translation": "A jogada deles"
+  },
+  "cf2ab26f35bbea370d30": {
+    "origin": "deepl-reviewed",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Allow Full Access in Settings",
+    "translation": "Permita acesso total em Ajustes"
   },
   "cf56d85cb6c1a8735408": {
     "origin": "manual-reviewed",
@@ -4270,10 +4394,10 @@
   },
   "d6083f8052ed2dac745a": {
     "origin": "deepl-reviewed",
-    "reason": "Read against the English source; corrected chess, Apple terminology, preserved access, and action descriptions.",
-    "reviewedAt": "2026-10-15T02:38:56.540138+00:00",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
     "source": "Set Up the One-Step Shortcut",
-    "translation": "Configurar o atalho de uma etapa"
+    "translation": "Configure o atalho de uma etapa"
   },
   "d63489f6889b742e26b7": {
     "origin": "deepl-reviewed",
@@ -4587,6 +4711,13 @@
     "source": "%1$@ added. %2$lld purchased now.",
     "translation": "%1$@ adicionadas. Agora há %2$lld análises compradas."
   },
+  "e7eeecc28dfdc97a452c": {
+    "origin": "deepl-reviewed",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Choose Another Screenshot",
+    "translation": "Escolha outra captura de tela"
+  },
   "e9883fc5680190638e5f": {
     "reason": "Reviewed after the owner requested English title case for playback labels. The translation preserves the established capitalization convention of this language.",
     "reviewedAt": "2026-10-23T14:07:00.177139+00:00",
@@ -4664,8 +4795,8 @@
   },
   "eef8340673b1d4365cc5": {
     "origin": "deepl-reviewed",
-    "reason": "Read against the English source; corrected chess, Apple terminology, preserved access, and action descriptions.",
-    "reviewedAt": "2026-10-15T02:39:58.431935+00:00",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
     "source": "Manage Subscription",
     "translation": "Gerenciar assinatura"
   },
@@ -4709,6 +4840,13 @@
     "source": "Step %1$lld: %2$@",
     "translation": "Etapa %1$lld: %2$@"
   },
+  "f27f1e6ed774791bc639": {
+    "origin": "deepl-reviewed",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Switch to the Player at the Bottom",
+    "translation": "Alterne para o jogador na parte inferior"
+  },
   "f2d1a1e8e9c4f06348a0": {
     "origin": "manual-reviewed",
     "reason": "Reviewed history, saved-result reuse, clearer deeper-search feedback, Watch errors, and move-playback copy for meaning, chess terminology, target-language capitalization, placeholders, and compact layout.",
@@ -4740,6 +4878,13 @@
     "reviewedAt": "2026-10-15T02:24:17.435531+00:00",
     "source": "Board Style",
     "translation": "Estilo do tabuleiro"
+  },
+  "f45dffd45c7cb6c39c54": {
+    "origin": "deepl-reviewed",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "See Options",
+    "translation": "Veja as opções"
   },
   "f4d54f15444739ad54a6": {
     "origin": "deepl-reviewed",

@@ -213,7 +213,8 @@ final class WatchAnalysisService {
             san: san, moveDescription: AnalysisSpeech.moveDescription(san: san, move: move,
                 capture: AnalysisCapture.find(for: move, in: position)), thumbnail: thumbnail,
             playback: .make(position: position, moves: [move], whiteAtBottom: snapshot.whiteAtBottom),
-            stealthMode: mode == .stealth)
+            stealthMode: mode == .stealth,
+            movingPiece: position.board[move.from.index].map { String($0.fenCharacter) })
         completed.append(reply)
         completed = Array(completed.suffix(8))
         return reply
@@ -242,7 +243,8 @@ final class WatchAnalysisService {
             moveDescription: AnalysisSpeech.moveDescription(san: san, move: move,
                 capture: AnalysisCapture.find(for: move, in: snapshot.position)), thumbnail: thumbnail,
             playback: .make(position: snapshot.position, moves: [move], whiteAtBottom: snapshot.whiteAtBottom),
-            stealthMode: cached.effectiveRecommendationMode == .stealth)
+            stealthMode: cached.effectiveRecommendationMode == .stealth,
+            movingPiece: snapshot.position.board[move.from.index].map { String($0.fenCharacter) })
     }
 
     private var foregroundIsSearching: Bool {

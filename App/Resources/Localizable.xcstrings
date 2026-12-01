@@ -7347,6 +7347,70 @@
         }
       }
     },
+    "Allow Full Access in Settings": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vollzugriff in Einstellungen erlauben"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow Full Access in Settings"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permitir acceso completo en «Ajustes»"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permitir acceso completo en «Configuración»"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Magbigay ng Full Access sa Settings"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autoriser l’accès complet dans les Réglages"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "सेटिंग्ज़ में पूरा ऐक्सेस दें"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consenti accesso completo in Impostazioni"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permita acesso total em Ajustes"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ayarlar’dan tam erişime izin ver"
+          }
+        }
+      }
+    },
     "Allow access in Settings": {
       "localizations": {
         "de": {
@@ -7459,64 +7523,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ekran görüntülerinize erişime izin verin"
-          }
-        }
-      }
-    },
-    "Allow full access in Settings": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vollzugriff in Einstellungen erlauben"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Permitir acceso completo en «Ajustes»"
-          }
-        },
-        "es-419": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Permitir acceso completo en Configuración"
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Magbigay ng Full Access sa Settings"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Autoriser l’accès complet dans les Réglages"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "सेटिंग्ज़ में पूरा ऐक्सेस दें"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Consenti accesso completo in Impostazioni"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Permita acesso total em Ajustes"
-          }
-        },
-        "tr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ayarlar’dan tam erişime izin ver"
           }
         }
       }
@@ -7927,6 +7933,70 @@
         }
       }
     },
+    "Analyze Sample Screenshot": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beispiel-Screenshot analysieren"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyze Sample Screenshot"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analizar captura de ejemplo"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analizar captura de ejemplo"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suriin ang halimbawang screenshot"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyser l’exemple"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "नमूना स्क्रीनशॉट का विश्लेषण करें"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analizza screenshot di esempio"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analisar captura de exemplo"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Örnek ekran görüntüsünü analiz et"
+          }
+        }
+      }
+    },
     "Analyze any position from a screenshot: a game you are reviewing, a puzzle or a study.": {
       "localizations": {
         "de": {
@@ -8196,64 +8266,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Açılışta analiz et"
-          }
-        }
-      }
-    },
-    "Analyze sample screenshot": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Beispiel-Screenshot analysieren"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Analizar captura de ejemplo"
-          }
-        },
-        "es-419": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Analizar captura de ejemplo"
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Suriin ang halimbawang screenshot"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Analyser l’exemple"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "नमूना स्क्रीनशॉट का विश्लेषण करें"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Analizza screenshot di esempio"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Analisar captura de exemplo"
-          }
-        },
-        "tr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Örnek ekran görüntüsünü analiz et"
           }
         }
       }
@@ -12210,6 +12222,134 @@
         }
       }
     },
+    "Choose Another Image": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anderes Bild auswählen"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose Another Image"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elige otra imagen"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elige otra imagen"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pumili ng ibang larawan"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisissez une autre image"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "दूसरी इमेज चुनें"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scegli un’altra immagine"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escolha outra imagem"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Başka görüntü seç"
+          }
+        }
+      }
+    },
+    "Choose Another Screenshot": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anderen Screenshot auswählen"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose Another Screenshot"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elige otra captura de pantalla"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elige otra captura de pantalla"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pumili ng ibang screenshot"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisissez une autre capture d’écran"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "दूसरा स्क्रीनशॉट चुनें"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scegli un altro screenshot"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escolha outra captura de tela"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Başka ekran görüntüsü seç"
+          }
+        }
+      }
+    },
     "Choose a saved screenshot": {
       "localizations": {
         "de": {
@@ -12322,122 +12462,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Fotoğraflar’dan bir ekran görüntüsü seçin."
-          }
-        }
-      }
-    },
-    "Choose another image": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Anderes Bild auswählen"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Elige otra imagen"
-          }
-        },
-        "es-419": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Elige otra imagen"
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pumili ng ibang larawan"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Choisissez une autre image"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "दूसरी इमेज चुनें"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Scegli un’altra immagine"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Escolha outra imagem"
-          }
-        },
-        "tr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Başka görüntü seç"
-          }
-        }
-      }
-    },
-    "Choose another screenshot": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Anderen Screenshot auswählen"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Elige otra captura de pantalla"
-          }
-        },
-        "es-419": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Elige otra captura de pantalla"
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pumili ng ibang screenshot"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Choisissez une autre capture d’écran"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "दूसरा स्क्रीनशॉट चुनें"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Scegli un altro screenshot"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Escolha outra captura de tela"
-          }
-        },
-        "tr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Başka ekran görüntüsü seç"
           }
         }
       }
@@ -12964,12 +12988,18 @@
         }
       }
     },
-    "Compare with your screenshot": {
+    "Compare with Your Screenshot": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Mit deinem Screenshot vergleichen"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compare with Your Screenshot"
           }
         },
         "es": {
@@ -16814,6 +16844,70 @@
         }
       }
     },
+    "Keep Editing": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Weiter bearbeiten"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep Editing"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seguir editando"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seguir editando"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ipagpatuloy ang pag-edit"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuer à modifier"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "बदलाव जारी रखें"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continua a modificare"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuar editando"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Düzenlemeye devam et"
+          }
+        }
+      }
+    },
     "Keep Searching After the Answer": {
       "localizations": {
         "de": {
@@ -16868,64 +16962,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sonuçtan sonra aramaya devam et"
-          }
-        }
-      }
-    },
-    "Keep editing": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Weiter bearbeiten"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Seguir editando"
-          }
-        },
-        "es-419": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Seguir editando"
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ipagpatuloy ang pag-edit"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Continuer à modifier"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "बदलाव जारी रखें"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Continua a modificare"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Continuar editando"
-          }
-        },
-        "tr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Düzenlemeye devam et"
           }
         }
       }
@@ -18098,12 +18134,18 @@
         }
       }
     },
-    "Looks right": {
+    "Looks Right": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Sieht richtig aus"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Looks Right"
           }
         },
         "es": {
@@ -18164,62 +18206,10 @@
             "value": "Abonnement verwalten"
           }
         },
-        "es": {
+        "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gestionar la suscripción"
-          }
-        },
-        "es-419": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Administrar la suscripción"
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pamahalaan ang Subscription"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gérer l’abonnement"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "सदस्यता प्रबंधित करें"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gestisci abbonamento"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gerenciar assinatura"
-          }
-        },
-        "tr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aboneliği yönet"
-          }
-        }
-      }
-    },
-    "Manage subscription": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Abonnement verwalten"
+            "value": "Manage Subscription"
           }
         },
         "es": {
@@ -18272,12 +18262,18 @@
         }
       }
     },
-    "Mark as correct": {
+    "Mark as Correct": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Als richtig markieren"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mark as Correct"
           }
         },
         "es": {
@@ -22968,12 +22964,18 @@
         }
       }
     },
-    "Play move animation": {
+    "Play Move Animation": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Zug animieren"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Play Move Animation"
           }
         },
         "es": {
@@ -24361,12 +24363,18 @@
         }
       }
     },
-    "Remove piece": {
+    "Remove Piece": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Figur entfernen"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove Piece"
           }
         },
         "es": {
@@ -25000,12 +25008,18 @@
         }
       }
     },
-    "Run again: %@": {
+    "Run Again: %@": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Erneut analysieren: %1$@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Run Again: %@"
           }
         },
         "es": {
@@ -25871,6 +25885,70 @@
         }
       }
     },
+    "See Options": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Optionen ansehen"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "See Options"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver opciones"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver opciones"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tingnan ang mga Opsyon"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voir les options"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "विकल्प देखें"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vedi le opzioni"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Veja as opções"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seçenekleri gör"
+          }
+        }
+      }
+    },
     "See Pro": {
       "localizations": {
         "de": {
@@ -25929,64 +26007,6 @@
         }
       }
     },
-    "See options": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Optionen ansehen"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ver opciones"
-          }
-        },
-        "es-419": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ver opciones"
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tingnan ang mga Opsyon"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Voir les options"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "विकल्प देखें"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vedi le opzioni"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Veja as opções"
-          }
-        },
-        "tr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Seçenekleri gör"
-          }
-        }
-      }
-    },
     "Set Up the One-Step Shortcut": {
       "localizations": {
         "de": {
@@ -25995,62 +26015,10 @@
             "value": "Kurzbefehl einrichten"
           }
         },
-        "es": {
+        "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configurar el atajo de un solo paso"
-          }
-        },
-        "es-419": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Configurar el atajo de un solo paso"
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "I-set Up ang Shortcut na Isang Hakbang"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Configurer le raccourci en une étape"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "एक चरण वाला शॉर्टकट सेट करें"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Configura il comando rapido"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Configurar o atalho de uma etapa"
-          }
-        },
-        "tr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tek adımlı kestirmeyi ayarlayın"
-          }
-        }
-      }
-    },
-    "Set up the one-step Shortcut": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kurzbefehl einrichten"
+            "value": "Set Up the One-Step Shortcut"
           }
         },
         "es": {
@@ -26103,12 +26071,18 @@
         }
       }
     },
-    "Set up the position by hand": {
+    "Set Up the Position by Hand": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Stellung von Hand aufbauen"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Set Up the Position by Hand"
           }
         },
         "es": {
@@ -26277,12 +26251,18 @@
         }
       }
     },
-    "Show better move": {
+    "Show Better Move": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Besseren Zug anzeigen"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show Better Move"
           }
         },
         "es": {
@@ -26376,12 +26356,18 @@
         }
       }
     },
-    "Show the recognized board": {
+    "Show the Recognized Board": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Erkanntes Brett anzeigen"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show the Recognized Board"
           }
         },
         "es": {
@@ -27955,12 +27941,18 @@
         }
       }
     },
-    "Stop move animation": {
+    "Stop Move Animation": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Zuganimation beenden"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop Move Animation"
           }
         },
         "es": {
@@ -27972,7 +27964,7 @@
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detener la animación de la jugada"
+            "value": "Detener animación del movimiento"
           }
         },
         "fil": {
@@ -28549,12 +28541,18 @@
         }
       }
     },
-    "Switch side to move": {
+    "Switch Side to Move": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Farbe am Zug wechseln"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Switch Side to Move"
           }
         },
         "es": {
@@ -28665,12 +28663,18 @@
         }
       }
     },
-    "Switch to the player at the bottom": {
+    "Switch to the Player at the Bottom": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Zum Spieler am unteren Brettrand wechseln"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Switch to the Player at the Bottom"
           }
         },
         "es": {
@@ -32482,12 +32486,18 @@
         }
       }
     },
-    "Think longer: %@": {
+    "Think Longer: %@": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Länger analysieren: %1$@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Think Longer: %@"
           }
         },
         "es": {
@@ -33352,12 +33362,18 @@
         }
       }
     },
-    "Try again": {
+    "Try Again": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Erneut versuchen"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try Again"
           }
         },
         "es": {
@@ -34350,6 +34366,70 @@
         }
       }
     },
+    "Use Latest Screenshot": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neuesten Screenshot verwenden"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use Latest Screenshot"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usar última captura"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usar última captura"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gamitin ang pinakabagong screenshot"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utiliser la dernière capture"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "नवीनतम स्क्रीनशॉट इस्तेमाल करें"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usa ultimo screenshot"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usar captura mais recente"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Son ekran görüntüsünü kullan"
+          }
+        }
+      }
+    },
     "Use a screenshot of the board, not a photo of a screen.": {
       "localizations": {
         "de": {
@@ -34462,64 +34542,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ekranın fotoğrafını değil, tahtanın ekran görüntüsünü kullanın. Tahtanın tamamı görünmeli."
-          }
-        }
-      }
-    },
-    "Use latest screenshot": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Neuesten Screenshot verwenden"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Usar última captura"
-          }
-        },
-        "es-419": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Usar última captura"
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gamitin ang pinakabagong screenshot"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Utiliser la dernière capture"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "नवीनतम स्क्रीनशॉट इस्तेमाल करें"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Usa ultimo screenshot"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Usar captura mais recente"
-          }
-        },
-        "tr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Son ekran görüntüsünü kullan"
           }
         }
       }

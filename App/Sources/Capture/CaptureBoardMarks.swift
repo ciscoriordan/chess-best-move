@@ -128,9 +128,9 @@ enum CaptureBoardSpeech {
     /// the user's screenshot. VoiceOver swallows a touch and hold before it reaches the view,
     /// and a quarter-second hold within 30 pt is not something every hand can do, so the
     /// comparison is an action as well as a gesture (design.md 9.4, 9.5, 12).
-    static let compareAction = String(localized: "Compare with your screenshot")
+    static let compareAction = String(localized: "Compare with Your Screenshot")
     /// The same action once the screenshot is showing.
-    static let hideScreenshotAction = String(localized: "Show the recognized board")
+    static let hideScreenshotAction = String(localized: "Show the Recognized Board")
 
     /// "Board, White at bottom".
     static func boardLabel(whiteAtBottom: Bool) -> String {

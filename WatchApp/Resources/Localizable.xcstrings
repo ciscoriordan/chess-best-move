@@ -3243,7 +3243,7 @@
         }
       }
     },
-    "Try again": {
+    "Try Again": {
       "localizations": {
         "de": {
           "stringUnit": {
@@ -3254,7 +3254,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Try again"
+            "value": "Try Again"
           }
         },
         "es": {

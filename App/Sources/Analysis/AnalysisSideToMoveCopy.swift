@@ -59,7 +59,7 @@ enum SideToMoveCopy {
 
     /// The link under the chips. It does what the side-to-move chip does; it is spelled out
     /// because the chip says which side moves, not which player that is.
-    static let switchToBottomPlayerTitle = String(localized: "Switch to the player at the bottom")
+    static let switchToBottomPlayerTitle = String(localized: "Switch to the Player at the Bottom")
 
     /// The VoiceOver hint of that link. `side` is the side to move now, so the link switches to
     /// its opposite. Swapping the side re-runs the same board, which costs nothing

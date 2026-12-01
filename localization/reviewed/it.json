@@ -62,6 +62,13 @@
     "source": "No analyses left.",
     "translation": "Nessuna analisi rimasta."
   },
+  "032e5a15d90e7646611b": {
+    "origin": "manual",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Keep Editing",
+    "translation": "Continua a modificare"
+  },
   "03b0f6bbda9b26e2d5ee": {
     "origin": "manual",
     "reason": "Manual Italian translation; reviewed chess grammar, Apple terminology, and format arguments.",
@@ -599,6 +606,13 @@
     "reviewedAt": "2026-10-15T02:34:44.122135+00:00",
     "source": "${applicationName} find best move",
     "translation": "${applicationName} trova la mossa migliore"
+  },
+  "1dfb3aeac731011a1347": {
+    "origin": "manual",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Show the Recognized Board",
+    "translation": "Mostra la scacchiera riconosciuta"
   },
   "1e457ffc8d678b8b888f": {
     "origin": "manual",
@@ -1260,6 +1274,13 @@
     "source": "Optional: create a separate shortcut named Chess Action Button. Add Get Current App, then an If action that compares the current app’s Name with the name of your board app. Inside If, add Run Shortcut and choose Analyze my chess screenshot without the Wait action. Leave Otherwise empty. Assign Chess Action Button to the Action button. It will do nothing in other apps, rather than return to the button’s previous function.",
     "translation": "Facoltativo: crea un altro comando rapido chiamato Pulsante Azione scacchi. Aggiungi Ottieni app corrente, poi un’azione Se che confronti il Nome dell’app corrente con il nome dell’app in cui visualizzi la scacchiera. All’interno di Se, aggiungi Esegui comando rapido e scegli Analizza il mio screenshot di scacchi, senza l’azione Attendi. Lascia Altrimenti vuoto. Assegna Pulsante Azione scacchi al pulsante Azione. Nelle altre app il pulsante non farà nulla: non tornerà alla funzione precedente."
   },
+  "3ab788dc9efe79eaa771": {
+    "origin": "manual",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Analyze Sample Screenshot",
+    "translation": "Analizza screenshot di esempio"
+  },
   "3b74d45b4ec6d3cea58e": {
     "origin": "manual",
     "reason": "Manual Italian translation; reviewed chess grammar, Apple terminology, and format arguments.",
@@ -1546,6 +1567,13 @@
     "source": "%1$lld analyses for %2$@. One-time purchase, not a subscription. They never expire.",
     "translation": "%1$lld analisi a %2$@. Acquisto singolo, non un abbonamento. Non scadono mai."
   },
+  "46d04966f6850a78668b": {
+    "origin": "manual",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Choose Another Image",
+    "translation": "Scegli un’altra immagine"
+  },
   "46ea13be918e93565ceb": {
     "origin": "manual-reviewed",
     "reason": "Reviewed history, saved-result reuse, clearer deeper-search feedback, Watch errors, and move-playback copy for meaning, chess terminology, target-language capitalization, placeholders, and compact layout.",
@@ -1566,11 +1594,25 @@
     "source": "See options",
     "translation": "Vedi le opzioni"
   },
+  "4751a140c214370167ed": {
+    "origin": "manual",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Remove Piece",
+    "translation": "Rimuovi pezzo"
+  },
   "47eb3f70e727e37a31e5": {
     "reason": "Authored and reviewed for repeating chess move playback: distinguish the initial position, movement and resulting position; preserve concise interface wording and the tap-to-stop action.",
     "reviewedAt": "2026-10-23T06:07:06.238233+00:00",
     "source": "Stop move animation",
     "translation": "Interrompi animazione della mossa"
+  },
+  "48472222ea39617f8bb3": {
+    "origin": "manual",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Use Latest Screenshot",
+    "translation": "Usa ultimo screenshot"
   },
   "4865cf2cfedfe285c1bd": {
     "origin": "manual",
@@ -1728,6 +1770,13 @@
     "reviewedAt": "2026-10-15T02:36:19.279489+00:00",
     "source": "%@ added here taken back.",
     "translation": "Rimosse %1$@ aggiunte qui."
+  },
+  "502b7eca89962c0207bb": {
+    "origin": "manual-reviewed",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Play Move Animation",
+    "translation": "Anima la mossa"
   },
   "5047829ca0c669a496fa": {
     "origin": "manual",
@@ -2352,6 +2401,13 @@
     "source": "The file may be damaged, too small, or in a format this app can't open.",
     "translation": "Il file potrebbe essere danneggiato, troppo piccolo o in un formato che l’app non può aprire."
   },
+  "6c4efb32ce0c9f51af9a": {
+    "origin": "manual",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:57:37.701228+00:00",
+    "source": "Switch Side to Move",
+    "translation": "Cambia il tratto"
+  },
   "6cb943ee731f603b7374": {
     "origin": "manual",
     "reason": "Manual Italian translation; reviewed chess grammar, Apple terminology, and format arguments.",
@@ -2407,6 +2463,13 @@
     "reviewedAt": "2026-10-15T02:36:19.280619+00:00",
     "source": "A longer search that keeps running after the answer, up to 2 minutes.",
     "translation": "L’analisi prosegue dopo la risposta, fino a 2 minuti."
+  },
+  "70fc9c034ee26e003b77": {
+    "origin": "manual",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Mark as Correct",
+    "translation": "Segna come corretta"
   },
   "7126cbfe690ae7fcd3bc": {
     "origin": "manual",
@@ -2747,6 +2810,12 @@
     "source": "Show the recognized board",
     "translation": "Mostra la scacchiera riconosciuta"
   },
+  "81f73575043a79927118": {
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Stop Move Animation",
+    "translation": "Interrompi animazione della mossa"
+  },
   "820c3bc2222a7d0281d3": {
     "origin": "manual",
     "reason": "Manual Italian translation; reviewed chess grammar, Apple terminology, and format arguments.",
@@ -2783,6 +2852,13 @@
     "reviewedAt": "2026-10-15T02:35:31.468566+00:00",
     "source": "Finds the best move in a screenshot of a chess position. Pass a screenshot, or choose one from Photos when Chess Best Next Move opens.",
     "translation": "Trova la mossa migliore nello screenshot di una posizione scacchistica. Passa uno screenshot oppure scegline uno da Foto quando si apre Chess Best Next Move."
+  },
+  "831ac2523dd1535cb351": {
+    "origin": "manual",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:57:37.701228+00:00",
+    "source": "Looks Right",
+    "translation": "È corretta"
   },
   "83255acd3979ce312e51": {
     "origin": "manual-reviewed",
@@ -3391,6 +3467,13 @@
     "source": "The app reads the board and finds the best move.",
     "translation": "L’app legge la scacchiera e trova la mossa migliore."
   },
+  "9e780715634c3939a922": {
+    "origin": "manual",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Think Longer: %@",
+    "translation": "Analizza più a lungo: %1$@"
+  },
   "9eeb44a68fb0da0bdb2a": {
     "origin": "manual",
     "reason": "Manual Italian translation; reviewed chess grammar, Apple terminology, and format arguments.",
@@ -3495,6 +3578,13 @@
     "reviewedAt": "2026-10-15T02:37:48.635332+00:00",
     "source": "Think longer: 10 s",
     "translation": "Analizza più a lungo: 10 s"
+  },
+  "a3eba77f151a7836f040": {
+    "origin": "manual-reviewed",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Try Again",
+    "translation": "Riprova"
   },
   "a5b36aede10d2667dc0f": {
     "origin": "manual",
@@ -3789,6 +3879,13 @@
     "source": "Looks right",
     "translation": "È corretta"
   },
+  "b2882b47d84f37eb1630": {
+    "origin": "manual",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Set Up the Position by Hand",
+    "translation": "Imposta la posizione a mano"
+  },
   "b2c6ef07f853d793100a": {
     "origin": "manual",
     "reason": "Manual Italian translation; reviewed chess grammar, Apple terminology, and format arguments.",
@@ -3898,6 +3995,13 @@
     "source": "each %@",
     "translation": "ogni %1$@"
   },
+  "b97bdedcb6d5fded120f": {
+    "origin": "manual-reviewed",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Show Better Move",
+    "translation": "Mostra la mossa migliore"
+  },
   "b994f52449076e53aedb": {
     "origin": "manual",
     "reason": "Manual Italian translation; reviewed chess grammar, Apple terminology, and format arguments.",
@@ -3932,6 +4036,13 @@
     "reviewedAt": "2026-10-15T02:37:48.636193+00:00",
     "source": "New chess screenshot found. Tap Analyze to continue. Individual analyses are used only after you tap.",
     "translation": "Trovato un nuovo screenshot di scacchi. Tocca Analizza per continuare. Le analisi singole vengono consumate solo dopo il tocco."
+  },
+  "bc12bdfca63cb6bf4358": {
+    "origin": "manual-reviewed",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Try Again",
+    "translation": "Riprova"
   },
   "bc23a29e879ef7873e2b": {
     "origin": "manual",
@@ -4180,6 +4291,13 @@
     "source": "Check Position",
     "translation": "Controlla posizione"
   },
+  "c692561f04f48391ef19": {
+    "origin": "manual",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Run Again: %@",
+    "translation": "Ripeti: %1$@"
+  },
   "c70520fbb95d0976c4d6": {
     "origin": "manual",
     "reason": "Manual Italian translation; reviewed chess grammar, Apple terminology, and format arguments.",
@@ -4221,6 +4339,13 @@
     "reviewedAt": "2026-10-15T02:38:34.736728+00:00",
     "source": "One-Step Shortcut",
     "translation": "Comando rapido"
+  },
+  "c99df402a1f78bf033f0": {
+    "origin": "manual",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Compare with Your Screenshot",
+    "translation": "Confronta con lo screenshot"
   },
   "ca45c5be79c65d1ec084": {
     "origin": "manual",
@@ -4321,6 +4446,13 @@
     "reviewedAt": "2026-10-15T02:38:34.736832+00:00",
     "source": "Their move",
     "translation": "Mossa dell’altro giocatore"
+  },
+  "cf2ab26f35bbea370d30": {
+    "origin": "manual",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Allow Full Access in Settings",
+    "translation": "Consenti accesso completo in Impostazioni"
   },
   "cf56d85cb6c1a8735408": {
     "origin": "manual-reviewed",
@@ -4477,8 +4609,8 @@
   },
   "d6083f8052ed2dac745a": {
     "origin": "manual",
-    "reason": "Manual Italian translation; reviewed chess grammar, Apple terminology, and format arguments.",
-    "reviewedAt": "2026-10-15T02:38:34.737062+00:00",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
     "source": "Set Up the One-Step Shortcut",
     "translation": "Configura il comando rapido"
   },
@@ -4803,6 +4935,13 @@
     "source": "%1$@ added. %2$lld purchased now.",
     "translation": "Aggiunte %1$@. Ora le analisi acquistate sono %2$lld."
   },
+  "e7eeecc28dfdc97a452c": {
+    "origin": "manual",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Choose Another Screenshot",
+    "translation": "Scegli un altro screenshot"
+  },
   "e9883fc5680190638e5f": {
     "reason": "Reviewed after the owner requested English title case for playback labels. The translation preserves the established capitalization convention of this language.",
     "reviewedAt": "2026-10-23T14:07:00.183335+00:00",
@@ -4881,8 +5020,8 @@
   },
   "eef8340673b1d4365cc5": {
     "origin": "manual",
-    "reason": "Manual Italian translation; reviewed chess grammar, Apple terminology, and format arguments.",
-    "reviewedAt": "2026-10-15T02:38:34.737604+00:00",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
     "source": "Manage Subscription",
     "translation": "Gestisci abbonamento"
   },
@@ -4928,6 +5067,13 @@
     "source": "Step %1$lld: %2$@",
     "translation": "Passaggio %1$lld: %2$@"
   },
+  "f27f1e6ed774791bc639": {
+    "origin": "manual",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Switch to the Player at the Bottom",
+    "translation": "Passa al giocatore in basso"
+  },
   "f2d1a1e8e9c4f06348a0": {
     "origin": "manual-reviewed",
     "reason": "Reviewed history, saved-result reuse, clearer deeper-search feedback, Watch errors, and move-playback copy for meaning, chess terminology, target-language capitalization, placeholders, and compact layout.",
@@ -4962,6 +5108,13 @@
     "reviewedAt": "2026-10-15T02:38:34.737719+00:00",
     "source": "Board Style",
     "translation": "Stile della scacchiera"
+  },
+  "f45dffd45c7cb6c39c54": {
+    "origin": "manual",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "See Options",
+    "translation": "Vedi le opzioni"
   },
   "f4d54f15444739ad54a6": {
     "origin": "manual",

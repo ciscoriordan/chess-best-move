@@ -64,7 +64,7 @@ struct PositionEditorView: View {
             }
             .confirmationDialog("Discard changes?", isPresented: $confirmsDiscard, titleVisibility: .visible) {
                 Button("Discard", role: .destructive) { app.dismissEditor() }
-                Button("Keep editing", role: .cancel) {}
+                Button("Keep Editing", role: .cancel) {}
             }
             .sensoryFeedback(.selection, trigger: selectionFeedback)
         }
@@ -118,7 +118,7 @@ struct PositionEditorView: View {
                 .foregroundStyle(Palette.ink)
                 .frame(maxWidth: .infinity, alignment: .leading)
             if let square = model.selectedSquare, model.isLowConfidence(square) {
-                TextLink(String(localized: "Looks right")) { model.confirm(square) }
+                TextLink(String(localized: "Looks Right")) { model.confirm(square) }
                     .accessibilityHint("Keeps \(square.algebraic) as recognized")
             }
         }

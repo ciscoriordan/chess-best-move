@@ -84,4 +84,22 @@ struct WatchAnalysisReply: Codable, Sendable {
     var preferredMoveDisplayFormat: MoveDisplayFormat?
     /// Optional for compatibility with earlier phone and Watch builds.
     var stealthMode: Bool?
+    /// FEN piece letter for the move readout, independent of optional animation data.
+    var movingPiece: String?
+
+    var moveSymbolPiece: String? {
+        guard status == .result else { return nil }
+        let pieces = Set("KQRBNPkqrbnp".map(String.init))
+        if let movingPiece, pieces.contains(movingPiece) { return movingPiece }
+        if let piece = playback?.steps.first?.moving.first?.piece, pieces.contains(piece) { return piece }
+        // Earlier phone builds sent only SAN and the side to move. Pawn SAN starts
+        // with a file, including captures and promotions; castling moves the king.
+        guard let first = san?.first, let whiteToMove else { return nil }
+        let kind: String
+        if "abcdefgh".contains(first) { kind = "P" }
+        else if first == "O" || first == "0" { kind = "K" }
+        else if "KQRBN".contains(first) { kind = String(first) }
+        else { return nil }
+        return whiteToMove ? kind : kind.lowercased()
+    }
 }

@@ -185,7 +185,7 @@ struct HomeView: View {
     // MARK: Actions
 
     /// The four import actions as one grouped list: a `GroupedCard` holding the primary
-    /// "Use latest screenshot" row, Photos, Paste and the Shortcut, with the state captions and
+    /// "Use Latest Screenshot" row, Photos, Paste and the Shortcut, with the state captions and
     /// any import error as the group's footer under the card. The card reaches out through the
     /// screen's side gutter to both screen edges (owner decision of 2026-09-22, design.md 9.1),
     /// and its rows, like the footer, start their content on the gutter line of the intro above.
@@ -241,7 +241,7 @@ struct HomeView: View {
             // title changes to "Analyze New Screenshot" for a fresh screenshot, which is
             // exactly the state a first-time reader following the steps is in. Voice Control
             // matches either name.
-            .accessibilityInputLabels([state.title(now: now), String(localized: "Use latest screenshot")])
+            .accessibilityInputLabels([state.title(now: now), String(localized: "Use Latest Screenshot")])
         }
     }
 
@@ -263,7 +263,7 @@ struct HomeView: View {
                     Text(caption)
                 }
                 if state == .limited {
-                    TextLink(String(localized: "Allow full access in Settings")) {
+                    TextLink(String(localized: "Allow Full Access in Settings")) {
                         if let url = URL(string: UIApplication.openSettingsURLString) { openURL(url) }
                     }
                 }
@@ -414,7 +414,7 @@ struct HomeView: View {
                     .frame(width: rowIconSide)
                     .accessibilityHidden(true)
                 VStack(alignment: .leading, spacing: 2) {
-                    Text("Set up the one-step Shortcut")
+                    Text("Set Up the One-Step Shortcut")
                         .typography(.body)
                         .foregroundStyle(Palette.ink)
                     Text("Take a screenshot, save it, and find the best move from Control Center, the Action button, or Back Tap.")
@@ -441,7 +441,7 @@ struct HomeView: View {
         Button {
             if let sample = DebugSample.load() { app.importImage(sample) }
         } label: {
-            ListRow(String(localized: "Analyze sample screenshot"), systemImage: "ladybug")
+            ListRow(String(localized: "Analyze Sample Screenshot"), systemImage: "ladybug")
                 .groupedRow()
         }
         .buttonStyle(.listRow)

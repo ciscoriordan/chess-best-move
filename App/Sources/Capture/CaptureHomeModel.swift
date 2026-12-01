@@ -9,7 +9,7 @@ import SwiftUI
 /// of turning any import (latest screenshot, Photos picker, paste, drag and drop) into an
 /// `ImportedImage` for `AppModel.importImage(_:)`.
 ///
-/// Photo access is only requested when the user taps "Use latest screenshot"; refreshing
+/// Photo access is only requested when the user taps "Use Latest Screenshot"; refreshing
 /// never prompts.
 @MainActor
 @Observable
@@ -69,7 +69,7 @@ final class CaptureHomeModel {
 
     // MARK: Import paths
 
-    /// "Use latest screenshot". Asks for access the first time; with limited access opens the
+    /// "Use Latest Screenshot". Asks for access the first time; with limited access opens the
     /// screenshot picker; with denied access calls `openSettings`.
     func useLatestScreenshot(app: AppModel, openSettings: () -> Void) async {
         app.beginExplicitScreenshotSelection()

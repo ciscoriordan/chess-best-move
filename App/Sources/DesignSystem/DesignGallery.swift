@@ -50,7 +50,7 @@ struct DesignGalleryView: View {
                     Text("No Board Found").typography(.title)
                     Text("Yearly").typography(.headline)
                     Text(AppCopy.homeIntro).typography(.body)
-                    Text("Think longer: 10\u{00A0}s").typography(.button)
+                    Text("Think Longer: 10\u{00A0}s").typography(.button)
                     Text("Knight takes f7, check").typography(.callout)
                     Text("This didn't use a free analysis.").typography(.caption)
                     Text("Best move").typography(.label)
@@ -78,9 +78,9 @@ struct DesignGalleryView: View {
                 VStack(alignment: .leading, spacing: Spacing.s3) {
                     PrimaryButton("Analyze", systemImage: "sparkle.magnifyingglass") {}
                     PrimaryButton("Analyze") {}.disabled(true)
-                    SecondaryButton("Choose another image") {}
+                    SecondaryButton("Choose Another Image") {}
                     HStack(spacing: Spacing.s2) {
-                        TextLink("Restore purchases") {}
+                        TextLink("Restore Purchases") {}
                         TextLink("Terms") {}
                         TextLink("Privacy") {}
                     }
@@ -118,7 +118,7 @@ struct DesignGalleryView: View {
                 GroupedSectionLabel("Grouped list")
                 GroupedCard {
                     Button {} label: {
-                        Text("Use latest screenshot")
+                        Text("Use Latest Screenshot")
                     }
                     .buttonStyle(GroupedPrimaryRowButtonStyle(minHeight: 64))
                     Button {} label: {

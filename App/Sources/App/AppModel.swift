@@ -54,7 +54,7 @@ struct EditorContext: Identifiable, Hashable, Sendable {
         /// Fix a recognized (or already analyzed) board. Analyze uses origin `.editor`, or
         /// `.handSetup` if the user chose Start position or Clear board.
         case correction
-        /// "Set up the position by hand". Analyze uses origin `.handSetup`.
+        /// "Set Up the Position by Hand". Analyze uses origin `.handSetup`.
         case handSetup
     }
 
@@ -532,7 +532,7 @@ final class AppModel {
     // MARK: Sheets
 
     /// Opens the paywall from anywhere other than the credit trigger (CreditsIndicator,
-    /// Settings, "See options", "Switch to yearly").
+    /// Settings, "See Options", "Switch to yearly").
     func presentPaywall(trigger: PaywallTrigger, preselectedProductID: String? = nil) {
         present(.paywall(PaywallContext(
             trigger: trigger,

@@ -2,7 +2,7 @@ import Foundation
 
 /// Photo library access, as Home needs it.
 enum CapturePhotoAccess: Sendable, Hashable {
-    /// Never asked. Home must not ask at launch, only when "Use latest screenshot" is tapped.
+    /// Never asked. Home must not ask at launch, only when "Use Latest Screenshot" is tapped.
     case notDetermined
     case authorized
     /// Limited access: the newest screenshot is usually not visible.
@@ -110,7 +110,7 @@ enum CaptureRecentScreenshotPolicy {
     }
 }
 
-/// What Home's primary "Use latest screenshot" button shows.
+/// What Home's primary "Use Latest Screenshot" button shows.
 enum CaptureLatestScreenshotButton: Hashable {
     /// Never asked: "Allow access to your screenshots".
     case requestAccess
@@ -151,11 +151,11 @@ enum CaptureLatestScreenshotButton: Hashable {
         case .latest(_, let promoted):
             // The promotion names what is new, not how fast it was: the app is for studying
             // positions, not for help during a game (AppCopy).
-            return promoted ? String(localized: "Analyze New Screenshot") : String(localized: "Use latest screenshot")
-        case .noScreenshots: return String(localized: "Use latest screenshot")
+            return promoted ? String(localized: "Analyze New Screenshot") : String(localized: "Use Latest Screenshot")
+        case .noScreenshots: return String(localized: "Use Latest Screenshot")
         case .limited: return String(localized: "Choose your screenshot")
         case .denied: return String(localized: "Allow access in Settings")
-        case .restricted: return String(localized: "Use latest screenshot")
+        case .restricted: return String(localized: "Use Latest Screenshot")
         }
     }
 

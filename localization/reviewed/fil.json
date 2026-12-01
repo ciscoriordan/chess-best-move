@@ -53,6 +53,12 @@
     "source": "No analyses left.",
     "translation": "Wala nang natitirang pagsusuri."
   },
+  "032e5a15d90e7646611b": {
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Keep Editing",
+    "translation": "Ipagpatuloy ang pag-edit"
+  },
   "03b0f6bbda9b26e2d5ee": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",
     "reviewedAt": "2026-11-04",
@@ -486,6 +492,12 @@
     "reviewedAt": "2026-11-04",
     "source": "${applicationName} find best move",
     "translation": "${applicationName}, hanapin ang pinakamahusay na tira"
+  },
+  "1dfb3aeac731011a1347": {
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Show the Recognized Board",
+    "translation": "Ipakita ang nabasang board"
   },
   "1e457ffc8d678b8b888f": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",
@@ -1043,6 +1055,12 @@
     "source": "Optional: create a separate shortcut named Chess Action Button. Add Get Current App, then an If action that compares the current app’s Name with the name of your board app. Inside If, add Run Shortcut and choose Analyze my chess screenshot without the Wait action. Leave Otherwise empty. Assign Chess Action Button to the Action button. It will do nothing in other apps, rather than return to the button’s previous function.",
     "translation": "Opsyonal: gumawa ng hiwalay na shortcut na Chess Action Button. Idagdag ang Get Current App, tapos ang If na naghahambing sa Name ng kasalukuyang app at sa pangalan ng chess app mo. Sa loob ng If, idagdag ang Run Shortcut at piliin ang Suriin ang chess screenshot ko na walang Wait. Iwang blangko ang Otherwise. Italaga ang Chess Action Button sa Action button. Wala itong gagawin sa ibang app at hindi babalik ang dating action ng button."
   },
+  "3ab788dc9efe79eaa771": {
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Analyze Sample Screenshot",
+    "translation": "Suriin ang halimbawang screenshot"
+  },
   "3b74d45b4ec6d3cea58e": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",
     "reviewedAt": "2026-11-04",
@@ -1289,6 +1307,12 @@
     "source": "%1$lld analyses for %2$@. One-time purchase, not a subscription. They never expire.",
     "translation": "%1$lld pagsusuri sa halagang %2$@. Isang beses na pagbili ito, hindi subscription. Walang expiration."
   },
+  "46d04966f6850a78668b": {
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Choose Another Image",
+    "translation": "Pumili ng ibang larawan"
+  },
   "46ea13be918e93565ceb": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",
     "reviewedAt": "2026-11-04",
@@ -1307,11 +1331,23 @@
     "source": "See options",
     "translation": "Tingnan ang mga Opsyon"
   },
+  "4751a140c214370167ed": {
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Remove Piece",
+    "translation": "Alisin ang piyesa"
+  },
   "47eb3f70e727e37a31e5": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",
     "reviewedAt": "2026-11-04",
     "source": "Stop move animation",
     "translation": "Ihinto ang animation ng tira"
+  },
+  "48472222ea39617f8bb3": {
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Use Latest Screenshot",
+    "translation": "Gamitin ang pinakabagong screenshot"
   },
   "4865cf2cfedfe285c1bd": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",
@@ -1438,6 +1474,12 @@
     "reviewedAt": "2026-11-04",
     "source": "%@ added here taken back.",
     "translation": "Binawi ang %@ na idinagdag dito."
+  },
+  "502b7eca89962c0207bb": {
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Play Move Animation",
+    "translation": "I-play ang Animation ng Tira"
   },
   "5047829ca0c669a496fa": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",
@@ -1970,6 +2012,12 @@
     "source": "The file may be damaged, too small, or in a format this app can't open.",
     "translation": "Maaaring sira ang file, napakaliit, o nasa format na hindi mabuksan ng app."
   },
+  "6c4efb32ce0c9f51af9a": {
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:57:37.701228+00:00",
+    "source": "Switch Side to Move",
+    "translation": "Palitan Kung Sino ang Titira"
+  },
   "6cb943ee731f603b7374": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",
     "reviewedAt": "2026-11-04",
@@ -2017,6 +2065,12 @@
     "reviewedAt": "2026-11-04",
     "source": "A longer search that keeps running after the answer, up to 2 minutes.",
     "translation": "Tuloy ang paghahanap pagkatapos ng sagot, hanggang 2 minuto."
+  },
+  "70fc9c034ee26e003b77": {
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Mark as Correct",
+    "translation": "Markahang tama"
   },
   "7126cbfe690ae7fcd3bc": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",
@@ -2305,6 +2359,12 @@
     "source": "Show the recognized board",
     "translation": "Ipakita ang nabasang board"
   },
+  "81f73575043a79927118": {
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Stop Move Animation",
+    "translation": "Ihinto ang animation ng tira"
+  },
   "820c3bc2222a7d0281d3": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",
     "reviewedAt": "2026-11-04",
@@ -2336,6 +2396,12 @@
     "reviewedAt": "2026-11-04",
     "source": "Finds the best move in a screenshot of a chess position. Pass a screenshot, or choose one from Photos when Chess Best Next Move opens.",
     "translation": "Hinahanap ang pinakamahusay na tira sa screenshot ng posisyon sa chess. Magbigay ng screenshot o pumili sa Photos kapag bumukas ang Chess Best Next Move."
+  },
+  "831ac2523dd1535cb351": {
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:57:37.701228+00:00",
+    "source": "Looks Right",
+    "translation": "Mukhang tama"
   },
   "83255acd3979ce312e51": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",
@@ -2830,6 +2896,12 @@
     "source": "The app reads the board and finds the best move.",
     "translation": "Binabasa ng app ang board at hinahanap ang pinakamahusay na tira."
   },
+  "9e780715634c3939a922": {
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Think Longer: %@",
+    "translation": "Suriin nang mas matagal: %@"
+  },
   "9eeb44a68fb0da0bdb2a": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",
     "reviewedAt": "2026-11-04",
@@ -2913,6 +2985,12 @@
     "reviewedAt": "2026-11-04",
     "source": "Think longer: 10 s",
     "translation": "Suriin nang mas matagal: 10 s"
+  },
+  "a3eba77f151a7836f040": {
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Try Again",
+    "translation": "Subukan Ulit"
   },
   "a5b36aede10d2667dc0f": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",
@@ -3161,6 +3239,12 @@
     "source": "Looks right",
     "translation": "Mukhang tama"
   },
+  "b2882b47d84f37eb1630": {
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Set Up the Position by Hand",
+    "translation": "Ayusin nang mano-mano ang posisyon"
+  },
   "b2c6ef07f853d793100a": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",
     "reviewedAt": "2026-11-04",
@@ -3251,6 +3335,12 @@
     "source": "each %@",
     "translation": "kada %@"
   },
+  "b97bdedcb6d5fded120f": {
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Show Better Move",
+    "translation": "Ipakita ang mas magandang tira"
+  },
   "b994f52449076e53aedb": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",
     "reviewedAt": "2026-11-04",
@@ -3280,6 +3370,12 @@
     "reviewedAt": "2026-11-04",
     "source": "New chess screenshot found. Tap Analyze to continue. Individual analyses are used only after you tap.",
     "translation": "May bagong chess screenshot. I-tap ang Suriin para magpatuloy. Gagamit lang ng isang pagsusuri pagkatapos mong mag-tap."
+  },
+  "bc12bdfca63cb6bf4358": {
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Try Again",
+    "translation": "Subukan Ulit"
   },
   "bc23a29e879ef7873e2b": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",
@@ -3487,6 +3583,12 @@
     "source": "Check Position",
     "translation": "Suriin ang Posisyon"
   },
+  "c692561f04f48391ef19": {
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Run Again: %@",
+    "translation": "Ulitin: %@"
+  },
   "c70520fbb95d0976c4d6": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",
     "reviewedAt": "2026-11-04",
@@ -3522,6 +3624,12 @@
     "reviewedAt": "2026-11-04",
     "source": "One-Step Shortcut",
     "translation": "Shortcut na Isang Hakbang"
+  },
+  "c99df402a1f78bf033f0": {
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Compare with Your Screenshot",
+    "translation": "Ihambing sa screenshot mo"
   },
   "ca45c5be79c65d1ec084": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",
@@ -3602,6 +3710,12 @@
     "reviewedAt": "2026-11-04",
     "source": "Their move",
     "translation": "Tira ng kalaban"
+  },
+  "cf2ab26f35bbea370d30": {
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Allow Full Access in Settings",
+    "translation": "Magbigay ng Full Access sa Settings"
   },
   "cf56d85cb6c1a8735408": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",
@@ -3736,10 +3850,10 @@
     "translation": "Sa device lang na ito naka-save ang huli mong 500 posisyon at resulta. Hindi sine-save ang orihinal na mga screenshot. Hindi maibabalik ang nagamit na pagsusuri kapag binura ang history."
   },
   "d6083f8052ed2dac745a": {
-    "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",
-    "reviewedAt": "2026-11-04",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
     "source": "Set Up the One-Step Shortcut",
-    "translation": "I-set Up ang Shortcut na Isang Hakbang"
+    "translation": "I-set up ang shortcut na isang hakbang"
   },
   "d63489f6889b742e26b7": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",
@@ -4011,6 +4125,12 @@
     "source": "%1$@ added. %2$lld purchased now.",
     "translation": "Nadagdag ang %1$@. May %2$lld nang biniling pagsusuri."
   },
+  "e7eeecc28dfdc97a452c": {
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Choose Another Screenshot",
+    "translation": "Pumili ng ibang screenshot"
+  },
   "e9883fc5680190638e5f": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",
     "reviewedAt": "2026-11-04",
@@ -4080,10 +4200,10 @@
     "translation": "Tagong Mode"
   },
   "eef8340673b1d4365cc5": {
-    "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",
-    "reviewedAt": "2026-11-04",
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
     "source": "Manage Subscription",
-    "translation": "Pamahalaan ang Subscription"
+    "translation": "Pamahalaan ang subscription"
   },
   "ef06085810beb2d35264": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",
@@ -4121,6 +4241,12 @@
     "source": "Step %1$lld: %2$@",
     "translation": "Hakbang %1$lld: %2$@"
   },
+  "f27f1e6ed774791bc639": {
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "Switch to the Player at the Bottom",
+    "translation": "Ilipat ang tira sa manlalaro sa ibaba"
+  },
   "f2d1a1e8e9c4f06348a0": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",
     "reviewedAt": "2026-11-04",
@@ -4150,6 +4276,12 @@
     "reviewedAt": "2026-11-04",
     "source": "Board Style",
     "translation": "Estilo ng Board"
+  },
+  "f45dffd45c7cb6c39c54": {
+    "reason": "English button capitalization only; retained reviewed native wording.",
+    "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
+    "source": "See Options",
+    "translation": "Tingnan ang mga Opsyon"
   },
   "f4d54f15444739ad54a6": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",

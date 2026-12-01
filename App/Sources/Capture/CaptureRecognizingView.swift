@@ -349,11 +349,11 @@ struct BoardNotFoundView: View {
     private func buttons(_ failure: CaptureRecognitionFailure) -> some View {
         VStack(spacing: Spacing.s3) {
             if case .recognizerUnavailable = failure {
-                PrimaryButton(String(localized: "Set up the position by hand")) { setUpByHand() }
-                SecondaryButton(String(localized: "Choose another image")) { app.goHome() }
+                PrimaryButton(String(localized: "Set Up the Position by Hand")) { setUpByHand() }
+                SecondaryButton(String(localized: "Choose Another Image")) { app.goHome() }
             } else {
-                PrimaryButton(String(localized: "Choose another image")) { app.goHome() }
-                SecondaryButton(String(localized: "Set up the position by hand")) { setUpByHand() }
+                PrimaryButton(String(localized: "Choose Another Image")) { app.goHome() }
+                SecondaryButton(String(localized: "Set Up the Position by Hand")) { setUpByHand() }
             }
         }
     }

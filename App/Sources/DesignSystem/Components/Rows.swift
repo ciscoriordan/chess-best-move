@@ -119,7 +119,7 @@ struct ListRow: View {
     /// The title and its value share one line while they both fit, and stack at accessibility
     /// text sizes.
     ///
-    /// Neither is short at those sizes: "Restore purchases" wants about 240 pt and the value
+    /// Neither is short at those sizes: "Restore Purchases" wants about 240 pt and the value
     /// beside it, "Restoring...", wants about 245 pt, against a row about 250 pt wide inside
     /// the card. Two `Text` views competing for that width are broken in the middle of a word,
     /// which is the one thing the layout must not do, so above `.accessibility1` the value
@@ -247,7 +247,7 @@ extension PinnedActionBar where Top == EmptyView {
     let items = [
         Item(id: "Choose from Photos", icon: "photo.on.rectangle", chevron: true),
         Item(id: "Paste image", icon: "doc.on.clipboard"),
-        Item(id: "Set up the one-step Shortcut", icon: "bolt", chevron: true),
+        Item(id: "Set Up the One-Step Shortcut", icon: "bolt", chevron: true),
     ]
     return VStack(alignment: .leading, spacing: 0) {
         SectionLabel("How it works")
@@ -265,7 +265,7 @@ extension PinnedActionBar where Top == EmptyView {
     .background(Palette.canvas)
     .safeAreaInset(edge: .bottom) {
         PinnedActionBar {
-            PrimaryButton("Think longer: 10\u{00A0}s") {}
+            PrimaryButton("Think Longer: 10\u{00A0}s") {}
         }
     }
 }

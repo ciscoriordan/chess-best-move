@@ -96,7 +96,7 @@ final class CaptureEditorModel {
     /// The position differs from the one the editor was opened with.
     var hasUnsavedChanges: Bool { snapshot.position != original.position }
 
-    /// `.handSetup` for "Set up the position by hand" and after Start position or Clear
+    /// `.handSetup` for "Set Up the Position by Hand" and after Start position or Clear
     /// board; `.editor` otherwise.
     var analysisOrigin: AnalysisOrigin {
         purpose == .handSetup || usedBoardReset ? .handSetup : .editor

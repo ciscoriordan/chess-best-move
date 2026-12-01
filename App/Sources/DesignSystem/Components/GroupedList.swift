@@ -252,7 +252,7 @@ extension View {
                         .fill(Palette.onAccent.opacity(0.2))
                         .frame(width: 48, height: 48)
                     VStack(alignment: .leading, spacing: 2) {
-                        Text("Use latest screenshot")
+                        Text("Use Latest Screenshot")
                         Text("Taken 12 seconds ago").typography(.caption).opacity(0.85)
                     }
                     Spacer(minLength: 0)
@@ -276,7 +276,7 @@ extension View {
             .buttonStyle(.listRow)
             GroupedRowSeparator()
             Button {} label: {
-                ListRow("Set up the one-step Shortcut", systemImage: "bolt", showsChevron: true).groupedRow()
+                ListRow("Set Up the One-Step Shortcut", systemImage: "bolt", showsChevron: true).groupedRow()
             }
             .buttonStyle(.listRow)
         }

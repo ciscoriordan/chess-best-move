@@ -80,7 +80,7 @@ enum MonetizationLegalLinks {
 enum MonetizationAppleLinks {
     /// The Apple Account's subscriptions, which the App Store app opens.
     ///
-    /// It is the fallback for "Manage subscription" when `AppStore.showManageSubscriptions(in:)`
+    /// It is the fallback for "Manage Subscription" when `AppStore.showManageSubscriptions(in:)`
     /// refuses to show its sheet, so that tap always does something
     /// (`MonetizationManageSubscriptionFeedback`). Apple documents this address as the way to
     /// reach subscriptions from outside the app, and it resolves in the App Store app and in a

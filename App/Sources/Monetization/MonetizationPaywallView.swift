@@ -326,7 +326,7 @@ struct PaywallView: View {
             .accessibilityIdentifier(MonetizationAccessibilityID.paywallWaitingForApproval)
             .accessibilityFocused($focus, equals: .waitingForApproval)
         } else if productsUnavailableReason != nil {
-            // design.md 9.7: the error state is the message and "Try again" only.
+            // design.md 9.7: the error state is the message and "Try Again" only.
             EmptyView()
         } else {
             let product = selectedProduct

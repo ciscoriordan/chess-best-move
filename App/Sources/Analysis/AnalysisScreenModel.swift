@@ -303,7 +303,7 @@ final class AnalysisScreenModel {
     /// The next longer search, with no redundant rerun action at the 30-second maximum.
     var thinkLongerTitle: String? {
         guard let next = runThinkTime.next else { return nil }
-        return String(localized: "Think longer: \(next.label)")
+        return String(localized: "Think Longer: \(next.label)")
     }
 
     // MARK: Lifecycle
