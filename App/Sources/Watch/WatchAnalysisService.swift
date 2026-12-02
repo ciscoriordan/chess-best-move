@@ -208,13 +208,8 @@ final class WatchAnalysisService {
             WatchBoardThumbnail.make(board: snapshot.boardImage, move: move, whiteAtBottom: snapshot.whiteAtBottom)
         }.value
         guard isCurrent() else { return failure(.timedOut) }
-        let reply = WatchAnalysisReply(requestID: request.id, status: .result,
-            screenshotDate: screenshot.date, whiteToMove: position.sideToMove == .white,
-            san: san, moveDescription: AnalysisSpeech.moveDescription(san: san, move: move,
-                capture: AnalysisCapture.find(for: move, in: position)), thumbnail: thumbnail,
-            playback: .make(position: position, moves: [move], whiteAtBottom: snapshot.whiteAtBottom),
-            stealthMode: mode == .stealth,
-            movingPiece: position.board[move.from.index].map { String($0.fenCharacter) })
+        let reply = moveReply(request: request, screenshot: screenshot, position: position, move: move, san: san,
+                              whiteAtBottom: snapshot.whiteAtBottom, thumbnail: thumbnail, mode: mode)
         completed.append(reply)
         completed = Array(completed.suffix(8))
         return reply
@@ -228,8 +223,9 @@ final class WatchAnalysisService {
             return WatchAnalysisReply(requestID: request.id, status: checkmate ? .checkmate : .stalemate,
                 screenshotDate: screenshot.date, whiteToMove: snapshot.position.sideToMove == .white)
         }
+        let position = AnalysisPositionCheck.sanitized(snapshot.position)
         guard let uci = cached.result?.bestMove, let move = Move(uci: uci),
-              let san = snapshot.position.san(for: move) else {
+              let san = position.san(for: move) else {
             return WatchAnalysisReply(requestID: request.id, status: .unavailable)
         }
         let thumbnail = await Task.detached {
@@ -238,13 +234,21 @@ final class WatchAnalysisService {
         guard activeID == request.id, !Task.isCancelled, !phoneIsBusy() else {
             return WatchAnalysisReply(requestID: request.id, status: .timedOut)
         }
-        return WatchAnalysisReply(requestID: request.id, status: .result, screenshotDate: screenshot.date,
-            whiteToMove: snapshot.position.sideToMove == .white, san: san,
+        return moveReply(request: request, screenshot: screenshot, position: position, move: move, san: san,
+                         whiteAtBottom: snapshot.whiteAtBottom, thumbnail: thumbnail,
+                         mode: cached.effectiveRecommendationMode)
+    }
+
+    private func moveReply(request: WatchAnalysisRequest, screenshot: WatchScreenshot, position: Position,
+                           move: Move, san: String, whiteAtBottom: Bool, thumbnail: Data?,
+                           mode: RecommendationMode) -> WatchAnalysisReply {
+        WatchAnalysisReply(requestID: request.id, status: .result, screenshotDate: screenshot.date,
+            whiteToMove: position.sideToMove == .white, san: san,
             moveDescription: AnalysisSpeech.moveDescription(san: san, move: move,
-                capture: AnalysisCapture.find(for: move, in: snapshot.position)), thumbnail: thumbnail,
-            playback: .make(position: snapshot.position, moves: [move], whiteAtBottom: snapshot.whiteAtBottom),
-            stealthMode: cached.effectiveRecommendationMode == .stealth,
-            movingPiece: snapshot.position.board[move.from.index].map { String($0.fenCharacter) })
+                capture: AnalysisCapture.find(for: move, in: position)), thumbnail: thumbnail,
+            playback: .make(position: position, moves: [move], whiteAtBottom: whiteAtBottom),
+            stealthMode: mode == .stealth,
+            movingPiece: position.board[move.from.index].map { String($0.fenCharacter) })
     }
 
     private var foregroundIsSearching: Bool {
