@@ -132,7 +132,7 @@ final class WatchModel: NSObject, WCSessionDelegate {
         // Start the deadline and feedback on the first request, including time spent waiting
         // for app/session activation. Retries never restart this deadline.
         if timeout == nil {
-            WKInterfaceDevice.current().play(.click)
+            if request.automaticallyTriggered != true { WKInterfaceDevice.current().play(.click) }
             timeout = Task { [weak self] in
                 do { try await Task.sleep(for: .seconds(25)) } catch { return }
                 self?.fail(.timedOut, id: request.id)
@@ -176,7 +176,8 @@ final class WatchModel: NSObject, WCSessionDelegate {
                 self.preferences.save(to: .standard)
             }
             if skipped { self.applyPreferences(nil, automaticallyAnalyzesOnOpen: false) }
-            self.didFinish(playsHaptic: !skipped)
+            // A silent completion keeps any previous result and has no alert.
+            self.didFinish(playsHaptic: self.state.failure != nil || self.state.reply?.requestID == request.id)
         }, onError: { [weak self] failure in
             self?.deliveryFailed(failure, request: request, attempt: attempt)
         })

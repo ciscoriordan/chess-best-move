@@ -122,6 +122,8 @@ final class WatchRequestState {
         switch reply.status {
         case .automaticAnalysisSkipped:
             failure = wasAutomatic ? nil : Failure(status: .unavailable, origin: origin)
+        case .noBoard where wasAutomatic:
+            failure = nil
         case .result, .checkmate, .stalemate:
             self.reply = reply
             boardPreview = nil
