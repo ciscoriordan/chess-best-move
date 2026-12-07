@@ -243,7 +243,7 @@ published source; that check then asks about your repository and your tag, not t
 The app, share extension, widgets, App Shortcuts, and Photos permission prompt support English,
 Spanish, Brazilian Portuguese, French, German, Italian, and Turkish. iOS chooses the app language;
 users can override it under Settings > Apps > Chess Best Move > Language. Support and legal links
-open the corresponding language on chessbestmove.app. Brand names, chess notation and square
+open the corresponding language on chessbestnextmove.com. Brand names, chess notation and square
 coordinates stay unchanged. Move descriptions, piece names, purchase controls and VoiceOver text
 are localized, using Apple's localized feature names where appropriate.
 
