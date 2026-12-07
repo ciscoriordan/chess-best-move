@@ -381,7 +381,7 @@ extension CaptureRecognitionFailure {
         switch self {
         case .boardNotFound:
             [
-                String(localized: "Use a screenshot of the board, not a photo of a screen."),
+                String(localized: "For a photo, face the screen straight on and avoid glare. A screenshot also works."),
                 String(localized: "The whole board must be visible."),
                 String(localized: "Board themes with textures may not be recognized yet."),
             ]

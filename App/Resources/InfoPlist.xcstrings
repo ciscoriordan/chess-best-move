@@ -1,6 +1,71 @@
 {
   "sourceLanguage": "en",
   "strings": {
+    "NSCameraUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chess Best Next Move verwendet die Kamera, um ein Schachbrett aufzunehmen und auf deinem Gerät zu analysieren."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chess Best Next Move uses the camera to capture a chessboard for analysis on your device."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chess Best Next Move usa la cámara para hacer una foto del tablero de ajedrez y analizarlo en tu dispositivo."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chess Best Next Move usa la cámara para tomar una foto del tablero de ajedrez y analizarlo en tu dispositivo."
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ginagamit ng Chess Best Next Move ang camera para kunan ang chessboard at suriin ito sa device mo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chess Best Next Move utilise l’appareil photo pour photographier un échiquier et l’analyser sur votre appareil."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chess Best Next Move शतरंज की बिसात की फ़ोटो लेने के लिए कैमरे का इस्तेमाल करता है और आपके डिवाइस पर बिसात का विश्लेषण करता है।"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chess Best Next Move usa la fotocamera per fotografare una scacchiera e analizzarla sul tuo dispositivo."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Chess Best Next Move usa a câmera para fotografar um tabuleiro de xadrez e analisá-lo no seu dispositivo."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chess Best Next Move, satranç tahtasını fotoğraflayıp aygıtında analiz etmek için kamerayı kullanır."
+          }
+        }
+      }
+    },
     "NSPhotoLibraryUsageDescription": {
       "extractionState": "manual",
       "localizations": {

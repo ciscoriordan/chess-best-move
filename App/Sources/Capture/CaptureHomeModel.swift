@@ -6,7 +6,7 @@ import PhotosUI
 import SwiftUI
 
 /// Home's import state: photo access, the newest screenshot and its thumbnail, and the work
-/// of turning any import (latest screenshot, Photos picker, paste, drag and drop) into an
+/// of turning any import (latest screenshot, Photos picker, camera, paste, drag and drop) into an
 /// `ImportedImage` for `AppModel.importImage(_:)`.
 ///
 /// Photo access is only requested when the user taps "Use Latest Screenshot"; refreshing
@@ -138,6 +138,19 @@ final class CaptureHomeModel {
         }
     }
 
+    /// Imports a photo straight from the camera without saving it to the photo library.
+    func importCameraPhoto(_ photo: CaptureCameraPhoto, app: AppModel) async {
+        app.beginExplicitScreenshotSelection()
+        beginImport()
+        defer { isImporting = false }
+        do {
+            let image = try await Self.decode(photo)
+            app.importImage(ImportedImage(image: image, source: .camera))
+        } catch {
+            importError = String(localized: "Couldn't open that image.")
+        }
+    }
+
     /// Paste and drag and drop. Returns false when no provider offers an image.
     @discardableResult
     func importItemProviders(_ providers: [NSItemProvider], source: ImportSource, app: AppModel) -> Bool {
@@ -191,6 +204,10 @@ final class CaptureHomeModel {
     /// Decodes off the main actor.
     nonisolated static func decode(_ data: Data, orientation: CGImagePropertyOrientation?) async throws -> CGImage {
         try CaptureImageDecoder.decode(data: data, orientation: orientation)
+    }
+
+    nonisolated private static func decode(_ photo: CaptureCameraPhoto) async throws -> CGImage {
+        try CaptureImageDecoder.upright(photo.image, orientation: photo.orientation)
     }
 
     /// Fetches off the main actor.

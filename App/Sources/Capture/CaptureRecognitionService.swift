@@ -274,7 +274,9 @@ final class CaptureRecognitionService: RecognitionService {
             // A recognizer that reported a doubt without throwing is still doubtful: the user
             // checks the board, and nothing is spent until they do (owner decision of
             // 2026-09-17 on the side to move and on unfamiliar board styles).
-            if CapturePositionIssues.blocking(in: snapshot.position).isEmpty, cutOff.isEmpty,
+            // A camera photo can distort the grid or obscure which side is to move. Let the
+            // user confirm the position even when the model returned high confidence.
+            if image.source != .camera, CapturePositionIssues.blocking(in: snapshot.position).isEmpty, cutOff.isEmpty,
                snapshot.doubts.isEmpty {
                 return (.confident(snapshot), nil)
             }

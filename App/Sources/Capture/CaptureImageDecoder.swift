@@ -88,11 +88,15 @@ enum CaptureImageDecoder {
 
     /// Redraws `image` so its pixels are in display orientation.
     static func upright(_ image: CGImage, orientation: CGImagePropertyOrientation) throws -> CGImage {
-        guard orientation != .up else { return image }
         let width = image.width
         let height = image.height
         let outputWidth = orientation.captureSwapsWidthAndHeight ? height : width
         let outputHeight = orientation.captureSwapsWidthAndHeight ? width : height
+        // Camera images arrive as full bitmaps, unlike files that ImageIO can subsample first.
+        let scale = min(1, CGFloat(maximumPixelSide) / CGFloat(max(width, height)))
+        guard orientation != .up || scale < 1 else { return image }
+        let targetWidth = max(1, Int((CGFloat(outputWidth) * scale).rounded()))
+        let targetHeight = max(1, Int((CGFloat(outputHeight) * scale).rounded()))
 
         let colorSpace: CGColorSpace
         if let own = image.colorSpace, own.model == .rgb {
@@ -102,8 +106,8 @@ enum CaptureImageDecoder {
         }
         guard let context = CGContext(
             data: nil,
-            width: outputWidth,
-            height: outputHeight,
+            width: targetWidth,
+            height: targetHeight,
             bitsPerComponent: 8,
             bytesPerRow: 0,
             space: colorSpace,
@@ -111,7 +115,8 @@ enum CaptureImageDecoder {
         ) else {
             throw CaptureImageDecodingError.unreadable
         }
-        context.interpolationQuality = .none
+        context.interpolationQuality = scale < 1 ? .high : .none
+        context.scaleBy(x: CGFloat(targetWidth) / CGFloat(outputWidth), y: CGFloat(targetHeight) / CGFloat(outputHeight))
         context.concatenate(transform(for: orientation, outputWidth: CGFloat(outputWidth), outputHeight: CGFloat(outputHeight)))
         context.draw(image, in: CGRect(x: 0, y: 0, width: width, height: height))
         guard let result = context.makeImage() else { throw CaptureImageDecodingError.unreadable }

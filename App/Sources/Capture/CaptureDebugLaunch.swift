@@ -7,7 +7,8 @@ import Foundation
 /// `xcrun simctl launch <device> com.motomatic.chessbestmove -captureImportFile /path/to/image.png`.
 ///
 /// - `-captureImportFile <path>`: decodes the file with `CaptureImageDecoder` and imports it
-///   as if it had been pasted (full path through recognition).
+///   as if it had been pasted (full path through recognition). With `-captureImportAsCamera YES`,
+///   exercise camera-photo recognition and review using an existing photo on the simulator.
 /// - `-captureCheckPosition YES`: recognizes the DEBUG sample screenshot and opens Check
 ///   position with three squares marked uncertain, whatever the recognizer said.
 /// - `-captureBoardNotFound YES`: opens Board not found for the sample screenshot.
@@ -41,7 +42,8 @@ enum CaptureDebugLaunch {
         let defaults = UserDefaults.standard
         if let path = defaults.string(forKey: "captureImportFile") {
             guard let data = FileManager.default.contents(atPath: path) else { return }
-            await model.importData(data, source: .paste, app: app)
+            let source: ImportSource = defaults.bool(forKey: "captureImportAsCamera") ? .camera : .paste
+            await model.importData(data, source: source, app: app)
             return
         }
         if let raw = defaults.string(forKey: "captureSideToMove"), let origin = SideToMoveOrigin(rawValue: raw) {

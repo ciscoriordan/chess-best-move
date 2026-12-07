@@ -410,7 +410,7 @@ struct SettingsScreenshotHelpView: View {
                         .padding(.bottom, Spacing.s3)
                 }
                 SectionLabel(String(localized: "For the best result"))
-                Text("Use a screenshot of the board, not a photo of a screen. The whole board must be visible.")
+                Text("The whole board must be visible.")
                     .typography(.body)
                     .foregroundStyle(Palette.ink)
                     .fixedSize(horizontal: false, vertical: true)

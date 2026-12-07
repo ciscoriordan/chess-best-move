@@ -7527,6 +7527,64 @@
         }
       }
     },
+    "Allow camera access in Settings to take a photo of a chessboard.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erlaube den Kamerazugriff in den Einstellungen, um ein Schachbrett zu fotografieren."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permite el acceso a la cámara en Ajustes para hacer una foto de un tablero de ajedrez."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permite el acceso a la cámara en Configuración para tomar una foto de un tablero de ajedrez."
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Payagan ang access sa camera sa Mga Setting para makunan ng litrato ang chessboard."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autorisez l’accès à l’appareil photo dans Réglages pour photographier un échiquier."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "शतरंज की बिसात की फ़ोटो लेने के लिए सेटिंग्ज़ में कैमरे का ऐक्सेस दें।"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consenti l’accesso alla fotocamera in Impostazioni per fotografare una scacchiera."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permita o acesso à câmera nos Ajustes para tirar uma foto de um tabuleiro de xadrez."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Satranç tahtasının fotoğrafını çekmek için Ayarlar’dan kamera erişimine izin ver."
+          }
+        }
+      }
+    },
     "An analysis is spent on a position you have not analyzed before. Re-running the same board, at any think time, is free.": {
       "localizations": {
         "de": {
@@ -10727,6 +10785,122 @@
         }
       }
     },
+    "Camera Access Needed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kamerazugriff erforderlich"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se necesita acceso a la cámara"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se necesita acceso a la cámara"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kailangan ng Access sa Camera"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accès à l’appareil photo requis"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कैमरे का ऐक्सेस चाहिए"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accesso alla fotocamera necessario"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "É necessário acesso à câmera"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kamera Erişimi Gerekli"
+          }
+        }
+      }
+    },
+    "Camera access is restricted on this device.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Kamerazugriff ist auf diesem Gerät eingeschränkt."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El acceso a la cámara está restringido en este dispositivo."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El acceso a la cámara está restringido en este dispositivo."
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limitado ang access sa camera sa device na ito."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L’accès à l’appareil photo est restreint sur cet appareil."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "इस डिवाइस पर कैमरे का ऐक्सेस प्रतिबंधित है।"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L’accesso alla fotocamera è limitato su questo dispositivo."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O acesso à câmera está restrito neste dispositivo."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu aygıtta kamera erişimi kısıtlanmış."
+          }
+        }
+      }
+    },
     "Cancel": {
       "localizations": {
         "de": {
@@ -11286,6 +11460,64 @@
           "stringUnit": {
             "state": "translated",
             "value": "Konumu kontrol edin"
+          }
+        }
+      }
+    },
+    "Check the pieces and whose turn it is, then tap Analyze.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prüfe die Figuren und wer am Zug ist. Tippe dann auf „Analysieren“."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comprueba las piezas y a quién le toca mover. Después, toca Analizar."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revisa las piezas y a quién le toca mover. Luego toca Analizar."
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suriin ang mga piyesa at kung sino ang gagalaw, tapos i-tap ang Suriin."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vérifiez les pièces et le trait, puis touchez Analyser."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "मोहरे और किसकी चाल है, यह जाँचें। फिर विश्लेषण करें पर टैप करें।"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Controlla i pezzi e a chi tocca muovere, poi tocca Analizza."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confira as peças e de quem é a vez. Depois, toque em Analisar."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taşları ve hamle sırasını kontrol et, ardından Analiz Et’e dokun."
           }
         }
       }
@@ -12984,6 +13216,64 @@
           "stringUnit": {
             "state": "translated",
             "value": "Pro’ya dahil"
+          }
+        }
+      }
+    },
+    "Compare with Your Photo": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mit deinem Foto vergleichen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comparar con tu foto"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comparar con tu foto"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ihambing sa Litrato Mo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comparer avec votre photo"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "अपनी फ़ोटो से तुलना करें"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confronta con la tua foto"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comparar com sua foto"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fotoğrafınla Karşılaştır"
           }
         }
       }
@@ -15609,6 +15899,64 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tahtayı çevir"
+          }
+        }
+      }
+    },
+    "For a photo, face the screen straight on and avoid glare. A screenshot also works.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fotografiere den Bildschirm von vorne und vermeide Spiegelungen. Ein Screenshot geht auch."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si haces una foto, ponte de frente a la pantalla y evita los reflejos. También sirve una captura de pantalla."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si tomas una foto, ponte de frente a la pantalla y evita los reflejos. También sirve una captura de pantalla."
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kunan ang screen mula sa harap at iwasan ang silaw. Puwede rin ang screenshot."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Photographiez l’écran de face et évitez les reflets. Une capture d’écran fonctionne aussi."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "फ़ोटो लेते समय स्क्रीन के ठीक सामने रहें और चमक से बचें। स्क्रीनशॉट भी इस्तेमाल कर सकते हैं।"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fotografa lo schermo di fronte ed evita i riflessi. Va bene anche un’istantanea dello schermo."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fotografe a tela de frente e evite reflexos. Uma captura de tela também funciona."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ekranı tam karşıdan çek ve yansımaları önle. Ekran resmi de kullanabilirsin."
           }
         }
       }
@@ -21560,6 +21908,64 @@
           "stringUnit": {
             "state": "translated",
             "value": "Denetim Merkezi’ni açın, + simgesine dokunun ve Denetim Ekle > Kestirme yolunu izleyin. Seç’e dokunup kestirmenizin bekleme içeren sürümünü seçin. Satranç konumu ekrandayken Denetim Merkezi’ni açıp kestirme denetiminize dokunun. Bekleme bitmeden tahta görünür olsun diye Denetim Merkezi’ni hemen kapatın. Ekran Görüntüsü Al eylemi o anda ekranda ne varsa kaydeder; Denetim Merkezi açıksa onu da görüntüye alır. Daha fazla zamana ihtiyacınız varsa bekleme süresini artırın."
+          }
+        }
+      }
+    },
+    "Open Settings": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einstellungen öffnen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir Ajustes"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir Configuración"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buksan ang Mga Setting"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir Réglages"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "सेटिंग्ज़ खोलें"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apri Impostazioni"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir Ajustes"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ayarları Aç"
           }
         }
       }
@@ -28843,6 +29249,64 @@
         }
       }
     },
+    "Take Photo": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Foto aufnehmen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hacer foto"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tomar foto"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kumuha ng Litrato"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prendre une photo"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "फ़ोटो लें"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scatta una foto"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tirar foto"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fotoğraf Çek"
+          }
+        }
+      }
+    },
     "Take a chess screenshot, then open this app. Analysis starts automatically with unlimited access; otherwise, tap Analyze when asked.": {
       "localizations": {
         "de": {
@@ -30736,6 +31200,64 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ekran görüntünüzde tahta küçük; kare başına yaklaşık %1$lld piksel düşüyor. Bu, taşları okumayı zorlaştırıyor. Tahtanın daha büyük olduğu bir ekran görüntüsü daha iyi okunur."
+          }
+        }
+      }
+    },
+    "The camera is unavailable on this device.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auf diesem Gerät ist keine Kamera verfügbar."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La cámara no está disponible en este dispositivo."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La cámara no está disponible en este dispositivo."
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hindi magagamit ang camera sa device na ito."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L’appareil photo n’est pas disponible sur cet appareil."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "इस डिवाइस पर कैमरा उपलब्ध नहीं है।"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La fotocamera non è disponibile su questo dispositivo."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A câmera não está disponível neste dispositivo."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu aygıtta kamera kullanılamıyor."
           }
         }
       }
@@ -34426,122 +34948,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Son ekran görüntüsünü kullan"
-          }
-        }
-      }
-    },
-    "Use a screenshot of the board, not a photo of a screen.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Verwende einen Screenshot des Bretts, kein Foto des Bildschirms."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Utiliza una «captura de pantalla» del tablero, no una «foto» de una pantalla."
-          }
-        },
-        "es-419": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Usa una captura de pantalla del tablero, no una foto de una pantalla."
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gumamit ng screenshot ng board, hindi litrato ng screen."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Utilisez une « capture d’écran » de l’échiquier, et non une « photo » d’un écran."
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "बोर्ड का स्क्रीनशॉट इस्तेमाल करें, स्क्रीन की फ़ोटो नहीं।"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Usa uno screenshot della scacchiera, non una foto dello schermo."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Use uma captura de tela do tabuleiro, não uma foto da tela."
-          }
-        },
-        "tr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ekranın fotoğrafını değil, tahtanın ekran görüntüsünü kullanın."
-          }
-        }
-      }
-    },
-    "Use a screenshot of the board, not a photo of a screen. The whole board must be visible.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Verwende einen Screenshot des Bretts, kein Foto des Bildschirms. Das gesamte Brett muss sichtbar sein."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Utiliza una captura de pantalla del tablero, no una foto de una pantalla. El tablero debe estar visible en su totalidad."
-          }
-        },
-        "es-419": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Utiliza una captura de pantalla del tablero, no una foto de una pantalla. El tablero debe estar visible en su totalidad."
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gumamit ng screenshot ng board, hindi litrato ng screen. Dapat makita ang buong board."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Utilisez une capture d’écran de l’échiquier, et non une photo d’un écran. L’échiquier doit être entièrement visible."
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "बोर्ड का स्क्रीनशॉट इस्तेमाल करें, स्क्रीन की फ़ोटो नहीं। पूरा बोर्ड दिखना चाहिए।"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Usa uno screenshot della scacchiera, non una foto dello schermo. La scacchiera deve essere interamente visibile."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Use uma captura de tela do tabuleiro, não uma foto da tela. O tabuleiro inteiro deve estar visível."
-          }
-        },
-        "tr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ekranın fotoğrafını değil, tahtanın ekran görüntüsünü kullanın. Tahtanın tamamı görünmeli."
           }
         }
       }

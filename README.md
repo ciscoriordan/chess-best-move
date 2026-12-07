@@ -18,6 +18,10 @@ proceed to analysis; individual analyses require a tap. Uncertain boards open Ch
 Unrelated, previously handled and in-app screenshots are ignored, and explicit image selections
 and editing take priority. You can turn this behavior off and continue importing manually.
 
+On iPhone and iPad, Take Photo opens the system camera. A detected board opens Check Position
+so you can confirm the pieces and whose turn it is before analysis. Capture and analysis run
+on the device, and the app does not save the photo to the photo library.
+
 The Apple Watch companion requests a three-second analysis from the paired iPhone and shows the
 move and board arrow, with Analyze centered above the result. Tap its board to expand it and
 loop the move; tap again to close. The expanded board uses the full display, including behind

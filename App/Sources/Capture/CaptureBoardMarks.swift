@@ -129,6 +129,7 @@ enum CaptureBoardSpeech {
     /// and a quarter-second hold within 30 pt is not something every hand can do, so the
     /// comparison is an action as well as a gesture (design.md 9.4, 9.5, 12).
     static let compareAction = String(localized: "Compare with Your Screenshot")
+    static let comparePhotoAction = String(localized: "Compare with Your Photo")
     /// The same action once the screenshot is showing.
     static let hideScreenshotAction = String(localized: "Show the Recognized Board")
 

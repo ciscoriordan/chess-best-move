@@ -55,6 +55,7 @@ enum RecommendationMode: String, Codable, Sendable {
 enum ImportSource: String, Sendable, Hashable, Codable {
     case latestScreenshot
     case photosPicker
+    case camera
     case paste
     case dragAndDrop
     case shortcut

@@ -350,7 +350,8 @@ private struct AnalysisScreen: View {
     @ViewBuilder
     private var peekAction: some View {
         if snapshot.showsDiagram, snapshot.boardImage != nil {
-            Button(isPeeking ? CaptureBoardSpeech.hideScreenshotAction : CaptureBoardSpeech.compareAction) {
+            let compare = snapshot.importSource == .camera ? CaptureBoardSpeech.comparePhotoAction : CaptureBoardSpeech.compareAction
+            Button(isPeeking ? CaptureBoardSpeech.hideScreenshotAction : compare) {
                 playback = nil
                 isPeeking.toggle()
             }

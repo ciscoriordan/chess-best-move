@@ -1,3 +1,4 @@
+import AVFoundation
 import Foundation
 import PhotosUI
 import SwiftUI
@@ -6,7 +7,7 @@ import UniformTypeIdentifiers
 
 /// Home (design.md 9.1): the intro at the top, the import actions anchored at the bottom
 /// within thumb reach, stacked by speed in one grouped card that spans the screen edge to edge:
-/// latest screenshot, Photos, Paste, then the one-step Shortcut. The whole screen accepts
+/// latest screenshot, Photos, camera, Paste, then the one-step Shortcut. The whole screen accepts
 /// dropped images.
 struct HomeView: View {
     @Environment(AppModel.self) private var app
@@ -15,11 +16,15 @@ struct HomeView: View {
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     @State private var model: CaptureHomeModel
-    /// An import failure is a footer four elements below the button that caused it, so it is
+    /// An import failure is in the footer below the button that caused it, so it is
     /// announced and focused rather than left to be found.
     @AccessibilityFocusState private var importErrorFocused: Bool
     @State private var pickerItem: PhotosPickerItem?
     @State private var isDropTargeted = false
+    @State private var showsCamera = false
+    @State private var requestsCameraAccess = false
+    @State private var showsCameraAccessAlert = false
+    @State private var capturedPhoto: CaptureCameraPhoto?
 
     /// Row symbols grow with the `body` text next to them (ListRow's 20 pt icon column and
     /// 14 pt chevron at the default size), and stop where ListRow's do, so the words in the
@@ -92,6 +97,26 @@ struct HomeView: View {
             preferredItemEncoding: .current,
             photoLibrary: .shared()
         )
+        .fullScreenCover(isPresented: $showsCamera, onDismiss: importCapturedPhoto) {
+            CaptureCamera { photo in
+                capturedPhoto = photo
+                showsCamera = false
+                if photo == nil {
+                    model.importError = String(localized: "Couldn't open that image.")
+                }
+            } onCancel: {
+                showsCamera = false
+            }
+            .ignoresSafeArea()
+        }
+        .alert("Camera Access Needed", isPresented: $showsCameraAccessAlert) {
+            Button("Open Settings") {
+                if let url = URL(string: UIApplication.openSettingsURLString) { openURL(url) }
+            }
+            Button("Cancel", role: .cancel) {}
+        } message: {
+            Text("Allow camera access in Settings to take a photo of a chessboard.")
+        }
         .onChange(of: pickerItem) { _, item in
             guard let item else { return }
             #if DEBUG
@@ -184,8 +209,8 @@ struct HomeView: View {
 
     // MARK: Actions
 
-    /// The four import actions as one grouped list: a `GroupedCard` holding the primary
-    /// "Use Latest Screenshot" row, Photos, Paste and the Shortcut, with the state captions and
+    /// The import actions as one grouped list: a `GroupedCard` holding the primary
+    /// "Use Latest Screenshot" row, Photos, camera, Paste and the Shortcut, with the state captions and
     /// any import error as the group's footer under the card. The card reaches out through the
     /// screen's side gutter to both screen edges (owner decision of 2026-09-22, design.md 9.1),
     /// and its rows, like the footer, start their content on the gutter line of the intro above.
@@ -194,6 +219,8 @@ struct HomeView: View {
             GroupedCard {
                 latestScreenshotRow
                 photosRow
+                GroupedRowSeparator()
+                cameraRow
                 GroupedRowSeparator()
                 pasteRow
                 GroupedRowSeparator()
@@ -376,6 +403,52 @@ struct HomeView: View {
         .buttonStyle(.listRow)
         .disabled(model.isImporting)
         .accessibilityIdentifier(CaptureAccessibilityID.homeChooseFromPhotos)
+    }
+
+    private var cameraRow: some View {
+        Button {
+            Task { await openCamera() }
+        } label: {
+            ListRow(String(localized: "Take Photo"), systemImage: "camera", showsChevron: true)
+                .groupedRow()
+        }
+        .buttonStyle(.listRow)
+        .disabled(model.isImporting || requestsCameraAccess)
+        .accessibilityIdentifier(CaptureAccessibilityID.homeTakePhoto)
+    }
+
+    private func openCamera() async {
+        guard !requestsCameraAccess, !showsCamera, !model.isImporting else { return }
+        model.importError = nil
+        guard UIImagePickerController.isSourceTypeAvailable(.camera),
+              UIImagePickerController.availableMediaTypes(for: .camera)?.contains(UTType.image.identifier) == true else {
+            model.importError = String(localized: "The camera is unavailable on this device.")
+            return
+        }
+        app.beginExplicitScreenshotSelection()
+        switch AVCaptureDevice.authorizationStatus(for: .video) {
+        case .authorized:
+            showsCamera = true
+        case .notDetermined:
+            requestsCameraAccess = true
+            let granted = await AVCaptureDevice.requestAccess(for: .video)
+            requestsCameraAccess = false
+            guard app.path.isEmpty, app.sheet == nil, app.editor == nil else { return }
+            showsCamera = granted
+            // The system prompt already explained access. Offer Settings on the next tap.
+        case .denied:
+            showsCameraAccessAlert = true
+        case .restricted:
+            model.importError = String(localized: "Camera access is restricted on this device.")
+        @unknown default:
+            model.importError = String(localized: "The camera is unavailable on this device.")
+        }
+    }
+
+    private func importCapturedPhoto() {
+        guard let photo = capturedPhoto else { return }
+        capturedPhoto = nil
+        Task { await model.importCameraPhoto(photo, app: app) }
     }
 
     /// Paste (design.md 9.1), laid out as a row of the card: the system paste control alone,

@@ -8,6 +8,7 @@ enum CaptureAccessibilityID {
     static let homeLatestScreenshot = "home.latestScreenshot"
     static let homeChooseFromPhotos = "home.chooseFromPhotos"
     static let homePaste = "home.paste"
+    static let homeTakePhoto = "home.takePhoto"
     static let homeShortcutSetup = "home.shortcutSetup"
     static let homeFairPlayNote = "home.fairPlayNote"
     static let checkPositionTitle = "checkPosition.title"
@@ -45,6 +46,10 @@ struct CheckPositionView: View {
     private var issues: [PositionIssue] { snapshot.position.validate() }
     private var blockingIssues: [PositionIssue] { issues.filter(CapturePositionIssues.isBlocking) }
     private var flaggedSquares: [Square] { snapshot.lowConfidenceSquares.sorted() }
+    private var comparisonLabel: String {
+        if isPeeking { return CaptureBoardSpeech.hideScreenshotAction }
+        return snapshot.importSource == .camera ? CaptureBoardSpeech.comparePhotoAction : CaptureBoardSpeech.compareAction
+    }
 
     var body: some View {
         let issues = issues
@@ -69,7 +74,7 @@ struct CheckPositionView: View {
                     // make: the comparison is the only free way to check recognition before a
                     // credit is spent, so it needs a control and not an instruction. The hold
                     // still works, and the words are the ones the custom action already used.
-                    TextLink(isPeeking ? CaptureBoardSpeech.hideScreenshotAction : CaptureBoardSpeech.compareAction) {
+                    TextLink(comparisonLabel) {
                         isPeeking.toggle()
                     }
                     .padding(.top, Spacing.s1)
@@ -162,7 +167,7 @@ struct CheckPositionView: View {
             // The comparison is the only free way to check recognition before a credit is
             // spent, so it is also a custom action, which toggles rather than holds.
             if snapshot.boardImage != nil {
-                Button(isPeeking ? CaptureBoardSpeech.hideScreenshotAction : CaptureBoardSpeech.compareAction) {
+                Button(comparisonLabel) {
                     isPeeking.toggle()
                 }
             }
@@ -410,12 +415,14 @@ struct CaptureCheckPositionSummary: Equatable, Sendable {
         }
 
         // Reasons that point at the screenshot apply only to pieces as recognized from one.
-        let readFromScreenshot = snapshot.boardImage != nil && !snapshot.isEdited
+        let readFromScreenshot = snapshot.importSource != .camera && snapshot.boardImage != nil && !snapshot.isEdited
 
         if !blocking.isEmpty {
             body = String(localized: "Tap a square to fix it. You can analyze once the problems below are fixed.")
         } else if !flagged.isEmpty {
             body = String(localized: "Tap a marked square to fix it, or analyze as recognized.")
+        } else if snapshot.importSource == .camera {
+            body = String(localized: "Check the pieces and whose turn it is, then tap Analyze.")
         } else if readFromScreenshot {
             body = String(localized: "Recognition wasn't sure it read the right board. Press and hold the board to compare it with your screenshot, then analyze.")
         } else {
@@ -491,7 +498,10 @@ struct CaptureCheckPositionSummary: Equatable, Sendable {
                 for doubt in snapshot.doubts {
                     switch doubt {
                     case .sideToMoveNotEstablished:
-                        sentences.append(String(localized: "Nothing in your screenshot says who is to move: no highlighted last move and no clock. Check the side to move."))
+                        let note = snapshot.importSource == .camera
+                            ? String(localized: "Recognition is not sure who is to move. Check the side to move.")
+                            : String(localized: "Nothing in your screenshot says who is to move: no highlighted last move and no clock. Check the side to move.")
+                        sentences.append(note)
                     case .sideToMoveUncertain:
                         sentences.append(String(localized: "Recognition is not sure who is to move. Check the side to move."))
                     default:
