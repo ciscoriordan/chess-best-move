@@ -2102,6 +2102,12 @@
     "source": "Move Format",
     "translation": "Hamle Biçimi"
   },
+  "5f61dfeb93aed5c52cdc": {
+    "reason": "Compact Watch action and localized VoiceOver hint.",
+    "reviewedAt": "2026-12-07T16:00:00Z",
+    "source": "Analyze Latest",
+    "translation": "Sonuncuyu Analiz Et"
+  },
   "5fea4386604ca48e0509": {
     "origin": "manual",
     "reason": "Manual Turkish translation; reviewed for chess meaning, grammar, Apple terminology, and format arguments.",
@@ -4809,6 +4815,12 @@
     "reviewedAt": "2026-10-15T02:38:08.607242+00:00",
     "source": "Most chess sites do not allow engine help in games you are playing.",
     "translation": "Çoğu satranç sitesi, oynadığınız oyunlarda motor yardımı kullanmanıza izin vermez."
+  },
+  "e0f3a238e95ab51001a3": {
+    "reason": "Compact Watch action and localized VoiceOver hint.",
+    "reviewedAt": "2026-12-07T16:00:00Z",
+    "source": "Uses your latest iPhone screenshot.",
+    "translation": "iPhone’daki son ekran görüntüsünü kullanır."
   },
   "e1041f5bce845741990e": {
     "origin": "manual",

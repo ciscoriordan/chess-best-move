@@ -3903,6 +3903,14 @@
     "source": "Move Format",
     "translation": "Formato de jugada"
   },
+  "5f61dfeb93aed5c52cdc": {
+    "baseLocale": "es",
+    "baseReviewSHA256": "e77f74c6ceed141d325210623f24d65b2a32a16c9e890d6af73a181fb5413d26",
+    "reason": "Compact Watch action and localized VoiceOver hint.",
+    "reviewedAt": "2026-12-07T16:00:00Z",
+    "source": "Analyze Latest",
+    "translation": "Analizar última"
+  },
   "5fea4386604ca48e0509": {
     "baseLocale": "es",
     "baseReviewSHA256": "f3450c56eb7a1ae334fb778a68b60be18af9b3fda73717bad779ccbd96d047c4",
@@ -8950,6 +8958,14 @@
     "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
     "source": "Most chess sites do not allow engine help in games you are playing.",
     "translation": "La mayoría de los sitios web de ajedrez no permiten el uso de motores de ayuda en las partidas que estás jugando."
+  },
+  "e0f3a238e95ab51001a3": {
+    "baseLocale": "es",
+    "baseReviewSHA256": "d544501f626df6c2536c5e2086453f8465f3f6898cee0a919ab8c3640fd201b2",
+    "reason": "Compact Watch action and localized VoiceOver hint.",
+    "reviewedAt": "2026-12-07T16:00:00Z",
+    "source": "Uses your latest iPhone screenshot.",
+    "translation": "Usa la captura de pantalla más reciente del iPhone."
   },
   "e1041f5bce845741990e": {
     "baseLocale": "es",

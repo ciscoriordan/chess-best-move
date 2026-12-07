@@ -1753,6 +1753,12 @@
     "source": "Move Format",
     "translation": "Format ng Tira"
   },
+  "5f61dfeb93aed5c52cdc": {
+    "reason": "Compact Watch action and localized VoiceOver hint.",
+    "reviewedAt": "2026-12-07T16:00:00Z",
+    "source": "Analyze Latest",
+    "translation": "Suriin ang Huli"
+  },
   "5fea4386604ca48e0509": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",
     "reviewedAt": "2026-11-04",
@@ -4016,6 +4022,12 @@
     "reviewedAt": "2026-11-04",
     "source": "Most chess sites do not allow engine help in games you are playing.",
     "translation": "Karamihan sa mga chess site ay nagbabawal ng tulong ng engine habang naglalaro ka."
+  },
+  "e0f3a238e95ab51001a3": {
+    "reason": "Compact Watch action and localized VoiceOver hint.",
+    "reviewedAt": "2026-12-07T16:00:00Z",
+    "source": "Uses your latest iPhone screenshot.",
+    "translation": "Ginagamit ang pinakabagong screenshot sa iyong iPhone."
   },
   "e1041f5bce845741990e": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",

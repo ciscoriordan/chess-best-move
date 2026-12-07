@@ -2100,6 +2100,12 @@
     "source": "Move Format",
     "translation": "Formato delle mosse"
   },
+  "5f61dfeb93aed5c52cdc": {
+    "reason": "Compact Watch action and localized VoiceOver hint.",
+    "reviewedAt": "2026-12-07T16:00:00Z",
+    "source": "Analyze Latest",
+    "translation": "Analizza l’ultima"
+  },
   "5fea4386604ca48e0509": {
     "origin": "manual",
     "reason": "Manual Italian translation; reviewed chess grammar, Apple terminology, and format arguments.",
@@ -4809,6 +4815,12 @@
     "reviewedAt": "2026-10-15T02:38:34.737328+00:00",
     "source": "Most chess sites do not allow engine help in games you are playing.",
     "translation": "La maggior parte dei siti di scacchi non consente l’aiuto di un motore durante una partita in corso."
+  },
+  "e0f3a238e95ab51001a3": {
+    "reason": "Compact Watch action and localized VoiceOver hint.",
+    "reviewedAt": "2026-12-07T16:00:00Z",
+    "source": "Uses your latest iPhone screenshot.",
+    "translation": "Usa l’ultima schermata acquisita su iPhone."
   },
   "e1041f5bce845741990e": {
     "origin": "manual",

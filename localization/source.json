@@ -1945,6 +1945,13 @@
     "key": "Move Format",
     "source": "Move Format"
   },
+  "5f61dfeb93aed5c52cdc": {
+    "catalog": "WatchLocalizable",
+    "comment": "Short Apple Watch button label. Latest refers to the latest iPhone screenshot.",
+    "index": 0,
+    "key": "Analyze Latest",
+    "source": "Analyze Latest"
+  },
   "5fea4386604ca48e0509": {
     "catalog": "Localizable",
     "comment": "",
@@ -4003,13 +4010,6 @@
     "key": "The chess engine's neural network is missing from the app.",
     "source": "The chess engine's neural network is missing from the app."
   },
-  "c8bafafafe14b04a87de": {
-    "catalog": "WatchLocalizable",
-    "comment": "",
-    "index": 0,
-    "key": "Analyze Latest Screenshot",
-    "source": "Analyze Latest Screenshot"
-  },
   "c9659dffbae58ec49868": {
     "catalog": "Localizable",
     "comment": "",
@@ -4464,6 +4464,13 @@
     "index": 0,
     "key": "Most chess sites do not allow engine help in games you are playing.",
     "source": "Most chess sites do not allow engine help in games you are playing."
+  },
+  "e0f3a238e95ab51001a3": {
+    "catalog": "WatchLocalizable",
+    "comment": "VoiceOver hint for the Analyze Latest button on Apple Watch.",
+    "index": 0,
+    "key": "Uses your latest iPhone screenshot.",
+    "source": "Uses your latest iPhone screenshot."
   },
   "e1041f5bce845741990e": {
     "catalog": "Localizable",

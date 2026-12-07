@@ -179,66 +179,67 @@
         }
       }
     },
-    "Analyze Latest Screenshot": {
+    "Analyze Latest": {
+      "comment": "Short Apple Watch button label. Latest refers to the latest iPhone screenshot.",
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Neuesten Screenshot analysieren"
+            "value": "Letzten analysieren"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Analyze Latest Screenshot"
+            "value": "Analyze Latest"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Analizar última captura"
+            "value": "Analizar última"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Analizar última captura"
+            "value": "Analizar última"
           }
         },
         "fil": {
           "stringUnit": {
             "state": "translated",
-            "value": "Suriin ang Pinakabagong Screenshot"
+            "value": "Suriin ang Huli"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Analyser la dernière capture"
+            "value": "Analyser la dernière"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "नवीनतम स्क्रीनशॉट का विश्लेषण करें"
+            "value": "नवीनतम का विश्लेषण"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Analizza ultimo screenshot"
+            "value": "Analizza l’ultima"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Analisar última captura"
+            "value": "Analisar última"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Son ekran görüntüsünü analiz et"
+            "value": "Sonuncuyu Analiz Et"
           }
         }
       }
@@ -3368,6 +3369,71 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bir analiz veya Pro erişimi kullanır. Yeniden analiz ücretsiz olabilir."
+          }
+        }
+      }
+    },
+    "Uses your latest iPhone screenshot.": {
+      "comment": "VoiceOver hint for the Analyze Latest button on Apple Watch.",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verwendet den letzten Screenshot deines iPhone."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uses your latest iPhone screenshot."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usa la última captura de pantalla del iPhone."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usa la captura de pantalla más reciente del iPhone."
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ginagamit ang pinakabagong screenshot sa iyong iPhone."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilise la dernière capture d’écran de votre iPhone."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "आपके iPhone का सबसे नया स्क्रीनशॉट इस्तेमाल होता है।"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usa l’ultima schermata acquisita su iPhone."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usa a captura de tela mais recente do iPhone."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone’daki son ekran görüntüsünü kullanır."
           }
         }
       }

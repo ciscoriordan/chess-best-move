@@ -1753,6 +1753,12 @@
     "source": "Move Format",
     "translation": "चाल दिखाने का तरीका"
   },
+  "5f61dfeb93aed5c52cdc": {
+    "reason": "Compact Watch action and localized VoiceOver hint.",
+    "reviewedAt": "2026-12-07T16:00:00Z",
+    "source": "Analyze Latest",
+    "translation": "नवीनतम का विश्लेषण"
+  },
   "5fea4386604ca48e0509": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",
     "reviewedAt": "2026-11-04",
@@ -4016,6 +4022,12 @@
     "reviewedAt": "2026-11-04",
     "source": "Most chess sites do not allow engine help in games you are playing.",
     "translation": "ज़्यादातर शतरंज साइटें चल रही बाज़ी में इंजन की मदद की अनुमति नहीं देतीं।"
+  },
+  "e0f3a238e95ab51001a3": {
+    "reason": "Compact Watch action and localized VoiceOver hint.",
+    "reviewedAt": "2026-12-07T16:00:00Z",
+    "source": "Uses your latest iPhone screenshot.",
+    "translation": "आपके iPhone का सबसे नया स्क्रीनशॉट इस्तेमाल होता है।"
   },
   "e1041f5bce845741990e": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",

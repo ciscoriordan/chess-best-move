@@ -99,7 +99,7 @@ struct WatchContentView: View {
     private var analyzeButton: some View {
         Button(action: model.analyze) {
             ZStack {
-                Text("Analyze Latest Screenshot")
+                Text("Analyze Latest")
                     .fixedSize(horizontal: false, vertical: true)
                     .multilineTextAlignment(.center)
                     .frame(maxWidth: .infinity)
@@ -125,7 +125,8 @@ struct WatchContentView: View {
         .buttonStyle(.plain)
         .frame(maxWidth: .infinity, alignment: .center)
         .disabled(model.isAnalyzing)
-        .accessibilityLabel("Analyze Latest Screenshot")
+        .accessibilityLabel("Analyze Latest")
+        .accessibilityHint("Uses your latest iPhone screenshot.")
         .accessibilityValue(model.isAnalyzing
             ? (model.isReconnecting ? Text("Connecting to iPhone…") : Text("Analyzing on iPhone…"))
             : Text(""))

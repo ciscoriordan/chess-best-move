@@ -1962,6 +1962,12 @@
     "source": "Move Format",
     "translation": "Formato da jogada"
   },
+  "5f61dfeb93aed5c52cdc": {
+    "reason": "Compact Watch action and localized VoiceOver hint.",
+    "reviewedAt": "2026-12-07T16:00:00Z",
+    "source": "Analyze Latest",
+    "translation": "Analisar última"
+  },
   "5fea4386604ca48e0509": {
     "reason": "Editorial review of the DeepL draft: chess terminology, Apple interface language, or runtime-value grammar.",
     "reviewedAt": "2026-10-15T02:24:17.435531+00:00",
@@ -4589,6 +4595,12 @@
     "reviewedAt": "2026-10-15T02:38:56.540172+00:00",
     "source": "Most chess sites do not allow engine help in games you are playing.",
     "translation": "A maioria dos sites de xadrez não permite o uso de ajuda de motor nas partidas que você está jogando."
+  },
+  "e0f3a238e95ab51001a3": {
+    "reason": "Compact Watch action and localized VoiceOver hint.",
+    "reviewedAt": "2026-12-07T16:00:00Z",
+    "source": "Uses your latest iPhone screenshot.",
+    "translation": "Usa a captura de tela mais recente do iPhone."
   },
   "e1041f5bce845741990e": {
     "origin": "deepl-reviewed",
