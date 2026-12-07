@@ -58,7 +58,7 @@ and Xcode builds send nothing, and a build without the `PurchaseAnalyticsURL` ke
 leave the device, and recognition, the engine, the Watch app, the widget and the share extension
 make no network requests.
 
-Website: <https://chessbestmove.app/>
+Website: <https://chessbestnextmove.com/>
 
 Chess Best Move is free software, licensed under the GNU General Public License version 3. See
 [License](#license) below.
@@ -351,7 +351,7 @@ written by hand, so it cannot drift from the art the weights were actually fitte
 ## Support
 
 The app's support page, privacy policy and terms of use are on the website:
-<https://chessbestmove.app/>. For questions about the app itself,
+<https://chessbestnextmove.com/>. For questions about the app itself,
 <support@motomatic.com>.
 
 This repository is published because GPLv3 requires it. It is not a collaborative project and

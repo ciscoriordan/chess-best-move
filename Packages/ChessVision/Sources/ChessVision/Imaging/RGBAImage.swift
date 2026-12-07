@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// An 8-bit RGBA pixel buffer in sRGB with a top-left origin. Transparent pixels are black; when
@@ -24,7 +26,7 @@ public struct RGBAImage: Sendable {
         self.init(width: width, height: height, data: data, hasTransparency: false)
     }
 
-    init(width: Int, height: Int, data: [UInt8], hasTransparency: Bool) {
+    public init(width: Int, height: Int, data: [UInt8], hasTransparency: Bool) {
         precondition(data.count == width * height * 4)
         self.width = width
         self.height = height
@@ -32,6 +34,7 @@ public struct RGBAImage: Sendable {
         self.hasTransparency = hasTransparency
     }
 
+    #if canImport(CoreGraphics)
     /// Draws `cgImage` into an sRGB buffer. Screenshots tagged Display P3 are converted, so the
     /// values match the sRGB colors the app drew. Transparent areas come out black.
     public init?(cgImage: CGImage) {
@@ -82,6 +85,8 @@ public struct RGBAImage: Sendable {
         self.init(width: w, height: h, data: buffer, hasTransparency: transparent)
     }
 
+    #endif
+
     /// Whether the pixel at byte offset `p` (a multiple of 4 inside the buffer) counts as part of
     /// the image.
     @inline(__always)
@@ -89,6 +94,7 @@ public struct RGBAImage: Sendable {
         !hasTransparency || data[p + 3] >= Self.opaqueAlpha
     }
 
+    #if canImport(CoreGraphics)
     /// A CGImage of this buffer (used for debug overlays and tests).
     public func makeCGImage() -> CGImage? {
         guard let space = CGColorSpace(name: CGColorSpace.sRGB),
@@ -99,6 +105,8 @@ public struct RGBAImage: Sendable {
             provider: provider, decode: nil, shouldInterpolate: false, intent: .defaultIntent
         )
     }
+
+    #endif
 
     /// Box-filter downscale by an integer factor into a packed RGB (3 bytes per pixel) plane.
     func downscaledRGB(factor: Int) -> RGBPlane {

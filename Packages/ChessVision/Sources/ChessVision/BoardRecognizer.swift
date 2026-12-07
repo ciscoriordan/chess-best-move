@@ -1,6 +1,10 @@
 import ChessCore
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
+#if canImport(CoreML)
 import CoreML
+#endif
 import Foundation
 
 /// Recognizes a chess position from a screenshot: board detection, piece classification,
@@ -18,6 +22,7 @@ public final class BoardRecognizer: Sendable {
     private let classifier: any SquareClassifier
     private let readsCoordinateText: Bool
 
+    #if canImport(CoreML)
     /// Loads the compiled Core ML model from the package bundle. Throws
     /// `ModelLoadError.modelNotFound` when `Model/PieceClassifier.mlmodelc` has not been added.
     public convenience init() throws {
@@ -32,6 +37,8 @@ public final class BoardRecognizer: Sendable {
         }
         try self.init(classifier: CoreMLSquareClassifier(modelURL: url, computeUnits: computeUnits))
     }
+
+    #endif
 
     /// Uses a custom classifier (tests, evaluation with ground-truth pieces).
     /// `readsCoordinateText`: run Vision text recognition on coordinate labels.
@@ -50,6 +57,7 @@ public final class BoardRecognizer: Sendable {
         _ = try classifier.classify(crops: [Float](repeating: 0, count: 64 * 3 * side * side))
     }
 
+    #if canImport(CoreGraphics)
     /// Recognizes the position. Throws `RecognitionError.boardNotFound` when there is no board,
     /// `.invalidImage` when the image cannot be read, and `.lowConfidence(result)` when the
     /// result is complete but doubtful (see `RecognitionError`).
@@ -60,6 +68,8 @@ public final class BoardRecognizer: Sendable {
         }
         return analysis.result
     }
+
+    #endif
 
     /// Full recognition details, including intermediate stages.
     @_spi(Testing)
@@ -92,6 +102,7 @@ public final class BoardRecognizer: Sendable {
         public var doubts: [String] { result.doubts.map(\.description) }
     }
 
+    #if canImport(CoreGraphics)
     @_spi(Testing)
     public func analyze(_ image: CGImage) throws -> Analysis {
         let start = Date()
@@ -103,6 +114,36 @@ public final class BoardRecognizer: Sendable {
     /// `imageScale`: pixels of `rgba` per pixel of `source` (1 unless the image was scaled down).
     @_spi(Testing)
     public func analyze(_ rgba: RGBAImage, source: CGImage, imageScale: Double = 1, start: Date = Date()) throws -> Analysis {
+        try analyzePixels(rgba, imageScale: imageScale, start: start) { rect in
+            source.cropping(to: rect.integral.intersection(CGRect(x: 0, y: 0, width: source.width, height: source.height)))
+        }
+    }
+    #else
+    /// Android supplies already decoded sRGB pixels in top-left row order.
+    @_spi(Testing)
+    public func analyze(_ rgba: RGBAImage) throws -> Analysis {
+        try analyzePixels(rgba, imageScale: 1, start: Date()) { rect in
+            let crop = rect.integral.intersection(CGRect(x: 0, y: 0, width: rgba.width, height: rgba.height))
+            guard !crop.isNull, crop.width > 0, crop.height > 0 else { return nil }
+            let x = Int(crop.minX), y = Int(crop.minY)
+            let width = Int(crop.width), height = Int(crop.height)
+            var pixels: [UInt8] = []
+            pixels.reserveCapacity(width * height * 4)
+            for row in y..<(y + height) {
+                let start = (row * rgba.width + x) * 4
+                pixels.append(contentsOf: rgba.data[start..<(start + width * 4)])
+            }
+            return RecognizedBoardImage(width: width, height: height, rgba: pixels)
+        }
+    }
+    #endif
+
+    private func analyzePixels(
+        _ rgba: RGBAImage,
+        imageScale: Double,
+        start: Date,
+        cropImage: (CGRect) -> RecognizedBoardImage?
+    ) throws -> Analysis {
         var timings: [String: Double] = [:]
         var mark = start
         func lap(_ name: String) {
@@ -181,9 +222,10 @@ public final class BoardRecognizer: Sendable {
         }
         lap("infer")
 
-        let rect = detection.rect.applying(CGAffineTransform(scaleX: 1 / imageScale, y: 1 / imageScale))
-        let crop = rect.integral.intersection(CGRect(x: 0, y: 0, width: source.width, height: source.height))
-        guard let boardImage = source.cropping(to: crop) else { throw RecognitionError.invalidImage }
+        let detected = detection.rect
+        let rect = CGRect(x: detected.minX / imageScale, y: detected.minY / imageScale,
+                          width: detected.width / imageScale, height: detected.height / imageScale)
+        guard let boardImage = cropImage(rect) else { throw RecognitionError.invalidImage }
 
         timings["total"] = Date().timeIntervalSince(start)
         var result = RecognitionResult(

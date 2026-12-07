@@ -113,11 +113,11 @@ struct WatchContentView: View {
                 }
             }
             .font(.headline)
-            .frame(maxWidth: .infinity, minHeight: 44, alignment: .center)
-            .fixedSize(horizontal: false, vertical: true)
             // The capsule can extend behind the clock while its label stays below it.
             .padding(.top, 10)
             .padding(.bottom, 4)
+            .frame(maxWidth: .infinity, minHeight: 44, alignment: .center)
+            .fixedSize(horizontal: false, vertical: true)
             .background(buttonFill, in: Capsule())
             .padding(.horizontal, 9)
             .contentShape(Rectangle())

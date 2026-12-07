@@ -1,6 +1,10 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
+#if canImport(Vision)
 import Vision
+#endif
 
 /// Reads the coordinate labels around the board's edge. Three placements are searched:
 /// - inside the board, digits in the left column (the style of one large chess app and its
@@ -372,6 +376,7 @@ public enum CoordinateReader {
     // MARK: - Vision
 
     /// Log-odds from Vision text recognition of the glyphs, laid out as two clean text lines.
+    #if canImport(Vision)
     static func textLogOdds(letters: [Glyph?], digits: [Glyph?]) -> (Double, String) {
         let letterCount = letters.compactMap { $0 }.count
         let digitCount = digits.compactMap { $0 }.count
@@ -481,4 +486,10 @@ public enum CoordinateReader {
             .joined()
             .replacingOccurrences(of: " ", with: "")
     }
+    #else
+    static func textLogOdds(letters: [Glyph?], digits: [Glyph?]) -> (Double, String) {
+        (0, "")
+    }
+    #endif
+
 }

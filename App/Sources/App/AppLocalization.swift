@@ -14,6 +14,6 @@ enum AppLocalization {
         default: locale
         }
         let prefix = websiteLanguage == "en" ? "" : "\(websiteLanguage)/"
-        return URL(string: "https://chessbestmove.app/\(prefix)\(page)")!
+        return URL(string: "https://chessbestnextmove.com/\(prefix)\(page)")!
     }
 }

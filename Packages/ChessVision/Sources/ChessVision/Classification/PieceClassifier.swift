@@ -1,5 +1,7 @@
 import ChessCore
+#if canImport(CoreML)
 import CoreML
+#endif
 import Foundation
 
 /// Classifier output for one display cell.
@@ -66,6 +68,7 @@ extension SquareClassifier {
     public var confidenceTemperature: Double { 1 }
 }
 
+#if canImport(CoreML)
 /// The Core ML piece classifier described in docs/ARCHITECTURE.md.
 ///
 /// The model's `squares` input may take a flexible batch (N in 1...64, the 1.0.0 model) or a
@@ -287,3 +290,4 @@ public final class CoreMLSquareClassifier: SquareClassifier, @unchecked Sendable
         return sign * (1 + mantissa / 1024) * pow(2, Float(exponent - 15))
     }
 }
+#endif

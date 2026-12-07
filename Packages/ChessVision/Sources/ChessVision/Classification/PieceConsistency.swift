@@ -88,7 +88,7 @@ public enum PieceConsistency {
                 for label in probabilities.indices where label != labels[cell] {
                     let p = probabilities[label]
                     guard p > 0 else { continue }
-                    let cost = Double(log(top / p))
+                    let cost = Double(logf(top / p))
                     guard cost <= maximumCellCost else { continue }
                     let previous = pieces[cell]
                     pieces[cell] = PieceClasses.all[label]

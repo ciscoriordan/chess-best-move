@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// A detected board: the 8x8 lattice in source pixels plus the base colors measured on it.

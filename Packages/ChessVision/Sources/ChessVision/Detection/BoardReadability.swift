@@ -1,5 +1,7 @@
 import ChessCore
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// What the detector and classifier can vouch for on a detected board: squares outside the image

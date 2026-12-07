@@ -1,6 +1,18 @@
 import ChessCore
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
+
+#if canImport(CoreGraphics)
+public typealias RecognizedBoardImage = CGImage
+#else
+public struct RecognizedBoardImage: Sendable {
+    public let width: Int
+    public let height: Int
+    public let rgba: [UInt8]
+}
+#endif
 
 /// Where `RecognitionResult.suggestedSideToMove` came from.
 public enum SideToMoveSource: Sendable, Hashable {
@@ -108,7 +120,7 @@ public struct RecognitionResult: Sendable {
     /// screenshot cuts the board off.
     public var boardRect: CGRect
     /// The board cropped from the source image as displayed (not rotated).
-    public var boardImage: CGImage
+    public var boardImage: RecognizedBoardImage
     public var whiteAtBottom: Bool
     /// 0.5...1: how strongly the evidence in `orientationEvidence` favors `whiteAtBottom`, as the
     /// logistic of `OrientationEstimator.combinedLogOdds`.
@@ -162,7 +174,7 @@ public struct RecognitionResult: Sendable {
 
     public init(
         boardRect: CGRect,
-        boardImage: CGImage,
+        boardImage: RecognizedBoardImage,
         whiteAtBottom: Bool,
         orientationConfidence: Float,
         pieces: [Piece?],
