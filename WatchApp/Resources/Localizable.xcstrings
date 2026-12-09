@@ -54,6 +54,18 @@
             "value": "Dopo la mossa"
           }
         },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Na de zet"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Po Ruchu"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -165,6 +177,18 @@
             "value": "Tempo di analisi scaduto"
           }
         },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyse duurde te lang"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przekroczono czas analizy"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -228,6 +252,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Analizza l’ultima"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyseer laatste"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analizuj ostatni"
           }
         },
         "pt-BR": {
@@ -295,6 +331,18 @@
             "value": "Analizza ultimo screenshot"
           }
         },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyseer laatste screenshot"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analizuj ostatni zrzut ekranu"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -358,6 +406,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Analizza screenshot"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyseer screenshot"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analizuj zrzut ekranu"
           }
         },
         "pt-BR": {
@@ -425,6 +485,18 @@
             "value": "Analisi su iPhone…"
           }
         },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyseren op iPhone…"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analizowanie na iPhonie…"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -488,6 +560,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Mossa migliore"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beste zet"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Najlepszy ruch"
           }
         },
         "pt-BR": {
@@ -555,6 +639,18 @@
             "value": "Muove il Nero"
           }
         },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zwart aan zet"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ruch czarnych"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -620,6 +716,18 @@
             "value": "Entrambi"
           }
         },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beide"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oba"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -682,6 +790,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Controlla la posizione su iPhone"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Controleer de stelling op je iPhone"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprawdź pozycję na iPhonie"
           }
         },
         "pt-BR": {
@@ -749,6 +869,18 @@
             "value": "Scacco matto"
           }
         },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schaakmat"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mat"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -813,6 +945,18 @@
             "value": "Notazione scacchistica"
           }
         },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schaaknotatie"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notacja szachowa"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -875,6 +1019,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Chiudi"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sluiten"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zamknij"
           }
         },
         "pt-BR": {
@@ -942,6 +1098,18 @@
             "value": "Connessione a iPhone…"
           }
         },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verbinden met je iPhone…"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Łączenie z iPhone’em…"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -1006,6 +1174,18 @@
             "value": "Analisi non riuscita"
           }
         },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyse mislukt"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie udało się przeanalizować"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -1068,6 +1248,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Impossibile raggiungere iPhone"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone niet bereikbaar"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brak połączenia z iPhone’em"
           }
         },
         "pt-BR": {
@@ -1135,6 +1327,18 @@
             "value": "Impossibile raggiungere l’app iPhone. Controlla la connessione e apri Chess Best Next Move una volta su iPhone."
           }
         },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De app op je iPhone is niet bereikbaar. Controleer de verbinding en open Chess Best Next Move op je iPhone."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie udało się połączyć z aplikacją na iPhonie. Sprawdź połączenie i otwórz Chess Best Next Move na iPhonie."
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -1199,6 +1403,18 @@
             "value": "Ingrandisci la scacchiera"
           }
         },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vergroot het schaakbord"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Powiększ szachownicę"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -1261,6 +1477,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Scacchiera ingrandita"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vergroot schaakbord"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Powiększona szachownica"
           }
         },
         "pt-BR": {
@@ -1328,6 +1556,18 @@
             "value": "Per problemi, studio e analisi delle partite."
           }
         },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voor puzzels, studie en het naspelen van partijen."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Do rozwiązywania zadań, nauki i przeglądania partii."
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -1390,6 +1630,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Mossa in corso…"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zet wordt afgespeeld…"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przesuwanie…"
           }
         },
         "pt-BR": {
@@ -1456,6 +1708,18 @@
             "value": "Le nuove posizioni usano un’analisi o l’accesso Pro."
           }
         },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voor een nieuwe stelling gebruik je één analyse of Pro."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nowe pozycje zużywają jedną analizę lub korzystają z Pro."
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -1520,6 +1784,18 @@
             "value": "Nessuna analisi rimasta"
           }
         },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geen analyses meer"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brak dostępnych analiz"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -1582,6 +1858,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nessuna scacchiera trovata"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geen schaakbord gevonden"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie znaleziono szachownicy"
           }
         },
         "pt-BR": {
@@ -1695,6 +1983,18 @@
             "value": "Nessuno screenshot trovato"
           }
         },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geen screenshot gevonden"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie znaleziono zrzutu"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -1758,6 +2058,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nessuna analisi rimasta. Apri Chess Best Next Move su iPhone per Pro o altre analisi."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Je hebt geen analyses meer. Open Chess Best Next Move op je iPhone voor Pro of meer analyses."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wykorzystano wszystkie analizy. Otwórz Chess Best Next Move na iPhonie, aby wybrać Pro lub uzyskać więcej analiz."
           }
         },
         "pt-BR": {
@@ -1825,6 +2137,18 @@
             "value": "Nessuna scacchiera chiara trovata. Fai uno screenshot dell’intera scacchiera."
           }
         },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geen duidelijk schaakbord gevonden. Maak een screenshot met het hele bord."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie udało się odczytać szachownicy. Zrób zrzut z widoczną całą szachownicą."
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -1887,6 +2211,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nessuno screenshot trovato nella libreria foto dell’iPhone. Fai uno screenshot, poi tocca di nuovo Analizza."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Er staat geen screenshot in de fotobibliotheek van je iPhone. Maak er een en tik opnieuw op ‘Analyseer laatste’."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie znaleziono zrzutu w Zdjęciach na iPhonie. Zrób zrzut, a następnie ponownie stuknij „Analizuj”."
           }
         },
         "pt-BR": {
@@ -1954,6 +2290,18 @@
             "value": "Apri Chess Best Next Move su iPhone e consenti l’accesso completo a Foto per leggere i nuovi screenshot."
           }
         },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Chess Best Next Move op je iPhone en geef volledige toegang tot Foto’s om nieuwe screenshots te lezen."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otwórz Chess Best Next Move na iPhonie i zezwól na pełny dostęp do Zdjęć, aby odczytywać nowe zrzuty."
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -2017,6 +2365,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Apri l’analisi degli screenshot su Watch."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open de screenshotanalyse op je Watch."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otwiera analizę zrzutu ekranu na zegarku."
           }
         },
         "pt-BR": {
@@ -2084,6 +2444,18 @@
             "value": "Linguaggio semplice"
           }
         },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In woorden"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opis słowny"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -2147,6 +2519,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Anteprima"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voorbeeld"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podgląd"
           }
         },
         "pt-BR": {
@@ -2214,6 +2598,18 @@
             "value": "Risultato precedente"
           }
         },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vorig resultaat"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poprzedni wynik"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -2277,6 +2673,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Riconnetti"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opnieuw verbinden"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Połącz ponownie"
           }
         },
         "pt-BR": {
@@ -2344,6 +2752,18 @@
             "value": "Screenshot"
           }
         },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Screenshot"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zrzut ekranu"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -2408,6 +2828,18 @@
             "value": "Mostra la scacchiera a schermo intero e anima la mossa. Tocca di nuovo per tornare indietro."
           }
         },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toont het hele bord en speelt de zet af. Tik opnieuw om terug te gaan."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pokazuje szachownicę na pełnym ekranie i odtwarza ruch. Stuknij ponownie, aby wrócić."
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -2470,6 +2902,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Mostra la scacchiera a schermo intero. Tocca di nuovo per tornare indietro."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toont het bord schermvullend. Tik opnieuw om terug te gaan."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pokazuje szachownicę na pełnym ekranie. Stuknij ponownie, aby wrócić."
           }
         },
         "pt-BR": {
@@ -2537,6 +2981,18 @@
             "value": "Stallo"
           }
         },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pat"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pat"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -2599,6 +3055,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Posizione iniziale"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Startpositie"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pozycja początkowa"
           }
         },
         "pt-BR": {
@@ -2713,6 +3181,18 @@
             "value": "Modalità discreta"
           }
         },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stealth Mode"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stealth Mode"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -2776,6 +3256,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Fai un nuovo screenshot su iPhone, poi tocca Analizza entro 30 secondi."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maak een nieuw screenshot op je iPhone en tik binnen 30 seconden op Analyseer."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zrób nowy zrzut na iPhonie, a następnie stuknij „Analizuj” w ciągu 30 sekund."
           }
         },
         "pt-BR": {
@@ -2843,6 +3335,18 @@
             "value": "Prima fai un nuovo screenshot su iPhone."
           }
         },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maak eerst een nieuw screenshot op je iPhone."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Najpierw zrób nowy zrzut ekranu na iPhonie."
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -2905,6 +3409,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tocca per tornare al risultato."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tik om terug te keren naar het resultaat."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stuknij, aby wrócić do wyniku."
           }
         },
         "pt-BR": {
@@ -2972,6 +3488,18 @@
             "value": "L’app iPhone è occupata. Esci da Chess Best Next Move su iPhone, poi riprova."
           }
         },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De app op je iPhone is bezig. Houd Chess Best Next Move open op je iPhone en probeer het opnieuw."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikacja na iPhonie jest zajęta. Pozostaw Chess Best Next Move otwartą na iPhonie i spróbuj ponownie."
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -3034,6 +3562,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "L’iPhone non ha terminato in tempo. Apri Chess Best Next Move una volta su iPhone, poi riprova."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De iPhone was niet op tijd klaar. Open Chess Best Next Move op je iPhone en probeer het opnieuw."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone nie ukończył analizy w wyznaczonym czasie. Otwórz Chess Best Next Move na iPhonie i spróbuj ponownie."
           }
         },
         "pt-BR": {
@@ -3101,6 +3641,18 @@
             "value": "L’iPhone non ha finito in tempo. Apri l’app una volta, poi riprova con un nuovo screenshot."
           }
         },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De iPhone was niet op tijd klaar. Open de app op je iPhone en probeer het opnieuw met een nieuw screenshot."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone nie ukończył analizy w wyznaczonym czasie. Otwórz aplikację i spróbuj ponownie z nowym zrzutem."
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -3163,6 +3715,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "La mossa si ripete. Tocca per tornare al risultato."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De zet wordt herhaald. Tik om terug te gaan naar het resultaat."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ruch jest odtwarzany w pętli. Stuknij, aby wrócić do wyniku."
           }
         },
         "pt-BR": {
@@ -3230,6 +3794,18 @@
             "value": "Questa posizione richiede una conferma. Apri lo screenshot in Chess Best Next Move su iPhone."
           }
         },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deze stelling moet worden gecontroleerd. Open de screenshot in Chess Best Next Move op je iPhone."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ta pozycja wymaga sprawdzenia. Otwórz zrzut w Chess Best Next Move na iPhonie."
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -3292,6 +3868,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Riprova"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opnieuw proberen"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spróbuj ponownie"
           }
         },
         "pt-BR": {
@@ -3359,6 +3947,18 @@
             "value": "Usa un’analisi o Pro. La nuova analisi può essere gratuita."
           }
         },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gebruikt één analyse of Pro. Opnieuw analyseren kan gratis zijn."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zużywa jedną analizę lub korzysta z Pro. Ponowna analiza może być bezpłatna."
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -3424,6 +4024,18 @@
             "value": "Usa l’ultima schermata acquisita su iPhone."
           }
         },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gebruikt het laatste screenshot op je iPhone."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Używa ostatniego zrzutu z iPhone’a."
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -3487,6 +4099,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Muove il Bianco"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wit aan zet"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ruch białych"
           }
         },
         "pt-BR": {
@@ -3618,6 +4242,18 @@
             "value": "L’iPhone non è riuscito a completare l’analisi. Riprova."
           }
         },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Je iPhone kon de analyse niet afmaken. Probeer het opnieuw."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone nie ukończył analizy. Spróbuj ponownie."
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -3682,6 +4318,18 @@
             "value": "iPhone occupato"
           }
         },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone is bezig"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone jest zajęty"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -3744,6 +4392,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Configura iPhone"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configureer de app op je iPhone"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skonfiguruj iPhone’a"
           }
         },
         "pt-BR": {

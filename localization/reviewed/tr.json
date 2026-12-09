@@ -414,6 +414,13 @@
     "source": "You've used your free analyses. Open Chess Best Next Move to continue.",
     "translation": "Ücretsiz analizlerinizi kullandınız. Devam etmek için Chess Best Next Move’u açın."
   },
+  "12d45490d397e45d5332": {
+    "origin": "editorial",
+    "reason": "Preserves reviewed camera import wording from the 1.0.53 release.",
+    "reviewedAt": "2026-12-09T15:41:37.819672+00:00",
+    "source": "The camera is unavailable on this device.",
+    "translation": "Bu aygıtta kamera kullanılamıyor."
+  },
   "13645bf6138ae0040355": {
     "origin": "manual",
     "reason": "Manual Turkish translation; reviewed for chess meaning, grammar, Apple terminology, and format arguments.",
@@ -525,6 +532,13 @@
     "reviewedAt": "2026-10-15T02:35:05.637369+00:00",
     "source": "Think longer: 10 s",
     "translation": "Daha uzun düşün: 10 sn"
+  },
+  "17dab9c4590cedb406e0": {
+    "origin": "editorial",
+    "reason": "Preserves reviewed camera import wording from the 1.0.53 release.",
+    "reviewedAt": "2026-12-09T15:41:37.819672+00:00",
+    "source": "Check the pieces and whose turn it is, then tap Analyze.",
+    "translation": "Taşları ve hamle sırasını kontrol et, ardından Analiz Et’e dokun."
   },
   "18546381211cd8783844": {
     "origin": "manual",
@@ -1679,6 +1693,13 @@
     "source": "Importing",
     "translation": "İçe aktarılıyor"
   },
+  "4c8f627469be3980db94": {
+    "origin": "editorial",
+    "reason": "Preserves reviewed camera import wording from the 1.0.53 release.",
+    "reviewedAt": "2026-12-09T15:41:37.819672+00:00",
+    "source": "Camera access is restricted on this device.",
+    "translation": "Bu aygıtta kamera erişimi kısıtlanmış."
+  },
   "4c9336b5f557f3856642": {
     "origin": "manual",
     "reason": "Manual Turkish translation; reviewed for chess meaning, grammar, Apple terminology, and format arguments.",
@@ -1705,6 +1726,13 @@
     "reviewedAt": "2026-10-15T02:35:54.897263+00:00",
     "source": "Opens the position editor",
     "translation": "Konum düzenleyicisini açar"
+  },
+  "4e1660e8c6f5ede2fcf3": {
+    "origin": "editorial",
+    "reason": "Preserves reviewed camera import wording from the 1.0.53 release.",
+    "reviewedAt": "2026-12-09T15:41:37.819672+00:00",
+    "source": "For a photo, face the screen straight on and avoid glare. A screenshot also works.",
+    "translation": "Ekranı tam karşıdan çek ve yansımaları önle. Ekran resmi de kullanabilirsin."
   },
   "4e172ca1303d88490e5b": {
     "origin": "manual",
@@ -1925,6 +1953,13 @@
     "reviewedAt": "2026-10-22T19:31:21.187667+00:00",
     "source": "Originally: %@",
     "translation": "İlk sonuç: %@"
+  },
+  "56d8a4ea9b81b17b3bac": {
+    "origin": "editorial",
+    "reason": "Preserves reviewed camera import wording from the 1.0.53 release.",
+    "reviewedAt": "2026-12-09T15:41:37.819672+00:00",
+    "source": "Allow camera access in Settings to take a photo of a chessboard.",
+    "translation": "Satranç tahtasının fotoğrafını çekmek için Ayarlar’dan kamera erişimine izin ver."
   },
   "57a7324faf715c561929": {
     "nameUpdatedAt": "2026-11-05T13:29:31.638179+00:00",
@@ -2185,6 +2220,13 @@
     "reviewedAt": "2026-10-15T02:35:54.897313+00:00",
     "source": "Confirming...",
     "translation": "Onaylanıyor..."
+  },
+  "639b396d22536ae16edd": {
+    "origin": "editorial",
+    "reason": "Preserves reviewed camera import wording from the 1.0.53 release.",
+    "reviewedAt": "2026-12-09T15:41:37.819672+00:00",
+    "source": "Camera Access Needed",
+    "translation": "Kamera Erişimi Gerekli"
   },
   "63a6ac2b728cf771a5d2": {
     "origin": "manual",
@@ -3326,6 +3368,13 @@
     "source": "Best reply",
     "translation": "En iyi yanıt"
   },
+  "97ef46163e9a6bf4be42": {
+    "origin": "editorial",
+    "reason": "Preserves reviewed camera import wording from the 1.0.53 release.",
+    "reviewedAt": "2026-12-09T15:41:37.819672+00:00",
+    "source": "Open Settings",
+    "translation": "Ayarları Aç"
+  },
   "981b6537d90062639b33": {
     "origin": "manual-reviewed",
     "reason": "Reviewed history, saved-result reuse, clearer deeper-search feedback, Watch errors, and move-playback copy for meaning, chess terminology, target-language capitalization, placeholders, and compact layout.",
@@ -3804,6 +3853,13 @@
     "reviewedAt": "2026-10-22T19:31:21.187808+00:00",
     "source": "Try again",
     "translation": "Tekrar dene"
+  },
+  "ae500eff6c2e9a03b7ad": {
+    "origin": "editorial",
+    "reason": "Preserves reviewed camera import wording from the 1.0.53 release.",
+    "reviewedAt": "2026-12-09T15:41:37.819672+00:00",
+    "source": "Take Photo",
+    "translation": "Fotoğraf Çek"
   },
   "aec9c15441247fed8fd6": {
     "nameUpdatedAt": "2026-11-05T13:29:31.638179+00:00",
@@ -4480,6 +4536,13 @@
     "source": "History could not be read. The saved file has been kept. Clear History to start again.",
     "translation": "Geçmiş okunamadı. Kaydedilmiş dosya korundu. Yeniden başlamak için geçmişi temizleyin."
   },
+  "d0d22f8f53d1d85313d4": {
+    "origin": "editorial",
+    "reason": "Preserves reviewed camera import wording from the 1.0.53 release.",
+    "reviewedAt": "2026-12-09T15:41:37.819672+00:00",
+    "source": "Compare with Your Photo",
+    "translation": "Fotoğrafınla Karşılaştır"
+  },
   "d0df18c25448324ffe56": {
     "origin": "manual",
     "reason": "Manual Turkish translation; reviewed for chess meaning, grammar, Apple terminology, and format arguments.",
@@ -4904,6 +4967,13 @@
     "reviewedAt": "2026-10-15T02:38:08.607255+00:00",
     "source": "Pro Weekly",
     "translation": "Pro haftalık"
+  },
+  "e4f33ab47b4141f1e610": {
+    "origin": "editorial",
+    "reason": "Preserves reviewed camera import wording from the 1.0.53 release.",
+    "reviewedAt": "2026-12-09T15:41:37.819672+00:00",
+    "source": "Chess Best Next Move uses the camera to capture a chessboard for analysis on your device.",
+    "translation": "Chess Best Next Move, satranç tahtasını fotoğraflayıp aygıtında analiz etmek için kamerayı kullanır."
   },
   "e58646d13a80d165c919": {
     "origin": "manual",

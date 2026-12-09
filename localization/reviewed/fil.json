@@ -337,6 +337,13 @@
     "source": "You've used your free analyses. Open Chess Best Next Move to continue.",
     "translation": "Nagamit mo na ang libreng pagsusuri mo. Buksan ang Chess Best Next Move para magpatuloy."
   },
+  "12d45490d397e45d5332": {
+    "origin": "editorial",
+    "reason": "Preserves reviewed camera import wording from the 1.0.53 release.",
+    "reviewedAt": "2026-12-09T15:41:37.819672+00:00",
+    "source": "The camera is unavailable on this device.",
+    "translation": "Hindi magagamit ang camera sa device na ito."
+  },
   "13645bf6138ae0040355": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",
     "reviewedAt": "2026-11-04",
@@ -426,6 +433,13 @@
     "reviewedAt": "2026-11-04",
     "source": "Think longer: 10 s",
     "translation": "Suriin nang mas matagal: 10 s"
+  },
+  "17dab9c4590cedb406e0": {
+    "origin": "editorial",
+    "reason": "Preserves reviewed camera import wording from the 1.0.53 release.",
+    "reviewedAt": "2026-12-09T15:41:37.819672+00:00",
+    "source": "Check the pieces and whose turn it is, then tap Analyze.",
+    "translation": "Suriin ang mga piyesa at kung sino ang gagalaw, tapos i-tap ang Suriin."
   },
   "18546381211cd8783844": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",
@@ -1403,6 +1417,13 @@
     "source": "Importing",
     "translation": "Ini-import"
   },
+  "4c8f627469be3980db94": {
+    "origin": "editorial",
+    "reason": "Preserves reviewed camera import wording from the 1.0.53 release.",
+    "reviewedAt": "2026-12-09T15:41:37.819672+00:00",
+    "source": "Camera access is restricted on this device.",
+    "translation": "Limitado ang access sa camera sa device na ito."
+  },
   "4c9336b5f557f3856642": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",
     "reviewedAt": "2026-11-04",
@@ -1420,6 +1441,13 @@
     "reviewedAt": "2026-11-04",
     "source": "Opens the position editor",
     "translation": "Binubuksan ang editor ng posisyon"
+  },
+  "4e1660e8c6f5ede2fcf3": {
+    "origin": "editorial",
+    "reason": "Preserves reviewed camera import wording from the 1.0.53 release.",
+    "reviewedAt": "2026-12-09T15:41:37.819672+00:00",
+    "source": "For a photo, face the screen straight on and avoid glare. A screenshot also works.",
+    "translation": "Kunan ang screen mula sa harap at iwasan ang silaw. Puwede rin ang screenshot."
   },
   "4e172ca1303d88490e5b": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",
@@ -1601,6 +1629,13 @@
     "reviewedAt": "2026-11-04",
     "source": "Originally: %@",
     "translation": "Orihinal: %@"
+  },
+  "56d8a4ea9b81b17b3bac": {
+    "origin": "editorial",
+    "reason": "Preserves reviewed camera import wording from the 1.0.53 release.",
+    "reviewedAt": "2026-12-09T15:41:37.819672+00:00",
+    "source": "Allow camera access in Settings to take a photo of a chessboard.",
+    "translation": "Payagan ang access sa camera sa Mga Setting para makunan ng litrato ang chessboard."
   },
   "57a7324faf715c561929": {
     "nameUpdatedAt": "2026-11-05T13:29:31.638179+00:00",
@@ -1825,6 +1860,13 @@
     "reviewedAt": "2026-11-04",
     "source": "Confirming...",
     "translation": "Kinukumpirma…"
+  },
+  "639b396d22536ae16edd": {
+    "origin": "editorial",
+    "reason": "Preserves reviewed camera import wording from the 1.0.53 release.",
+    "reviewedAt": "2026-12-09T15:41:37.819672+00:00",
+    "source": "Camera Access Needed",
+    "translation": "Kailangan ng Access sa Camera"
   },
   "63a6ac2b728cf771a5d2": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",
@@ -2787,6 +2829,13 @@
     "source": "Best reply",
     "translation": "Pinakamahusay na sagot"
   },
+  "97ef46163e9a6bf4be42": {
+    "origin": "editorial",
+    "reason": "Preserves reviewed camera import wording from the 1.0.53 release.",
+    "reviewedAt": "2026-12-09T15:41:37.819672+00:00",
+    "source": "Open Settings",
+    "translation": "Buksan ang Mga Setting"
+  },
   "981b6537d90062639b33": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",
     "reviewedAt": "2026-11-04",
@@ -3171,6 +3220,13 @@
     "reviewedAt": "2026-11-04",
     "source": "Try again",
     "translation": "Subukan Ulit"
+  },
+  "ae500eff6c2e9a03b7ad": {
+    "origin": "editorial",
+    "reason": "Preserves reviewed camera import wording from the 1.0.53 release.",
+    "reviewedAt": "2026-12-09T15:41:37.819672+00:00",
+    "source": "Take Photo",
+    "translation": "Kumuha ng Litrato"
   },
   "aec9c15441247fed8fd6": {
     "nameUpdatedAt": "2026-11-05T13:29:31.638179+00:00",
@@ -3741,6 +3797,13 @@
     "source": "History could not be read. The saved file has been kept. Clear History to start again.",
     "translation": "Hindi mabasa ang history. Nananatili ang naka-save na file. Piliin ang Burahin ang History para magsimula ulit."
   },
+  "d0d22f8f53d1d85313d4": {
+    "origin": "editorial",
+    "reason": "Preserves reviewed camera import wording from the 1.0.53 release.",
+    "reviewedAt": "2026-12-09T15:41:37.819672+00:00",
+    "source": "Compare with Your Photo",
+    "translation": "Ihambing sa Litrato Mo"
+  },
   "d0df18c25448324ffe56": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",
     "reviewedAt": "2026-11-04",
@@ -4100,6 +4163,13 @@
     "reviewedAt": "2026-11-04",
     "source": "Pro Weekly",
     "translation": "Pro Lingguhan"
+  },
+  "e4f33ab47b4141f1e610": {
+    "origin": "editorial",
+    "reason": "Preserves reviewed camera import wording from the 1.0.53 release.",
+    "reviewedAt": "2026-12-09T15:41:37.819672+00:00",
+    "source": "Chess Best Next Move uses the camera to capture a chessboard for analysis on your device.",
+    "translation": "Ginagamit ng Chess Best Next Move ang camera para kunan ang chessboard at suriin ito sa device mo."
   },
   "e58646d13a80d165c919": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",

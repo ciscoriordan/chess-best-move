@@ -19,10 +19,11 @@ ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / 'localization'
 RESOURCES = ROOT / 'App/Resources'
 DEEPL_TARGETS = {'es':'ES','pt-BR':'PT-BR','fr':'FR','de':'DE','it':'IT','tr':'TR','es-419':'ES'}
-TARGETS = (*DEEPL_TARGETS, 'hi', 'fil')
+TARGETS = (*DEEPL_TARGETS, 'hi', 'fil', 'pl', 'nl')
 CATALOGS = {name:RESOURCES/f'{name}.xcstrings' for name in ['Localizable','AppShortcuts','InfoPlist']}
 CATALOGS['WatchLocalizable'] = ROOT/'WatchApp/Resources/Localizable.xcstrings'
 PLACEHOLDER = re.compile(r'%(?:\d+\$)?[-+#0 ]*(?:\d+)?(?:\.\d+)?(?:ll|l|h|z)?[@diufgse]|\$\{[^}]+\}')
+PLURAL_CATEGORIES = {'zero', 'one', 'two', 'few', 'many', 'other'}
 CONTEXT = '''Chess Best Next Move is an iPhone and iPad chess screenshot analysis app. Keep the app name Chess Best Next Move, Pro, Stockfish, Siri, VoiceOver, TestFlight, App Store, iPhone, iPad, Mac, FEN and chess square coordinates unchanged. Use Apple's official localized names for Photos, Shortcuts, Settings, Control Center, Action button, Back Tap, Apple Account, and purchase controls. Use natural concise interface language, conventional chess terms, and normal capitalization in the target language. Capture means taking a chess piece; screenshot means an image of the screen. Preserve leading and trailing spaces in fragments. Placeholders are runtime values and may be reordered with the sentence.'''
 
 
@@ -58,10 +59,11 @@ def extract(sync=False):
         if not watch_files: raise RuntimeError('Build the Watch app with scripts/dev/build-watch.sh Debug before syncing.')
         subprocess.run(['xcrun','xcstringstool','sync',str(CATALOGS['WatchLocalizable']),'--stringsdata',*[str(p) for p in watch_files]],check=True)
     config=yaml.safe_load((ROOT/'project.yml').read_text())
-    permission=config['targets']['ChessBestMove']['info']['properties']['NSPhotoLibraryUsageDescription']
+    properties=config['targets']['ChessBestMove']['info']['properties']
     info=read(RESOURCES/'InfoPlist.xcstrings',{'sourceLanguage':'en','strings':{},'version':'1.0'})
-    permission_entry=info['strings'].setdefault('NSPhotoLibraryUsageDescription',{'extractionState':'manual','localizations':{}})
-    permission_entry['localizations']['en']={'stringUnit':{'state':'translated','value':permission}}
+    for key in ('NSPhotoLibraryUsageDescription', 'NSCameraUsageDescription'):
+        entry=info['strings'].setdefault(key,{'extractionState':'manual','localizations':{}})
+        entry['localizations']['en']={'stringUnit':{'state':'translated','value':properties[key]}}
     write(RESOURCES/'InfoPlist.xcstrings',info)
     source={}
     for catalog in CATALOGS:
@@ -173,7 +175,7 @@ def build(source, draft=False):
                 target.clear()
                 if review and review.get('plural'):
                     forms=review['plural']
-                    if set(forms)!={'one','other'} or forms['other']!=value:
+                    if len(forms) < 2 or not forms.keys() <= PLURAL_CATEGORIES or forms.get('other')!=value:
                         raise RuntimeError(f'Invalid plural forms: {locale}, {key}')
                     if any(signature(form)!=signature(item['source']) for form in forms.values()):
                         raise RuntimeError(f'Plural placeholder mismatch: {locale}, {key}')

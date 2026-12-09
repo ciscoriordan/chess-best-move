@@ -362,6 +362,13 @@
     "source": "You've used your free analyses. Open Chess Best Next Move to continue.",
     "translation": "Você já utilizou suas análises gratuitas. Abra o Chess Best Next Move para continuar."
   },
+  "12d45490d397e45d5332": {
+    "origin": "editorial",
+    "reason": "Preserves reviewed camera import wording from the 1.0.53 release.",
+    "reviewedAt": "2026-12-09T15:41:37.819672+00:00",
+    "source": "The camera is unavailable on this device.",
+    "translation": "A câmera não está disponível neste dispositivo."
+  },
   "13645bf6138ae0040355": {
     "reason": "Read against the English source; corrected chess, Apple, and analysis wording where needed.",
     "reviewedAt": "2026-10-15T02:25:47.494669+00:00",
@@ -464,6 +471,13 @@
     "reviewedAt": "2026-10-15T02:25:47.494669+00:00",
     "source": "Think longer: 10 s",
     "translation": "Pense por mais tempo: 10 s"
+  },
+  "17dab9c4590cedb406e0": {
+    "origin": "editorial",
+    "reason": "Preserves reviewed camera import wording from the 1.0.53 release.",
+    "reviewedAt": "2026-12-09T15:41:37.819672+00:00",
+    "source": "Check the pieces and whose turn it is, then tap Analyze.",
+    "translation": "Confira as peças e de quem é a vez. Depois, toque em Analisar."
   },
   "18546381211cd8783844": {
     "reason": "Read against the English source; corrected chess, Apple, and analysis wording where needed.",
@@ -1551,6 +1565,13 @@
     "source": "Importing",
     "translation": "Importação"
   },
+  "4c8f627469be3980db94": {
+    "origin": "editorial",
+    "reason": "Preserves reviewed camera import wording from the 1.0.53 release.",
+    "reviewedAt": "2026-12-09T15:41:37.819672+00:00",
+    "source": "Camera access is restricted on this device.",
+    "translation": "O acesso à câmera está restrito neste dispositivo."
+  },
   "4c9336b5f557f3856642": {
     "origin": "deepl-reviewed",
     "reason": "Read against the English source; corrected chess, Apple terminology, preserved access, and action descriptions.",
@@ -1576,6 +1597,13 @@
     "reviewedAt": "2026-10-15T02:37:29.711659+00:00",
     "source": "Opens the position editor",
     "translation": "Abre o editor de posições"
+  },
+  "4e1660e8c6f5ede2fcf3": {
+    "origin": "editorial",
+    "reason": "Preserves reviewed camera import wording from the 1.0.53 release.",
+    "reviewedAt": "2026-12-09T15:41:37.819672+00:00",
+    "source": "For a photo, face the screen straight on and avoid glare. A screenshot also works.",
+    "translation": "Fotografe a tela de frente e evite reflexos. Uma captura de tela também funciona."
   },
   "4e172ca1303d88490e5b": {
     "reason": "Editorial review of the DeepL draft: chess terminology, Apple interface language, or runtime-value grammar.",
@@ -1790,6 +1818,13 @@
     "reviewedAt": "2026-10-22T19:31:21.164469+00:00",
     "source": "Originally: %@",
     "translation": "Resultado inicial: %@"
+  },
+  "56d8a4ea9b81b17b3bac": {
+    "origin": "editorial",
+    "reason": "Preserves reviewed camera import wording from the 1.0.53 release.",
+    "reviewedAt": "2026-12-09T15:41:37.819672+00:00",
+    "source": "Allow camera access in Settings to take a photo of a chessboard.",
+    "translation": "Permita o acesso à câmera nos Ajustes para tirar uma foto de um tabuleiro de xadrez."
   },
   "57a7324faf715c561929": {
     "nameUpdatedAt": "2026-11-05T13:29:31.638179+00:00",
@@ -2043,6 +2078,13 @@
     "reviewedAt": "2026-10-15T02:37:29.711709+00:00",
     "source": "Confirming...",
     "translation": "Confirmando..."
+  },
+  "639b396d22536ae16edd": {
+    "origin": "editorial",
+    "reason": "Preserves reviewed camera import wording from the 1.0.53 release.",
+    "reviewedAt": "2026-12-09T15:41:37.819672+00:00",
+    "source": "Camera Access Needed",
+    "translation": "É necessário acesso à câmera"
   },
   "63a6ac2b728cf771a5d2": {
     "origin": "deepl-reviewed",
@@ -3155,6 +3197,13 @@
     "source": "Best reply",
     "translation": "Melhor resposta"
   },
+  "97ef46163e9a6bf4be42": {
+    "origin": "editorial",
+    "reason": "Preserves reviewed camera import wording from the 1.0.53 release.",
+    "reviewedAt": "2026-12-09T15:41:37.819672+00:00",
+    "source": "Open Settings",
+    "translation": "Abrir Ajustes"
+  },
   "981b6537d90062639b33": {
     "origin": "manual-reviewed",
     "reason": "Reviewed history, saved-result reuse, clearer deeper-search feedback, Watch errors, and move-playback copy for meaning, chess terminology, target-language capitalization, placeholders, and compact layout.",
@@ -3614,6 +3663,13 @@
     "reviewedAt": "2026-10-22T19:31:21.165929+00:00",
     "source": "Try again",
     "translation": "Tentar novamente"
+  },
+  "ae500eff6c2e9a03b7ad": {
+    "origin": "editorial",
+    "reason": "Preserves reviewed camera import wording from the 1.0.53 release.",
+    "reviewedAt": "2026-12-09T15:41:37.819672+00:00",
+    "source": "Take Photo",
+    "translation": "Tirar foto"
   },
   "aec9c15441247fed8fd6": {
     "nameUpdatedAt": "2026-11-05T13:29:31.638179+00:00",
@@ -4273,6 +4329,13 @@
     "source": "History could not be read. The saved file has been kept. Clear History to start again.",
     "translation": "Não foi possível ler o histórico. O arquivo salvo foi preservado. Limpe o histórico para começar novamente."
   },
+  "d0d22f8f53d1d85313d4": {
+    "origin": "editorial",
+    "reason": "Preserves reviewed camera import wording from the 1.0.53 release.",
+    "reviewedAt": "2026-12-09T15:41:37.819672+00:00",
+    "source": "Compare with Your Photo",
+    "translation": "Comparar com sua foto"
+  },
   "d0df18c25448324ffe56": {
     "reason": "Editorial review of the DeepL draft: chess terminology, Apple interface language, or runtime-value grammar.",
     "reviewedAt": "2026-10-15T02:24:17.435531+00:00",
@@ -4681,6 +4744,13 @@
     "reviewedAt": "2026-10-15T02:39:58.431918+00:00",
     "source": "Pro Weekly",
     "translation": "Pro semanal"
+  },
+  "e4f33ab47b4141f1e610": {
+    "origin": "editorial",
+    "reason": "Preserves reviewed camera import wording from the 1.0.53 release.",
+    "reviewedAt": "2026-12-09T15:41:37.819672+00:00",
+    "source": "Chess Best Next Move uses the camera to capture a chessboard for analysis on your device.",
+    "translation": "O Chess Best Next Move usa a câmera para fotografar um tabuleiro de xadrez e analisá-lo no seu dispositivo."
   },
   "e58646d13a80d165c919": {
     "origin": "deepl-reviewed",

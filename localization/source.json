@@ -370,6 +370,13 @@
     "key": "You've used your free analyses. Open Chess Best Next Move to continue.",
     "source": "You've used your free analyses. Open Chess Best Next Move to continue."
   },
+  "12d45490d397e45d5332": {
+    "catalog": "Localizable",
+    "comment": "",
+    "index": 0,
+    "key": "The camera is unavailable on this device.",
+    "source": "The camera is unavailable on this device."
+  },
   "13645bf6138ae0040355": {
     "catalog": "Localizable",
     "comment": "",
@@ -447,13 +454,6 @@
     "key": "The engine keeps searching the same board after the first move appears, and stops at this time at the latest. It stops earlier once the move has held for several depths, and right away when the device is saving power or has warmed up.",
     "source": "The engine keeps searching the same board after the first move appears, and stops at this time at the latest. It stops earlier once the move has held for several depths, and right away when the device is saving power or has warmed up."
   },
-  "1768af8b251241310463": {
-    "catalog": "Localizable",
-    "comment": "",
-    "index": 0,
-    "key": "Use a screenshot of the board, not a photo of a screen.",
-    "source": "Use a screenshot of the board, not a photo of a screen."
-  },
   "1773a59b5cb9ef4ddfb2": {
     "catalog": "Localizable",
     "comment": "",
@@ -467,6 +467,13 @@
     "index": 0,
     "key": "Think longer: 10 s",
     "source": "Think longer: 10 s"
+  },
+  "17dab9c4590cedb406e0": {
+    "catalog": "Localizable",
+    "comment": "",
+    "index": 0,
+    "key": "Check the pieces and whose turn it is, then tap Analyze.",
+    "source": "Check the pieces and whose turn it is, then tap Analyze."
   },
   "18546381211cd8783844": {
     "catalog": "Localizable",
@@ -1553,6 +1560,13 @@
     "key": "Importing",
     "source": "Importing"
   },
+  "4c8f627469be3980db94": {
+    "catalog": "Localizable",
+    "comment": "",
+    "index": 0,
+    "key": "Camera access is restricted on this device.",
+    "source": "Camera access is restricted on this device."
+  },
   "4c9336b5f557f3856642": {
     "catalog": "Localizable",
     "comment": "",
@@ -1573,6 +1587,13 @@
     "index": 0,
     "key": "Opens the position editor",
     "source": "Opens the position editor"
+  },
+  "4e1660e8c6f5ede2fcf3": {
+    "catalog": "Localizable",
+    "comment": "",
+    "index": 0,
+    "key": "For a photo, face the screen straight on and avoid glare. A screenshot also works.",
+    "source": "For a photo, face the screen straight on and avoid glare. A screenshot also works."
   },
   "4e172ca1303d88490e5b": {
     "catalog": "Localizable",
@@ -1783,6 +1804,13 @@
     "index": 0,
     "key": "Originally: %@",
     "source": "Originally: %@"
+  },
+  "56d8a4ea9b81b17b3bac": {
+    "catalog": "Localizable",
+    "comment": "",
+    "index": 0,
+    "key": "Allow camera access in Settings to take a photo of a chessboard.",
+    "source": "Allow camera access in Settings to take a photo of a chessboard."
   },
   "57a7324faf715c561929": {
     "catalog": "Localizable",
@@ -2028,6 +2056,13 @@
     "index": 0,
     "key": "Confirming...",
     "source": "Confirming..."
+  },
+  "639b396d22536ae16edd": {
+    "catalog": "Localizable",
+    "comment": "",
+    "index": 0,
+    "key": "Camera Access Needed",
+    "source": "Camera Access Needed"
   },
   "63a6ac2b728cf771a5d2": {
     "catalog": "Localizable",
@@ -2568,13 +2603,6 @@
     "key": "Uses one analysis or Pro access. Reanalysis may be free.",
     "source": "Uses one analysis or Pro access. Reanalysis may be free."
   },
-  "7e7d1ed1100c4ead2d29": {
-    "catalog": "Localizable",
-    "comment": "",
-    "index": 0,
-    "key": "Use a screenshot of the board, not a photo of a screen. The whole board must be visible.",
-    "source": "Use a screenshot of the board, not a photo of a screen. The whole board must be visible."
-  },
   "7eb6f52a9496dc0e0366": {
     "catalog": "Localizable",
     "comment": "",
@@ -3079,6 +3107,13 @@
     "key": "Best reply",
     "source": "Best reply"
   },
+  "97ef46163e9a6bf4be42": {
+    "catalog": "Localizable",
+    "comment": "",
+    "index": 0,
+    "key": "Open Settings",
+    "source": "Open Settings"
+  },
   "981b6537d90062639b33": {
     "catalog": "Localizable",
     "comment": "",
@@ -3519,6 +3554,13 @@
     "index": 0,
     "key": "Rook",
     "source": "Rook"
+  },
+  "ae500eff6c2e9a03b7ad": {
+    "catalog": "Localizable",
+    "comment": "",
+    "index": 0,
+    "key": "Take Photo",
+    "source": "Take Photo"
   },
   "aec9c15441247fed8fd6": {
     "catalog": "WatchLocalizable",
@@ -4143,6 +4185,13 @@
     "key": "History could not be read. The saved file has been kept. Clear History to start again.",
     "source": "History could not be read. The saved file has been kept. Clear History to start again."
   },
+  "d0d22f8f53d1d85313d4": {
+    "catalog": "Localizable",
+    "comment": "",
+    "index": 0,
+    "key": "Compare with Your Photo",
+    "source": "Compare with Your Photo"
+  },
   "d0df18c25448324ffe56": {
     "catalog": "Localizable",
     "comment": "",
@@ -4555,6 +4604,13 @@
     "index": 0,
     "key": "Pro Weekly",
     "source": "Pro Weekly"
+  },
+  "e4f33ab47b4141f1e610": {
+    "catalog": "InfoPlist",
+    "comment": "",
+    "index": 0,
+    "key": "NSCameraUsageDescription",
+    "source": "Chess Best Next Move uses the camera to capture a chessboard for analysis on your device."
   },
   "e58646d13a80d165c919": {
     "catalog": "Localizable",

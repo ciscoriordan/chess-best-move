@@ -741,6 +741,20 @@
     "source": "You've used your free analyses. Open Chess Best Next Move to continue.",
     "translation": "Ya agotaste tus análisis gratuitos. Abre Chess Best Next Move para continuar."
   },
+  "12d45490d397e45d5332": {
+    "baseLocale": "es",
+    "baseReviewSHA256": "88442fdf3370449a93f23176e0af9aaed0d2ced72f4c13a2868b734a9074676e",
+    "evidence": [
+      "https://support.apple.com/es-mx/HT209055",
+      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
+      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
+    ],
+    "generatedBy": "scripts/localization/seed_spanish_latam.py",
+    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
+    "reviewedAt": "2026-12-09T15:41:38.137033+00:00",
+    "source": "The camera is unavailable on this device.",
+    "translation": "La cámara no está disponible en este dispositivo."
+  },
   "13645bf6138ae0040355": {
     "baseLocale": "es",
     "baseReviewSHA256": "4c47dac607c63fdb827ea516460636771b2f890d64e48b671dcf61966637050f",
@@ -899,20 +913,6 @@
     "source": "The engine keeps searching the same board after the first move appears, and stops at this time at the latest. It stops earlier once the move has held for several depths, and right away when the device is saving power or has warmed up.",
     "translation": "El motor sigue buscando en el mismo tablero una vez que aparece la primera jugada y se detiene, como muy tarde, en ese momento. Se detiene antes si la jugada se ha mantenido durante varias profundidades, y de inmediato cuando el dispositivo está ahorrando energía o se ha calentado."
   },
-  "1768af8b251241310463": {
-    "baseLocale": "es",
-    "baseReviewSHA256": "57ba3c121a8dc4e4794c92eb5f7c1df3e14487e1472b71ad7e1375820e288bb6",
-    "evidence": [
-      "https://support.apple.com/es-mx/HT209055",
-      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
-      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
-    ],
-    "generatedBy": "scripts/localization/seed_spanish_latam.py",
-    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
-    "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
-    "source": "Use a screenshot of the board, not a photo of a screen.",
-    "translation": "Usa una captura de pantalla del tablero, no una foto de una pantalla."
-  },
   "1773a59b5cb9ef4ddfb2": {
     "baseLocale": "es",
     "baseReviewSHA256": "9022d6e61ea752b3fe559667a4ae80411a43d290369348373d4278b80b97db8a",
@@ -940,6 +940,20 @@
     "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
     "source": "Think longer: 10 s",
     "translation": "Reflexiona más tiempo: 10 s"
+  },
+  "17dab9c4590cedb406e0": {
+    "baseLocale": "es",
+    "baseReviewSHA256": "db41f4961d63093bcfed5d4295f52c363be2f4d95e5bd6cf5f7064b935c27099",
+    "evidence": [
+      "https://support.apple.com/es-mx/HT209055",
+      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
+      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
+    ],
+    "generatedBy": "scripts/localization/seed_spanish_latam.py",
+    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
+    "reviewedAt": "2026-12-09T15:41:38.137033+00:00",
+    "source": "Check the pieces and whose turn it is, then tap Analyze.",
+    "translation": "Revisa las piezas y a quién le toca mover. Luego toca Analizar."
   },
   "18546381211cd8783844": {
     "baseLocale": "es",
@@ -3115,6 +3129,20 @@
     "source": "Importing",
     "translation": "Importación"
   },
+  "4c8f627469be3980db94": {
+    "baseLocale": "es",
+    "baseReviewSHA256": "4cb551e8c93942661eff41683d734769898c8ce42dc99175155fd012990ac6a5",
+    "evidence": [
+      "https://support.apple.com/es-mx/HT209055",
+      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
+      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
+    ],
+    "generatedBy": "scripts/localization/seed_spanish_latam.py",
+    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
+    "reviewedAt": "2026-12-09T15:41:38.137033+00:00",
+    "source": "Camera access is restricted on this device.",
+    "translation": "El acceso a la cámara está restringido en este dispositivo."
+  },
   "4c9336b5f557f3856642": {
     "baseLocale": "es",
     "baseReviewSHA256": "57d39168cf85f323c1c193c4009a1aeba78299a75542bfe876904708452eb51b",
@@ -3156,6 +3184,20 @@
     "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
     "source": "Opens the position editor",
     "translation": "Abre el editor de posiciones"
+  },
+  "4e1660e8c6f5ede2fcf3": {
+    "baseLocale": "es",
+    "baseReviewSHA256": "2ce7c0fbba55bdd7940de13ac818e2d0e2a104f74dbc5ed5866a0c59f56c8c99",
+    "evidence": [
+      "https://support.apple.com/es-mx/HT209055",
+      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
+      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
+    ],
+    "generatedBy": "scripts/localization/seed_spanish_latam.py",
+    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
+    "reviewedAt": "2026-12-09T15:41:38.137033+00:00",
+    "source": "For a photo, face the screen straight on and avoid glare. A screenshot also works.",
+    "translation": "Si tomas una foto, ponte de frente a la pantalla y evita los reflejos. También sirve una captura de pantalla."
   },
   "4e172ca1303d88490e5b": {
     "baseLocale": "es",
@@ -3581,6 +3623,20 @@
     "source": "Originally: %@",
     "translation": "Resultado inicial: %@"
   },
+  "56d8a4ea9b81b17b3bac": {
+    "baseLocale": "es",
+    "baseReviewSHA256": "04fe6092fc1073865046fbec4e7060f0ad6a702898f572db46d87349c7e4338e",
+    "evidence": [
+      "https://support.apple.com/es-mx/HT209055",
+      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
+      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
+    ],
+    "generatedBy": "scripts/localization/seed_spanish_latam.py",
+    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
+    "reviewedAt": "2026-12-09T15:41:38.137033+00:00",
+    "source": "Allow camera access in Settings to take a photo of a chessboard.",
+    "translation": "Permite el acceso a la cámara en Configuración para tomar una foto de un tablero de ajedrez."
+  },
   "57a7324faf715c561929": {
     "baseLocale": "es",
     "baseReviewSHA256": "de5ac652c423e1f1e83f7192c9ef60daf51b6ddeac5acbfe3bad2e3df176ecef",
@@ -3906,8 +3962,14 @@
   "5f61dfeb93aed5c52cdc": {
     "baseLocale": "es",
     "baseReviewSHA256": "e77f74c6ceed141d325210623f24d65b2a32a16c9e890d6af73a181fb5413d26",
-    "reason": "Compact Watch action and localized VoiceOver hint.",
-    "reviewedAt": "2026-12-07T16:00:00Z",
+    "evidence": [
+      "https://support.apple.com/es-mx/HT209055",
+      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
+      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
+    ],
+    "generatedBy": "scripts/localization/seed_spanish_latam.py",
+    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
+    "reviewedAt": "2026-12-09T15:41:38.137033+00:00",
     "source": "Analyze Latest",
     "translation": "Analizar última"
   },
@@ -4064,6 +4126,20 @@
     "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
     "source": "Confirming...",
     "translation": "Confirmando..."
+  },
+  "639b396d22536ae16edd": {
+    "baseLocale": "es",
+    "baseReviewSHA256": "ed676b1bc4ac94bf8868b2f4d0cee4bd62d26aa79b9664d809d5f0e51ce3608f",
+    "evidence": [
+      "https://support.apple.com/es-mx/HT209055",
+      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
+      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
+    ],
+    "generatedBy": "scripts/localization/seed_spanish_latam.py",
+    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
+    "reviewedAt": "2026-12-09T15:41:38.137033+00:00",
+    "source": "Camera Access Needed",
+    "translation": "Se necesita acceso a la cámara"
   },
   "63a6ac2b728cf771a5d2": {
     "baseLocale": "es",
@@ -5143,20 +5219,6 @@
     "source": "Uses one analysis or Pro access. Reanalysis may be free.",
     "translation": "Usa un análisis o Pro. El nuevo análisis puede ser gratis."
   },
-  "7e7d1ed1100c4ead2d29": {
-    "baseLocale": "es",
-    "baseReviewSHA256": "c205dcc2edcff373fc1f5ccfab1edb19862e7162138ada9066352669f8bcf326",
-    "evidence": [
-      "https://support.apple.com/es-mx/HT209055",
-      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
-      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
-    ],
-    "generatedBy": "scripts/localization/seed_spanish_latam.py",
-    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
-    "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
-    "source": "Use a screenshot of the board, not a photo of a screen. The whole board must be visible.",
-    "translation": "Utiliza una captura de pantalla del tablero, no una foto de una pantalla. El tablero debe estar visible en su totalidad."
-  },
   "7eb6f52a9496dc0e0366": {
     "baseLocale": "es",
     "baseReviewSHA256": "f9524644126db403c135ea6fc35b567c55eef16359d59cd220fc914fa5978c34",
@@ -6165,6 +6227,20 @@
     "source": "Best reply",
     "translation": "Mejor respuesta"
   },
+  "97ef46163e9a6bf4be42": {
+    "baseLocale": "es",
+    "baseReviewSHA256": "823d543299728fbbbdc591588c5be67fb92909767e43265d41d464c077465cbf",
+    "evidence": [
+      "https://support.apple.com/es-mx/HT209055",
+      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
+      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
+    ],
+    "generatedBy": "scripts/localization/seed_spanish_latam.py",
+    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
+    "reviewedAt": "2026-12-09T15:41:38.137033+00:00",
+    "source": "Open Settings",
+    "translation": "Abrir Configuración"
+  },
   "981b6537d90062639b33": {
     "baseLocale": "es",
     "baseReviewSHA256": "39be57e32b94eae1bc4ca8a437beeaff7710184d28b36702e4deece22f070680",
@@ -7050,6 +7126,20 @@
     "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
     "source": "Rook",
     "translation": "Torre"
+  },
+  "ae500eff6c2e9a03b7ad": {
+    "baseLocale": "es",
+    "baseReviewSHA256": "23564d7cc3bd45992112c88e8c0f08f87be2f85786e70beccb336f413701d466",
+    "evidence": [
+      "https://support.apple.com/es-mx/HT209055",
+      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
+      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
+    ],
+    "generatedBy": "scripts/localization/seed_spanish_latam.py",
+    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
+    "reviewedAt": "2026-12-09T15:41:38.137033+00:00",
+    "source": "Take Photo",
+    "translation": "Tomar foto"
   },
   "aec9c15441247fed8fd6": {
     "baseLocale": "es",
@@ -8035,20 +8125,6 @@
     "source": "The chess engine's neural network is missing from the app.",
     "translation": "La red neuronal del motor de ajedrez no está incluida en la aplicación."
   },
-  "c8bafafafe14b04a87de": {
-    "baseLocale": "es",
-    "baseReviewSHA256": "734d96a8e54864b386278d8d01333555e77fe7ffddc8b7478c63275c075dfb94",
-    "evidence": [
-      "https://support.apple.com/es-mx/HT209055",
-      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
-      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
-    ],
-    "generatedBy": "scripts/localization/seed_spanish_latam.py",
-    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
-    "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
-    "source": "Analyze Latest Screenshot",
-    "translation": "Analizar última captura"
-  },
   "c9659dffbae58ec49868": {
     "baseLocale": "es",
     "baseReviewSHA256": "9cb8bf5adea33a6f81842d8dd5fd9692053cd9a85117d48c5503d1d41e951e2e",
@@ -8314,6 +8390,20 @@
     "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
     "source": "History could not be read. The saved file has been kept. Clear History to start again.",
     "translation": "No se pudo leer el historial. Se conservó el archivo guardado. Borra el historial para empezar de nuevo."
+  },
+  "d0d22f8f53d1d85313d4": {
+    "baseLocale": "es",
+    "baseReviewSHA256": "c455a48a0c300cd1566f46d48aca5adabbb1911478fcd6a714d6a6ef7c0cb369",
+    "evidence": [
+      "https://support.apple.com/es-mx/HT209055",
+      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
+      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
+    ],
+    "generatedBy": "scripts/localization/seed_spanish_latam.py",
+    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
+    "reviewedAt": "2026-12-09T15:41:38.137033+00:00",
+    "source": "Compare with Your Photo",
+    "translation": "Comparar con tu foto"
   },
   "d0df18c25448324ffe56": {
     "baseLocale": "es",
@@ -8962,8 +9052,14 @@
   "e0f3a238e95ab51001a3": {
     "baseLocale": "es",
     "baseReviewSHA256": "d544501f626df6c2536c5e2086453f8465f3f6898cee0a919ab8c3640fd201b2",
-    "reason": "Compact Watch action and localized VoiceOver hint.",
-    "reviewedAt": "2026-12-07T16:00:00Z",
+    "evidence": [
+      "https://support.apple.com/es-mx/HT209055",
+      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
+      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
+    ],
+    "generatedBy": "scripts/localization/seed_spanish_latam.py",
+    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
+    "reviewedAt": "2026-12-09T15:42:12.119950+00:00",
     "source": "Uses your latest iPhone screenshot.",
     "translation": "Usa la captura de pantalla más reciente del iPhone."
   },
@@ -9134,6 +9230,20 @@
     "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
     "source": "Pro Weekly",
     "translation": "Pro semanal"
+  },
+  "e4f33ab47b4141f1e610": {
+    "baseLocale": "es",
+    "baseReviewSHA256": "3b72a24f8e93e8c392117af59266196e042e704ade27bd040b9168283a844aeb",
+    "evidence": [
+      "https://support.apple.com/es-mx/HT209055",
+      "https://support.apple.com/es-mx/guide/shortcuts-mac/apd5888b0858/mac",
+      "https://developer.apple.com/help/app-store-connect/reference/app-information/app-store-localizations"
+    ],
+    "generatedBy": "scripts/localization/seed_spanish_latam.py",
+    "reason": "Reviewed adaptation of Spain Spanish for Latin America: regional Apple controls, neutral chess terms, concise errors, and unchanged runtime arguments.",
+    "reviewedAt": "2026-12-09T15:41:38.137033+00:00",
+    "source": "Chess Best Next Move uses the camera to capture a chessboard for analysis on your device.",
+    "translation": "Chess Best Next Move usa la cámara para tomar una foto del tablero de ajedrez y analizarlo en tu dispositivo."
   },
   "e58646d13a80d165c919": {
     "baseLocale": "es",

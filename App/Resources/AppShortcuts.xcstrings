@@ -92,6 +92,28 @@
             ]
           }
         },
+        "nl": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Vind de beste zet met ${applicationName}",
+              "Vind de beste zet in ${applicationName}",
+              "Vraag ${applicationName} om de beste zet",
+              "${applicationName} zoek de beste zet"
+            ]
+          }
+        },
+        "pl": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Znajdź najlepszy ruch z ${applicationName}",
+              "Znajdź najlepszy ruch w ${applicationName}",
+              "Pokaż najlepszy ruch z ${applicationName}",
+              "${applicationName} znajdź najlepszy ruch"
+            ]
+          }
+        },
         "pt-BR": {
           "stringSet": {
             "state": "translated",

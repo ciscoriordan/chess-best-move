@@ -52,6 +52,18 @@
             "value": "Chess Best Next Move usa la fotocamera per fotografare una scacchiera e analizzarla sul tuo dispositivo."
           }
         },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chess Best Next Move gebruikt de camera om een foto van een schaakbord te maken voor analyse op je apparaat."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chess Best Next Move używa aparatu do zrobienia zdjęcia szachownicy i analizuje pozycję na Twoim urządzeniu."
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -115,6 +127,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Chess Best Next Move legge il tuo screenshot più recente per individuare la scacchiera. L’analisi avviene sul dispositivo. Se la richiedi da Apple Watch, un risultato ritagliato viene inviato al Watch abbinato."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chess Best Next Move leest je laatste screenshot om het schaakbord te vinden. De analyse draait op je apparaat. Vraag je de analyse aan op je Apple Watch, dan gaat een bijgesneden resultaat naar je gekoppelde Watch."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chess Best Next Move odczytuje ostatni zrzut ekranu, aby znaleźć na nim szachownicę. Analiza odbywa się na Twoim urządzeniu. Gdy zlecisz ją z Apple Watch, przycięty wynik trafi na sparowany zegarek."
           }
         },
         "pt-BR": {
