@@ -244,15 +244,16 @@ published source; that check then asks about your repository and your tag, not t
 
 ## Languages and translation sources
 
-The app, share extension, widgets, App Shortcuts, and Photos permission prompt support English,
-Spanish, Brazilian Portuguese, French, German, Italian, and Turkish. iOS chooses the app language;
-users can override it under Settings > Apps > Chess Best Move > Language. Support and legal links
-open the corresponding language on chessbestnextmove.com. Brand names, chess notation and square
-coordinates stay unchanged. Move descriptions, piece names, purchase controls and VoiceOver text
-are localized, using Apple's localized feature names where appropriate.
+The iPhone, iPad, and Apple Watch apps support English, Spanish (Spain and Latin America),
+Brazilian Portuguese, French, German, Italian, Turkish, Hindi, Filipino, Polish, and Dutch.
+The iPhone and iPad localizations include the share extension, widgets, App Shortcuts, and the
+photo and camera permission prompts. iOS chooses the app language. You can override it under
+Settings > Apps > Chess Best Next Move > Language. Polish and Dutch support and legal links open
+`/pl/` and `/nl/` on chessbestnextmove.com. Move descriptions, piece names, purchase controls,
+and VoiceOver text use the selected language.
 
-The three string catalogs in `App/Resources/` are generated from records in `localization/`.
-The app bundles all three; the share and widget extensions each bundle `Localizable.xcstrings`.
+The string catalogs in `App/Resources/` and `WatchApp/Resources/` are generated from records in
+`localization/`. The share and widget extensions bundle the appropriate `Localizable.xcstrings`.
 The committed catalogs are ready for an ordinary Xcode build. To change source strings, first
 make a Debug simulator build so the Swift compiler extracts localizable text:
 
