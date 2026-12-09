@@ -579,6 +579,8 @@ struct StoreProduct: Sendable, Identifiable, Hashable {
     let price: Decimal
     let priceFormatStyle: Decimal.FormatStyle.Currency
     let kind: Kind
+    /// StoreKit confirmed that this customer can redeem the seven-day Pro Yearly offer.
+    var hasSevenDayTrial = false
 }
 
 enum StoreLoadState: Sendable, Hashable {
@@ -672,7 +674,7 @@ protocol StoreService: AnyObject, Observable, Sendable {
     /// Starts the `Transaction.updates` listener and refreshes entitlements. Called once at
     /// launch by `ChessBestMoveApp`; must be idempotent.
     func start()
-    func loadProducts() async
+    func loadProducts(refresh: Bool) async
     func purchase(_ productID: String) async -> PurchaseOutcome
     /// `AppStore.sync()` then a refresh of entitlements.
     func restore() async -> RestoreOutcome
@@ -686,6 +688,10 @@ protocol StoreService: AnyObject, Observable, Sendable {
     func addTransactionObserver(_ observer: @escaping @MainActor (StoreEvent) -> Void)
     /// Records that the "Switch to yearly" card was dismissed or tapped; it never shows again.
     func recordSwitchToYearlyOfferShown()
+}
+
+extension StoreService {
+    func loadProducts() async { await loadProducts(refresh: false) }
 }
 
 // MARK: - Paywall and downsell (implemented by Monetization)

@@ -1621,6 +1621,13 @@
     "source": "Stop move animation",
     "translation": "Zuganimation beenden"
   },
+  "48162f937f1117d89bdc": {
+    "origin": "editorial",
+    "reason": "Disclose the eligible yearly introductory offer and annual renewal price.",
+    "reviewedAt": "2026-12-09T00:00:00Z",
+    "source": "7 days free, then %@/year",
+    "translation": "7 Tage kostenlos, danach %@ pro Jahr"
+  },
   "48472222ea39617f8bb3": {
     "origin": "manual",
     "reason": "English button capitalization only; retained reviewed native wording.",
@@ -3373,6 +3380,13 @@
     "source": "Open Settings",
     "translation": "Einstellungen öffnen"
   },
+  "981598a7f7276138c432": {
+    "origin": "editorial",
+    "reason": "Disclose the eligible yearly introductory offer and annual renewal price.",
+    "reviewedAt": "2026-12-09T00:00:00Z",
+    "source": "After 7 days, your Apple Account is charged %@ per year unless you cancel at least 24 hours before the trial ends. Manage or cancel in Settings > Apple Account > Subscriptions.",
+    "translation": "Nach 7 Tagen wird dein Apple Account mit %@ pro Jahr belastet, wenn du nicht mindestens 24 Stunden vor Ablauf des Testzeitraums kündigst. Verwalte oder kündige das Abo unter Einstellungen > Apple Account > Abonnements."
+  },
   "981b6537d90062639b33": {
     "origin": "manual-reviewed",
     "reason": "Reviewed history, saved-result reuse, clearer deeper-search feedback, Watch errors, and move-playback copy for meaning, chess terminology, target-language capitalization, placeholders, and compact layout.",
@@ -4049,6 +4063,13 @@
     "reviewedAt": "2026-10-15T02:36:33.723529+00:00",
     "source": "The analysis was canceled.",
     "translation": "Die Analyse wurde abgebrochen."
+  },
+  "b843d9ce8392dd9b65d0": {
+    "origin": "editorial",
+    "reason": "Disclose the eligible yearly introductory offer and annual renewal price.",
+    "reviewedAt": "2026-12-09T00:00:00Z",
+    "source": "Start Free Trial",
+    "translation": "Kostenlos testen"
   },
   "b8c7d4197ddc1b726a76": {
     "origin": "manual",

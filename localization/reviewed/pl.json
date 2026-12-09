@@ -1514,6 +1514,13 @@
     "source": "Remove Piece",
     "translation": "Usuń bierkę"
   },
+  "48162f937f1117d89bdc": {
+    "origin": "editorial",
+    "reason": "Disclose the eligible yearly introductory offer and annual renewal price.",
+    "reviewedAt": "2026-12-09T00:00:00Z",
+    "source": "7 days free, then %@/year",
+    "translation": "7 dni bez opłat, potem %@ rocznie"
+  },
   "48472222ea39617f8bb3": {
     "origin": "editorial",
     "reason": "Polish interface with standard chess and Apple terminology.",
@@ -3150,6 +3157,13 @@
     "source": "Open Settings",
     "translation": "Otwórz Ustawienia"
   },
+  "981598a7f7276138c432": {
+    "origin": "editorial",
+    "reason": "Disclose the eligible yearly introductory offer and annual renewal price.",
+    "reviewedAt": "2026-12-09T00:00:00Z",
+    "source": "After 7 days, your Apple Account is charged %@ per year unless you cancel at least 24 hours before the trial ends. Manage or cancel in Settings > Apple Account > Subscriptions.",
+    "translation": "Po 7 dniach z konta Apple zostanie pobrana opłata %@ rocznie, chyba że anulujesz subskrypcję co najmniej 24 godziny przed końcem okresu próbnego. Subskrypcją możesz zarządzać w Ustawienia > Konto Apple > Subskrypcje."
+  },
   "981b6537d90062639b33": {
     "origin": "editorial",
     "reason": "Polish interface with standard chess and Apple terminology.",
@@ -3785,6 +3799,13 @@
     "reviewedAt": "2026-12-09T15:41:37.819672+00:00",
     "source": "The analysis was canceled.",
     "translation": "Anulowano analizę."
+  },
+  "b843d9ce8392dd9b65d0": {
+    "origin": "editorial",
+    "reason": "Disclose the eligible yearly introductory offer and annual renewal price.",
+    "reviewedAt": "2026-12-09T00:00:00Z",
+    "source": "Start Free Trial",
+    "translation": "Rozpocznij bezpłatny okres próbny"
   },
   "b8c7d4197ddc1b726a76": {
     "origin": "editorial",

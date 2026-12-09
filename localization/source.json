@@ -1490,6 +1490,13 @@
     "key": "Remove Piece",
     "source": "Remove Piece"
   },
+  "48162f937f1117d89bdc": {
+    "catalog": "Localizable",
+    "comment": "",
+    "index": 0,
+    "key": "7 days free, then %@/year",
+    "source": "7 days free, then %@/year"
+  },
   "48472222ea39617f8bb3": {
     "catalog": "Localizable",
     "comment": "",
@@ -3114,6 +3121,13 @@
     "key": "Open Settings",
     "source": "Open Settings"
   },
+  "981598a7f7276138c432": {
+    "catalog": "Localizable",
+    "comment": "",
+    "index": 0,
+    "key": "After 7 days, your Apple Account is charged %@ per year unless you cancel at least 24 hours before the trial ends. Manage or cancel in Settings > Apple Account > Subscriptions.",
+    "source": "After 7 days, your Apple Account is charged %@ per year unless you cancel at least 24 hours before the trial ends. Manage or cancel in Settings > Apple Account > Subscriptions."
+  },
   "981b6537d90062639b33": {
     "catalog": "Localizable",
     "comment": "",
@@ -3743,6 +3757,13 @@
     "index": 0,
     "key": "The analysis was canceled.",
     "source": "The analysis was canceled."
+  },
+  "b843d9ce8392dd9b65d0": {
+    "catalog": "Localizable",
+    "comment": "",
+    "index": 0,
+    "key": "Start Free Trial",
+    "source": "Start Free Trial"
   },
   "b8c7d4197ddc1b726a76": {
     "catalog": "Localizable",

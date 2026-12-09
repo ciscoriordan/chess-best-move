@@ -2989,6 +2989,15 @@
     "source": "Remove Piece",
     "translation": "Eliminar pieza"
   },
+  "48162f937f1117d89bdc": {
+    "baseLocale": "es",
+    "baseReviewSHA256": "16fd76edbe2f1735444bb1e746f777e17d08277dc091c1a2784a469e950671f7",
+    "origin": "editorial",
+    "reason": "Disclose the eligible yearly introductory offer and annual renewal price.",
+    "reviewedAt": "2026-12-09T00:00:00Z",
+    "source": "7 days free, then %@/year",
+    "translation": "7 días gratis, luego %@ al año"
+  },
   "48472222ea39617f8bb3": {
     "baseLocale": "es",
     "baseReviewSHA256": "1528ec148f396e469925652e19bba154705080e62c8002cb6f8892b15961cf85",
@@ -6241,6 +6250,15 @@
     "source": "Open Settings",
     "translation": "Abrir Configuración"
   },
+  "981598a7f7276138c432": {
+    "baseLocale": "es",
+    "baseReviewSHA256": "8222f162cc57f1e1ec53154a1a196635e1f00ee2ae4d1f5c6c5515cf4054ffcb",
+    "origin": "editorial",
+    "reason": "Disclose the eligible yearly introductory offer and annual renewal price.",
+    "reviewedAt": "2026-12-09T00:00:00Z",
+    "source": "After 7 days, your Apple Account is charged %@ per year unless you cancel at least 24 hours before the trial ends. Manage or cancel in Settings > Apple Account > Subscriptions.",
+    "translation": "Después de 7 días se cobrarán %@ al año a tu cuenta de Apple, a menos que canceles al menos 24 horas antes de que termine la prueba. Administra o cancela la suscripción en Configuración > Cuenta de Apple > Suscripciones."
+  },
   "981b6537d90062639b33": {
     "baseLocale": "es",
     "baseReviewSHA256": "39be57e32b94eae1bc4ca8a437beeaff7710184d28b36702e4deece22f070680",
@@ -7508,6 +7526,15 @@
     "reviewedAt": "2026-10-31T18:49:46.584940+00:00",
     "source": "The analysis was canceled.",
     "translation": "El análisis se canceló."
+  },
+  "b843d9ce8392dd9b65d0": {
+    "baseLocale": "es",
+    "baseReviewSHA256": "a73078f4723e5876d5f091ae4489a7da297a417f03b6e7505d08fc185dbea2c8",
+    "origin": "editorial",
+    "reason": "Disclose the eligible yearly introductory offer and annual renewal price.",
+    "reviewedAt": "2026-12-09T00:00:00Z",
+    "source": "Start Free Trial",
+    "translation": "Iniciar prueba gratis"
   },
   "b8c7d4197ddc1b726a76": {
     "baseLocale": "es",

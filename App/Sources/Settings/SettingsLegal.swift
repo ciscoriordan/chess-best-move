@@ -27,11 +27,11 @@ enum SettingsLinks {
 
     /// The source of exactly this build: the repository at the tag named after the app's
     /// version ("v1.0"), so every release links its own source.
-    static var appSource: URL { appSource(shortVersion: AppBuild.shortVersion) }
+    static var appSource: URL { appSource(shortVersion: AppBuild.shortVersion, buildNumber: AppBuild.buildNumber) }
 
     /// The Stockfish patch this app applies, inside the published source of this build
     /// (GPLv3 section 5(a); `SettingsLegal.stockfishModification` says what it does).
-    static var stockfishPatch: URL { stockfishPatch(shortVersion: AppBuild.shortVersion) }
+    static var stockfishPatch: URL { stockfishPatch(shortVersion: AppBuild.shortVersion, buildNumber: AppBuild.buildNumber) }
 
     /// The support page, which answers the questions Settings > Help does not.
     static var support: URL { AppLocalization.websiteURL("support.html") }
@@ -46,20 +46,21 @@ enum SettingsLinks {
 
     /// The repository at the tag of `shortVersion`, or the repository itself when there is no
     /// version string to build a tag from.
-    static func appSource(shortVersion: String) -> URL {
-        sourceURL(filePath: nil, shortVersion: shortVersion)
+    static func appSource(shortVersion: String, buildNumber: String = "1") -> URL {
+        sourceURL(filePath: nil, shortVersion: shortVersion, buildNumber: buildNumber)
     }
 
     /// The patch file at the tag of `shortVersion`, or the repository itself as above.
-    static func stockfishPatch(shortVersion: String) -> URL {
-        sourceURL(filePath: "Packages/ChessEngine/patches/\(SettingsLegal.stockfishPatchFile)", shortVersion: shortVersion)
+    static func stockfishPatch(shortVersion: String, buildNumber: String = "1") -> URL {
+        sourceURL(filePath: "Packages/ChessEngine/patches/\(SettingsLegal.stockfishPatchFile)", shortVersion: shortVersion, buildNumber: buildNumber)
     }
 
     /// A folder or file in the published source at this version's tag. Without a version
     /// string, or with one no URL can be built from, the repository root: it holds every tag.
-    private static func sourceURL(filePath: String?, shortVersion: String) -> URL {
+    private static func sourceURL(filePath: String?, shortVersion: String, buildNumber: String) -> URL {
         guard !shortVersion.isEmpty else { return appSourceRepository }
-        let path = filePath.map { "blob/v\(shortVersion)/\($0)" } ?? "tree/v\(shortVersion)"
+        let tag = (Int(buildNumber) ?? 1) > 1 ? "v\(shortVersion)-build.\(buildNumber)" : "v\(shortVersion)"
+        let path = filePath.map { "blob/\(tag)/\($0)" } ?? "tree/\(tag)"
         return URL(string: "\(appSourceRepository.absoluteString)/\(path)") ?? appSourceRepository
     }
 }

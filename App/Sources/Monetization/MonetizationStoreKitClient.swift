@@ -156,12 +156,24 @@ final class MonetizationLiveStoreKitClient: MonetizationStoreKitClient {
         for product in products {
             productsByID[product.id] = product
         }
-        return products.map { product in
-            MonetizationLoadedProduct(
-                product: Self.storeProduct(product),
+        var loaded: [MonetizationLoadedProduct] = []
+        for product in products {
+            var displayProduct = Self.storeProduct(product)
+            if product.id == ProductID.proAnnual,
+               let subscription = product.subscription,
+               let offer = subscription.introductoryOffer,
+               offer.paymentMode == .freeTrial,
+               offer.periodCount == 1,
+               (offer.period.unit == .week && offer.period.value == 1)
+                || (offer.period.unit == .day && offer.period.value == 7) {
+                displayProduct.hasSevenDayTrial = await subscription.isEligibleForIntroOffer
+            }
+            loaded.append(MonetizationLoadedProduct(
+                product: displayProduct,
                 subscriptionGroupID: product.subscription?.subscriptionGroupID
-            )
+            ))
         }
+        return loaded
     }
 
     func purchase(_ productID: String) async throws -> MonetizationPurchaseResult {

@@ -1,13 +1,14 @@
 #!/bin/sh
 # Release check: the source links this build shows must open.
 #
-#   scripts/check-release-source-tag.sh [--version 1.0] [--require-network] [--timeout 8]
+#   scripts/check-release-source-tag.sh [--version 1.0 [--build 2]] [--require-network] [--timeout 8]
 #
 # Settings > About > Licenses offers the Corresponding Source of the running build, which GPLv3
 # section 6(d) requires, and Settings > Chess engine links the one Stockfish patch, which
 # section 5(a) requires. Both URLs are built at run time from the app's own version
 # (App/Sources/Settings/SettingsLegal.swift, `sourceURL`): the published repository at the tag
-# "v" + CFBundleShortVersionString. Nothing in the sources can be searched for that, because
+# "v" + CFBundleShortVersionString, with "-build." and CFBundleVersion for later builds.
+# Nothing in the sources can be searched for that, because
 # the fault is not a string in the code, it is a tag that was never pushed. So this script
 # builds the same two URLs and asks GitHub whether they answer.
 #
@@ -37,12 +38,15 @@ legal="$root/App/Sources/Settings/SettingsLegal.swift"
 project_yml="$root/project.yml"
 
 version="${MARKETING_VERSION:-}"
+build="${CURRENT_PROJECT_VERSION:-}"
+explicit_version=0
 timeout=8
 require_network=0
 
 while [ $# -gt 0 ]; do
     case "$1" in
-        --version) shift; version="${1:-}" ;;
+        --version) shift; version="${1:-}"; explicit_version=1 ;;
+        --build) shift; build="${1:-}" ;;
         --timeout) shift; timeout="${1:-8}" ;;
         --require-network) require_network=1 ;;
         -h|--help) sed -n '2,8p' "$0"; exit 0 ;;
@@ -70,6 +74,12 @@ fi
 [ -n "$version" ] || fail "no version to build a tag from (MARKETING_VERSION is unset and project.yml does not give one)."
 
 tag="v$version"
+if [ -z "$build" ] && [ "$explicit_version" -eq 0 ] && [ -r "$project_yml" ]; then
+    build="$(sed -n 's/^[[:space:]]*CURRENT_PROJECT_VERSION:[[:space:]]*"\{0,1\}\([0-9]*\)"\{0,1\}[[:space:]]*$/\1/p' "$project_yml" | head -1)"
+fi
+if [ "${build:-1}" -gt 1 ]; then
+    tag="$tag-build.$build"
+fi
 tree_url="$repo/tree/$tag"
 [ -n "$patch_file" ] && [ -n "$patch_dir" ] &&
     patch_url="$repo/blob/$tag/$patch_dir$patch_file" || patch_url=""

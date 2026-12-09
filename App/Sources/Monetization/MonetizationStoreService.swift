@@ -352,11 +352,10 @@ final class MonetizationStoreService: StoreService, MonetizationPackHistorySourc
         launchCohort.setLeavesCohortForTesting(leaves, for: channel)
     }
 
-    /// Loads the products. Loads again when any product of `ProductID.offered` is missing, for
-    /// example when App Store Connect served only some of them.
-    func loadProducts() async {
+    /// Loads the products. Refresh on paywall entry so the customer sees current trial eligibility.
+    func loadProducts(refresh: Bool) async {
         guard !isLoadingProducts else { return }
-        if loadState == .loaded, Set(products.map(\.id)).isSuperset(of: ProductID.offered) { return }
+        if !refresh, loadState == .loaded, Set(products.map(\.id)).isSuperset(of: ProductID.offered) { return }
         isLoadingProducts = true
         loadState = .loading
         defer { isLoadingProducts = false }
@@ -374,6 +373,9 @@ final class MonetizationStoreService: StoreService, MonetizationPackHistorySourc
             }
             loadState = products.isEmpty ? .failed(MonetizationCopy.loadFailed) : .loaded
         } catch {
+            for index in products.indices where products[index].hasSevenDayTrial {
+                products[index].hasSevenDayTrial = false
+            }
             MonetizationLog.store.error("loading products failed: \(String(describing: error), privacy: .public)")
             loadState = .failed(error.monetizationIsOffline ? MonetizationCopy.loadFailedOffline : MonetizationCopy.loadFailed)
         }

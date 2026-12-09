@@ -137,7 +137,7 @@ struct PaywallView: View {
             if app.pendingAnalysis != nil { opensForPendingAnalysis = true }
             unlockIfEntitlementArrived()
         }
-        .task { await app.store.loadProducts() }
+        .task { await app.store.loadProducts(refresh: true) }
         .onChange(of: app.store.isPro) { _, isPro in
             guard isPro else { return }
             if case .waitingForApproval(let productID) = phase {
@@ -259,24 +259,16 @@ struct PaywallView: View {
             VStack(spacing: Spacing.s3) {
                 ForEach(products) { product in
                     let kind = MonetizationProductKind(productID: product.id)
+                    let title = MonetizationCopy.rowTitle(kind, product: product)
+                    let detail = MonetizationCopy.rowDetail(
+                        kind, product: product, isCurrentPlan: product.id == app.store.activeSubscriptionProductID
+                    )
                     PaywallOptionRow(
                         emphasis: PaywallRows.emphasis(of: kind),
-                        title: MonetizationCopy.rowTitle(kind, product: product),
+                        title: title,
                         price: MonetizationCopy.rowPrice(product),
-                        detail: MonetizationCopy.rowDetail(
-                            kind,
-                            product: product,
-                            isCurrentPlan: product.id == app.store.activeSubscriptionProductID
-                        ),
-                        accessibilityLabel: MonetizationCopy.rowAccessibilityLabel(
-                            title: MonetizationCopy.rowTitle(kind, product: product),
-                            product: product,
-                            detail: MonetizationCopy.rowDetail(
-                                kind,
-                                product: product,
-                                isCurrentPlan: product.id == app.store.activeSubscriptionProductID
-                            )
-                        ),
+                        detail: detail,
+                        accessibilityLabel: MonetizationCopy.rowAccessibilityLabel(title: title, product: product, detail: detail),
                         isSelected: product.id == selectedProduct?.id
                     ) {
                         selectedProductID = product.id
@@ -351,7 +343,7 @@ struct PaywallView: View {
                     }
                 }
                 .buttonStyle(.primary)
-                .disabled(product == nil || !phase.allowsSelection || isRestoring)
+                .disabled(product == nil || !phase.allowsSelection || isRestoring || app.store.loadState == .loading)
                 .accessibilityIdentifier(MonetizationAccessibilityID.paywallContinue)
 
                 if let product {

@@ -1357,6 +1357,13 @@
     "source": "Stop move animation",
     "translation": "Ihinto ang animation ng tira"
   },
+  "48162f937f1117d89bdc": {
+    "origin": "editorial",
+    "reason": "Disclose the eligible yearly introductory offer and annual renewal price.",
+    "reviewedAt": "2026-12-09T00:00:00Z",
+    "source": "7 days free, then %@/year",
+    "translation": "7 araw na libre, pagkatapos ay %@ kada taon"
+  },
   "48472222ea39617f8bb3": {
     "reason": "English button capitalization only; retained reviewed native wording.",
     "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
@@ -2836,6 +2843,13 @@
     "source": "Open Settings",
     "translation": "Buksan ang Mga Setting"
   },
+  "981598a7f7276138c432": {
+    "origin": "editorial",
+    "reason": "Disclose the eligible yearly introductory offer and annual renewal price.",
+    "reviewedAt": "2026-12-09T00:00:00Z",
+    "source": "After 7 days, your Apple Account is charged %@ per year unless you cancel at least 24 hours before the trial ends. Manage or cancel in Settings > Apple Account > Subscriptions.",
+    "translation": "Pagkatapos ng 7 araw, sisingilin ang Apple Account mo ng %@ kada taon maliban kung magkakansela ka nang hindi bababa sa 24 na oras bago matapos ang pagsubok. Pamahalaan o kanselahin sa Settings > Apple Account > Subscriptions."
+  },
   "981b6537d90062639b33": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",
     "reviewedAt": "2026-11-04",
@@ -3390,6 +3404,13 @@
     "reviewedAt": "2026-11-04",
     "source": "The analysis was canceled.",
     "translation": "Kinansela ang pagsusuri."
+  },
+  "b843d9ce8392dd9b65d0": {
+    "origin": "editorial",
+    "reason": "Disclose the eligible yearly introductory offer and annual renewal price.",
+    "reviewedAt": "2026-12-09T00:00:00Z",
+    "source": "Start Free Trial",
+    "translation": "Simulan ang Libreng Pagsubok"
   },
   "b8c7d4197ddc1b726a76": {
     "reason": "Direct localization reviewed against English for chess terms, interface labels, and format arguments.",

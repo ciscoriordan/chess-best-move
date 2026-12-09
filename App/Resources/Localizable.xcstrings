@@ -7969,6 +7969,77 @@
         }
       }
     },
+    "7 days free, then %@/year": {
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "7 Tage kostenlos, danach %@ pro Jahr"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "7 días gratis, después %@ al año"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "7 días gratis, luego %@ al año"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "7 araw na libre, pagkatapos ay %@ kada taon"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "7 jours gratuits, puis %@ par an"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "7 दिन मुफ़्त, फिर %@ प्रति वर्ष"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "7 giorni gratis, poi %@ all’anno"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "7 dagen gratis, daarna %@ per jaar"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "7 dni bez opłat, potem %@ rocznie"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "7 dias grátis, depois %@ por ano"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "7 gün ücretsiz, ardından yılda %@"
+          }
+        }
+      }
+    },
     "A Pro subscription, which renews until you cancel it.": {
       "localizations": {
         "de": {
@@ -9004,6 +9075,77 @@
           "stringUnit": {
             "state": "translated",
             "value": "Satın alma yapmadan pakettekiyle aynı sayıda, %1$lld analiz ekler. “%2$@” bunları geri alır."
+          }
+        }
+      }
+    },
+    "After 7 days, your Apple Account is charged %@ per year unless you cancel at least 24 hours before the trial ends. Manage or cancel in Settings > Apple Account > Subscriptions.": {
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nach 7 Tagen wird dein Apple Account mit %@ pro Jahr belastet, wenn du nicht mindestens 24 Stunden vor Ablauf des Testzeitraums kündigst. Verwalte oder kündige das Abo unter Einstellungen > Apple Account > Abonnements."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tras 7 días se cobrarán %@ al año en tu cuenta de Apple, salvo que canceles al menos 24 horas antes de que termine la prueba. Gestiona o cancela la suscripción en Ajustes > Cuenta de Apple > Suscripciones."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Después de 7 días se cobrarán %@ al año a tu cuenta de Apple, a menos que canceles al menos 24 horas antes de que termine la prueba. Administra o cancela la suscripción en Configuración > Cuenta de Apple > Suscripciones."
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pagkatapos ng 7 araw, sisingilin ang Apple Account mo ng %@ kada taon maliban kung magkakansela ka nang hindi bababa sa 24 na oras bago matapos ang pagsubok. Pamahalaan o kanselahin sa Settings > Apple Account > Subscriptions."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Après 7 jours, %@ par an seront débités de votre compte Apple, sauf si vous résiliez au moins 24 heures avant la fin de l’essai. Gérez ou résiliez l’abonnement dans Réglages > Compte Apple > Abonnements."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "अगर आप ट्रायल खत्म होने से कम से कम 24 घंटे पहले रद्द नहीं करते, तो 7 दिन बाद आपके Apple खाते से प्रति वर्ष %@ लिया जाएगा। प्रबंधित या रद्द करने के लिए सेटिंग्ज़ > Apple खाता > सदस्यताएँ खोलें।"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dopo 7 giorni il tuo Apple Account riceverà un addebito di %@ all’anno, salvo disdetta almeno 24 ore prima della fine della prova. Gestisci o annulla l’abbonamento in Impostazioni > Apple Account > Abbonamenti."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Na 7 dagen wordt je Apple Account belast met %@ per jaar, tenzij je minstens 24 uur vóór het einde van de proefperiode opzegt. Beheer of beëindig het abonnement via Instellingen > Apple Account > Abonnementen."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Po 7 dniach z konta Apple zostanie pobrana opłata %@ rocznie, chyba że anulujesz subskrypcję co najmniej 24 godziny przed końcem okresu próbnego. Subskrypcją możesz zarządzać w Ustawienia > Konto Apple > Subskrypcje."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Após 7 dias, sua Conta Apple será cobrada em %@ por ano, a menos que você cancele pelo menos 24 horas antes do fim do teste. Gerencie ou cancele em Ajustes > Conta Apple > Assinaturas."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deneme sona ermeden en az 24 saat önce iptal etmezsen 7 günün ardından Apple Hesabından yıllık %@ alınır. Aboneliği Ayarlar > Apple Hesabı > Abonelikler bölümünden yönetebilir veya iptal edebilirsin."
           }
         }
       }
@@ -33510,6 +33652,77 @@
           "stringUnit": {
             "state": "translated",
             "value": "Standart tahta"
+          }
+        }
+      }
+    },
+    "Start Free Trial": {
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kostenlos testen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Iniciar prueba gratuita"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Iniciar prueba gratis"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Simulan ang Libreng Pagsubok"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Commencer l’essai gratuit"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "मुफ़्त ट्रायल शुरू करें"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inizia la prova gratuita"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start de gratis proefperiode"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rozpocznij bezpłatny okres próbny"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Iniciar teste grátis"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ücretsiz Denemeyi Başlat"
           }
         }
       }

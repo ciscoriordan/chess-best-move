@@ -5,8 +5,8 @@ import UIKit
 /// Copy for the paywall, the downsell and the notices (monetization.md section 6).
 ///
 /// Prices and periods always come from StoreKit (`StoreProduct.displayPrice`, the
-/// subscription period); nothing here contains a currency symbol. Purchase screens never use
-/// the word "free" (`MonetizationCopyTests` checks every purchase-screen string).
+/// subscription period). Trial copy is shown only when StoreKit confirms a matching offer
+/// and the customer's eligibility.
 enum MonetizationCopy {
     // MARK: Paywall
 
@@ -137,6 +137,9 @@ enum MonetizationCopy {
         if isCurrentPlan { return String(localized: "Your current plan.") }
         switch kind {
         case .yearly:
+            if product.hasSevenDayTrial {
+                return String(localized: "7 days free, then \(product.displayPrice)/year")
+            }
             if let perWeek = pricePerWeek(product) {
                 return String(localized: "Best value, about \(perWeek) a week")
             }
@@ -153,12 +156,16 @@ enum MonetizationCopy {
 
     /// "Continue: $2.99 / week", "Continue: $49.99 once".
     static func continueButton(_ product: StoreProduct) -> String {
+        if product.hasSevenDayTrial { return String(localized: "Start Free Trial") }
         guard let period = period(of: product) else { return String(localized: "Continue: \(product.displayPrice) once") }
         return String(localized: "Continue: \(product.displayPrice) / \(period)")
     }
 
     /// The terms line under the Continue button.
     static func terms(_ product: StoreProduct) -> String {
+        if product.hasSevenDayTrial {
+            return String(localized: "After 7 days, your Apple Account is charged \(product.displayPrice) per year unless you cancel at least 24 hours before the trial ends. Manage or cancel in Settings > Apple Account > Subscriptions.")
+        }
         guard let period = period(of: product) else { return String(localized: "One-time payment. No renewal.") }
         let multiple: Bool
         if case .autoRenewable(_, let count) = product.kind {
@@ -172,6 +179,7 @@ enum MonetizationCopy {
 
     /// VoiceOver label of a paywall row: "Weekly, $2.99 per week. Renews every week. Cancel anytime."
     static func rowAccessibilityLabel(title: String, product: StoreProduct, detail: String) -> String {
+        if product.hasSevenDayTrial { return String(localized: "\(title). \(detail)") }
         if let period = period(of: product) {
             return String(localized: "\(title), \(product.displayPrice) per \(period). \(detail)")
         }

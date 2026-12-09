@@ -97,10 +97,10 @@ give it your own name and your own icon.
 
 ### Versions and tags
 
-Each App Store version has a tag named `v` followed by the version number the App Store shows,
-which is the app's `CFBundleShortVersionString` (`MARKETING_VERSION` in `project.yml`), without
-the build number: `v1.0` for the version the app shows as "1.0 (3)" under Settings > About >
-Version. A tag holds the Corresponding Source of that exact App Store build, as GPLv3
+Build 1 of each App Store version uses `v` followed by the version number. Starting with
+1.0.54 (2), later builds of a version append `-build.N`, for example `v1.0.54-build.2`.
+Settings > About > Licenses links to the tag for the running build. A tag holds the
+Corresponding Source of that exact App Store build, as GPLv3
 section 1 defines it. Tags are never removed, so the source of an older version stays
 available. The tip of the default branch is the work in progress and may be ahead of every
 released version.

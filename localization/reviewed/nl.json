@@ -1506,6 +1506,13 @@
     "source": "Remove Piece",
     "translation": "Stuk verwijderen"
   },
+  "48162f937f1117d89bdc": {
+    "origin": "editorial",
+    "reason": "Disclose the eligible yearly introductory offer and annual renewal price.",
+    "reviewedAt": "2026-12-09T00:00:00Z",
+    "source": "7 days free, then %@/year",
+    "translation": "7 dagen gratis, daarna %@ per jaar"
+  },
   "48472222ea39617f8bb3": {
     "origin": "editorial",
     "reason": "Dutch interface with standard chess and Apple terminology.",
@@ -3138,6 +3145,13 @@
     "source": "Open Settings",
     "translation": "Instellingen openen"
   },
+  "981598a7f7276138c432": {
+    "origin": "editorial",
+    "reason": "Disclose the eligible yearly introductory offer and annual renewal price.",
+    "reviewedAt": "2026-12-09T00:00:00Z",
+    "source": "After 7 days, your Apple Account is charged %@ per year unless you cancel at least 24 hours before the trial ends. Manage or cancel in Settings > Apple Account > Subscriptions.",
+    "translation": "Na 7 dagen wordt je Apple Account belast met %@ per jaar, tenzij je minstens 24 uur vóór het einde van de proefperiode opzegt. Beheer of beëindig het abonnement via Instellingen > Apple Account > Abonnementen."
+  },
   "981b6537d90062639b33": {
     "origin": "editorial",
     "reason": "Dutch interface with standard chess and Apple terminology.",
@@ -3771,6 +3785,13 @@
     "reviewedAt": "2026-12-09T15:54:33.559834+00:00",
     "source": "The analysis was canceled.",
     "translation": "De analyse werd geannuleerd."
+  },
+  "b843d9ce8392dd9b65d0": {
+    "origin": "editorial",
+    "reason": "Disclose the eligible yearly introductory offer and annual renewal price.",
+    "reviewedAt": "2026-12-09T00:00:00Z",
+    "source": "Start Free Trial",
+    "translation": "Start de gratis proefperiode"
   },
   "b8c7d4197ddc1b726a76": {
     "origin": "OPUS English to Dutch, editorial review",

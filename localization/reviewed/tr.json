@@ -1623,6 +1623,13 @@
     "source": "Stop move animation",
     "translation": "Hamle animasyonunu durdur"
   },
+  "48162f937f1117d89bdc": {
+    "origin": "editorial",
+    "reason": "Disclose the eligible yearly introductory offer and annual renewal price.",
+    "reviewedAt": "2026-12-09T00:00:00Z",
+    "source": "7 days free, then %@/year",
+    "translation": "7 gün ücretsiz, ardından yılda %@"
+  },
   "48472222ea39617f8bb3": {
     "origin": "manual",
     "reason": "English button capitalization only; retained reviewed native wording.",
@@ -3375,6 +3382,13 @@
     "source": "Open Settings",
     "translation": "Ayarları Aç"
   },
+  "981598a7f7276138c432": {
+    "origin": "editorial",
+    "reason": "Disclose the eligible yearly introductory offer and annual renewal price.",
+    "reviewedAt": "2026-12-09T00:00:00Z",
+    "source": "After 7 days, your Apple Account is charged %@ per year unless you cancel at least 24 hours before the trial ends. Manage or cancel in Settings > Apple Account > Subscriptions.",
+    "translation": "Deneme sona ermeden en az 24 saat önce iptal etmezsen 7 günün ardından Apple Hesabından yıllık %@ alınır. Aboneliği Ayarlar > Apple Hesabı > Abonelikler bölümünden yönetebilir veya iptal edebilirsin."
+  },
   "981b6537d90062639b33": {
     "origin": "manual-reviewed",
     "reason": "Reviewed history, saved-result reuse, clearer deeper-search feedback, Watch errors, and move-playback copy for meaning, chess terminology, target-language capitalization, placeholders, and compact layout.",
@@ -4049,6 +4063,13 @@
     "reviewedAt": "2026-10-15T02:38:08.607130+00:00",
     "source": "The analysis was canceled.",
     "translation": "Analiz iptal edildi."
+  },
+  "b843d9ce8392dd9b65d0": {
+    "origin": "editorial",
+    "reason": "Disclose the eligible yearly introductory offer and annual renewal price.",
+    "reviewedAt": "2026-12-09T00:00:00Z",
+    "source": "Start Free Trial",
+    "translation": "Ücretsiz Denemeyi Başlat"
   },
   "b8c7d4197ddc1b726a76": {
     "origin": "manual",

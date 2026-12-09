@@ -1498,6 +1498,13 @@
     "source": "Stop move animation",
     "translation": "Parar animação da jogada"
   },
+  "48162f937f1117d89bdc": {
+    "origin": "editorial",
+    "reason": "Disclose the eligible yearly introductory offer and annual renewal price.",
+    "reviewedAt": "2026-12-09T00:00:00Z",
+    "source": "7 days free, then %@/year",
+    "translation": "7 dias grátis, depois %@ por ano"
+  },
   "48472222ea39617f8bb3": {
     "reason": "English button capitalization only; retained reviewed native wording.",
     "reviewedAt": "2026-12-01T02:55:03.368584+00:00",
@@ -3204,6 +3211,13 @@
     "source": "Open Settings",
     "translation": "Abrir Ajustes"
   },
+  "981598a7f7276138c432": {
+    "origin": "editorial",
+    "reason": "Disclose the eligible yearly introductory offer and annual renewal price.",
+    "reviewedAt": "2026-12-09T00:00:00Z",
+    "source": "After 7 days, your Apple Account is charged %@ per year unless you cancel at least 24 hours before the trial ends. Manage or cancel in Settings > Apple Account > Subscriptions.",
+    "translation": "Após 7 dias, sua Conta Apple será cobrada em %@ por ano, a menos que você cancele pelo menos 24 horas antes do fim do teste. Gerencie ou cancele em Ajustes > Conta Apple > Assinaturas."
+  },
   "981b6537d90062639b33": {
     "origin": "manual-reviewed",
     "reason": "Reviewed history, saved-result reuse, clearer deeper-search feedback, Watch errors, and move-playback copy for meaning, chess terminology, target-language capitalization, placeholders, and compact layout.",
@@ -3858,6 +3872,13 @@
     "reviewedAt": "2026-10-15T02:38:56.540056+00:00",
     "source": "The analysis was canceled.",
     "translation": "A análise foi cancelada."
+  },
+  "b843d9ce8392dd9b65d0": {
+    "origin": "editorial",
+    "reason": "Disclose the eligible yearly introductory offer and annual renewal price.",
+    "reviewedAt": "2026-12-09T00:00:00Z",
+    "source": "Start Free Trial",
+    "translation": "Iniciar teste grátis"
   },
   "b8c7d4197ddc1b726a76": {
     "reason": "Editorial review of the DeepL draft: chess terminology, Apple interface language, or runtime-value grammar.",
