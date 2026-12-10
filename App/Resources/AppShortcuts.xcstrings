@@ -125,6 +125,17 @@
             ]
           }
         },
+        "sv": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Hitta bästa draget med ${applicationName}",
+              "Hitta bästa draget i ${applicationName}",
+              "Få bästa draget från ${applicationName}",
+              "${applicationName}, hitta bästa draget"
+            ]
+          }
+        },
         "tr": {
           "stringSet": {
             "state": "translated",

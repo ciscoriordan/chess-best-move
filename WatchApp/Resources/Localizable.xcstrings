@@ -72,6 +72,12 @@
             "value": "Após a jogada"
           }
         },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Efter draget"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -195,6 +201,12 @@
             "value": "O tempo da análise se esgotou"
           }
         },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analysen tog för lång tid"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -270,6 +282,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Analisar última"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analysera senaste"
           }
         },
         "tr": {
@@ -349,6 +367,12 @@
             "value": "Analisar última captura"
           }
         },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analysera senaste skärmbilden"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -424,6 +448,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Analisar captura"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analysera skärmbild"
           }
         },
         "tr": {
@@ -503,6 +533,12 @@
             "value": "Analisando no iPhone…"
           }
         },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyserar på iPhone…"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -578,6 +614,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Melhor lance"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bästa draget"
           }
         },
         "tr": {
@@ -657,6 +699,12 @@
             "value": "Vez das pretas"
           }
         },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Svart vid draget"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -734,6 +782,12 @@
             "value": "Ambos"
           }
         },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Båda"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -808,6 +862,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Confira a posição no iPhone"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kontrollera ställningen på iPhone"
           }
         },
         "tr": {
@@ -887,6 +947,12 @@
             "value": "Xeque-mate"
           }
         },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schackmatt"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -963,6 +1029,12 @@
             "value": "Notação de xadrez"
           }
         },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schacknotation"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1037,6 +1109,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Fechar"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stäng"
           }
         },
         "tr": {
@@ -1116,6 +1194,12 @@
             "value": "Conectando ao iPhone…"
           }
         },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ansluter till iPhone…"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1192,6 +1276,12 @@
             "value": "Não foi possível analisar"
           }
         },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kunde inte analysera"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1266,6 +1356,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Não foi possível conectar ao iPhone"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kunde inte nå iPhone"
           }
         },
         "tr": {
@@ -1345,6 +1441,12 @@
             "value": "Não foi possível acessar o app do iPhone. Verifique a conexão e abra Chess Best Next Move uma vez no iPhone."
           }
         },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kunde inte nå appen på iPhone. Kontrollera anslutningen och öppna Chess Best Next Move på iPhone en gång."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1421,6 +1523,12 @@
             "value": "Ampliar o tabuleiro"
           }
         },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Förstora schackbrädet"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1495,6 +1603,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tabuleiro ampliado"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Förstorat schackbräde"
           }
         },
         "tr": {
@@ -1574,6 +1688,12 @@
             "value": "Para problemas, estudo e análise de partidas."
           }
         },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "För pussel, studier och att granska partier."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1648,6 +1768,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Movendo…"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spelar upp draget…"
           }
         },
         "tr": {
@@ -1726,6 +1852,12 @@
             "value": "Novas posições usam uma análise ou acesso Pro."
           }
         },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nya ställningar använder en analys eller Pro-åtkomst."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1802,6 +1934,12 @@
             "value": "Nenhuma análise restante"
           }
         },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inga analyser kvar"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1876,6 +2014,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nenhum tabuleiro encontrado"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inget schackbräde hittades"
           }
         },
         "tr": {
@@ -2001,6 +2145,12 @@
             "value": "Nenhuma captura encontrada"
           }
         },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingen skärmbild hittades"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -2076,6 +2226,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nenhuma análise restante. Abra Chess Best Next Move no iPhone para obter Pro ou mais análises."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inga analyser kvar. Öppna Chess Best Next Move på iPhone för Pro eller fler analyser."
           }
         },
         "tr": {
@@ -2155,6 +2311,12 @@
             "value": "Nenhum tabuleiro nítido encontrado. Faça uma captura do tabuleiro inteiro."
           }
         },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inget tydligt schackbräde hittades. Ta en skärmbild som visar hela brädet."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -2229,6 +2391,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nenhuma captura de tela foi encontrada na fototeca do iPhone. Faça uma captura e toque em Analisar novamente."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingen skärmbild hittades i bildbiblioteket på din iPhone. Ta en skärmbild och tryck sedan på Analysera igen."
           }
         },
         "tr": {
@@ -2308,6 +2476,12 @@
             "value": "Abra Chess Best Next Move no iPhone e permita acesso completo às Fotos para ler novas capturas."
           }
         },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öppna Chess Best Next Move på iPhone och tillåt fullständig åtkomst till Bilder för att läsa nya skärmbilder."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -2383,6 +2557,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Abra a análise de capturas no Watch."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öppna skärmbildsanalys på din Apple Watch."
           }
         },
         "tr": {
@@ -2462,6 +2642,12 @@
             "value": "Linguagem simples"
           }
         },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Med ord"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -2537,6 +2723,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Prévia"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Förhandsvisning"
           }
         },
         "tr": {
@@ -2616,6 +2808,12 @@
             "value": "Resultado anterior"
           }
         },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Föregående resultat"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -2691,6 +2889,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Reconectar"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Återanslut"
           }
         },
         "tr": {
@@ -2770,6 +2974,12 @@
             "value": "Captura"
           }
         },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skärmbild"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -2846,6 +3056,12 @@
             "value": "Mostra o tabuleiro em tela cheia e anima a jogada. Toque novamente para voltar."
           }
         },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visar brädet i helskärm och spelar upp draget. Tryck igen för att gå tillbaka."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -2920,6 +3136,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Mostra o tabuleiro em tela cheia. Toque novamente para voltar."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visar brädet i helskärm. Tryck igen för att gå tillbaka."
           }
         },
         "tr": {
@@ -2999,6 +3221,12 @@
             "value": "Afogamento"
           }
         },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Patt"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -3073,6 +3301,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Posição inicial"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utgångsställning"
           }
         },
         "tr": {
@@ -3199,6 +3433,12 @@
             "value": "Modo discreto"
           }
         },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diskret läge"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -3274,6 +3514,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Faça uma nova captura no iPhone e toque em Analisar em até 30 segundos."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ta en ny skärmbild på iPhone och tryck på Analysera senaste inom 30 sekunder."
           }
         },
         "tr": {
@@ -3353,6 +3599,12 @@
             "value": "Primeiro, faça uma nova captura no iPhone."
           }
         },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ta en ny skärmbild på iPhone först."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -3427,6 +3679,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Toque para voltar ao resultado."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tryck för att återgå till resultatet."
           }
         },
         "tr": {
@@ -3506,6 +3764,12 @@
             "value": "O app do iPhone está ocupado. Saia do Chess Best Next Move no iPhone e tente novamente."
           }
         },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appen på iPhone är upptagen. Låt Chess Best Next Move vara öppet på iPhone och försök igen."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -3580,6 +3844,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "O iPhone não terminou a tempo. Abra Chess Best Next Move no iPhone uma vez e tente novamente."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone hann inte klart i tid. Öppna Chess Best Next Move på iPhone en gång och försök igen."
           }
         },
         "tr": {
@@ -3659,6 +3929,12 @@
             "value": "O iPhone não terminou a tempo. Abra o app uma vez e tente de novo com uma nova captura."
           }
         },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone klarade inte av det i tid. Öppna den en gång, och försök sedan igen med en ny skärmbild."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -3733,6 +4009,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "A jogada se repete. Toque para voltar ao resultado."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Draget spelas upp igen. Tryck för att gå tillbaka till resultatet."
           }
         },
         "tr": {
@@ -3812,6 +4094,12 @@
             "value": "Esta posição precisa de confirmação. Abra a captura no Chess Best Next Move no iPhone."
           }
         },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Den här ställningen behöver bekräftelse. Öppna skärmbilden i Chess Best Next Move på iPhone."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -3886,6 +4174,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tentar novamente"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Försök igen"
           }
         },
         "tr": {
@@ -3965,6 +4259,12 @@
             "value": "Usa uma análise ou Pro. A nova análise pode ser gratuita."
           }
         },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Använder en analys eller Pro-åtkomst. Ny analys kan vara gratis."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -4042,6 +4342,12 @@
             "value": "Usa a captura de tela mais recente do iPhone."
           }
         },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Använder din senaste skärmbild på iPhone."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -4117,6 +4423,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Vez das brancas"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vit vid draget"
           }
         },
         "tr": {
@@ -4260,6 +4572,12 @@
             "value": "O iPhone não conseguiu concluir a análise. Tente novamente."
           }
         },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Din iPhone kunde inte slutföra analysen. Försök igen."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -4336,6 +4654,12 @@
             "value": "O iPhone está ocupado"
           }
         },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone är upptagen"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -4410,6 +4734,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Configure o iPhone"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ställ in på iPhone först"
           }
         },
         "tr": {
