@@ -200,8 +200,13 @@ internal class PlayBilling(context: Context, private val scope: CoroutineScope) 
         val options = product.subscriptionOfferDetails.orEmpty().filter { it.basePlanId == baseId }
         val trial = options.firstOrNull {
             val phases = it.pricingPhases.pricingPhaseList
-            it.offerId == "trial-7d" && phases.size == 2 && phases.first().priceAmountMicros == 0L &&
-                phases.first().billingPeriod in setOf("P7D", "P1W") && phases.first().billingCycleCount == 1
+            if (it.offerId != "trial-7d" || phases.size != 2) return@firstOrNull false
+            val free = phases.first()
+            free.priceAmountMicros == 0L && free.billingPeriod in setOf("P7D", "P1W") && when (free.recurrenceMode) {
+                ProductDetails.RecurrenceMode.NON_RECURRING -> true
+                ProductDetails.RecurrenceMode.FINITE_RECURRING -> free.billingCycleCount == 1
+                else -> false
+            }
         }
         val selected = trial ?: options.firstOrNull { it.offerId == null } ?: return null
         val billed = selected.pricingPhases.pricingPhaseList.lastOrNull() ?: return null
