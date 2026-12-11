@@ -1,0 +1,1561 @@
+{
+ "name": "PieceClassifier",
+ "version": "1.1.0",
+ "interim": false,
+ "date": "2026-09-17T13:08:05-05:00",
+ "weights_sha256": "46cc800c2eac568c36d86fcae69afd158f0d7fbf99ede72a6bc4895d4f17cb9d",
+ "mlmodelc_tree_sha256": "7706fdcfe7be99d87cc9af523a00af1db88f077a7e96803fed4f154d662d3a75",
+ "checkpoint": "training/runs/final/model.pt",
+ "checkpoint_sha256": "c99c1b4009c85447a6eac324c1a5b18ddff5bcc01d9e1e19a47fc9317ed0d47a",
+ "training_data_sha256": "a15f7a74973bfa3e535d1fb2b84274eae2763634d38310e0aa8f0d8c7bd4cc16",
+ "class_order": [
+  "empty",
+  "wP",
+  "wN",
+  "wB",
+  "wR",
+  "wQ",
+  "wK",
+  "bP",
+  "bN",
+  "bB",
+  "bR",
+  "bQ",
+  "bK"
+ ],
+ "input": {
+  "name": "squares",
+  "dtype": "float32",
+  "shape": [
+   64,
+   3,
+   64,
+   64
+  ],
+  "batch": "fixed at 64: the 64 cells of one board in display order; callers pad if they ever classify fewer",
+  "color": "RGB",
+  "range": [
+   0.0,
+   1.0
+  ],
+  "crop": "exactly one square cell of the detected board (no margin), resized to 64x64 with bilinear filtering"
+ },
+ "outputs": {
+  "logits": {
+   "dtype": "float32",
+   "shape": [
+    64,
+    13
+   ]
+  },
+  "highlight": {
+   "dtype": "float32",
+   "shape": [
+    64,
+    1
+   ],
+   "meaning": "logit > 0: the square carries a uniform tint (last move, selection, review color, mark)"
+  }
+ },
+ "coreml": {
+  "io": {
+   "inputs": [
+    {
+     "name": "squares",
+     "dtype": "float32",
+     "shape": [
+      64,
+      3,
+      64,
+      64
+     ]
+    }
+   ],
+   "outputs": [
+    {
+     "name": "logits",
+     "dtype": "float32",
+     "shape": [
+      64,
+      13
+     ]
+    },
+    {
+     "name": "highlight",
+     "dtype": "float32",
+     "shape": [
+      64,
+      1
+     ]
+    }
+   ]
+  },
+  "precision": "float16 weights and activations (ML program)",
+  "compute_units": "ALL",
+  "minimum_deployment_target": "iOS17",
+  "coremltools": "9.0",
+  "torch": "2.14.0",
+  "coremlcompiler": "3600.25.1",
+  "notes": "One fixed input shape. On the Neural Engine Core ML can return logits as [1,1,64,13] and highlight as [1,1,64,1] (same values and element order; see coreml_parity.output_shapes), so consumers read outputs by element count.",
+  "shipped_metadata_scan": {
+   "strings_checked": 78,
+   "found": []
+  }
+ },
+ "architecture": {
+  "type": "ResNet (basic blocks), global average pool, linear heads",
+  "widths": [
+   24,
+   32,
+   64,
+   128,
+   192
+  ],
+  "blocks": [
+   1,
+   2,
+   2,
+   1
+  ],
+  "dropout": 0.1,
+  "params": 1264902
+ },
+ "training": {
+  "args": {
+   "train": [
+    "training/runs/data/train_squares",
+    "training/runs/data/train_screens",
+    "training/runs/data/train_extra_all"
+   ],
+   "val": [
+    "training/runs/data/val_id",
+    "training/runs/data/val_holdout"
+   ],
+   "out": "training/runs/final",
+   "epochs": 9.0,
+   "batch": 1024,
+   "lr": 0.003,
+   "wd": 0.05,
+   "label_smoothing": 0.05,
+   "hl_weight": 0.3,
+   "ema": 0.9995,
+   "warmup": 0.03,
+   "seed": 7,
+   "limit": 0,
+   "val_limit": 0,
+   "amp": false,
+   "widths": "24,32,64,128,192",
+   "blocks": "1,2,2,1",
+   "dropout": 0.1,
+   "eval_every": 1.0,
+   "hue_aug": 0.0,
+   "gray_aug": 0.0,
+   "erase_aug": 0.25
+  },
+  "steps": 23058,
+  "data": {
+   "crops": 2624000,
+   "sha256": "a15f7a74973bfa3e535d1fb2b84274eae2763634d38310e0aa8f0d8c7bd4cc16",
+   "dirs": [
+    "training/runs/data/train_squares",
+    "training/runs/data/train_screens",
+    "training/runs/data/train_extra_all"
+   ],
+   "class_counts": {
+    "empty": 1171180,
+    "wP": 149895,
+    "wN": 116589,
+    "wB": 117072,
+    "wR": 119237,
+    "wQ": 110005,
+    "wK": 113780,
+    "bP": 149573,
+    "bN": 116508,
+    "bB": 117567,
+    "bR": 118815,
+    "bQ": 110221,
+    "bK": 113558
+   },
+   "highlighted": 79807
+  }
+ },
+ "dataset_recipe": {
+  "generator": "training/render.py",
+  "crop_size": 64,
+  "assets": {
+   "tree_sha256": "2ce6d51e2d05352030a671f626f119c19a764677a54af7b1a89d3a7d71b2771f",
+   "files": 1452,
+   "counts": {
+    "chesscom_piece_sets": 39,
+    "chesscom_boards": 31,
+    "lichess_piece_sets": 38,
+    "lichess_boards": 23
+   }
+  },
+  "sets": {
+   "train_extra_all": {
+    "kind": "squares",
+    "args": {
+     "count": 8000,
+     "crop_jitter": 0.01,
+     "crop_size": 64,
+     "devices": [],
+     "exclude_boards": [],
+     "exclude_pieces": [],
+     "holdout_boards": [],
+     "holdout_mode": "exclude",
+     "holdout_pieces": [],
+     "include_lichess": true,
+     "jpeg_prob": 0.0,
+     "mode": "squares",
+     "piece_aug": 1.0,
+     "procedural_boards": 0.15,
+     "seed": 505,
+     "shard_size": 250,
+     "square_max": 180.0,
+     "square_min": 40.0,
+     "start_index": 0,
+     "theme_mode": "realistic"
+    },
+    "render_py_sha256": "a43cb6e4748c72b93c33cb4a1de6a9cad45b3d5877d6494016b21e9e960b0a3e",
+    "assets_tree_sha256": "2ce6d51e2d05352030a671f626f119c19a764677a54af7b1a89d3a7d71b2771f",
+    "squares_version": 6,
+    "generator_version": 1,
+    "boards": 8000,
+    "crops": 512000,
+    "shards": 32
+   },
+   "train_screens": {
+    "kind": "crops",
+    "args": {
+     "count": 3000,
+     "crop_jitter": 0.004,
+     "crop_size": 64,
+     "devices": [],
+     "exclude_boards": [],
+     "exclude_pieces": [],
+     "holdout_boards": [
+      "burled_wood",
+      "lichess_pink-pyramid",
+      "purple",
+      "sand",
+      "sky",
+      "stone"
+     ],
+     "holdout_mode": "exclude",
+     "holdout_pieces": [
+      "3d_plastic",
+      "gothic",
+      "lichess_fantasy",
+      "luca",
+      "maya",
+      "tigers"
+     ],
+     "include_lichess": true,
+     "jpeg_prob": 0.3,
+     "mode": "crops",
+     "piece_aug": 1.0,
+     "procedural_boards": 0.15,
+     "seed": 202,
+     "shard_size": 250,
+     "square_max": 180.0,
+     "square_min": 40.0,
+     "start_index": 0,
+     "theme_mode": "uniform"
+    },
+    "render_py_sha256": "a43cb6e4748c72b93c33cb4a1de6a9cad45b3d5877d6494016b21e9e960b0a3e",
+    "assets_tree_sha256": "2ce6d51e2d05352030a671f626f119c19a764677a54af7b1a89d3a7d71b2771f",
+    "squares_version": 6,
+    "generator_version": 1,
+    "screenshots": 3000,
+    "crops": 192000,
+    "shards": 12
+   },
+   "train_squares": {
+    "kind": "squares",
+    "args": {
+     "count": 30000,
+     "crop_jitter": 0.01,
+     "crop_size": 64,
+     "devices": [],
+     "exclude_boards": [],
+     "exclude_pieces": [],
+     "holdout_boards": [
+      "burled_wood",
+      "lichess_pink-pyramid",
+      "purple",
+      "sand",
+      "sky",
+      "stone"
+     ],
+     "holdout_mode": "exclude",
+     "holdout_pieces": [
+      "3d_plastic",
+      "gothic",
+      "lichess_fantasy",
+      "luca",
+      "maya",
+      "tigers"
+     ],
+     "include_lichess": true,
+     "jpeg_prob": 0.0,
+     "mode": "squares",
+     "piece_aug": 1.0,
+     "procedural_boards": 0.15,
+     "seed": 101,
+     "shard_size": 250,
+     "square_max": 180.0,
+     "square_min": 40.0,
+     "start_index": 0,
+     "theme_mode": "realistic"
+    },
+    "render_py_sha256": "a43cb6e4748c72b93c33cb4a1de6a9cad45b3d5877d6494016b21e9e960b0a3e",
+    "assets_tree_sha256": "2ce6d51e2d05352030a671f626f119c19a764677a54af7b1a89d3a7d71b2771f",
+    "squares_version": 6,
+    "generator_version": 1,
+    "boards": 30000,
+    "crops": 1920000,
+    "shards": 120
+   },
+   "val_holdout": {
+    "kind": "squares",
+    "args": {
+     "count": 1500,
+     "crop_jitter": 0.01,
+     "crop_size": 64,
+     "devices": [],
+     "exclude_boards": [
+      "burled_wood",
+      "lichess_pink-pyramid",
+      "sky"
+     ],
+     "exclude_pieces": [
+      "3d_plastic",
+      "lichess_fantasy",
+      "maya"
+     ],
+     "holdout_boards": [
+      "purple",
+      "sand",
+      "stone"
+     ],
+     "holdout_mode": "require",
+     "holdout_pieces": [
+      "gothic",
+      "luca",
+      "tigers"
+     ],
+     "include_lichess": true,
+     "jpeg_prob": 0.0,
+     "mode": "squares",
+     "piece_aug": 0.0,
+     "procedural_boards": 0.15,
+     "seed": 404,
+     "shard_size": 250,
+     "square_max": 180.0,
+     "square_min": 40.0,
+     "start_index": 0,
+     "theme_mode": "realistic"
+    },
+    "render_py_sha256": "a43cb6e4748c72b93c33cb4a1de6a9cad45b3d5877d6494016b21e9e960b0a3e",
+    "assets_tree_sha256": "2ce6d51e2d05352030a671f626f119c19a764677a54af7b1a89d3a7d71b2771f",
+    "squares_version": 6,
+    "generator_version": 1,
+    "boards": 1500,
+    "crops": 96000,
+    "shards": 6
+   },
+   "val_id": {
+    "kind": "squares",
+    "args": {
+     "count": 1000,
+     "crop_jitter": 0.01,
+     "crop_size": 64,
+     "devices": [],
+     "exclude_boards": [],
+     "exclude_pieces": [],
+     "holdout_boards": [
+      "burled_wood",
+      "lichess_pink-pyramid",
+      "purple",
+      "sand",
+      "sky",
+      "stone"
+     ],
+     "holdout_mode": "exclude",
+     "holdout_pieces": [
+      "3d_plastic",
+      "gothic",
+      "lichess_fantasy",
+      "luca",
+      "maya",
+      "tigers"
+     ],
+     "include_lichess": true,
+     "jpeg_prob": 0.0,
+     "mode": "squares",
+     "piece_aug": 1.0,
+     "procedural_boards": 0.15,
+     "seed": 303,
+     "shard_size": 250,
+     "square_max": 180.0,
+     "square_min": 40.0,
+     "start_index": 0,
+     "theme_mode": "realistic"
+    },
+    "render_py_sha256": "a43cb6e4748c72b93c33cb4a1de6a9cad45b3d5877d6494016b21e9e960b0a3e",
+    "assets_tree_sha256": "2ce6d51e2d05352030a671f626f119c19a764677a54af7b1a89d3a7d71b2771f",
+    "squares_version": 6,
+    "generator_version": 1,
+    "boards": 1000,
+    "crops": 64000,
+    "shards": 4
+   },
+   "val_sealed": {
+    "kind": "squares",
+    "args": {
+     "count": 1500,
+     "crop_jitter": 0.01,
+     "crop_size": 64,
+     "devices": [],
+     "exclude_boards": [
+      "purple",
+      "sand",
+      "stone"
+     ],
+     "exclude_pieces": [
+      "gothic",
+      "luca",
+      "tigers"
+     ],
+     "holdout_boards": [
+      "burled_wood",
+      "lichess_pink-pyramid",
+      "sky"
+     ],
+     "holdout_mode": "require",
+     "holdout_pieces": [
+      "3d_plastic",
+      "lichess_fantasy",
+      "maya"
+     ],
+     "include_lichess": true,
+     "jpeg_prob": 0.0,
+     "mode": "squares",
+     "piece_aug": 0.0,
+     "procedural_boards": 0.15,
+     "seed": 606,
+     "shard_size": 250,
+     "square_max": 180.0,
+     "square_min": 40.0,
+     "start_index": 0,
+     "theme_mode": "realistic"
+    },
+    "render_py_sha256": "a43cb6e4748c72b93c33cb4a1de6a9cad45b3d5877d6494016b21e9e960b0a3e",
+    "assets_tree_sha256": "2ce6d51e2d05352030a671f626f119c19a764677a54af7b1a89d3a7d71b2771f",
+    "squares_version": 6,
+    "generator_version": 1,
+    "boards": 1500,
+    "crops": 96000,
+    "shards": 6
+   }
+  },
+  "development_holdout": {
+   "boards": "purple,stone,sand",
+   "pieces": "gothic,tigers,luca",
+   "note": "used to choose renderer and training settings since round 1; not a measure of unseen art"
+  },
+  "sealed_holdout": {
+   "boards": "burled_wood,sky,lichess_pink-pyramid",
+   "pieces": "maya,3d_plastic,lichess_fantasy",
+   "note": "defined 2026-09-17; evaluated only by the eval_sealed stage"
+  },
+  "holdout_model": {
+   "train": [
+    "train_squares",
+    "train_screens"
+   ],
+   "epochs": 10,
+   "batch": 1024,
+   "lr": 0.003,
+   "ema": 0.9995,
+   "seed": 7,
+   "hue_aug": 0,
+   "gray_aug": 0,
+   "erase_aug": 0.25
+  },
+  "final_model": {
+   "train": [
+    "train_squares",
+    "train_screens",
+    "train_extra_all"
+   ],
+   "epochs": 9,
+   "batch": 1024,
+   "lr": 0.003,
+   "ema": 0.9995,
+   "seed": 7,
+   "hue_aug": 0,
+   "gray_aug": 0,
+   "erase_aug": 0.25
+  }
+ },
+ "environment": {
+  "python": "3.12.14",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "macos": "26.6.2",
+  "macos_build": "25G83",
+  "machine": "Apple M5 Max",
+  "rsvg_convert": "rsvg-convert version 2.62.3\n\nlibraries used:\n  cairo 1.18.4\n  pango 1.58.0\n  harfbuzz 14.3.0\n  fontconfig 2.18.2",
+  "coremlcompiler": "3600.25.1",
+  "pip_freeze": [
+   "attrs==26.1.0",
+   "cattrs==26.2.0",
+   "certifi==2026.7.22",
+   "charset-normalizer==3.5.1",
+   "chess==1.11.2",
+   "coremltools==9.0",
+   "filelock==3.32.6",
+   "fsspec==2026.7.0",
+   "idna==3.19",
+   "Jinja2==3.1.6",
+   "MarkupSafe==3.0.3",
+   "mpmath==1.3.0",
+   "networkx==3.6.1",
+   "numpy==2.5.3",
+   "opencv-python-headless==5.0.0.93",
+   "packaging==26.3",
+   "pillow==12.3.0",
+   "pip==26.2.1",
+   "protobuf==7.36.1",
+   "pyaml==26.7.0",
+   "python-chess==1.999",
+   "PyYAML==6.0.3",
+   "requests==2.34.2",
+   "setuptools==84.0.0",
+   "sympy==1.14.0",
+   "torch==2.14.0",
+   "torchvision==0.29.0",
+   "tqdm==4.70.1",
+   "typing_extensions==4.16.0",
+   "urllib3==2.7.0"
+  ],
+  "scripts_sha256": {
+   "render.py": "a43cb6e4748c72b93c33cb4a1de6a9cad45b3d5877d6494016b21e9e960b0a3e",
+   "make_stress_sets.py": "13fd64f8f33c800aa538987eecceb59d5d9d5c4fea90efa07ce2ab7b2e57aa49",
+   "classifier_model.py": "08019c65f74d1396808ff982af3fedc29d92f6a9c3badb497781e324e8d3a27a",
+   "train.py": "c78dd8ea52c5676f5173654bce528466dfad7ac5457b00ef7f8f75a4e62601f8",
+   "evaluate.py": "198d423630e295f7c6e07654d2dee741d21bf1869818dc222b6633139f2154c9",
+   "export_coreml.py": "d01232558025b092a015879ea5567199fd9b3cccce8b13a90d2c339c9c2671c0",
+   "provenance.py": "4d71ecb0bcadef34dce319c203df96ad256f6ed36980ba400001c6c583f00d99",
+   "gate.py": "9aefba27961cd34a03fd3edca9710cb8916d2673b643a67230b248f03cba5b2a",
+   "train_pipeline.sh": "c2946f2121e7af22cdae7cc8d2b440c7653038ba034ac649148565c515f4a85c",
+   "requirements.txt": "cc13f0d1c7bac2e38bf2b46318e359f8bfbbfdcadf80f4f4947277186397c154",
+   "fetch_assets.py": "5b6ca0e787701ab2886ec2aac8d809c4da71904387981c8d6e08588338aac750"
+  },
+  "fonts_sha256": {
+   "/System/Library/Fonts/SFNS.ttf": "2bfd40dc72e6759e248f82a52a40d551338979fffc9b5c070e685b4b7ad19e66",
+   "/System/Library/Fonts/Helvetica.ttc": "25eceb458d4baf628ee0b6a135a9f8ac5ec7b2826646720834bd2bf00dfc825a",
+   "/Library/Fonts/Arial.ttf": null,
+   "/System/Library/Fonts/SFCompact.ttf": "d31b77f0eecedab8bd990e969817c5d332576e422a3ad69072f8e4c530484d92",
+   "/System/Library/Fonts/Supplemental/Arial Bold.ttf": "d72db21f9242aedd6b917d8549ad5921766b24d5f8d0becfda2ff4c620b3c2e0",
+   "/System/Library/Fonts/Supplemental/Verdana Bold.ttf": "480f66b66430bdfa6e9a2199e4bf8f79d915221e60d58e7a32b4ff50645de2e0",
+   "/System/Library/Fonts/Supplemental/Tahoma Bold.ttf": "fc1863ab504b9c160abaa12b92296363db72f5b759311982510a85fe2aa9ff4f",
+   "/System/Library/Fonts/Supplemental/Trebuchet MS Bold.ttf": "c7df0daa11665420461614fc22682c687852b2e1cf5c6ff9188096f5d2a8d0b2",
+   "/System/Library/Fonts/Supplemental/Georgia Bold.ttf": "1cfa9abd55be746c798c22ef4eba88fce82257934897404be2dae53ed0a4142a",
+   "/System/Library/Fonts/Menlo.ttc": "dc256e0b39c2a6fec947129d421fef41b8b429f58f9b6e5d1b148c87f775c1f6"
+  },
+  "assets": {
+   "tree_sha256": "2ce6d51e2d05352030a671f626f119c19a764677a54af7b1a89d3a7d71b2771f",
+   "file_count": 1452,
+   "counts": {
+    "chesscom_piece_sets": 39,
+    "chesscom_boards": 31,
+    "lichess_piece_sets": 38,
+    "lichess_boards": 23
+   },
+   "lock_file": "training/assets.lock.json",
+   "lock_matches": true
+  }
+ },
+ "metrics": {
+  "final": {
+   "checkpoint": "training/runs/final/model.pt",
+   "sets": {
+    "val_id": {
+     "acc": 0.996859375,
+     "errors": 201,
+     "n": 64000,
+     "per_class_acc": {
+      "empty": 1.0,
+      "wP": 0.9966583124477861,
+      "wN": 0.9944787268593699,
+      "wB": 0.997698882314267,
+      "wR": 0.9933927981499835,
+      "wQ": 0.9968804159445407,
+      "wK": 0.9947643979057592,
+      "bP": 0.9919265033407573,
+      "bN": 0.9916666666666667,
+      "bB": 0.9955099422706863,
+      "bR": 0.99424,
+      "bQ": 0.9938144329896907,
+      "bK": 0.9946200403496974
+     },
+     "highlight": {
+      "acc": 0.98071875,
+      "n_pos": 1968,
+      "recall": 0.4878048780487805,
+      "false_pos_rate": 0.0036432808872839824
+     },
+     "board_level": {
+      "boards": 1000,
+      "boards_exact": 0.945,
+      "wrong_boards": 55,
+      "wrong_squares_per_wrong_board": 3.6545454545454548,
+      "confident_wrong_boards": {
+       "0.5": 27,
+       "0.8": 4,
+       "0.9": 2
+      },
+      "confident_wrong_board_rate": {
+       "0.5": 0.027,
+       "0.8": 0.004,
+       "0.9": 0.002
+      },
+      "confident_square_errors": {
+       "0.5": 176,
+       "0.8": 71,
+       "0.9": 27
+      }
+     },
+     "by_piece_set_boards_exact": {
+      "lichess_horsey": 0.6,
+      "3d_chesskid": 0.6363636363636364,
+      "nature": 0.75,
+      "lichess_totoy": 0.7777777777777778,
+      "lichess_firi": 0.8,
+      "lichess_kiwen-suwi": 0.8181818181818181,
+      "ocean": 0.8181818181818181,
+      "3d_staunton": 0.8333333333333334,
+      "lichess_caliente": 0.8333333333333334,
+      "8_bit": 0.8461538461538461,
+      "lichess_riohacha": 0.8666666666666667,
+      "club": 0.875,
+      "lichess_kosal": 0.8888888888888888,
+      "bases": 0.8947368421052632,
+      "lichess_gioco": 0.9,
+      "neon": 0.9,
+      "lichess_dubrovny": 0.9090909090909091,
+      "lichess_minimal-warmth": 0.9090909090909091,
+      "lichess_merida": 0.9166666666666666,
+      "lichess_cardinal": 0.9230769230769231,
+      "lichess_celtic": 0.9230769230769231,
+      "lichess_leipzig": 0.9230769230769231,
+      "lichess_monarchy": 0.9333333333333333,
+      "lichess_pirouetti": 0.9333333333333333,
+      "lichess_tatiana": 0.9333333333333333,
+      "sky": 0.9333333333333333,
+      "lichess_anarcandy": 0.9375,
+      "lichess_california": 0.9375,
+      "tournament": 0.9375,
+      "glass": 0.9411764705882353,
+      "neo": 0.9712230215827338,
+      "3d_wood": 1.0,
+      "alpha": 1.0,
+      "book": 1.0,
+      "bubblegum": 1.0,
+      "cases": 1.0,
+      "chesskid": 1.0,
+      "classic": 1.0,
+      "condal": 1.0,
+      "dash": 1.0,
+      "game_room": 1.0,
+      "graffiti": 1.0,
+      "icy_sea": 1.0,
+      "lichess_alpha": 1.0,
+      "lichess_cburnett": 1.0,
+      "lichess_chess7": 1.0,
+      "lichess_chessnut": 1.0,
+      "lichess_companion": 1.0,
+      "lichess_cooke": 1.0,
+      "lichess_fresca": 1.0,
+      "lichess_governor": 1.0,
+      "lichess_icpieces": 1.0,
+      "lichess_maestro": 1.0,
+      "lichess_mpchess": 1.0,
+      "lichess_papercut": 1.0,
+      "lichess_pixel": 1.0,
+      "lichess_reillycraig": 1.0,
+      "lichess_rhosgfx": 1.0,
+      "lichess_spatial": 1.0,
+      "lichess_staunty": 1.0,
+      "lichess_xkcd": 1.0,
+      "light": 1.0,
+      "lolz": 1.0,
+      "marble": 1.0,
+      "metal": 1.0,
+      "modern": 1.0,
+      "neo_wood": 1.0,
+      "newspaper": 1.0,
+      "space": 1.0,
+      "vintage": 1.0,
+      "wood": 1.0
+     },
+     "by_board_boards_exact": {
+      "dash": 0.7692307692307692,
+      "glass": 0.8095238095238095,
+      "icy_sea": 0.8181818181818181,
+      "lichess_green-plastic": 0.8235294117647058,
+      "lichess_marble": 0.8461538461538461,
+      "blue": 0.8666666666666667,
+      "lichess_grey": 0.875,
+      "lichess_blue-marble": 0.8888888888888888,
+      "lichess_olive": 0.8947368421052632,
+      "lolz": 0.8947368421052632,
+      "lichess_canvas2": 0.9,
+      "orange": 0.9166666666666666,
+      "checkers": 0.9230769230769231,
+      "lichess_green": 0.9230769230769231,
+      "lichess_wood2": 0.9230769230769231,
+      "red": 0.9230769230769231,
+      "lichess_maple2": 0.9285714285714286,
+      "green": 0.9333333333333333,
+      "marble": 0.9333333333333333,
+      "lichess_blue": 0.9375,
+      "overlay": 0.9375,
+      "translucent": 0.9375,
+      "graffiti": 0.9411764705882353,
+      "lichess_purple": 0.9411764705882353,
+      "procedural": 0.9415584415584416,
+      "tournament": 0.9523809523809523,
+      "8_bit": 1.0,
+      "bases": 1.0,
+      "brown": 1.0,
+      "bubblegum": 1.0,
+      "dark_wood": 1.0,
+      "lichess_blue2": 1.0,
+      "lichess_blue3": 1.0,
+      "lichess_brown": 1.0,
+      "lichess_ic": 1.0,
+      "lichess_leather": 1.0,
+      "lichess_maple": 1.0,
+      "lichess_metal": 1.0,
+      "lichess_purple-diag": 1.0,
+      "lichess_wood": 1.0,
+      "lichess_wood3": 1.0,
+      "lichess_wood4": 1.0,
+      "light": 1.0,
+      "metal": 1.0,
+      "neon": 1.0,
+      "newspaper": 1.0,
+      "parchment": 1.0,
+      "tan": 1.0,
+      "walnut": 1.0
+     }
+    },
+    "synthetic_screens": {
+     "pil": {
+      "acc": 1.0,
+      "errors": 0,
+      "n": 19200,
+      "images_all_correct": 300,
+      "images": 300,
+      "per_class_acc": {
+       "empty": 1.0,
+       "wP": 1.0,
+       "wN": 1.0,
+       "wB": 1.0,
+       "wR": 1.0,
+       "wQ": 1.0,
+       "wK": 1.0,
+       "bP": 1.0,
+       "bN": 1.0,
+       "bB": 1.0,
+       "bR": 1.0,
+       "bQ": 1.0,
+       "bK": 1.0
+      },
+      "highlight": {
+       "acc_excluding_marks_premoves": 0.9989055089383436,
+       "recall": 0.9634146341463414,
+       "false_pos_rate": 0.0,
+       "n_pos": 574
+      }
+     },
+     "cv2": {
+      "acc": 1.0,
+      "errors": 0,
+      "n": 19200,
+      "images_all_correct": 300,
+      "images": 300,
+      "per_class_acc": {
+       "empty": 1.0,
+       "wP": 1.0,
+       "wN": 1.0,
+       "wB": 1.0,
+       "wR": 1.0,
+       "wQ": 1.0,
+       "wK": 1.0,
+       "bP": 1.0,
+       "bN": 1.0,
+       "bB": 1.0,
+       "bR": 1.0,
+       "bQ": 1.0,
+       "bK": 1.0
+      },
+      "highlight": {
+       "acc_excluding_marks_premoves": 0.9979152551206546,
+       "recall": 0.9303135888501742,
+       "false_pos_rate": 0.0,
+       "n_pos": 574
+      }
+     }
+    },
+    "real_screens": {
+     "pil": {
+      "acc": 0.9987582781456954,
+      "errors": 12,
+      "n": 9664,
+      "images_all_correct": 149,
+      "images": 151,
+      "per_class_acc": {
+       "empty": 0.9998583368749114,
+       "wP": 1.0,
+       "wN": 1.0,
+       "wB": 1.0,
+       "wR": 1.0,
+       "wQ": 1.0,
+       "wK": 1.0,
+       "bP": 0.9870967741935484,
+       "bN": 1.0,
+       "bB": 0.9920634920634921,
+       "bR": 0.9941860465116279,
+       "bQ": 0.9906542056074766,
+       "bK": 1.0
+      },
+      "highlight": {
+       "acc_excluding_marks_premoves": 0.9784768211920529,
+       "recall": 0.5,
+       "false_pos_rate": 0.008607863974495217,
+       "n_pos": 254
+      }
+     },
+     "cv2": {
+      "acc": 0.9985513245033113,
+      "errors": 14,
+      "n": 9664,
+      "images_all_correct": 147,
+      "images": 151,
+      "per_class_acc": {
+       "empty": 0.9997166737498229,
+       "wP": 1.0,
+       "wN": 1.0,
+       "wB": 1.0,
+       "wR": 1.0,
+       "wQ": 1.0,
+       "wK": 0.9933774834437086,
+       "bP": 0.9870967741935484,
+       "bN": 1.0,
+       "bB": 0.9920634920634921,
+       "bR": 0.9941860465116279,
+       "bQ": 0.9906542056074766,
+       "bK": 1.0
+      },
+      "highlight": {
+       "acc_excluding_marks_premoves": 0.9723716887417219,
+       "recall": 0.48031496062992124,
+       "false_pos_rate": 0.014346439957492029,
+       "n_pos": 254
+      }
+     }
+    }
+   }
+  },
+  "holdout_check": {
+   "checkpoint": "training/runs/holdout/model.pt",
+   "sets": {
+    "val_id": {
+     "acc": 0.996890625,
+     "errors": 199,
+     "n": 64000,
+     "per_class_acc": {
+      "empty": 1.0,
+      "wP": 0.9955444165970482,
+      "wN": 0.9957778499512829,
+      "wB": 0.9970414201183432,
+      "wR": 0.9940535183349851,
+      "wQ": 0.9958405545927209,
+      "wK": 0.9947643979057592,
+      "bP": 0.9899777282850779,
+      "bN": 0.9936666666666667,
+      "bB": 0.994868505452213,
+      "bR": 0.99488,
+      "bQ": 0.9934707903780069,
+      "bK": 0.9969737726967047
+     },
+     "highlight": {
+      "acc": 0.980078125,
+      "n_pos": 1968,
+      "recall": 0.4684959349593496,
+      "false_pos_rate": 0.003691643022955894
+     },
+     "board_level": {
+      "boards": 1000,
+      "boards_exact": 0.935,
+      "wrong_boards": 65,
+      "wrong_squares_per_wrong_board": 3.0615384615384613,
+      "confident_wrong_boards": {
+       "0.5": 44,
+       "0.8": 6,
+       "0.9": 2
+      },
+      "confident_wrong_board_rate": {
+       "0.5": 0.044,
+       "0.8": 0.006,
+       "0.9": 0.002
+      },
+      "confident_square_errors": {
+       "0.5": 183,
+       "0.8": 74,
+       "0.9": 34
+      }
+     },
+     "by_piece_set_boards_exact": {
+      "3d_chesskid": 0.5454545454545454,
+      "lichess_horsey": 0.6,
+      "3d_staunton": 0.6666666666666667,
+      "8_bit": 0.7692307692307692,
+      "lichess_totoy": 0.7777777777777778,
+      "lichess_pirouetti": 0.8,
+      "lichess_riohacha": 0.8,
+      "nature": 0.8,
+      "marble": 0.8181818181818181,
+      "lichess_caliente": 0.8333333333333334,
+      "lichess_firi": 0.8666666666666667,
+      "club": 0.875,
+      "3d_wood": 0.8888888888888888,
+      "bases": 0.8947368421052632,
+      "lichess_gioco": 0.9,
+      "lichess_xkcd": 0.9,
+      "neon": 0.9,
+      "lichess_kiwen-suwi": 0.9090909090909091,
+      "lichess_minimal-warmth": 0.9090909090909091,
+      "lichess_staunty": 0.9090909090909091,
+      "ocean": 0.9090909090909091,
+      "lichess_papercut": 0.9166666666666666,
+      "lichess_cardinal": 0.9230769230769231,
+      "lichess_celtic": 0.9230769230769231,
+      "lichess_leipzig": 0.9230769230769231,
+      "lichess_monarchy": 0.9333333333333333,
+      "lichess_tatiana": 0.9333333333333333,
+      "sky": 0.9333333333333333,
+      "lichess_anarcandy": 0.9375,
+      "lichess_california": 0.9375,
+      "tournament": 0.9375,
+      "glass": 0.9411764705882353,
+      "neo": 0.9424460431654677,
+      "alpha": 1.0,
+      "book": 1.0,
+      "bubblegum": 1.0,
+      "cases": 1.0,
+      "chesskid": 1.0,
+      "classic": 1.0,
+      "condal": 1.0,
+      "dash": 1.0,
+      "game_room": 1.0,
+      "graffiti": 1.0,
+      "icy_sea": 1.0,
+      "lichess_alpha": 1.0,
+      "lichess_cburnett": 1.0,
+      "lichess_chess7": 1.0,
+      "lichess_chessnut": 1.0,
+      "lichess_companion": 1.0,
+      "lichess_cooke": 1.0,
+      "lichess_dubrovny": 1.0,
+      "lichess_fresca": 1.0,
+      "lichess_governor": 1.0,
+      "lichess_icpieces": 1.0,
+      "lichess_kosal": 1.0,
+      "lichess_maestro": 1.0,
+      "lichess_merida": 1.0,
+      "lichess_mpchess": 1.0,
+      "lichess_pixel": 1.0,
+      "lichess_reillycraig": 1.0,
+      "lichess_rhosgfx": 1.0,
+      "lichess_spatial": 1.0,
+      "light": 1.0,
+      "lolz": 1.0,
+      "metal": 1.0,
+      "modern": 1.0,
+      "neo_wood": 1.0,
+      "newspaper": 1.0,
+      "space": 1.0,
+      "vintage": 1.0,
+      "wood": 1.0
+     },
+     "by_board_boards_exact": {
+      "glass": 0.7619047619047619,
+      "dash": 0.7692307692307692,
+      "lichess_marble": 0.7692307692307692,
+      "icy_sea": 0.8181818181818181,
+      "lichess_green-plastic": 0.8235294117647058,
+      "checkers": 0.8461538461538461,
+      "blue": 0.8666666666666667,
+      "lichess_blue2": 0.8666666666666667,
+      "neon": 0.8666666666666667,
+      "lichess_grey": 0.875,
+      "translucent": 0.875,
+      "lichess_blue-marble": 0.8888888888888888,
+      "lichess_canvas2": 0.9,
+      "procedural": 0.922077922077922,
+      "lichess_green": 0.9230769230769231,
+      "lichess_wood2": 0.9230769230769231,
+      "red": 0.9230769230769231,
+      "lichess_maple2": 0.9285714285714286,
+      "marble": 0.9333333333333333,
+      "bases": 0.9375,
+      "lichess_blue": 0.9375,
+      "newspaper": 0.9375,
+      "overlay": 0.9375,
+      "graffiti": 0.9411764705882353,
+      "lichess_purple": 0.9411764705882353,
+      "walnut": 0.9411764705882353,
+      "green": 0.9416666666666667,
+      "lichess_olive": 0.9473684210526316,
+      "lolz": 0.9473684210526316,
+      "parchment": 0.9583333333333334,
+      "8_bit": 1.0,
+      "brown": 1.0,
+      "bubblegum": 1.0,
+      "dark_wood": 1.0,
+      "lichess_blue3": 1.0,
+      "lichess_brown": 1.0,
+      "lichess_ic": 1.0,
+      "lichess_leather": 1.0,
+      "lichess_maple": 1.0,
+      "lichess_metal": 1.0,
+      "lichess_purple-diag": 1.0,
+      "lichess_wood": 1.0,
+      "lichess_wood3": 1.0,
+      "lichess_wood4": 1.0,
+      "light": 1.0,
+      "metal": 1.0,
+      "orange": 1.0,
+      "tan": 1.0,
+      "tournament": 1.0
+     }
+    },
+    "val_holdout": {
+     "acc": 0.99678125,
+     "errors": 309,
+     "n": 96000,
+     "per_class_acc": {
+      "empty": 0.9999514232973866,
+      "wP": 0.9967900302114804,
+      "wN": 0.9893254599136952,
+      "wB": 0.9991049451778922,
+      "wR": 0.9984506418769367,
+      "wQ": 0.99559879545981,
+      "wK": 0.9925642181162686,
+      "bP": 0.989348025711662,
+      "bN": 0.9962222222222222,
+      "bB": 0.996091055415038,
+      "bR": 0.9834821428571429,
+      "bQ": 0.9981494332639371,
+      "bK": 0.9986013986013986
+     },
+     "highlight": {
+      "acc": 0.9834479166666666,
+      "n_pos": 2853,
+      "recall": 0.4794952681388013,
+      "false_pos_rate": 0.0011165147562455045
+     },
+     "board_level": {
+      "boards": 1500,
+      "boards_exact": 0.9339999999999999,
+      "wrong_boards": 99,
+      "wrong_squares_per_wrong_board": 3.121212121212121,
+      "confident_wrong_boards": {
+       "0.5": 69,
+       "0.8": 6,
+       "0.9": 1
+      },
+      "confident_wrong_board_rate": {
+       "0.5": 0.046,
+       "0.8": 0.004,
+       "0.9": 0.0006666666666666666
+      },
+      "confident_square_errors": {
+       "0.5": 287,
+       "0.8": 157,
+       "0.9": 91
+      }
+     },
+     "by_piece_set_boards_exact": {
+      "luca": 0.7924528301886793,
+      "lichess_horsey": 0.8,
+      "lichess_cooke": 0.9090909090909091,
+      "lichess_tatiana": 0.9090909090909091,
+      "3d_chesskid": 0.9166666666666666,
+      "gothic": 0.9230769230769231,
+      "lichess_governor": 0.9285714285714286,
+      "tigers": 0.9908814589665653,
+      "3d_staunton": 1.0,
+      "3d_wood": 1.0,
+      "8_bit": 1.0,
+      "alpha": 1.0,
+      "bases": 1.0,
+      "book": 1.0,
+      "bubblegum": 1.0,
+      "cases": 1.0,
+      "chesskid": 1.0,
+      "classic": 1.0,
+      "club": 1.0,
+      "condal": 1.0,
+      "dash": 1.0,
+      "game_room": 1.0,
+      "glass": 1.0,
+      "graffiti": 1.0,
+      "icy_sea": 1.0,
+      "lichess_alpha": 1.0,
+      "lichess_anarcandy": 1.0,
+      "lichess_caliente": 1.0,
+      "lichess_california": 1.0,
+      "lichess_cardinal": 1.0,
+      "lichess_cburnett": 1.0,
+      "lichess_celtic": 1.0,
+      "lichess_chess7": 1.0,
+      "lichess_chessnut": 1.0,
+      "lichess_companion": 1.0,
+      "lichess_dubrovny": 1.0,
+      "lichess_firi": 1.0,
+      "lichess_fresca": 1.0,
+      "lichess_gioco": 1.0,
+      "lichess_icpieces": 1.0,
+      "lichess_kiwen-suwi": 1.0,
+      "lichess_kosal": 1.0,
+      "lichess_leipzig": 1.0,
+      "lichess_maestro": 1.0,
+      "lichess_merida": 1.0,
+      "lichess_minimal-warmth": 1.0,
+      "lichess_monarchy": 1.0,
+      "lichess_mpchess": 1.0,
+      "lichess_papercut": 1.0,
+      "lichess_pirouetti": 1.0,
+      "lichess_pixel": 1.0,
+      "lichess_reillycraig": 1.0,
+      "lichess_rhosgfx": 1.0,
+      "lichess_riohacha": 1.0,
+      "lichess_spatial": 1.0,
+      "lichess_staunty": 1.0,
+      "lichess_totoy": 1.0,
+      "lichess_xkcd": 1.0,
+      "light": 1.0,
+      "lolz": 1.0,
+      "marble": 1.0,
+      "metal": 1.0,
+      "modern": 1.0,
+      "nature": 1.0,
+      "neo": 1.0,
+      "neo_wood": 1.0,
+      "neon": 1.0,
+      "newspaper": 1.0,
+      "ocean": 1.0,
+      "sky": 1.0,
+      "space": 1.0,
+      "tournament": 1.0,
+      "vintage": 1.0,
+      "wood": 1.0
+     },
+     "by_board_boards_exact": {
+      "overlay": 0.625,
+      "checkers": 0.7142857142857143,
+      "glass": 0.75,
+      "graffiti": 0.75,
+      "translucent": 0.8,
+      "stone": 0.8274760383386581,
+      "lolz": 0.875,
+      "parchment": 0.8888888888888888,
+      "lichess_wood4": 0.9,
+      "procedural": 0.9130434782608696,
+      "lichess_blue": 0.9166666666666666,
+      "newspaper": 0.9166666666666666,
+      "lichess_maple": 0.9230769230769231,
+      "lichess_marble": 0.9230769230769231,
+      "purple": 0.9597855227882037,
+      "sand": 0.9705882352941176,
+      "8_bit": 1.0,
+      "bases": 1.0,
+      "blue": 1.0,
+      "brown": 1.0,
+      "bubblegum": 1.0,
+      "dark_wood": 1.0,
+      "dash": 1.0,
+      "green": 1.0,
+      "icy_sea": 1.0,
+      "lichess_blue-marble": 1.0,
+      "lichess_blue2": 1.0,
+      "lichess_blue3": 1.0,
+      "lichess_brown": 1.0,
+      "lichess_canvas2": 1.0,
+      "lichess_green": 1.0,
+      "lichess_green-plastic": 1.0,
+      "lichess_grey": 1.0,
+      "lichess_ic": 1.0,
+      "lichess_leather": 1.0,
+      "lichess_maple2": 1.0,
+      "lichess_metal": 1.0,
+      "lichess_olive": 1.0,
+      "lichess_purple": 1.0,
+      "lichess_purple-diag": 1.0,
+      "lichess_wood": 1.0,
+      "lichess_wood2": 1.0,
+      "lichess_wood3": 1.0,
+      "light": 1.0,
+      "marble": 1.0,
+      "metal": 1.0,
+      "neon": 1.0,
+      "orange": 1.0,
+      "red": 1.0,
+      "tan": 1.0,
+      "tournament": 1.0,
+      "walnut": 1.0
+     },
+     "note": "development holdout: its assets were used to choose renderer and training settings, so this is optimistic for unseen art"
+    },
+    "synthetic_screens": {
+     "pil": {
+      "acc": 1.0,
+      "errors": 0,
+      "n": 19200,
+      "images_all_correct": 300,
+      "images": 300,
+      "per_class_acc": {
+       "empty": 1.0,
+       "wP": 1.0,
+       "wN": 1.0,
+       "wB": 1.0,
+       "wR": 1.0,
+       "wQ": 1.0,
+       "wK": 1.0,
+       "bP": 1.0,
+       "bN": 1.0,
+       "bB": 1.0,
+       "bR": 1.0,
+       "bQ": 1.0,
+       "bK": 1.0
+      },
+      "highlight": {
+       "acc_excluding_marks_premoves": 0.9991139834262782,
+       "recall": 0.9703832752613241,
+       "false_pos_rate": 0.0,
+       "n_pos": 574
+      }
+     },
+     "cv2": {
+      "acc": 1.0,
+      "errors": 0,
+      "n": 19200,
+      "images_all_correct": 300,
+      "images": 300,
+      "per_class_acc": {
+       "empty": 1.0,
+       "wP": 1.0,
+       "wN": 1.0,
+       "wB": 1.0,
+       "wR": 1.0,
+       "wQ": 1.0,
+       "wK": 1.0,
+       "bP": 1.0,
+       "bN": 1.0,
+       "bB": 1.0,
+       "bR": 1.0,
+       "bQ": 1.0,
+       "bK": 1.0
+      },
+      "highlight": {
+       "acc_excluding_marks_premoves": 0.9974983061447855,
+       "recall": 0.9163763066202091,
+       "false_pos_rate": 0.0,
+       "n_pos": 574
+      }
+     }
+    },
+    "real_screens": {
+     "pil": {
+      "acc": 0.9977235099337748,
+      "errors": 22,
+      "n": 9664,
+      "images_all_correct": 145,
+      "images": 151,
+      "per_class_acc": {
+       "empty": 0.9997166737498229,
+       "wP": 1.0,
+       "wN": 1.0,
+       "wB": 1.0,
+       "wR": 0.9888268156424581,
+       "wQ": 1.0,
+       "wK": 0.9933774834437086,
+       "bP": 0.9854838709677419,
+       "bN": 0.9823008849557522,
+       "bB": 0.9841269841269841,
+       "bR": 0.9883720930232558,
+       "bQ": 0.9906542056074766,
+       "bK": 0.9933774834437086
+      },
+      "highlight": {
+       "acc_excluding_marks_premoves": 0.9782698675496688,
+       "recall": 0.46062992125984253,
+       "false_pos_rate": 0.007757704569606802,
+       "n_pos": 254
+      }
+     },
+     "cv2": {
+      "acc": 0.9979304635761589,
+      "errors": 20,
+      "n": 9664,
+      "images_all_correct": 147,
+      "images": 151,
+      "per_class_acc": {
+       "empty": 0.9997166737498229,
+       "wP": 1.0,
+       "wN": 1.0,
+       "wB": 1.0,
+       "wR": 1.0,
+       "wQ": 1.0,
+       "wK": 0.9933774834437086,
+       "bP": 0.9854838709677419,
+       "bN": 0.9823008849557522,
+       "bB": 0.9841269841269841,
+       "bR": 0.9883720930232558,
+       "bQ": 0.9906542056074766,
+       "bK": 0.9933774834437086
+      },
+      "highlight": {
+       "acc_excluding_marks_premoves": 0.9759933774834437,
+       "recall": 0.43700787401574803,
+       "false_pos_rate": 0.009458023379383635,
+       "n_pos": 254
+      }
+     }
+    }
+   }
+  }
+ },
+ "coreml_parity": {
+  "crops": 2048,
+  "batch": 64,
+  "source": [
+   "val_id"
+  ],
+  "mlpackage_all": {
+   "max_abs_diff_logits": 0.02628648281097412,
+   "max_abs_diff_highlight": 0.019702911376953125,
+   "argmax_identical": 2048,
+   "highlight_sign_identical": 2048,
+   "coreml_accuracy": 0.99755859375
+  },
+  "mlmodelc_all": {
+   "max_abs_diff_logits": 0.02628648281097412,
+   "max_abs_diff_highlight": 0.019702911376953125,
+   "argmax_identical": 2048,
+   "highlight_sign_identical": 2048,
+   "coreml_accuracy": 0.99755859375
+  },
+  "mlmodelc_cpu_and_gpu": {
+   "max_abs_diff_logits": 0.02628648281097412,
+   "max_abs_diff_highlight": 0.019702911376953125,
+   "argmax_identical": 2048,
+   "highlight_sign_identical": 2048,
+   "coreml_accuracy": 0.99755859375
+  },
+  "mlmodelc_cpu_and_ne": {
+   "max_abs_diff_logits": 0.03428232669830322,
+   "max_abs_diff_highlight": 0.05244874954223633,
+   "argmax_identical": 2048,
+   "highlight_sign_identical": 2048,
+   "coreml_accuracy": 0.99755859375
+  },
+  "mlmodelc_cpu_only": {
+   "max_abs_diff_logits": 0.02540445327758789,
+   "max_abs_diff_highlight": 0.06807374954223633,
+   "argmax_identical": 2048,
+   "highlight_sign_identical": 2048,
+   "coreml_accuracy": 0.99755859375
+  },
+  "torch_accuracy": 0.99755859375,
+  "output_shapes": {
+   "all": {
+    "logits": [
+     64,
+     13
+    ],
+    "highlight": [
+     64,
+     1
+    ]
+   },
+   "cpu_only": {
+    "logits": [
+     64,
+     13
+    ],
+    "highlight": [
+     64,
+     1
+    ]
+   },
+   "cpu_and_ne": {
+    "logits": [
+     64,
+     13
+    ],
+    "highlight": [
+     64,
+     1
+    ]
+   }
+  }
+ },
+ "latency_ms_this_mac": {
+  "machine": "Apple M5 Max",
+  "all": {
+   "n": 64,
+   "median_ms": 0.854,
+   "p90_ms": 0.877,
+   "min_ms": 0.834,
+   "iters": 200
+  },
+  "cpu_and_gpu": {
+   "n": 64,
+   "median_ms": 0.853,
+   "p90_ms": 0.878,
+   "min_ms": 0.814,
+   "iters": 200
+  },
+  "cpu_and_ne": {
+   "n": 64,
+   "median_ms": 1.305,
+   "p90_ms": 1.33,
+   "min_ms": 1.279,
+   "iters": 200
+  },
+  "cpu_only": {
+   "n": 64,
+   "median_ms": 8.206,
+   "p90_ms": 8.248,
+   "min_ms": 8.041,
+   "iters": 200
+  }
+ },
+ "load_time_ms_this_mac": {
+  "note": "coremltools CompiledMLModel in a new process; fresh = copy at a new path, cached = same path loaded again; the Mac was shared with other jobs",
+  "this_model": {
+   "all": {
+    "runs": 3,
+    "fresh_load_ms": [
+     82.4,
+     81.8,
+     78.8
+    ],
+    "cached_load_ms": [
+     50.2,
+     59.4,
+     52.5
+    ],
+    "fresh_load_median_ms": 81.8,
+    "cached_load_median_ms": 52.5,
+    "first_prediction_after_fresh_load_median_ms": 19.2
+   },
+   "cpu_and_gpu": {
+    "runs": 3,
+    "fresh_load_ms": [
+     70.5,
+     72.2,
+     68.6
+    ],
+    "cached_load_ms": [
+     50.9,
+     51.5,
+     49.9
+    ],
+    "fresh_load_median_ms": 70.5,
+    "cached_load_median_ms": 50.9,
+    "first_prediction_after_fresh_load_median_ms": 19.1
+   },
+   "cpu_and_ne": {
+    "runs": 3,
+    "fresh_load_ms": [
+     243.5,
+     244.2,
+     245.8
+    ],
+    "cached_load_ms": [
+     46.7,
+     48.8,
+     49.6
+    ],
+    "fresh_load_median_ms": 244.2,
+    "cached_load_median_ms": 48.8,
+    "first_prediction_after_fresh_load_median_ms": 4.3
+   },
+   "cpu_only": {
+    "runs": 3,
+    "fresh_load_ms": [
+     61.5,
+     61.1,
+     61.9
+    ],
+    "cached_load_ms": [
+     48.5,
+     46.3,
+     45.7
+    ],
+    "fresh_load_median_ms": 61.5,
+    "cached_load_median_ms": 46.3,
+    "first_prediction_after_fresh_load_median_ms": 11.7
+   }
+  },
+  "installed_model_before_export": {
+   "cpu_and_gpu": {
+    "runs": 3,
+    "fresh_load_ms": [
+     128.7,
+     128.6,
+     129.9
+    ],
+    "cached_load_ms": [
+     67.5,
+     67.4,
+     67.5
+    ],
+    "fresh_load_median_ms": 128.7,
+    "cached_load_median_ms": 67.5,
+    "first_prediction_after_fresh_load_median_ms": 13.5
+   },
+   "cpu_and_ne": {
+    "runs": 3,
+    "fresh_load_ms": [
+     8102.8,
+     8072.6,
+     8065.8
+    ],
+    "cached_load_ms": [
+     914.3,
+     923.8,
+     900.6
+    ],
+    "fresh_load_median_ms": 8072.6,
+    "cached_load_median_ms": 914.3,
+    "first_prediction_after_fresh_load_median_ms": 6.9
+   }
+  }
+ },
+ "gate": {
+  "passed": true,
+  "mode": "full",
+  "date": "2026-09-17T13:17:25",
+  "failed": [],
+  "checks": 74
+ }
+}
