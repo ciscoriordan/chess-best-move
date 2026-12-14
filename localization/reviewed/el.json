@@ -1,0 +1,4368 @@
+{
+  "007974afac170444eacf": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "No Board Found",
+    "translation": "Δεν βρέθηκε σκακιέρα"
+  },
+  "007c61ca2efa377fe6e1": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Stalemate.",
+    "translation": "Πατ."
+  },
+  "00986616ee2a1e0d5e55": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Match Screenshot",
+    "translation": "Όπως στο στιγμιότυπο"
+  },
+  "009c6524a33736da0fda": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Opens purchase options.",
+    "translation": "Ανοίγει τις επιλογές αγοράς."
+  },
+  "00e6391d64001dfe0cd5": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Off",
+    "translation": "Ανενεργό"
+  },
+  "0187a339e5ca6ddd774c": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Tap Use latest screenshot.",
+    "translation": "Αγγίξτε «Χρήση τελευταίου στιγμιότυπου»."
+  },
+  "027181fddd448e651a00": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "1 analysis left",
+    "translation": "Απομένει 1 ανάλυση"
+  },
+  "02ae84b85ede5fa01a13": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Stockfish is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.",
+    "translation": "Το Stockfish διανέμεται με την ελπίδα ότι θα φανεί χρήσιμο, ΧΩΡΙΣ ΚΑΜΙΑ ΕΓΓΥΗΣΗ, ούτε καν τη σιωπηρή εγγύηση ΕΜΠΟΡΕΥΣΙΜΟΤΗΤΑΣ ή ΚΑΤΑΛΛΗΛΟΤΗΤΑΣ ΓΙΑ ΣΥΓΚΕΚΡΙΜΕΝΟ ΣΚΟΠΟ. Για λεπτομέρειες, δείτε τη Γενική Άδεια Δημόσιας Χρήσης GNU."
+  },
+  "02eb0cb6873c203b8652": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "No analyses left.",
+    "translation": "Δεν απομένουν αναλύσεις."
+  },
+  "032e5a15d90e7646611b": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Keep Editing",
+    "translation": "Συνέχεια επεξεργασίας"
+  },
+  "03b0f6bbda9b26e2d5ee": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Tap squares to clear them",
+    "translation": "Αγγίξτε τετράγωνα για να τα αδειάσετε"
+  },
+  "03ecf4f51a7ef23b8090": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Couldn't read that image",
+    "translation": "Η εικόνα δεν διαβάστηκε"
+  },
+  "0403b09f47d667370194": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Leela Chess Zero Training Data",
+    "translation": "Δεδομένα εκπαίδευσης Leela Chess Zero"
+  },
+  "0424f00c92c6850d0074": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "on %@",
+    "translation": "στις %@"
+  },
+  "054616e04fd8e84ede0c": {
+    "origin": "Modern Greek editorial translation",
+    "plural": {
+      "one": "Να προστεθεί %lld ανάλυση;",
+      "other": "Να προστεθούν %lld αναλύσεις;"
+    },
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Add %lld analyses?",
+    "translation": "Να προστεθούν %lld αναλύσεις;"
+  },
+  "0549a3a0adf16be325b6": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "This app contains a modified version of Stockfish 19 (release tag sf_19). On September 13, 2026, src/shm.h was changed so that an app embedding Stockfish can turn off its cross-process shared-memory store for the neural network. That store creates files in /tmp, a socket server thread and an exit handler, which do not belong in an app. With the store turned off, the network is kept in ordinary app memory, which is Stockfish's existing fallback. Without the switch, the source behaves exactly like the release.",
+    "translation": "Η εφαρμογή περιέχει τροποποιημένη έκδοση του Stockfish 19 (ετικέτα sf_19). Στις 13 Σεπτεμβρίου 2026 τροποποιήθηκε το src/shm.h, ώστε μια εφαρμογή που ενσωματώνει το Stockfish να μπορεί να απενεργοποιήσει την κοινόχρηστη μνήμη μεταξύ διεργασιών για το νευρωνικό δίκτυο. Ο μηχανισμός δημιουργεί αρχεία στο /tmp, ένα νήμα διακομιστή υποδοχής και έναν χειριστή τερματισμού, τα οποία δεν είναι κατάλληλα για την εφαρμογή. Με τον μηχανισμό απενεργοποιημένο, το δίκτυο διατηρείται στη μνήμη της εφαρμογής, όπως ήδη υποστηρίζει το Stockfish. Χωρίς την επιλογή, ο κώδικας λειτουργεί ακριβώς όπως στην επίσημη έκδοση."
+  },
+  "058ef25c75bc92d1e49c": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Take a screenshot of the position.",
+    "translation": "Πάρτε στιγμιότυπο της θέσης."
+  },
+  "0677621edf693ea299fb": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "How it works",
+    "translation": "Πώς λειτουργεί"
+  },
+  "06a44a7a62b13832a255": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Start position",
+    "translation": "Αρχική θέση"
+  },
+  "06ece4c42faf8985aa64": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Keep the chess position you want to analyze on screen. Say “Siri, analyze my chess screenshot”, using the exact name of the shortcut you created.",
+    "translation": "Αφήστε στην οθόνη τη θέση που θέλετε να αναλύσετε. Πείτε «Siri, Ανάλυση σκακιστικού στιγμιότυπου», χρησιμοποιώντας ακριβώς το όνομα της συντόμευσής σας."
+  },
+  "074b3292bd81b2cefcbd": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Take a screenshot of the position: press the top button and the Home button together.",
+    "translation": "Για στιγμιότυπο της θέσης, πατήστε ταυτόχρονα το πάνω κουμπί και το κουμπί Αφετηρίας."
+  },
+  "07cd9a7dacd8e221c7c0": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "no pieces",
+    "translation": "χωρίς κομμάτια"
+  },
+  "07f6b2aedf3ea8ea1626": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "rook",
+    "translation": "πύργος"
+  },
+  "08228bed0e2d0e56cb83": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "No legal moves",
+    "translation": "Καμία νόμιμη κίνηση"
+  },
+  "0892b10b8d3de4c7cd39": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Switch to a Better Move Automatically",
+    "translation": "Αυτόματη αλλαγή σε καλύτερη κίνηση"
+  },
+  "09779c722155ed14295b": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "the app transaction named an environment this build does not know",
+    "translation": "η συναλλαγή εφαρμογής ανέφερε περιβάλλον άγνωστο στην παρούσα έκδοση"
+  },
+  "0a04aae9ba0156694e01": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "More",
+    "translation": "Περισσότερα"
+  },
+  "0a92bbd282da82546251": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Save a screenshot first. Touch and hold the Home Screen, then choose Edit > Add Widget > Chess Best Next Move. On the Lock Screen, touch and hold, choose Customize, then Add Widgets. Tap the widget to open the app and analyze your latest saved screenshot. With limited Photos access, choose the screenshot when prompted.",
+    "translation": "Αποθηκεύστε πρώτα ένα στιγμιότυπο. Αγγίξτε παρατεταμένα την οθόνη Αφετηρίας και επιλέξτε «Επεξεργασία > Προσθήκη widget > Chess Best Next Move». Στην οθόνη κλειδώματος αγγίξτε παρατεταμένα και επιλέξτε «Προσαρμογή» και «Προσθήκη widget». Αγγίξτε το widget για να ανοίξει η εφαρμογή και να αναλύσει το τελευταίο αποθηκευμένο στιγμιότυπο. Με περιορισμένη πρόσβαση στις Φωτογραφίες, διαλέξτε το στιγμιότυπο όταν σας ζητηθεί."
+  },
+  "0acc1ec9328d9d08b986": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "knight",
+    "translation": "ίππο"
+  },
+  "0ad4ed023ca426403778": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "For the best result",
+    "translation": "Για καλύτερο αποτέλεσμα"
+  },
+  "0b6254ff69bc66a58cb3": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Stopped before the think time was up. Run it again for the full think time.",
+    "translation": "Διακόπηκε πριν ολοκληρωθεί ο χρόνος σκέψης. Εκτελέστε την ανάλυση ξανά για όλη τη διάρκεια."
+  },
+  "0b8016d4fa1ef6bb760b": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Check the pieces, then tap Analyze when you’re ready.",
+    "translation": "Ελέγξτε τα κομμάτια και αγγίξτε «Ανάλυση» όταν είστε έτοιμοι."
+  },
+  "0bae0bf9808958bcded1": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Support",
+    "translation": "Υποστήριξη"
+  },
+  "0bfe023410db144139fc": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Castling",
+    "translation": "Ροκέ"
+  },
+  "0c53f61082949683b25e": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Stockfish is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.",
+    "translation": "Το Stockfish είναι ελεύθερο λογισμικό. Μπορείτε να το αναδιανέμετε ή να το τροποποιείτε σύμφωνα με τη Γενική Άδεια Δημόσιας Χρήσης GNU του Ιδρύματος Ελεύθερου Λογισμικού, έκδοση 3 ή, αν το επιλέξετε, οποιαδήποτε μεταγενέστερη έκδοση."
+  },
+  "0cdb35f6b90c84ee81ba": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "the player at the top",
+    "translation": "ο παίκτης της πάνω πλευράς"
+  },
+  "0dac740991ff133beb2b": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Cancel",
+    "translation": "Ακύρωση"
+  },
+  "0dd968779af61a2e559a": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Taken 59 min ago",
+    "translation": "Λήψη πριν από 59 λεπτά"
+  },
+  "0eb2df13db53236ced00": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Apple doesn't cancel it for you. Cancel it in your subscriptions to stop the renewals.",
+    "translation": "Η συνδρομή συνεχίζει να ανανεώνεται. Ακυρώστε τη στις συνδρομές σας για να σταματήσουν οι ανανεώσεις."
+  },
+  "0ef34df19fe1d577969b": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Your current plan.",
+    "translation": "Το τρέχον πρόγραμμά σας."
+  },
+  "0f01a1a8cc6f6a349c54": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Black O-O-O",
+    "translation": "Μαύρα O-O-O"
+  },
+  "0f12bc70d61b3ec39146": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Nxf7+",
+    "translation": "Nxf7+"
+  },
+  "0f504c4081aa0f2e6344": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Their likely move: %1$@. Best reply: %2$@.",
+    "translation": "Πιθανή κίνηση του αντιπάλου: %1$@. Καλύτερη απάντηση: %2$@."
+  },
+  "0fe851a09430612d485d": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Analyze New Screenshot",
+    "translation": "Ανάλυση νέου στιγμιότυπου"
+  },
+  "0ffbb7b15649bbf3aa9a": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Thinking.",
+    "translation": "Ανάλυση σε εξέλιξη."
+  },
+  "100c2557c667df48e598": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "1 day ago",
+    "translation": "Πριν από 1 ημέρα"
+  },
+  "10d1b6824baebe2ff02e": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "1 board",
+    "translation": "1 σκακιέρα"
+  },
+  "10deaa84b331ee980dd9": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Analyze screenshot",
+    "translation": "Ανάλυση στιγμιότυπου"
+  },
+  "11947776992fd53831f3": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "2 minutes",
+    "translation": "2 λεπτά"
+  },
+  "12677ab516e8275a1897": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "the player at the bottom",
+    "translation": "ο παίκτης της κάτω πλευράς"
+  },
+  "129d5b8591cda5a1d3fd": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Apple Watch uses up to 3 seconds of think time.",
+    "translation": "Το Apple Watch χρησιμοποιεί έως 3 δευτερόλεπτα χρόνου σκέψης."
+  },
+  "129e71a42eae5c12fb18": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "bishop",
+    "translation": "τον αξιωματικό"
+  },
+  "12b23b0ffc1ba0ad7662": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "You've used your free analyses. Open Chess Best Next Move to continue.",
+    "translation": "Χρησιμοποιήσατε τις δωρεάν αναλύσεις. Ανοίξτε το Chess Best Next Move για να συνεχίσετε."
+  },
+  "12d45490d397e45d5332": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "The camera is unavailable on this device.",
+    "translation": "Η κάμερα δεν είναι διαθέσιμη σε αυτή τη συσκευή."
+  },
+  "13645bf6138ae0040355": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "GNU General Public License v3 (Full Text)",
+    "translation": "Γενική Άδεια Δημόσιας Χρήσης GNU έκδοση 3 (πλήρες κείμενο)"
+  },
+  "13f64ede233d78bcaf52": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Expanded chessboard",
+    "translation": "Μεγεθυμένη σκακιέρα"
+  },
+  "14639c911d27a09a6459": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Reconnect",
+    "translation": "Επανασύνδεση"
+  },
+  "146661ba8a518347b3df": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Couldn't open that image.",
+    "translation": "Η εικόνα δεν άνοιξε."
+  },
+  "1468beeaf6d0def04c93": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "the app transaction could not be read",
+    "translation": "δεν ήταν δυνατή η ανάγνωση της συναλλαγής εφαρμογής"
+  },
+  "14b55054c36bcc34a181": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "queen",
+    "translation": "τη βασίλισσα"
+  },
+  "1580aaef1ca173a0b74b": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Clear History",
+    "translation": "Εκκαθάριση ιστορικού"
+  },
+  "15b1e164872f801468d5": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Swaps the side to move and analyzes again.",
+    "translation": "Αλλάζει τη σειρά και αναλύει ξανά."
+  },
+  "15f2b82c40088322ef56": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%1$lld of %2$lld analyses left.",
+    "translation": "Απομένουν %1$lld από %2$lld αναλύσεις."
+  },
+  "1601660955debed8f960": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Move the board cursor down",
+    "translation": "Μετακινήστε τον δείκτη της σκακιέρας κάτω"
+  },
+  "16fadb9bb33ccc894531": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "The engine keeps searching the same board after the first move appears, and stops at this time at the latest. It stops earlier once the move has held for several depths, and right away when the device is saving power or has warmed up.",
+    "translation": "Η μηχανή συνεχίζει την αναζήτηση στην ίδια θέση μετά την εμφάνιση της πρώτης κίνησης και σταματά το αργότερο σε αυτόν τον χρόνο. Σταματά νωρίτερα αν η κίνηση παραμείνει ίδια σε διαδοχικά βάθη ή αμέσως αν η συσκευή εξοικονομεί ενέργεια ή έχει ζεσταθεί."
+  },
+  "1773a59b5cb9ef4ddfb2": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%1$@ promotes to %2$@",
+    "translation": "%1$@ προάγεται σε %2$@"
+  },
+  "17781e0a5e7c8cdc64ef": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Think longer: 10 s",
+    "translation": "Περισσότερη σκέψη: 10 δ."
+  },
+  "17dab9c4590cedb406e0": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Check the pieces and whose turn it is, then tap Analyze.",
+    "translation": "Ελέγξτε τα κομμάτια και ποιος έχει σειρά και μετά αγγίξτε «Ανάλυση»."
+  },
+  "18546381211cd8783844": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "depth 24    3.0 s    2.3 M n/s",
+    "translation": "βάθος 24    3,0 δ.    2,3 εκατ. θέσεις/δ."
+  },
+  "19e6c99d9f8b6cdf12f6": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%1$lld%2$@s ago",
+    "translation": "Πριν από %1$lld%2$@δευτ."
+  },
+  "1a422bcdad2d0aaf7a6e": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Take a new iPhone screenshot, then tap Analyze within 30 seconds.",
+    "translation": "Πάρτε νέο στιγμιότυπο στο iPhone και αγγίξτε το κουμπί ανάλυσης εντός 30 δευτερολέπτων."
+  },
+  "1abdcf413b6aa956817b": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "1. Nxf7+ Kxf7 2. Qh5+ g6 3. Qxe5",
+    "translation": "1. Nxf7+ Kxf7 2. Qh5+ g6 3. Qxe5"
+  },
+  "1b3dd144a38b1fe23be5": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Best value",
+    "translation": "Πιο συμφέρουσα επιλογή"
+  },
+  "1b96ad3e5c5f393a8572": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "More thinking found a better move: ",
+    "translation": "Με περισσότερη σκέψη βρέθηκε καλύτερη κίνηση: "
+  },
+  "1be398e115ff7bfb69a2": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "bishop",
+    "translation": "αξιωματικός"
+  },
+  "1c97a7a5bb4d26281b12": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "The chess engine can't analyze this position. Use Edit to check the pieces.",
+    "translation": "Η σκακιστική μηχανή δεν μπορεί να αναλύσει αυτή τη θέση. Χρησιμοποιήστε την επεξεργασία για να ελέγξετε τα κομμάτια."
+  },
+  "1cab76b1d361166d2bd4": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "History could not be saved. Your current results are still available while the app is open.",
+    "translation": "Το ιστορικό δεν αποθηκεύτηκε. Τα τρέχοντα αποτελέσματα παραμένουν διαθέσιμα όσο η εφαρμογή είναι ανοιχτή."
+  },
+  "1d9c01efb003924f425a": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Connecting to iPhone…",
+    "translation": "Σύνδεση με iPhone…"
+  },
+  "1dcb2a12854f0e750611": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "${applicationName} find best move",
+    "translation": "${applicationName}, βρες την καλύτερη κίνηση"
+  },
+  "1dfb3aeac731011a1347": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Show the Recognized Board",
+    "translation": "Προβολή αναγνωρισμένης σκακιέρας"
+  },
+  "1e457ffc8d678b8b888f": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Your screenshot shows %lld boards. If this is not the one you want, crop the screenshot to that board and import it again.",
+    "translation": "Το στιγμιότυπο δείχνει %lld σκακιέρες. Αν δεν επιλέχθηκε η σωστή, περικόψτε το στιγμιότυπο γύρω από τη σκακιέρα που θέλετε και εισαγάγετέ το ξανά."
+  },
+  "1e5eec716b6e4aee5049": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%1$@ takes %2$@",
+    "translation": "%1$@ κάνει σύλληψη στο %2$@"
+  },
+  "1ee52f5482efacf123d6": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Limited access can't see new screenshots. Pick it yourself, or use Photos or Paste.",
+    "translation": "Με περιορισμένη πρόσβαση δεν εντοπίζονται νέα στιγμιότυπα. Επιλέξτε το δικό σας από τις Φωτογραφίες ή επικολλήστε το."
+  },
+  "1f14d2fa33e4ebd48483": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%@ you bought",
+    "translation": "%@ που αγοράσατε"
+  },
+  "1f3283b3953812c24142": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Black O-O",
+    "translation": "Μαύρα O-O"
+  },
+  "1f982027eb8954fce4a0": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "No clear chessboard found. Take a screenshot showing the whole board.",
+    "translation": "Δεν βρέθηκε ευδιάκριτη σκακιέρα. Πάρτε στιγμιότυπο που δείχνει ολόκληρη τη σκακιέρα."
+  },
+  "1f99c6c4d889c2f64017": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Taken %@",
+    "translation": "Λήψη %@"
+  },
+  "1fa77558440a6f2b2f6e": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "A Pro subscription, which renews until you cancel it.",
+    "translation": "Συνδρομή Pro που ανανεώνεται μέχρι να την ακυρώσετε."
+  },
+  "1fc6cc648dcac64cdd3f": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Edit",
+    "translation": "Επεξεργασία"
+  },
+  "2077cf00f9bc50a43c74": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Open Control Center, tap +, and choose Add a Control > Shortcut. Tap Choose and select the version of your shortcut with the wait. With a chess position on screen, open Control Center and tap your shortcut control. Immediately dismiss Control Center so the board is visible before the wait ends. Take Screenshot captures whatever is visible, including Control Center if it is still open. Increase the wait if you need more time.",
+    "translation": "Ανοίξτε το Κέντρο ελέγχου, αγγίξτε το + και επιλέξτε «Προσθήκη χειριστηρίου > Συντόμευση». Αγγίξτε «Επιλογή» και διαλέξτε τη συντόμευση με την αναμονή. Με τη θέση στην οθόνη, ανοίξτε το Κέντρο ελέγχου και αγγίξτε το νέο χειριστήριο. Κλείστε αμέσως το Κέντρο ελέγχου για να φαίνεται η σκακιέρα πριν τελειώσει η αναμονή. Η λήψη αποτυπώνει ό,τι φαίνεται στην οθόνη, ακόμη και το Κέντρο ελέγχου αν παραμένει ανοιχτό. Αυξήστε την αναμονή αν χρειάζεστε χρόνο."
+  },
+  "209729a584d8ed19c09e": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Just Need a Few?",
+    "translation": "Χρειάζεστε μόνο λίγες;"
+  },
+  "20e87725ecd425978477": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "empty",
+    "translation": "κενό"
+  },
+  "211995faf032a8d34134": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Checkmate. There are no legal moves.",
+    "translation": "Ματ. Δεν υπάρχουν νόμιμες κινήσεις."
+  },
+  "212a2552ea7bcab0a375": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Reset Free Analyses",
+    "translation": "Επαναφορά δωρεάν αναλύσεων"
+  },
+  "2159efbd15d68244e187": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Best move",
+    "translation": "Καλύτερη κίνηση"
+  },
+  "22aa50cb345272a4ec12": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Full Text",
+    "translation": "Πλήρες κείμενο"
+  },
+  "22cb803d6d8ef79c4aa6": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Board, %@ at bottom",
+    "translation": "Σκακιέρα, %@ στην κάτω πλευρά"
+  },
+  "233b0a28a2eaaf6096fd": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Widget layouts",
+    "translation": "Διατάξεις widget"
+  },
+  "233f8f0c4becc60ba5fe": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Source Code of This Version",
+    "translation": "Πηγαίος κώδικας αυτής της έκδοσης"
+  },
+  "241c4f144e363a91eaee": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "knight",
+    "translation": "ίππος"
+  },
+  "2482418fee77ecbc2dcf": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Source code",
+    "translation": "Πηγαίος κώδικας"
+  },
+  "24992166253cec8f9001": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "ODbL Data",
+    "translation": "Δεδομένα με άδεια ODbL"
+  },
+  "24b02dbe58fef218ce5c": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Take a screenshot of the position: press the side button and volume up together.",
+    "translation": "Για στιγμιότυπο της θέσης, πατήστε ταυτόχρονα το πλευρικό κουμπί και την αύξηση έντασης."
+  },
+  "25352df419001705be32": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Think time",
+    "translation": "Χρόνος σκέψης"
+  },
+  "256c8d374fc4c10397a6": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Loading purchase options",
+    "translation": "Φόρτωση επιλογών αγοράς"
+  },
+  "25864b10dfa3882bef09": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Queen",
+    "translation": "Βασίλισσα"
+  },
+  "25acdbba03e74422a3c3": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Chess Best Next Move reads your most recent screenshot to find the chessboard in it. Analysis runs on your device. If you request it from your Apple Watch, a cropped result is sent to your paired Watch.",
+    "translation": "Το Chess Best Next Move διαβάζει το πιο πρόσφατο στιγμιότυπο οθόνης για να εντοπίσει τη σκακιέρα. Η ανάλυση γίνεται στη συσκευή σας. Αν τη ζητήσετε από το Apple Watch, αποστέλλεται στο ζευγοποιημένο ρολόι μια περικομμένη εικόνα του αποτελέσματος."
+  },
+  "261a382bd2ca0ea10bfb": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Previous result",
+    "translation": "Προηγούμενο αποτέλεσμα"
+  },
+  "26336eb38bf024047a48": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Couldn't restore purchases. Please try again.",
+    "translation": "Δεν ήταν δυνατή η επαναφορά αγορών. Δοκιμάστε ξανά."
+  },
+  "2678f09a1d196035c32a": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Testing",
+    "translation": "Δοκιμές"
+  },
+  "27341b226accc0e0e4bf": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Start Position",
+    "translation": "Αρχική θέση"
+  },
+  "273a5d99c600ab4c0fa6": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "depth %lld",
+    "translation": "βάθος %lld"
+  },
+  "27a630cfeab731824158": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Chess Best Next Move analyzes positions with Stockfish, a free and open-source chess engine by the Stockfish developers. It runs on your %@; screenshots and positions are never uploaded.",
+    "translation": "Το Chess Best Next Move αναλύει θέσεις με το Stockfish, μια δωρεάν σκακιστική μηχανή ανοιχτού κώδικα από τους δημιουργούς του Stockfish. Η ανάλυση γίνεται στο %@ σας. Τα στιγμιότυπα και οι θέσεις δεν μεταφορτώνονται ποτέ."
+  },
+  "27da7b0048ff3dc508e3": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Chess Best Next Move is free software: you can use it, study how it works, change it and share it, changed or unchanged, under the terms of version 3 of the GNU General Public License as published by the Free Software Foundation. The app includes Stockfish, which is under the same license, so the app as a whole is distributed under it.",
+    "translation": "Το Chess Best Next Move είναι ελεύθερο λογισμικό. Μπορείτε να το χρησιμοποιήσετε, να μελετήσετε πώς λειτουργεί, να το τροποποιήσετε και να το μοιραστείτε, τροποποιημένο ή αυτούσιο, σύμφωνα με την έκδοση 3 της Γενικής Άδειας Δημόσιας Χρήσης GNU, όπως δημοσιεύθηκε από το Ίδρυμα Ελεύθερου Λογισμικού. Η εφαρμογή περιέχει το Stockfish, το οποίο έχει την ίδια άδεια, και γι’ αυτό διανέμεται ολόκληρη με την άδεια αυτή."
+  },
+  "27fb6bdff5c34fc4de32": {
+    "origin": "Modern Greek editorial translation",
+    "plural": {
+      "one": "Απομένει %lld δωρεάν ανάλυση",
+      "other": "Απομένουν %lld δωρεάν αναλύσεις"
+    },
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%lld free remaining",
+    "translation": "Απομένουν %lld δωρεάν αναλύσεις"
+  },
+  "28710ad8ab38f2e871ba": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Adds the same %1$lld analyses the pack grants, without a purchase. \"%2$@\" takes them back.",
+    "translation": "Προσθέτει τις ίδιες %1$lld αναλύσεις με το πακέτο, χωρίς αγορά. Η επιλογή «%2$@» τις αφαιρεί."
+  },
+  "28d5401157ece996fff2": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Analysis failed.",
+    "translation": "Η ανάλυση απέτυχε."
+  },
+  "28f856758613e727b1d0": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Pro Lifetime",
+    "translation": "Pro εφ’ όρου ζωής"
+  },
+  "2910133281bab79b32de": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Analysis Timed Out",
+    "translation": "Έληξε ο χρόνος ανάλυσης"
+  },
+  "291cfbdc85c10d3c9545": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Clears %@",
+    "translation": "Καθαρίζει το %@"
+  },
+  "29efc36d1d312129bec1": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "30 seconds",
+    "translation": "30 δευτερόλεπτα"
+  },
+  "2a15c3f80976cb703227": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Keeps %@ as recognized",
+    "translation": "Διατηρεί το αναγνωρισμένο κομμάτι: %@"
+  },
+  "2a4ec2b732f672fa9a87": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "That isn't an image",
+    "translation": "Το αρχείο δεν είναι εικόνα"
+  },
+  "2a82d963622cbe51143d": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Free analyses go back to 3, the boards already paid for are forgotten, and analyses added here are taken back. Bought analyses and Pro are not touched.",
+    "translation": "Οι δωρεάν αναλύσεις επανέρχονται στις 3. Διαγράφεται η καταγραφή των θέσεων που έχουν ήδη χρεωθεί και αναιρούνται οι αναλύσεις που προστέθηκαν εδώ. Οι αγορασμένες αναλύσεις και το Pro διατηρούνται."
+  },
+  "2b2055913ff4f2294155": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Only used to find your newest screenshot.",
+    "translation": "Χρησιμοποιείται μόνο για την εύρεση του νεότερου στιγμιότυπου."
+  },
+  "2b99aabc04b50c7d5355": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Suggested move: ",
+    "translation": "Προτεινόμενη κίνηση: "
+  },
+  "2c078b492eb43806e746": {
+    "origin": "Modern Greek editorial translation",
+    "plural": {
+      "one": "Πριν από %lld ώρα",
+      "other": "Πριν από %lld ώρες"
+    },
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%lld hours ago",
+    "translation": "Πριν από %lld ώρες"
+  },
+  "2c376f854a6c83925135": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Add",
+    "translation": "Προσθήκη"
+  },
+  "2c4071921346a6476f99": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Edit Position",
+    "translation": "Επεξεργασία θέσης"
+  },
+  "2c44292c1b932a8f01e0": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "1 second",
+    "translation": "1 δευτερόλεπτο"
+  },
+  "2c62caca8fddb27bab57": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Preview",
+    "translation": "Προεπισκόπηση"
+  },
+  "2ca92ea6fc826b79bd73": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Knight",
+    "translation": "Ίππος"
+  },
+  "2cc4c08985ce6edd7438": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Screenshots saved in Photos work best.",
+    "translation": "Για καλύτερα αποτελέσματα, χρησιμοποιήστε στιγμιότυπα αποθηκευμένα στις Φωτογραφίες."
+  },
+  "2cd5885585eede5e7b87": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Allow access to your screenshots",
+    "translation": "Επιτρέψτε την πρόσβαση στα στιγμιότυπά σας"
+  },
+  "2d1300cd8d36a3daf3f9": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%1$lld%2$@h ago",
+    "translation": "Πριν από %1$lld%2$@ώρ."
+  },
+  "2dcfdb8c6e9baa6ac6c0": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Find the best move in ${screenshot}",
+    "translation": "Εύρεση καλύτερης κίνησης σε ${screenshot}"
+  },
+  "2e30b66c15a10b7113cb": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Share a screenshot that shows a chessboard.",
+    "translation": "Μοιραστείτε ένα στιγμιότυπο που δείχνει σκακιέρα."
+  },
+  "2e39af28e8c942e9815f": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "No screenshots yet",
+    "translation": "Κανένα στιγμιότυπο ακόμη"
+  },
+  "2e3f4c9b95150ceff0f8": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "pawn",
+    "translation": "πιόνι"
+  },
+  "2e9c90b8cc8b518ba0de": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "White O-O-O",
+    "translation": "Λευκά O-O-O"
+  },
+  "2ed7924c9766abc3d727": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Plain English",
+    "translation": "Περιγραφή με λέξεις"
+  },
+  "2f1ba14a0b52a16ce1a4": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Pro Yearly",
+    "translation": "Ετήσιο Pro"
+  },
+  "2f369c1b8ae0c0d289be": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Pro Yearly, which renews every year until you cancel it.",
+    "translation": "Ετήσιο Pro με ανανέωση κάθε έτος μέχρι να το ακυρώσετε."
+  },
+  "2f4ce54c19a6034b7297": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Empty",
+    "translation": "Κενό"
+  },
+  "2f616b622eaaef1e545b": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Every analysis is unlimited, at no cost. Restore purchases is here for anything you bought on another device.",
+    "translation": "Έχετε απεριόριστες αναλύσεις δωρεάν. Χρησιμοποιήστε την επαναφορά αγορών για ό,τι αγοράσατε σε άλλη συσκευή."
+  },
+  "2fdba261a29a0419c058": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%@ has more than one king.",
+    "translation": "Παράταξη: %@. Υπάρχει πάνω από ένας βασιλιάς."
+  },
+  "2ffc8adfbeb26dc9ef3d": {
+    "origin": "Modern Greek editorial translation",
+    "plural": {
+      "one": "%lld μήνας",
+      "other": "%lld μήνες"
+    },
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%lld months",
+    "translation": "%lld μήνες"
+  },
+  "3049b08e5c73229eb355": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Pro Lifetime, bought once. It does not renew and it does not expire.",
+    "translation": "Pro εφ’ όρου ζωής με μία αγορά, χωρίς ανανέωση ή λήξη."
+  },
+  "3091e21e96a9aa07dd8a": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Places it on %@",
+    "translation": "Το τοποθετεί στο %@"
+  },
+  "30d6c00b714cdc4e5bb9": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Bishop",
+    "translation": "Αξιωματικός"
+  },
+  "315a5e30427b741ec2f2": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Apple Watch",
+    "translation": "Apple Watch"
+  },
+  "316ba0c132f86044c59a": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Use the square the board cursor is on",
+    "translation": "Χρησιμοποιήστε το τετράγωνο όπου βρίσκεται ο δείκτης της σκακιέρας"
+  },
+  "31e13ba25287077eeea1": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Could Not Analyze",
+    "translation": "Αδυναμία ανάλυσης"
+  },
+  "31fa484caf119329073e": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "White knight",
+    "translation": "Λευκός ίππος"
+  },
+  "32e8183686cc90e55b3a": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "The iPhone did not finish in time. Open it once, then try again with a new screenshot.",
+    "translation": "Το iPhone δεν ολοκλήρωσε εγκαίρως. Ανοίξτε την εφαρμογή μία φορά και δοκιμάστε ξανά με νέο στιγμιότυπο."
+  },
+  "33698b9ed1e411a48093": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Find Best Move",
+    "translation": "Εύρεση καλύτερης κίνησης"
+  },
+  "339039870fce22c89b05": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "For puzzles, study, and reviewing games.",
+    "translation": "Για προβλήματα, μελέτη και ανασκόπηση παρτίδων."
+  },
+  "3428bcc46141d84ee515": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "White bishop",
+    "translation": "Λευκός αξιωματικός"
+  },
+  "346b741e88e3f4d397a0": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%@ is checkmated",
+    "translation": "Ματ για την παράταξη: %@"
+  },
+  "34a6dd2a4b64246452c4": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Restoring…",
+    "translation": "Επαναφορά…"
+  },
+  "34e6bece1a4cda8858e4": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Recognition wasn't sure it read the right board. Press and hold the board to compare it with your screenshot, then analyze.",
+    "translation": "Είναι αβέβαιο αν αναγνωρίστηκε η σωστή σκακιέρα. Αγγίξτε παρατεταμένα τη σκακιέρα για να τη συγκρίνετε με το στιγμιότυπο και μετά αναλύστε τη θέση."
+  },
+  "3506dfd2c29dbb66a96d": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Both",
+    "translation": "Και τα δύο"
+  },
+  "354a9df0257659c20a7e": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "The move on screen switches to a better one by itself, if you ask it to.",
+    "translation": "Αν ενεργοποιήσετε την επιλογή, η προβαλλόμενη κίνηση αλλάζει αυτόματα όταν βρεθεί καλύτερη."
+  },
+  "372edd9bb965f3f5f81b": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Open Chess Best Next Move. With automatic analysis and Full Access to Photos enabled, the app recognizes your new chess screenshot. Tap Analyze if asked. Otherwise, tap Use latest screenshot.",
+    "translation": "Ανοίξτε το Chess Best Next Move. Με αυτόματη ανάλυση και πλήρη πρόσβαση στις Φωτογραφίες, η εφαρμογή αναγνωρίζει το νέο στιγμιότυπο. Αγγίξτε «Ανάλυση» αν σας ζητηθεί. Διαφορετικά, αγγίξτε «Χρήση τελευταίου στιγμιότυπου»."
+  },
+  "3743137866cea1acab93": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "15 seconds",
+    "translation": "15 δευτερόλεπτα"
+  },
+  "379903159723d70e240b": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "With the position on screen, press the top button and either volume button at the same time.",
+    "translation": "Με τη θέση στην οθόνη, πατήστε ταυτόχρονα το πάνω κουμπί και ένα από τα δύο κουμπιά έντασης."
+  },
+  "384eb19d6aaf9b0e9633": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Board themes with textures may not be recognized yet.",
+    "translation": "Η αναγνώριση ίσως δεν λειτουργεί ακόμα σε σκακιέρες με υφή."
+  },
+  "38b52056774d59d7a63f": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Allow access in Settings",
+    "translation": "Επιτρέψτε την πρόσβαση στις Ρυθμίσεις"
+  },
+  "38f3a0fe4819d9ddedab": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Optional: create a separate shortcut named Chess Action Button. Add Get Current App, then an If action that compares the current app’s Name with the name of your board app. Inside If, add Run Shortcut and choose Analyze my chess screenshot without the Wait action. Leave Otherwise empty. Assign Chess Action Button to the Action button. It will do nothing in other apps, rather than return to the button’s previous function.",
+    "translation": "Προαιρετικά, δημιουργήστε μια ξεχωριστή συντόμευση με όνομα «Σκακιστικό κουμπί Δράσης». Προσθέστε «Λήψη τρέχουσας εφαρμογής» και μετά μια ενέργεια «Εάν» που συγκρίνει το όνομα της τρέχουσας εφαρμογής με εκείνο της εφαρμογής της σκακιέρας. Μέσα στο «Εάν», προσθέστε «Εκτέλεση συντόμευσης» και επιλέξτε «Ανάλυση σκακιστικού στιγμιότυπου» χωρίς αναμονή. Αφήστε το «Διαφορετικά» κενό. Αντιστοιχίστε το «Σκακιστικό κουμπί Δράσης» στο κουμπί Δράσης. Σε άλλες εφαρμογές το κουμπί δεν θα εκτελεί καμία ενέργεια."
+  },
+  "3ab788dc9efe79eaa771": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Analyze Sample Screenshot",
+    "translation": "Ανάλυση δείγματος στιγμιότυπου"
+  },
+  "3b74d45b4ec6d3cea58e": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Source Code of Stockfish",
+    "translation": "Πηγαίος κώδικας του Stockfish"
+  },
+  "3b92b4d34b06f5de8bad": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "White castling queenside",
+    "translation": "Μεγάλο ροκέ για τα λευκά"
+  },
+  "3bb2f08055958d6f4312": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "You're offline. Connect to the internet and try again.",
+    "translation": "Δεν υπάρχει σύνδεση. Συνδεθείτε στο διαδίκτυο και δοκιμάστε ξανά."
+  },
+  "3c0ce43317d218badeb0": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "The side to move has no legal moves.",
+    "translation": "Η παράταξη που έχει σειρά δεν έχει νόμιμη κίνηση."
+  },
+  "3c8fc96bf1a29921c609": {
+    "origin": "Modern Greek editorial translation",
+    "plural": {
+      "one": "Προσθήκη %lld ανάλυσης",
+      "other": "Προσθήκη %lld αναλύσεων"
+    },
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Add %lld Analyses",
+    "translation": "Προσθήκη %lld αναλύσεων"
+  },
+  "3c95790657e7889c3dd3": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%1$@ to %2$@",
+    "translation": "%1$@ στο %2$@"
+  },
+  "3cb7995d982cddcd11f5": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "White to move",
+    "translation": "Παίζουν τα λευκά"
+  },
+  "3d1d4bc28319adea88c9": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Check the Position",
+    "translation": "Έλεγχος θέσης"
+  },
+  "3d2416eec10357fca8e4": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "With the position on screen, press the side button and the volume up button at the same time.",
+    "translation": "Με τη θέση στην οθόνη, πατήστε ταυτόχρονα το πλευρικό κουμπί και την αύξηση έντασης."
+  },
+  "3d3dabafab4bba34d619": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Analyze latest screenshot",
+    "translation": "Ανάλυση τελευταίου στιγμιότυπου"
+  },
+  "3d9b2632efac1ceb17cc": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Photo access is off. Use Photos or Paste instead.",
+    "translation": "Η πρόσβαση στις φωτογραφίες είναι απενεργοποιημένη. Χρησιμοποιήστε τις Φωτογραφίες ή την Επικόλληση."
+  },
+  "3df8ab587ee1c1996b05": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "rook",
+    "translation": "πύργο"
+  },
+  "3e17aeb07eccf536b940": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Couldn't Read This Image",
+    "translation": "Η εικόνα δεν διαβάστηκε"
+  },
+  "3e8dcd1ff986437b7336": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "The purchase didn't go through. Please try again.",
+    "translation": "Η αγορά δεν ολοκληρώθηκε. Δοκιμάστε ξανά."
+  },
+  "3ec6e7763f9b75742706": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Best move: %@.",
+    "translation": "Καλύτερη κίνηση: %@."
+  },
+  "3ec8c7f6d164efab7e97": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Settings",
+    "translation": "Ρυθμίσεις"
+  },
+  "3f38eeffa9f8c5978844": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "month",
+    "translation": "μήνας"
+  },
+  "3f4570ba899e77893c59": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Finding the board...",
+    "translation": "Εντοπισμός σκακιέρας…"
+  },
+  "3f5bd7395e779be85720": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Analyzes %@ to move instead. Re-running is free.",
+    "translation": "Αναλύει ξανά με την παράταξη %@ να έχει σειρά. Η επανάληψη είναι δωρεάν."
+  },
+  "3fa20c3bb030ed094bad": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Keep Searching After the Answer",
+    "translation": "Συνέχιση αναζήτησης μετά το αποτέλεσμα"
+  },
+  "3ff6f7858a0bb538090e": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%1$@ mates in %2$lld",
+    "translation": "Ματ σε %2$lld με την παράταξη %1$@"
+  },
+  "400b9cc6fbc041c9f3f5": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Copyright (C) 2004-2026 The Stockfish developers (see the list of authors).",
+    "translation": "Copyright (C) 2004-2026 Οι δημιουργοί του Stockfish (δείτε τη λίστα δημιουργών)."
+  },
+  "404e8804634f813b2079": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Buy %1$lld analyses: %2$@",
+    "translation": "Αγορά %1$lld αναλύσεων: %2$@"
+  },
+  "4057ebf26e77bd54e825": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Saved analysis",
+    "translation": "Αποθηκευμένη ανάλυση"
+  },
+  "40c1ba017a653b81f275": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%@ has no king.",
+    "translation": "Παράταξη: %@. Λείπει ο βασιλιάς."
+  },
+  "41ceac55b63ca4436488": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": ", now shown.",
+    "translation": ", εμφανίζεται τώρα."
+  },
+  "41dff48ce8c94d9b3fb4": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Half a second",
+    "translation": "Μισό δευτερόλεπτο"
+  },
+  "41ffb8c66795d8e3abc0": {
+    "origin": "Modern Greek editorial translation",
+    "plural": {
+      "one": "%lld ημέρα",
+      "other": "%lld ημέρες"
+    },
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%lld days",
+    "translation": "%lld ημέρες"
+  },
+  "420561b9014f1a323b88": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "White castles kingside",
+    "translation": "Τα λευκά κάνουν μικρό ροκέ"
+  },
+  "4225e39d48c0f9555aed": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Screenshot",
+    "translation": "Στιγμιότυπο"
+  },
+  "423b8ea192c86cc81134": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Terms of Use",
+    "translation": "Όροι χρήσης"
+  },
+  "428d3af832ea3e7cdb6a": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Comes with Pro",
+    "translation": "Περιλαμβάνεται στο Pro"
+  },
+  "4293f639c8634ec0be30": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "No legal moves: checkmate or stalemate.",
+    "translation": "Καμία νόμιμη κίνηση: ματ ή πατ."
+  },
+  "42d647f647364baa0089": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Find the best move in your latest saved screenshot",
+    "translation": "Εύρεση της καλύτερης κίνησης στο τελευταίο αποθηκευμένο στιγμιότυπό σας"
+  },
+  "4445be496451ba32af00": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Run from Control Center",
+    "translation": "Εκτέλεση από το Κέντρο ελέγχου"
+  },
+  "45926917dce5c1a0638c": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Recognition is not sure which way the board faces. Check that the right color is at the bottom, and flip it if it is not.",
+    "translation": "Ο προσανατολισμός της σκακιέρας είναι αβέβαιος. Βεβαιωθείτε ότι το σωστό χρώμα είναι κάτω και, αν χρειάζεται, αναστρέψτε τη σκακιέρα."
+  },
+  "460ea97ea8d1083e044a": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Pay as You Go",
+    "translation": "Αγορά αναλύσεων"
+  },
+  "463819cac0fd4e019ef6": {
+    "origin": "Modern Greek editorial translation",
+    "plural": {
+      "one": "Απομένει %lld ανάλυση",
+      "other": "Απομένουν %lld αναλύσεις"
+    },
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%lld analyses left",
+    "translation": "Απομένουν %lld αναλύσεις"
+  },
+  "46b806594b00fdf970d1": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%1$lld analyses for %2$@. One-time purchase, not a subscription. They never expire.",
+    "translation": "%1$lld αναλύσεις για %2$@. Εφάπαξ αγορά χωρίς συνδρομή. Δεν λήγουν."
+  },
+  "46d04966f6850a78668b": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Choose Another Image",
+    "translation": "Επιλογή άλλης εικόνας"
+  },
+  "46ea13be918e93565ceb": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "No Analyses Remaining",
+    "translation": "Δεν απομένουν αναλύσεις"
+  },
+  "470e089415ad7667c4b0": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Moving…",
+    "translation": "Κίνηση…"
+  },
+  "4751a140c214370167ed": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Remove Piece",
+    "translation": "Αφαίρεση κομματιού"
+  },
+  "48162f937f1117d89bdc": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "7 days free, then %@/year",
+    "translation": "7 ημέρες δωρεάν, μετά %@/έτος"
+  },
+  "48472222ea39617f8bb3": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Use Latest Screenshot",
+    "translation": "Χρήση τελευταίου στιγμιότυπου"
+  },
+  "4865cf2cfedfe285c1bd": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Analyze any position from a screenshot: a game you are reviewing, a puzzle or a study.",
+    "translation": "Αναλύστε οποιαδήποτε θέση από στιγμιότυπο, είτε μελετάτε μια παρτίδα, ένα πρόβλημα ή μια θέση."
+  },
+  "49c1fc898a3e0c6e6dcf": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "rook",
+    "translation": "τον πύργο"
+  },
+  "4a010dbebf56e69553ad": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Needs a look: ",
+    "translation": "Χρειάζεται έλεγχο: "
+  },
+  "4aba6710fac685f9b5ad": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Photo access is restricted on this %@. Use Photos or Paste instead.",
+    "translation": "Η πρόσβαση στις φωτογραφίες είναι περιορισμένη στο %@. Χρησιμοποιήστε τις Φωτογραφίες ή την Επικόλληση."
+  },
+  "4b114f98a06dcfff6ed6": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Black castling kingside",
+    "translation": "Μικρό ροκέ για τα μαύρα"
+  },
+  "4b19fe9ee7488f769f31": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Unlimited analyses, one payment",
+    "translation": "Απεριόριστες αναλύσεις με εφάπαξ πληρωμή"
+  },
+  "4b237c36a369bb8fa1c7": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Engine error",
+    "translation": "Σφάλμα μηχανής"
+  },
+  "4c395ddb1182a0fdf9e0": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Unlimited",
+    "translation": "Απεριόριστα"
+  },
+  "4c81f1da0d4cc238c00c": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Importing",
+    "translation": "Εισαγωγή"
+  },
+  "4c8f627469be3980db94": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Camera access is restricted on this device.",
+    "translation": "Η πρόσβαση στην κάμερα είναι περιορισμένη σε αυτή τη συσκευή."
+  },
+  "4c9336b5f557f3856642": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Finding the board",
+    "translation": "Εντοπισμός σκακιέρας"
+  },
+  "4d78df0bd643416845a7": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "queen",
+    "translation": "βασίλισσα"
+  },
+  "4dda5e24d3764d8baec6": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Opens the position editor",
+    "translation": "Ανοίγει την επεξεργασία θέσης"
+  },
+  "4e1660e8c6f5ede2fcf3": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "For a photo, face the screen straight on and avoid glare. A screenshot also works.",
+    "translation": "Αν φωτογραφίζετε οθόνη, σταθείτε απέναντί της και αποφύγετε τις αντανακλάσεις. Μπορείτε επίσης να χρησιμοποιήσετε στιγμιότυπο."
+  },
+  "4e172ca1303d88490e5b": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%@ positions a second",
+    "translation": "%@ θέσεις ανά δευτερόλεπτο"
+  },
+  "4ecb6995c000437cba1a": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Renews every %@. Cancel anytime.",
+    "translation": "Ανανέωση ανά %@. Ακύρωση ανά πάσα στιγμή."
+  },
+  "4ee240c5831f2084d505": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Pro Weekly, which renews every week until you cancel it.",
+    "translation": "Εβδομαδιαίο Pro με ανανέωση κάθε εβδομάδα μέχρι να το ακυρώσετε."
+  },
+  "4f2bad8512fe942d4add": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "With Pro",
+    "translation": "Με το Pro"
+  },
+  "4f56f1ce8bd4efe2ef5a": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Chess Notation",
+    "translation": "Σκακιστική γραφή"
+  },
+  "4f6f8d95ddfee8b27edd": {
+    "origin": "Modern Greek editorial translation",
+    "plural": {
+      "one": "%lld δευτερόλεπτο",
+      "other": "%lld δευτερόλεπτα"
+    },
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%lld seconds",
+    "translation": "%lld δευτερόλεπτα"
+  },
+  "4f80b4c12caef78cd90c": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%@ pieces",
+    "translation": "%@ κομμάτια"
+  },
+  "4fce6c3916cd644d1250": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Can’t Castle That Way",
+    "translation": "Αδύνατο ροκέ προς τα εκεί"
+  },
+  "4feb854ed01ae2bb98ca": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%@ added here taken back.",
+    "translation": "Αναιρέθηκε η προσθήκη: %@."
+  },
+  "502b7eca89962c0207bb": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Play Move Animation",
+    "translation": "Αναπαραγωγή κίνησης"
+  },
+  "5047829ca0c669a496fa": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": ", edited",
+    "translation": ", με επεξεργασία"
+  },
+  "505d97e045fce6daef1c": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Purchased Analyses",
+    "translation": "Αγορασμένες αναλύσεις"
+  },
+  "505fef72a1d85e5da5ae": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "No free analyses left",
+    "translation": "Δεν απομένουν δωρεάν αναλύσεις"
+  },
+  "50b88b7d24cd26ff36b2": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Could Not Reach iPhone",
+    "translation": "Αδυναμία σύνδεσης με iPhone"
+  },
+  "50cb2104f5e6ab9a119b": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Stopped",
+    "translation": "Διακόπηκε"
+  },
+  "510a9b8e04417f86183d": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Updated after more thinking: ",
+    "translation": "Ενημερώθηκε μετά από περισσότερη σκέψη: "
+  },
+  "52a8cad2e968eab8877f": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Side to move",
+    "translation": "Ποιος παίζει"
+  },
+  "52ab2dd9749c1a504fde": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Runs on your %@: works offline, screenshots are never uploaded",
+    "translation": "Εκτελείται στο %@ σας, χωρίς σύνδεση ή μεταφόρτωση στιγμιότυπων"
+  },
+  "52cf195b4cfbd0ddd891": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Best Move",
+    "translation": "Καλύτερη κίνηση"
+  },
+  "534e6486895ac02d1ea8": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Clear History?",
+    "translation": "Να εκκαθαριστεί το ιστορικό;"
+  },
+  "549342cc819bac01d613": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Analyze every new screenshot and position, with no limit",
+    "translation": "Αναλύστε κάθε νέο στιγμιότυπο και κάθε θέση χωρίς περιορισμό"
+  },
+  "54d6025515e5c164d8f9": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "The king or rook is not on its starting square",
+    "translation": "Ο βασιλιάς ή ο πύργος δεν βρίσκεται στο αρχικό του τετράγωνο"
+  },
+  "54e3721c08f302df291e": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Payment is charged to your Apple Account when you confirm. The subscription renews automatically at the same price %@ unless you cancel at least 24 hours before the current period ends. Manage or cancel in Settings > Apple Account > Subscriptions.",
+    "translation": "Ο λογαριασμός Apple χρεώνεται όταν επιβεβαιώσετε. Η συνδρομή ανανεώνεται αυτόματα στην ίδια τιμή %@, εκτός αν ακυρώσετε τουλάχιστον 24 ώρες πριν λήξει η τρέχουσα περίοδος. Διαχείριση ή ακύρωση στις Ρυθμίσεις > Λογαριασμός Apple > Συνδρομές."
+  },
+  "5500cc5a7d89d26c4065": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "History",
+    "translation": "Ιστορικό"
+  },
+  "554a70b65bb954910299": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "This board style is unfamiliar, so pieces on it are easier to misread. Check the pieces against your screenshot.",
+    "translation": "Το στυλ της σκακιέρας είναι άγνωστο και μπορεί να οδηγήσει σε λάθη αναγνώρισης. Συγκρίνετε τα κομμάτια με το στιγμιότυπο."
+  },
+  "559f04965e6bef90840c": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Black bishop",
+    "translation": "Μαύρος αξιωματικός"
+  },
+  "55d9ec5fec759f5a9368": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Your weekly subscription is still active",
+    "translation": "Η εβδομαδιαία συνδρομή σας είναι ακόμη ενεργή"
+  },
+  "562b8b71ca2436b81f58": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "White castles queenside",
+    "translation": "Τα λευκά κάνουν μεγάλο ροκέ"
+  },
+  "565a2f0bd4c04f44d895": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "assumed: you are at the bottom",
+    "translation": "υπόθεση: παίζετε από την κάτω πλευρά"
+  },
+  "5682dfc843181d3f26e7": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Originally: %@",
+    "translation": "Αρχικά: %@"
+  },
+  "56d8a4ea9b81b17b3bac": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Allow camera access in Settings to take a photo of a chessboard.",
+    "translation": "Επιτρέψτε την πρόσβαση στην κάμερα στις Ρυθμίσεις για να φωτογραφίσετε μια σκακιέρα."
+  },
+  "57a7324faf715c561929": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Some squares need a look. Check the position in Chess Best Next Move.",
+    "translation": "Ορισμένα τετράγωνα χρειάζονται έλεγχο. Ελέγξτε τη θέση στο Chess Best Next Move."
+  },
+  "57b1a1b6aad0a13ead0f": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Black castling queenside",
+    "translation": "Μεγάλο ροκέ για τα μαύρα"
+  },
+  "586abfc611fa3491df9a": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "White rook",
+    "translation": "Λευκός πύργος"
+  },
+  "58988684c09444e71889": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Find the best move with ${applicationName}",
+    "translation": "Βρες την καλύτερη κίνηση με το ${applicationName}"
+  },
+  "5a0c146da5f59124de16": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Find the best move in ${applicationName}",
+    "translation": "Βρες την καλύτερη κίνηση στο ${applicationName}"
+  },
+  "5a4c52ac958c621c955a": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "every %@",
+    "translation": "ανά %@"
+  },
+  "5a5d27a76be0e32a14a6": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Pro, weekly",
+    "translation": "Pro, εβδομαδιαίο"
+  },
+  "5ad93a37f8f83d6f82b4": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Turns the board around.",
+    "translation": "Αναστρέφει τη σκακιέρα."
+  },
+  "5ad9754cdbae5479abf0": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Fix the Position",
+    "translation": "Διόρθωση θέσης"
+  },
+  "5b4d0c120adf8cbd2262": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "The Change in the Published Source",
+    "translation": "Η αλλαγή στον δημοσιευμένο κώδικα"
+  },
+  "5ba4fbbe84be617cc251": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "iPhone Setup Needed",
+    "translation": "Απαιτείται ρύθμιση στο iPhone"
+  },
+  "5bacd811417f205a5ef3": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Authors",
+    "translation": "Δημιουργοί"
+  },
+  "5c17d3346a2d1b8f6a4f": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Black castles kingside",
+    "translation": "Τα μαύρα κάνουν μικρό ροκέ"
+  },
+  "5c22ba1cd41609c671e7": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Recognition is not sure who is to move. Check the side to move.",
+    "translation": "Είναι αβέβαιο ποιος έχει σειρά. Ελέγξτε ποιος παίζει."
+  },
+  "5c25a56fd8ec010216eb": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Swaps which side is at the bottom",
+    "translation": "Αντιστρέφει την πλευρά που εμφανίζεται κάτω"
+  },
+  "5c5275547801b67b8388": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Showing the Better Move",
+    "translation": "Εμφανίζεται η καλύτερη κίνηση"
+  },
+  "5c5fc224db6811288bcc": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "week",
+    "translation": "εβδομάδα"
+  },
+  "5d483a2a98693c68626a": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "exd8=Q#",
+    "translation": "exd8=Q#"
+  },
+  "5d95c8891f389e1e9b9d": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "a b c d e f g h  1.0 (1)",
+    "translation": "a b c d e f g h  1.0 (1)"
+  },
+  "5dac7363d8fb6f3b41c8": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Puts that move in the badge. Nothing is spent.",
+    "translation": "Τοποθετεί την κίνηση στο σήμα. Δεν χρησιμοποιείται ανάλυση."
+  },
+  "5db0039e2699c1162539": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Works on every device signed in to your Apple Account",
+    "translation": "Λειτουργεί σε κάθε συσκευή που χρησιμοποιεί τον λογαριασμό Apple σας"
+  },
+  "5de73f04e367b67a3d2a": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Thinking",
+    "translation": "Ανάλυση σε εξέλιξη"
+  },
+  "5e07f1f30c77cc99d02d": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Move Format",
+    "translation": "Μορφή κίνησης"
+  },
+  "5f61dfeb93aed5c52cdc": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Analyze Latest",
+    "translation": "Ανάλυση λήψης"
+  },
+  "5fea4386604ca48e0509": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "White",
+    "translation": "Λευκά"
+  },
+  "600a3470ba1043cc7509": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Equal",
+    "translation": "Ισορροπία"
+  },
+  "603910b7d36bd24f1184": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "1 second ago",
+    "translation": "Πριν από 1 δευτερόλεπτο"
+  },
+  "61221d47069dfa1d32d2": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Recognition Isn't Available",
+    "translation": "Η αναγνώριση δεν είναι διαθέσιμη"
+  },
+  "614fe6a4430ad2779c22": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "White pawn",
+    "translation": "Λευκό πιόνι"
+  },
+  "617e648e76d276ab4ee5": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Move the board cursor up",
+    "translation": "Μετακινήστε τον δείκτη της σκακιέρας πάνω"
+  },
+  "619c93441f7bdaa8ffc1": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "The iPhone did not finish in time. Open Chess Best Next Move on iPhone once, then try again.",
+    "translation": "Το iPhone δεν ολοκλήρωσε εγκαίρως. Ανοίξτε μία φορά το Chess Best Next Move στο iPhone και δοκιμάστε ξανά."
+  },
+  "6264d5b9f1930a60a77a": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "The complete source code of this version is published, as the license requires, with a tag for each App Store version.",
+    "translation": "Ο πλήρης πηγαίος κώδικας αυτής της έκδοσης δημοσιεύεται όπως ορίζει η άδεια, με ετικέτα για κάθε έκδοση του App Store."
+  },
+  "62fb472abbc1909f12b4": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Take a screenshot of the position: press the top button and a volume button together.",
+    "translation": "Για στιγμιότυπο της θέσης, πατήστε ταυτόχρονα το πάνω κουμπί και ένα κουμπί έντασης."
+  },
+  "635a9c9198b90d714703": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "This copy of the app is missing its piece recognition model, so boards can't be read from images.",
+    "translation": "Από αυτή την έκδοση λείπει το μοντέλο αναγνώρισης κομματιών. Η εφαρμογή δεν μπορεί να διαβάσει σκακιέρες από εικόνες."
+  },
+  "639a29e00d919a30bee6": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Confirming...",
+    "translation": "Επιβεβαίωση…"
+  },
+  "639b396d22536ae16edd": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Camera Access Needed",
+    "translation": "Απαιτείται πρόσβαση στην κάμερα"
+  },
+  "63a6ac2b728cf771a5d2": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "1 Square Needs a Look",
+    "translation": "Ελέγξτε 1 τετράγωνο"
+  },
+  "63d75508d071e117828f": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "king",
+    "translation": "βασιλιάς"
+  },
+  "63e2d541f4386c18b94e": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Delete",
+    "translation": "Διαγραφή"
+  },
+  "640e656d6c901c2a0a28": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Stockfish Authors",
+    "translation": "Δημιουργοί του Stockfish"
+  },
+  "6411e8805c708baa1173": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "No Chessboard Found",
+    "translation": "Δεν βρέθηκε σκακιέρα"
+  },
+  "64e585029e8501952659": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Taken 12 seconds ago",
+    "translation": "Λήψη πριν από 12 δευτερόλεπτα"
+  },
+  "64fae4bca4b889b23fa0": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Black king",
+    "translation": "Μαύρος βασιλιάς"
+  },
+  "652801d62697912e4623": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Analysis not run.",
+    "translation": "Η ανάλυση δεν εκτελέστηκε."
+  },
+  "6583067c2a2a4c9e23f9": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Engine line",
+    "translation": "Συνέχεια της μηχανής"
+  },
+  "65cf1e2cba02164e695a": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Your iPhone could not finish the analysis. Try again.",
+    "translation": "Το iPhone δεν ολοκλήρωσε την ανάλυση. Δοκιμάστε ξανά."
+  },
+  "65cfb7d46f6e0bd0a6e5": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "In the Shortcuts app, create a shortcut named “Analyze my chess screenshot”. Add “Take Screenshot” as its first action.",
+    "translation": "Στις Συντομεύσεις δημιουργήστε μια συντόμευση με όνομα «Ανάλυση σκακιστικού στιγμιότυπου». Ως πρώτη ενέργεια προσθέστε «Λήψη στιγμιότυπου οθόνης»."
+  },
+  "663db260526dac9b16f8": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Check the Position on iPhone",
+    "translation": "Έλεγχος θέσης στο iPhone"
+  },
+  "6733e7cb1f741b9c0bf5": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "On",
+    "translation": "Ενεργό"
+  },
+  "6741733797aebfeadf42": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "a %@",
+    "translation": "κομμάτι: %@"
+  },
+  "67a58bcd5a7fc2ad3fce": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Quick answer",
+    "translation": "Γρήγορο αποτέλεσμα"
+  },
+  "67b5dc887ad7225fd214": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": ", low confidence",
+    "translation": ", χαμηλή βεβαιότητα"
+  },
+  "67d23f0c63ef05b20d50": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Your board is ready.",
+    "translation": "Η σκακιέρα σας είναι έτοιμη."
+  },
+  "69355cb5e586d4168a6e": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Opens the start screen to choose a screenshot.",
+    "translation": "Ανοίγει την αρχική οθόνη για επιλογή στιγμιότυπου."
+  },
+  "6960c25d76fb1facea60": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "New chess screenshots are recognized automatically. Tap Analyze if asked.",
+    "translation": "Τα νέα σκακιστικά στιγμιότυπα αναγνωρίζονται αυτόματα. Αγγίξτε «Ανάλυση» αν σας ζητηθεί."
+  },
+  "696d240e9b497feee049": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "iPhone Is Busy",
+    "translation": "Το iPhone είναι απασχολημένο"
+  },
+  "69c15e9d2e3542c71551": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Turn off %@",
+    "translation": "Απενεργοποίηση: %@"
+  },
+  "6a420a97ee8fd68325b5": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Unlimited analyses, at every think time.",
+    "translation": "Απεριόριστες αναλύσεις με κάθε χρόνο σκέψης."
+  },
+  "6a72c6479458520c732f": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Neural network",
+    "translation": "Νευρωνικό δίκτυο"
+  },
+  "6a982379d19f4d2434a8": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "The think time is not valid.",
+    "translation": "Ο χρόνος σκέψης δεν είναι έγκυρος."
+  },
+  "6ad65af4d4cbbcb58e13": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Tap a square to check or correct the piece read there.",
+    "translation": "Αγγίξτε ένα τετράγωνο για να ελέγξετε ή να διορθώσετε το κομμάτι."
+  },
+  "6afb6c18b32902446c59": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Loading the engine.",
+    "translation": "Φορτώνεται η μηχανή."
+  },
+  "6b09c080f2efb0998c85": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Taken ",
+    "translation": "Λήψη "
+  },
+  "6b2121a9ddff472f7193": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Completed analyses appear here. Reopen a saved result without using another analysis.",
+    "translation": "Οι ολοκληρωμένες αναλύσεις εμφανίζονται εδώ. Ανοίξτε ένα αποθηκευμένο αποτέλεσμα χωρίς να χρησιμοποιήσετε άλλη ανάλυση."
+  },
+  "6b38e2d9c0ac9816c3a6": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Apple's subscription settings didn't open. Manage your subscription in the Settings app, under your Apple Account.",
+    "translation": "Δεν άνοιξαν οι ρυθμίσεις συνδρομών της Apple. Διαχειριστείτε τη συνδρομή στις Ρυθμίσεις, στον λογαριασμό Apple."
+  },
+  "6b8d405809f08a4d0804": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "About %@ a week. The change starts at your next renewal.",
+    "translation": "Περίπου %@ την εβδομάδα. Η αλλαγή ισχύει από την επόμενη ανανέωση."
+  },
+  "6b9bb782c7a8ee36dbc7": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Marked squares were hard to read. Something may cover them in your screenshot, such as a banner, an arrow or a menu.",
+    "translation": "Τα επισημασμένα τετράγωνα δεν διαβάστηκαν καθαρά. Ίσως καλύπτονται από ειδοποίηση, βέλος ή μενού στο στιγμιότυπο."
+  },
+  "6c4a73a8a4a0f439163d": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "The file may be damaged, too small, or in a format this app can't open.",
+    "translation": "Το αρχείο μπορεί να είναι κατεστραμμένο, πολύ μικρό ή σε μορφή που δεν υποστηρίζει η εφαρμογή."
+  },
+  "6c4efb32ce0c9f51af9a": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Switch Side to Move",
+    "translation": "Αλλαγή σειράς"
+  },
+  "6cb943ee731f603b7374": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Analysis",
+    "translation": "Ανάλυση"
+  },
+  "6cd9a061e2169392df33": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%1$@ takes %2$@ on %3$@",
+    "translation": "%1$@ παίρνει %2$@ στο %3$@"
+  },
+  "6e2d8e266a94c5aae8ed": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Tap a square, then a piece. Or tap a piece, then squares.",
+    "translation": "Αγγίξτε ένα τετράγωνο και μετά ένα κομμάτι ή πρώτα το κομμάτι και μετά τα τετράγωνα."
+  },
+  "6f831fc7738454a4966d": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "White king",
+    "translation": "Λευκός βασιλιάς"
+  },
+  "70038ea50f35c80af88c": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "See Pro",
+    "translation": "Προβολή Pro"
+  },
+  "7026d5c8337f4a14f308": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "top",
+    "translation": "πάνω"
+  },
+  "7073440d12be404f77e1": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "White castling kingside",
+    "translation": "Μικρό ροκέ για τα λευκά"
+  },
+  "70ac200f3e7ab4da02eb": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "A longer search that keeps running after the answer, up to 2 minutes.",
+    "translation": "Πιο εκτενής αναζήτηση που συνεχίζεται μετά το αποτέλεσμα, έως 2 λεπτά."
+  },
+  "70fc9c034ee26e003b77": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Mark as Correct",
+    "translation": "Επισήμανση ως σωστού"
+  },
+  "7126cbfe690ae7fcd3bc": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Automatically Analyze New Screenshots",
+    "translation": "Αυτόματη ανάλυση νέων στιγμιότυπων"
+  },
+  "7162071d3eaa15c0019c": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%@, check",
+    "translation": "%@, σαχ"
+  },
+  "7213480c268ebe0bbbb5": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Shows the board full screen and plays the move. Tap again to return.",
+    "translation": "Μεγεθύνει τη σκακιέρα και αναπαράγει την κίνηση. Αγγίξτε ξανά για επιστροφή."
+  },
+  "727e45b78149119cd649": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Tap Find Best Move in Siri Suggestions to open Photos, then select a screenshot to analyze. This opens a saved image; it does not take a new screenshot. To capture the board on screen, create the shortcut below.",
+    "translation": "Αγγίξτε «Εύρεση καλύτερης κίνησης» στις προτάσεις του Siri για να ανοίξετε τις Φωτογραφίες και να επιλέξετε αποθηκευμένο στιγμιότυπο. Για να αποτυπώσετε τη σκακιέρα που φαίνεται στην οθόνη, δημιουργήστε την παρακάτω συντόμευση."
+  },
+  "728262d94deea2888725": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Chess engine",
+    "translation": "Σκακιστική μηχανή"
+  },
+  "737a2cbd406241db1b05": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Flip",
+    "translation": "Αναστροφή"
+  },
+  "73ad9327a36656ffcf9d": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "No analyses remaining. Open Chess Best Next Move on iPhone for Pro or more analyses.",
+    "translation": "Δεν απομένουν αναλύσεις. Ανοίξτε το Chess Best Next Move στο iPhone για Pro ή περισσότερες αναλύσεις."
+  },
+  "73b1e853726b33712d03": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "No best move.",
+    "translation": "Δεν υπάρχει καλύτερη κίνηση."
+  },
+  "73d4318d453d91b4f39c": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "With the position on screen, take a screenshot.",
+    "translation": "Με τη θέση στην οθόνη, πάρτε ένα στιγμιότυπο."
+  },
+  "74607185f921c4306728": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "depth —",
+    "translation": "βάθος —"
+  },
+  "752ad3721c9ca8121ac3": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%@ has no legal moves. The game is drawn.",
+    "translation": "Παράταξη: %@. Καμία νόμιμη κίνηση. Η παρτίδα είναι ισόπαλη."
+  },
+  "75a96793c8e3929b3f6b": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Version",
+    "translation": "Έκδοση"
+  },
+  "75d8d2a5dfa765faf1bc": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Chess Best Next Move is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.",
+    "translation": "Το Chess Best Next Move διανέμεται με την ελπίδα ότι θα φανεί χρήσιμο, ΧΩΡΙΣ ΚΑΜΙΑ ΕΓΓΥΗΣΗ, ούτε καν τη σιωπηρή εγγύηση ΕΜΠΟΡΕΥΣΙΜΟΤΗΤΑΣ ή ΚΑΤΑΛΛΗΛΟΤΗΤΑΣ ΓΙΑ ΣΥΓΚΕΚΡΙΜΕΝΟ ΣΚΟΠΟ. Για λεπτομέρειες, δείτε τη Γενική Άδεια Δημόσιας Χρήσης GNU."
+  },
+  "760c54035e53d1958f63": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "The person who approves purchases for your Apple Account needs to confirm it. Your board is analyzed as soon as it's approved.",
+    "translation": "Το άτομο που εγκρίνει αγορές για τον λογαριασμό Apple σας πρέπει να επιβεβαιώσει την αγορά. Η θέση αναλύεται μόλις εγκριθεί."
+  },
+  "7673853074fe3a3b7be0": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "No free analyses left, and %@.",
+    "translation": "Δεν απομένουν δωρεάν αναλύσεις. Επίσης, %@."
+  },
+  "767c675b007435223c55": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "billing period",
+    "translation": "περίοδος χρέωσης"
+  },
+  "77120fc6b5f4f2db783b": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Analyze latest screenshot",
+    "translation": "Ανάλυση τελευταίου στιγμιότυπου"
+  },
+  "7767a063ae62bb4146f2": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Move the board cursor right",
+    "translation": "Μετακινήστε τον δείκτη της σκακιέρας δεξιά"
+  },
+  "77cdda461ea3e09357a8": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Open Chess Best Next Move on iPhone and allow full Photos access to read new screenshots.",
+    "translation": "Ανοίξτε το Chess Best Next Move στο iPhone και παραχωρήστε πλήρη πρόσβαση στις Φωτογραφίες για την ανάγνωση νέων στιγμιότυπων."
+  },
+  "78356393817438eac772": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Free analyses back to %1$lld of %2$lld.",
+    "translation": "Επαναφέρθηκαν %1$lld από %2$lld δωρεάν αναλύσεις."
+  },
+  "792280911fffbd80f19b": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "1 hour ago",
+    "translation": "Πριν από 1 ώρα"
+  },
+  "793d04740f95955874b6": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Tap to return to the result.",
+    "translation": "Αγγίξτε για επιστροφή στο αποτέλεσμα."
+  },
+  "798e5b9d329da41834be": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Only for the Control Center path: add Wait (3 seconds) before Take Screenshot. Do not add this delay for Siri, the Action button, or Back Tap. If you use both paths, duplicate the shortcut, name the copy Chess Screenshot Control, and add Wait only to that copy. A Wait action runs every time its shortcut runs.",
+    "translation": "Μόνο για το Κέντρο ελέγχου: προσθέστε «Αναμονή» (3 δευτερόλεπτα) πριν από τη λήψη στιγμιότυπου. Παραλείψτε την αναμονή για το Siri, το κουμπί Δράσης και το «Άγγιγμα πίσω». Αν χρησιμοποιείτε και τους δύο τρόπους, δημιουργήστε αντίγραφο της συντόμευσης με όνομα «Στιγμιότυπο σκακιέρας από το Κέντρο ελέγχου» και προσθέστε την αναμονή μόνο σε αυτό. Η αναμονή εκτελείται κάθε φορά που τρέχει η συντόμευση."
+  },
+  "7ad510ef25a7364907bc": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Chess Notation",
+    "translation": "Σκακιστική γραφή"
+  },
+  "7bae0c65e93e04699b70": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Dismiss",
+    "translation": "Κλείσιμο"
+  },
+  "7bb2fec23dc9d1f62cdf": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "With this off, a notice offers the move instead, so the move on screen does not change while you are reading it.",
+    "translation": "Αν η επιλογή είναι ανενεργή, εμφανίζεται ειδοποίηση για την καλύτερη κίνηση, ώστε η κίνηση στην οθόνη να μην αλλάξει ενώ τη διαβάζετε."
+  },
+  "7bcf08061753c2eb3eb1": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Board appearance",
+    "translation": "Εμφάνιση σκακιέρας"
+  },
+  "7bf1ebd7a8ee3c118454": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Their likely move: %@.",
+    "translation": "Πιθανή κίνηση του αντιπάλου: %@."
+  },
+  "7c7ad931cc4fa0d3c303": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "An analysis is spent on a position you have not analyzed before. Re-running the same board, at any think time, is free.",
+    "translation": "Κάθε νέα θέση χρησιμοποιεί μία ανάλυση. Η επανάληψη της ίδιας θέσης είναι δωρεάν, ανεξάρτητα από τον χρόνο σκέψης."
+  },
+  "7c877a90aa52826e9497": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Open Chess Best Next Move and import the screenshot from Photos.",
+    "translation": "Ανοίξτε το Chess Best Next Move και εισαγάγετε το στιγμιότυπο από τις Φωτογραφίες."
+  },
+  "7c8bceb6d0d55aad7cfc": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%1$@ is ahead by %2$@ pawns",
+    "translation": "Παράταξη: %1$@. Προβάδισμα %2$@ πιονιών"
+  },
+  "7cbf387c84cfcbdfe369": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Chess Best Next Move isn't ready. Open the app, then run the shortcut again.",
+    "translation": "Το Chess Best Next Move δεν είναι έτοιμο. Ανοίξτε την εφαρμογή και εκτελέστε ξανά τη συντόμευση."
+  },
+  "7d67ddb8ae65f954b980": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "1 analysis",
+    "translation": "1 ανάλυση"
+  },
+  "7e4d22971b5986575357": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Waiting for approval",
+    "translation": "Αναμονή έγκρισης"
+  },
+  "7e78fe1b484430d6c26d": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Uses one analysis or Pro access. Reanalysis may be free.",
+    "translation": "Χρησιμοποιεί μία ανάλυση ή πρόσβαση Pro. Η επανάληψη ανάλυσης μπορεί να είναι δωρεάν."
+  },
+  "7eb6f52a9496dc0e0366": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Check the pieces, then analyze.",
+    "translation": "Ελέγξτε τα κομμάτια και αναλύστε τη θέση."
+  },
+  "7faa7019894d7b773f99": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "White O-O",
+    "translation": "Λευκά O-O"
+  },
+  "8043a6e43f92709522c0": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Saved analysis. No analysis used.",
+    "translation": "Αποθηκευμένο αποτέλεσμα. Δεν χρησιμοποιήθηκε ανάλυση."
+  },
+  "80b9afb974b45fe0a9eb": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "This removes saved positions and results from this device. It does not restore spent analyses.",
+    "translation": "Διαγράφονται οι αποθηκευμένες θέσεις και τα αποτελέσματα από αυτή τη συσκευή. Οι αναλύσεις που χρησιμοποιήθηκαν δεν επιστρέφονται."
+  },
+  "81298ba6b748cae97c27": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%1$@ is in check but it's %2$@'s move.",
+    "translation": "Η παράταξη %1$@ είναι σε σαχ, αλλά σειρά έχει η παράταξη %2$@."
+  },
+  "8153c63fc00b1a27b9ba": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Both",
+    "translation": "Και τα δύο"
+  },
+  "8194473d181df1f094b1": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Nothing in your screenshot says who is to move: no highlighted last move and no clock. Check the side to move.",
+    "translation": "Το στιγμιότυπο δεν δείχνει ποιος έχει σειρά. Δεν υπάρχει επισήμανση της τελευταίας κίνησης ή ένδειξη στο χρονόμετρο. Ελέγξτε ποιος παίζει."
+  },
+  "81f73575043a79927118": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Stop Move Animation",
+    "translation": "Διακοπή αναπαραγωγής κίνησης"
+  },
+  "820c3bc2222a7d0281d3": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Clear board",
+    "translation": "Εκκαθάριση σκακιέρας"
+  },
+  "8232b373b9abe3c061d7": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Opens Chess Best Next Move to analyze it",
+    "translation": "Ανοίγει το Chess Best Next Move για ανάλυση"
+  },
+  "82bae0ce69dffb1e093b": {
+    "origin": "Modern Greek editorial translation",
+    "plural": {
+      "one": "%lld εβδομάδα",
+      "other": "%lld εβδομάδες"
+    },
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%lld weeks",
+    "translation": "%lld εβδομάδες"
+  },
+  "82cc3d6d984025195684": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "No free analyses",
+    "translation": "Καμία δωρεάν ανάλυση"
+  },
+  "83145e8acb57c967964b": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Finds the best move in a screenshot of a chess position. Pass a screenshot, or choose one from Photos when Chess Best Next Move opens.",
+    "translation": "Βρίσκει την καλύτερη κίνηση σε στιγμιότυπο μιας σκακιστικής θέσης. Δώστε ένα στιγμιότυπο ή επιλέξτε ένα από τις Φωτογραφίες όταν ανοίξει το Chess Best Next Move."
+  },
+  "831ac2523dd1535cb351": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Looks Right",
+    "translation": "Φαίνεται σωστή"
+  },
+  "832bd01668310a53e09a": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Screenshot",
+    "translation": "Στιγμιότυπο"
+  },
+  "83c681f5761337efd935": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Choose a saved screenshot",
+    "translation": "Επιλέξτε αποθηκευμένο στιγμιότυπο"
+  },
+  "83ff7f715e5a2efd38ed": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%@; and so on",
+    "translation": "%@, και ούτω καθεξής"
+  },
+  "8447d13b35a04b52c36b": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "day",
+    "translation": "ημέρα"
+  },
+  "849bf0c228477a5d7a2d": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Stockfish's neural network (nn-1a298aa575a0.nnue) is trained on data provided by the Leela Chess Zero project, which is made available under the Open Database License (ODbL).",
+    "translation": "Το νευρωνικό δίκτυο του Stockfish (nn-1a298aa575a0.nnue) έχει εκπαιδευτεί με δεδομένα του έργου Leela Chess Zero, τα οποία διατίθενται με την άδεια Open Database License (ODbL)."
+  },
+  "85345deb4e1e542d4adf": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%@ has more than 8 pawns.",
+    "translation": "Παράταξη: %@. Υπάρχουν πάνω από 8 πιόνια."
+  },
+  "856d2112cbf0b108cbfc": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Opens in Safari.",
+    "translation": "Ανοίγει στο Safari."
+  },
+  "857137f093e0e14ab880": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Lifetime Is Unlocked",
+    "translation": "Η πρόσβαση εφ’ όρου ζωής ενεργοποιήθηκε"
+  },
+  "859059436ba9e962f747": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Better Move Found",
+    "translation": "Βρέθηκε καλύτερη κίνηση"
+  },
+  "85a656cee46268df0615": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "On an iPad with a Home button, press the top button and the Home button at the same time.",
+    "translation": "Σε iPad με κουμπί Αφετηρίας, πατήστε ταυτόχρονα το πάνω κουμπί και το κουμπί Αφετηρίας."
+  },
+  "866adb7843d564c0c460": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%1$lld%2$@min ago",
+    "translation": "Πριν από %1$lld%2$@λεπ."
+  },
+  "86a5c013902bd91b7872": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "A screenshot of a chess position. Leave empty to choose from Photos.",
+    "translation": "Στιγμιότυπο μιας σκακιστικής θέσης. Αφήστε κενό για επιλογή από τις Φωτογραφίες."
+  },
+  "86ac161fa2e72255a7a1": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "No best move yet.",
+    "translation": "Δεν έχει βρεθεί ακόμη η καλύτερη κίνηση."
+  },
+  "8717b07025278440cf7a": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Put the board cursor away",
+    "translation": "Απόκρυψη του δείκτη της σκακιέρας"
+  },
+  "875163eff219232bd981": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Reset",
+    "translation": "Επαναφορά"
+  },
+  "87572165e9fa7107f0e0": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Steps",
+    "translation": "Βήματα"
+  },
+  "87cbb7f2c7804a8fe49d": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Part of the board is outside your screenshot, so pieces on the marked edge squares may be missing.",
+    "translation": "Μέρος της σκακιέρας βρίσκεται έξω από το στιγμιότυπο. Ίσως λείπουν κομμάτια στα επισημασμένα τετράγωνα της άκρης."
+  },
+  "886987f7f3ec81942e11": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Open Settings > Accessibility > Touch > Back Tap. Choose Double Tap or Triple Tap, scroll to Shortcuts, and select Analyze my chess screenshot without the Wait action.",
+    "translation": "Ανοίξτε Ρυθμίσεις > Προσβασιμότητα > Άγγιγμα > Άγγιγμα πίσω. Επιλέξτε «Διπλό άγγιγμα» ή «Τριπλό άγγιγμα», μετακινηθείτε στις Συντομεύσεις και διαλέξτε την «Ανάλυση σκακιστικού στιγμιότυπου» χωρίς αναμονή."
+  },
+  "88f3d6668540f57e4b24": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "king",
+    "translation": "βασιλιά"
+  },
+  "89940af61c6f09a6b6e1": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Knight takes f7, check",
+    "translation": "Ίππος παίρνει στο f7, σαχ"
+  },
+  "89b6c21f76fb8bbca1ab": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Stalemate. There are no legal moves.",
+    "translation": "Πατ. Δεν υπάρχουν νόμιμες κινήσεις."
+  },
+  "89c41428fcdb4ebdce7a": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Stealth Mode",
+    "translation": "Διακριτική λειτουργία"
+  },
+  "8a6d71a3398988ca9a87": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%@ is in check from more than two pieces.",
+    "translation": "Η παράταξη %@ δέχεται σαχ από περισσότερα από δύο κομμάτια."
+  },
+  "8adab263a1ae1c73e880": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Chess Best Next Move couldn't analyze this position.",
+    "translation": "Το Chess Best Next Move δεν μπόρεσε να αναλύσει αυτή τη θέση."
+  },
+  "8b6207c3be40244768b9": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Analyzes again without it. Re-running is free.",
+    "translation": "Αναλύει ξανά χωρίς αυτό. Η επανάληψη είναι δωρεάν."
+  },
+  "8c0e600246bb7d2aab96": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Help",
+    "translation": "Βοήθεια"
+  },
+  "8c19d5b9fa1fb7b28925": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Neural Network",
+    "translation": "Νευρωνικό δίκτυο"
+  },
+  "8ca1cab617c915346c6a": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Plain English",
+    "translation": "Περιγραφή με λέξεις"
+  },
+  "8d9709a97c374dc375f8": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "knight",
+    "translation": "τον ίππο"
+  },
+  "8e0abfe5ed0c8fd09e95": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Restore Purchases",
+    "translation": "Επαναφορά αγορών"
+  },
+  "8e2798d03ff659459b2c": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%@ forgotten.",
+    "translation": "Διαγράφηκαν: %@."
+  },
+  "8e8981c6ef9af745a2f9": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Open Settings > Action Button. Swipe to Shortcut, tap Choose a Shortcut, and select Analyze my chess screenshot without the Wait action.",
+    "translation": "Ανοίξτε Ρυθμίσεις > Κουμπί Δράσης. Μεταβείτε στη «Συντόμευση», αγγίξτε «Επιλογή συντόμευσης» και διαλέξτε την «Ανάλυση σκακιστικού στιγμιότυπου» χωρίς αναμονή."
+  },
+  "8ed29140af7c8240ec11": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Unlock your device and allow any requested permissions. When Siri runs the shortcut, it takes the screenshot, saves it to Recents, and opens Chess Best Next Move to analyze it.",
+    "translation": "Ξεκλειδώστε τη συσκευή και παραχωρήστε τις άδειες που θα ζητηθούν. Όταν το Siri εκτελεί τη συντόμευση, παίρνει στιγμιότυπο, το αποθηκεύει στα «Πρόσφατα» και ανοίγει το Chess Best Next Move για ανάλυση."
+  },
+  "8eed1aaf22da724a1929": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "This position needs confirmation. Open the screenshot in Chess Best Next Move on iPhone.",
+    "translation": "Η θέση χρειάζεται επιβεβαίωση. Ανοίξτε το στιγμιότυπο στο Chess Best Next Move στο iPhone."
+  },
+  "8f95380e7baa068f365e": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "No chessboard found in that image. This didn't use a free analysis.",
+    "translation": "Δεν βρέθηκε σκακιέρα στην εικόνα. Δεν χρησιμοποιήθηκε δωρεάν ανάλυση."
+  },
+  "8ff8022759c2586908b5": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Close",
+    "translation": "Κλείσιμο"
+  },
+  "903a4800c31fe1193ae8": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Open Shortcuts",
+    "translation": "Άνοιγμα Συντομεύσεων"
+  },
+  "907fe985378fbd6c5fb6": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Chess Best Next Move couldn't read that image. Pass a screenshot to the shortcut.",
+    "translation": "Το Chess Best Next Move δεν μπόρεσε να διαβάσει την εικόνα. Δώστε στη συντόμευση ένα στιγμιότυπο οθόνης."
+  },
+  "909fae6f5b46b2f3ac41": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Check",
+    "translation": "Σαχ"
+  },
+  "912113e1b96740a5a48d": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Standard Board",
+    "translation": "Τυπική σκακιέρα"
+  },
+  "91abea317998f7502dd8": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "depth not reported yet",
+    "translation": "Δεν αναφέρθηκε ακόμη βάθος"
+  },
+  "91d804d27d00db4c17e1": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Assumes castling is still allowed.",
+    "translation": "Θεωρεί ότι το ροκέ επιτρέπεται ακόμη."
+  },
+  "928e1d60f399462a63b1": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Run with Back Tap",
+    "translation": "Εκτέλεση με άγγιγμα πίσω"
+  },
+  "92aa806b22330a936028": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Black queen",
+    "translation": "Μαύρη βασίλισσα"
+  },
+  "92ba91841f0db6444af8": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%.1f of %@",
+    "translation": "%1$.1f από %2$@"
+  },
+  "934c1900fec600cad798": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Tap a square to fix it. You can analyze once the problems below are fixed.",
+    "translation": "Αγγίξτε ένα τετράγωνο για διόρθωση. Η ανάλυση είναι διαθέσιμη αφού διορθωθούν τα παρακάτω προβλήματα."
+  },
+  "939f6f75e17a4853b8fd": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "If Siri offers ChatGPT instead, try saying “Siri, run the shortcut Analyze my chess screenshot”. If it still does not run your shortcut, use one of the controls above. If Siri asks for a screenshot, check that you are running your saved shortcut and that both image inputs use the Screenshot variable from Take Screenshot.",
+    "translation": "Αν το Siri προτείνει το ChatGPT, πείτε «Siri, εκτέλεσε τη συντόμευση Ανάλυση σκακιστικού στιγμιότυπου». Αν δεν εκτελεστεί, δοκιμάστε μία από τις παραπάνω επιλογές. Αν το Siri ζητά στιγμιότυπο, βεβαιωθείτε ότι εκτελείτε την αποθηκευμένη συντόμευση και ότι και οι δύο είσοδοι εικόνας χρησιμοποιούν τη μεταβλητή «Στιγμιότυπο» από τη λήψη."
+  },
+  "9421050e59edfc2bcb8b": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Best value, about %@ a week",
+    "translation": "Πιο συμφέρουσα επιλογή, περίπου %@ την εβδομάδα"
+  },
+  "9459d472b0c5506eaad0": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Unlimited Best Moves",
+    "translation": "Απεριόριστες προτάσεις κίνησης"
+  },
+  "947c52f09359a8f7cc17": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Could not reach the iPhone app. Check the connection and open Chess Best Next Move on iPhone once.",
+    "translation": "Δεν ήταν δυνατή η επικοινωνία με το iPhone. Ελέγξτε τη σύνδεση και ανοίξτε μία φορά το Chess Best Next Move στο iPhone."
+  },
+  "954a58172de86aba72f8": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "The chess engine did not start.",
+    "translation": "Η σκακιστική μηχανή δεν ξεκίνησε."
+  },
+  "95528a8cde698638c712": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "The board is small in your screenshot, about %lld pixels a square, which makes the pieces hard to read. A screenshot with the board larger reads better.",
+    "translation": "Η σκακιέρα στο στιγμιότυπο είναι μικρή, περίπου %lld pixel ανά τετράγωνο, και τα κομμάτια δεν διακρίνονται καθαρά. Δοκιμάστε στιγμιότυπο στο οποίο η σκακιέρα φαίνεται μεγαλύτερη."
+  },
+  "95e9363ed7686175f07d": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "The chess engine could not start.",
+    "translation": "Η σκακιστική μηχανή δεν μπόρεσε να ξεκινήσει."
+  },
+  "961c3ad0961e5ad2dc8a": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Invalid position: ",
+    "translation": "Μη έγκυρη θέση: "
+  },
+  "96f42601047b145aabba": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Double tap to see the purchase options.",
+    "translation": "Αγγίξτε δύο φορές για τις επιλογές αγοράς."
+  },
+  "9743cc7d960f588c0f7c": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Your board",
+    "translation": "Η σκακιέρα σας"
+  },
+  "978946309bfc24b9cfca": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Purchases restored.",
+    "translation": "Οι αγορές επαναφέρθηκαν."
+  },
+  "97be1605c9ca6064e0ff": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Best reply",
+    "translation": "Καλύτερη απάντηση"
+  },
+  "97ef46163e9a6bf4be42": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Open Settings",
+    "translation": "Άνοιγμα Ρυθμίσεων"
+  },
+  "981598a7f7276138c432": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "After 7 days, your Apple Account is charged %@ per year unless you cancel at least 24 hours before the trial ends. Manage or cancel in Settings > Apple Account > Subscriptions.",
+    "translation": "Μετά από 7 ημέρες ο λογαριασμός Apple χρεώνεται %@ ανά έτος, εκτός αν ακυρώσετε τουλάχιστον 24 ώρες πριν λήξει η δοκιμή. Διαχείριση ή ακύρωση στις Ρυθμίσεις > Λογαριασμός Apple > Συνδρομές."
+  },
+  "981b6537d90062639b33": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "More thinking found a better move. The quick result is still shown. Pro unlocks the improvement.",
+    "translation": "Βρέθηκε καλύτερη κίνηση με περισσότερη σκέψη. Εμφανίζεται ακόμη το γρήγορο αποτέλεσμα. Με το Pro εμφανίζεται η καλύτερη κίνηση."
+  },
+  "98b4e785361ece333132": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Create the shortcut",
+    "translation": "Δημιουργήστε τη συντόμευση"
+  },
+  "98ccfd32dfc9ef54626b": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Get the best move from ${applicationName}",
+    "translation": "Πρότεινε την καλύτερη κίνηση από το ${applicationName}"
+  },
+  "9a55ff7a921ff515efb7": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Free Analyses",
+    "translation": "Δωρεάν αναλύσεις"
+  },
+  "9b1a3c68e73fd4b17192": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "The analysis is still running in Chess Best Next Move.",
+    "translation": "Η ανάλυση συνεχίζεται στο Chess Best Next Move."
+  },
+  "9b362ab8b1ca3fc9f8f6": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%1$@ from %2$@",
+    "translation": "%1$@ από %2$@"
+  },
+  "9b3e6a5792164172a913": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%1$lld of %2$lld free analyses left",
+    "translation": "Απομένουν %1$lld από %2$lld δωρεάν αναλύσεις"
+  },
+  "9b416ce17873386e99b5": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "About",
+    "translation": "Πληροφορίες"
+  },
+  "9c2646b2ed7985ee9ab9": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Continue: %@ once",
+    "translation": "Συνέχεια: %@ εφάπαξ"
+  },
+  "9c3374e8eb4fa79c5ea4": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Engine",
+    "translation": "Μηχανή"
+  },
+  "9c55c0d8512760820bf3": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Longer think times find deeper moves. Re-running a board with another think time is free.",
+    "translation": "Περισσότερος χρόνος σκέψης επιτρέπει βαθύτερη αναζήτηση. Η επανάληψη της ίδιας θέσης με άλλον χρόνο είναι δωρεάν."
+  },
+  "9c5a8dbbc95fc9d576af": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Training Data and License",
+    "translation": "Δεδομένα εκπαίδευσης και άδεια"
+  },
+  "9c8d8f9368b064f05143": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Discard changes?",
+    "translation": "Να απορριφθούν οι αλλαγές;"
+  },
+  "9c96ee7b8891330a88ee": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Waiting for purchase approval. The analysis starts when it is approved.",
+    "translation": "Αναμονή έγκρισης αγοράς. Η ανάλυση ξεκινά όταν εγκριθεί."
+  },
+  "9d70cda159108bfc4849": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Black pawn",
+    "translation": "Μαύρο πιόνι"
+  },
+  "9da24b77ca0b41632bf2": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Their move is a guess from the engine's own line. This answer holds only if they play it.",
+    "translation": "Η κίνηση του αντιπάλου είναι πρόβλεψη από την ανάλυση της μηχανής. Η απάντηση ισχύει μόνο αν παίξει αυτή την κίνηση."
+  },
+  "9da44f04484df27ce333": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%@, none left",
+    "translation": "%@, δεν απομένει καμία"
+  },
+  "9dbc0788f34f50fa78a7": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Something in your screenshot covers the marked squares, such as a banner, a card or a menu.",
+    "translation": "Κάτι στο στιγμιότυπο καλύπτει τα επισημασμένα τετράγωνα, όπως μια ειδοποίηση, μια κάρτα ή ένα μενού."
+  },
+  "9e1ebd87b738808636de": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "The app reads the board and finds the best move.",
+    "translation": "Η εφαρμογή διαβάζει τη σκακιέρα και βρίσκει την καλύτερη κίνηση."
+  },
+  "9e780715634c3939a922": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Think Longer: %@",
+    "translation": "Περισσότερη σκέψη: %@"
+  },
+  "9eeb44a68fb0da0bdb2a": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Switch to yearly: %@/year",
+    "translation": "Αλλαγή σε ετήσιο: %@/έτος"
+  },
+  "9efe4741cc7a1bb0a6ba": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Troubleshooting",
+    "translation": "Αντιμετώπιση προβλημάτων"
+  },
+  "9f3de5998533211e1319": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "15 analyses that never expire",
+    "translation": "15 αναλύσεις χωρίς ημερομηνία λήξης"
+  },
+  "a094f3ba8e223226d6ed": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Their likely move",
+    "translation": "Πιθανή κίνηση του αντιπάλου"
+  },
+  "a0c61be8e2b0c85387bc": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Edit position",
+    "translation": "Επεξεργασία θέσης"
+  },
+  "a105ea1685297b8088e3": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Analyze on Open",
+    "translation": "Ανάλυση κατά το άνοιγμα"
+  },
+  "a15ecb28c2864404d4cf": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "The chess engine stopped unexpectedly.",
+    "translation": "Η σκακιστική μηχανή σταμάτησε απρόσμενα."
+  },
+  "a17dbcf65dc84988ad01": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Discard",
+    "translation": "Απόρριψη"
+  },
+  "a1b515dfdaa69b9bb5cd": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Your subscriptions opened in the App Store.",
+    "translation": "Οι συνδρομές σας άνοιξαν στο App Store."
+  },
+  "a265db5838f08c669aa4": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Opens the saved result without starting a new search.",
+    "translation": "Ανοίγει το αποθηκευμένο αποτέλεσμα χωρίς νέα αναζήτηση."
+  },
+  "a2960b9ff94d3fe45185": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Free",
+    "translation": "Δωρεάν"
+  },
+  "a2c2ba0d198cc83e3a6e": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": ", if they play ",
+    "translation": ", αν ο αντίπαλος παίξει "
+  },
+  "a2c3126b61c8afd29a5b": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Choose from Photos",
+    "translation": "Επιλογή από Φωτογραφίες"
+  },
+  "a39dbad0ea5e98a95cf9": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Think longer: 10 s",
+    "translation": "Περισσότερη σκέψη: 10 δ."
+  },
+  "a3eba77f151a7836f040": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Try Again",
+    "translation": "Δοκιμή ξανά"
+  },
+  "a5b36aede10d2667dc0f": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "King",
+    "translation": "Βασιλιάς"
+  },
+  "a665846ee616ee6cfe46": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Two arrows. Their likely move first: %1$@. Then your best reply, which holds only if they play it: %2$@.",
+    "translation": "Δύο βέλη. Πρώτα η πιθανή κίνηση του αντιπάλου: %1$@. Έπειτα η καλύτερη απάντησή σας αν παίξει αυτή την κίνηση: %2$@."
+  },
+  "a66fdafdb4af4ecad163": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "When you open the Watch app, analyze your latest iPhone screenshot. New positions use one analysis or Pro access. Saved results are reused without another analysis.",
+    "translation": "Όταν ανοίγετε την εφαρμογή στο ρολόι, αναλύεται το τελευταίο στιγμιότυπο του iPhone. Οι νέες θέσεις χρησιμοποιούν μία ανάλυση ή πρόσβαση Pro. Τα αποθηκευμένα αποτελέσματα ανοίγουν χωρίς νέα ανάλυση."
+  },
+  "a72331674cc7698afc46": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Edited",
+    "translation": "Επεξεργασμένο"
+  },
+  "a73e187a0f797cb5423b": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Search moves or positions",
+    "translation": "Αναζήτηση κινήσεων ή θέσεων"
+  },
+  "a745d75f624a87d78e2a": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Longest Search",
+    "translation": "Μέγιστη διάρκεια αναζήτησης"
+  },
+  "a7eaadbcd22646ad6ffd": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Keychain %1$@ failed with status %2$d (%3$@)",
+    "translation": "Αποτυχία κλειδοθήκης %1$@ με κωδικό %2$d (%3$@)"
+  },
+  "a837f5e7924d9ca39ea4": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "When you open the app, look for a new chess screenshot and analyze it automatically. Requires Full Access to Photos. Individual analyses are used only after you tap Analyze.",
+    "translation": "Όταν ανοίγετε την εφαρμογή, αναζητά αυτόματα νέο σκακιστικό στιγμιότυπο για ανάλυση. Απαιτείται πλήρης πρόσβαση στις Φωτογραφίες. Μια ανάλυση χρησιμοποιείται μόνο αφού πατήσετε «Ανάλυση»."
+  },
+  "a8c250f71ea2c6a16434": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Nothing changed: the stored analyses could not be read.",
+    "translation": "Δεν έγινε καμία αλλαγή. Οι αποθηκευμένες αναλύσεις δεν διαβάστηκαν."
+  },
+  "a971baf40a9f840f561d": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Shows fewer moves",
+    "translation": "Εμφανίζει λιγότερες κινήσεις"
+  },
+  "a9e1e0f5322889310fe7": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Open screenshot analysis on your Watch.",
+    "translation": "Ανοίξτε την ανάλυση στιγμιότυπων στο ρολόι σας."
+  },
+  "aa8e4d22a630fafd9a7a": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Checkmate",
+    "translation": "Ματ"
+  },
+  "aaead9d7cd525402b68c": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Classic Green",
+    "translation": "Κλασικό πράσινο"
+  },
+  "ab3500ca75a622bd6216": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%1$lld%2$@days ago",
+    "translation": "Πριν από %1$lld%2$@ημ."
+  },
+  "ab3a9011928e21529d82": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Pro, lifetime",
+    "translation": "Pro εφ’ όρου ζωής"
+  },
+  "ab3e0b7ab147a4fb75be": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "That was your last free analysis.",
+    "translation": "Αυτή ήταν η τελευταία δωρεάν ανάλυσή σας."
+  },
+  "ab78367e1fadefd53594": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%1$@, %2$@ per %3$@. %4$@",
+    "translation": "%1$@, %2$@ ανά %3$@. %4$@"
+  },
+  "ab9d92769c80eccdad01": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "How to Take a Screenshot",
+    "translation": "Λήψη στιγμιότυπου οθόνης"
+  },
+  "ac188e469c563badc4b2": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Not evaluated yet",
+    "translation": "Απομένει η αξιολόγηση"
+  },
+  "ac9f60d2888961121261": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Stockfish Neural Network",
+    "translation": "Νευρωνικό δίκτυο του Stockfish"
+  },
+  "acc13c5ed87a9cbdc06b": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Evaluation",
+    "translation": "Αξιολόγηση"
+  },
+  "acd23dcc21df7ecd69c7": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Licenses",
+    "translation": "Άδειες χρήσης"
+  },
+  "ace1520e0d39b009e597": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Use the name reported by Get Current App, which may differ from the App Store title. To check it, temporarily add Show Result with the current app’s Name after Get Current App, then run it with the Action button while your board app is visible. Remove Show Result after checking. Test the finished shortcut with your board app visible and again in another app. Running it from the shortcut editor checks Shortcuts instead of your board app.",
+    "translation": "Χρησιμοποιήστε το όνομα που επιστρέφει η ενέργεια «Λήψη τρέχουσας εφαρμογής». Μπορεί να διαφέρει από το όνομα στο App Store. Για έλεγχο προσθέστε προσωρινά «Εμφάνιση αποτελέσματος» με το όνομα, αμέσως μετά τη λήψη της τρέχουσας εφαρμογής. Εκτελέστε τη συντόμευση με το κουμπί Δράσης ενώ φαίνεται η εφαρμογή της σκακιέρας. Μετά αφαιρέστε την «Εμφάνιση αποτελέσματος». Ελέγξτε την τελική συντόμευση μία φορά στην εφαρμογή της σκακιέρας και μία φορά σε άλλη εφαρμογή. Αν την εκτελέσετε από την επεξεργασία συντομεύσεων, θα αναγνωριστούν οι Συντομεύσεις."
+  },
+  "ad0dca3d3ce2fa7ddfe0": {
+    "origin": "Modern Greek editorial translation",
+    "plural": {
+      "one": "Πριν από %lld ημέρα",
+      "other": "Πριν από %lld ημέρες"
+    },
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%lld days ago",
+    "translation": "Πριν από %lld ημέρες"
+  },
+  "ad3c3e9b53e744260661": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Tap to start or stop the repeating move animation.",
+    "translation": "Αγγίξτε για έναρξη ή διακοπή της επαναλαμβανόμενης αναπαραγωγής της κίνησης."
+  },
+  "adc598f9e585613296c1": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "year",
+    "translation": "έτος"
+  },
+  "adde2435cdd5eb6a0773": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Privacy Policy",
+    "translation": "Πολιτική απορρήτου"
+  },
+  "ae2b728f8e8445ab95ee": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Rook",
+    "translation": "Πύργος"
+  },
+  "ae500eff6c2e9a03b7ad": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Take Photo",
+    "translation": "Λήψη φωτογραφίας"
+  },
+  "aec9c15441247fed8fd6": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "The iPhone app is busy. Leave Chess Best Next Move on iPhone, then try again.",
+    "translation": "Η εφαρμογή στο iPhone είναι απασχολημένη. Αφήστε το Chess Best Next Move ανοιχτό στο iPhone και δοκιμάστε ξανά."
+  },
+  "af0a2f11226d747cbacf": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "This didn't use a free analysis.",
+    "translation": "Δεν χρησιμοποιήθηκε δωρεάν ανάλυση."
+  },
+  "af972a5193874f4370ab": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Without Pro the longer search still runs, stops at %@, and says when it finds a better move. What you choose here is saved for when you get Pro.",
+    "translation": "Η εκτενέστερη αναζήτηση λειτουργεί και χωρίς Pro. Σταματά σε %@ και σας ενημερώνει αν βρει καλύτερη κίνηση. Η επιλογή σας αποθηκεύεται για όταν ενεργοποιήσετε το Pro."
+  },
+  "afa06d6753ccb6cfea3c": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Opens purchase options",
+    "translation": "Ανοίγει τις επιλογές αγοράς"
+  },
+  "b00af019473cdb95c123": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "The move repeats. Tap to return to the result.",
+    "translation": "Η κίνηση επαναλαμβάνεται. Αγγίξτε για επιστροφή στο αποτέλεσμα."
+  },
+  "b0195811fc38ee9f929e": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Changes in this app",
+    "translation": "Αλλαγές σε αυτή την εφαρμογή"
+  },
+  "b0336f0645d90184847a": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Castles kingside",
+    "translation": "Μικρό ροκέ"
+  },
+  "b155a28ac6f029fb6e7c": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "No Screenshot Found",
+    "translation": "Δεν βρέθηκε στιγμιότυπο"
+  },
+  "b166d382e19c6badd884": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Keep the chess position on screen, then quickly tap the back of your iPhone two or three times, matching your setting. You do not need to open Control Center or add a three-second wait.",
+    "translation": "Αφήστε τη θέση στην οθόνη και αγγίξτε γρήγορα την πίσω όψη του iPhone δύο ή τρεις φορές, ανάλογα με τη ρύθμισή σας. Δεν χρειάζεται να ανοίξετε το Κέντρο ελέγχου ή να προσθέσετε αναμονή."
+  },
+  "b1673e38ed8243d7ed5b": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%1$@, plus %2$@",
+    "translation": "%1$@, συν %2$@"
+  },
+  "b1cabfbc0168a110e6bb": {
+    "origin": "Modern Greek editorial translation",
+    "plural": {
+      "one": "%lld έτος",
+      "other": "%lld έτη"
+    },
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%lld years",
+    "translation": "%lld έτη"
+  },
+  "b2882b47d84f37eb1630": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Set Up the Position by Hand",
+    "translation": "Χειροκίνητη ρύθμιση θέσης"
+  },
+  "b2c6ef07f853d793100a": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Arms it: then every square you tap gets it",
+    "translation": "Ενεργοποιεί το κομμάτι ώστε να τοποθετείται σε κάθε τετράγωνο που αγγίζετε"
+  },
+  "b32b286a1187f3b038dc": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%1$@, %2$lld of %3$lld left",
+    "translation": "%1$@, απομένουν %2$lld από %3$lld"
+  },
+  "b3fc6b71331f9bb46562": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Undo",
+    "translation": "Αναίρεση"
+  },
+  "b471e33644a8abfc7a9f": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "No legal moves: it's checkmate.",
+    "translation": "Καμία νόμιμη κίνηση: ματ."
+  },
+  "b4864aef5a4d974950ae": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "New screenshot",
+    "translation": "Νέο στιγμιότυπο"
+  },
+  "b4ceb317eeb8d6bc3df5": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Pro, yearly",
+    "translation": "Pro, ετήσιο"
+  },
+  "b5f6556910a08b38ac41": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Stopped when the app went to the background. Run it again for the full think time.",
+    "translation": "Διακόπηκε όταν η εφαρμογή πέρασε στο παρασκήνιο. Εκτελέστε την ανάλυση ξανά για όλη τη διάρκεια."
+  },
+  "b61106566308373f8ec3": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "None yet",
+    "translation": "Κανένα ακόμη"
+  },
+  "b62594f5b58d9b8afc6b": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%1$lld of %2$lld free analyses left, plus %3$@.",
+    "translation": "Απομένουν %1$lld από %2$lld δωρεάν αναλύσεις, συν %3$@."
+  },
+  "b656924b03dc5f4fa78d": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Back Tap lets you run a shortcut by quickly tapping the back of your iPhone with your finger two or three times. It is a gesture on the back of the phone, not a button on the screen.",
+    "translation": "Με το «Άγγιγμα πίσω» εκτελείτε μια συντόμευση αγγίζοντας γρήγορα δύο ή τρεις φορές την πίσω όψη του iPhone. Η χειρονομία γίνεται στο πίσω μέρος της συσκευής."
+  },
+  "b6723e8e7153f782f191": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%1$@ takes %2$@ on %3$@ and moves to %4$@, en passant",
+    "translation": "%1$@ παίρνει %2$@ στο %3$@ και πηγαίνει στο %4$@, αν πασάν"
+  },
+  "b6c66c4869cf001e6066": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Shows the whole line",
+    "translation": "Εμφανίζει ολόκληρη τη συνέχεια"
+  },
+  "b7b5eb5f9e51152440f8": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "You can still set up the position by hand and analyze it.",
+    "translation": "Μπορείτε ακόμη να στήσετε τη θέση με το χέρι και να την αναλύσετε."
+  },
+  "b7b93905479d667c7621": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "The analysis was canceled.",
+    "translation": "Η ανάλυση ακυρώθηκε."
+  },
+  "b843d9ce8392dd9b65d0": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Start Free Trial",
+    "translation": "Έναρξη δωρεάν δοκιμής"
+  },
+  "b8c7d4197ddc1b726a76": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "each %@",
+    "translation": "ανά %@"
+  },
+  "b97bdedcb6d5fded120f": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Show Better Move",
+    "translation": "Προβολή καλύτερης κίνησης"
+  },
+  "b994f52449076e53aedb": {
+    "origin": "Modern Greek editorial translation",
+    "plural": {
+      "one": "Πριν από %lld δευτερόλεπτο",
+      "other": "Πριν από %lld δευτερόλεπτα"
+    },
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%lld seconds ago",
+    "translation": "Πριν από %lld δευτερόλεπτα"
+  },
+  "b9b3ebb2a6abcc2b3c03": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "bottom",
+    "translation": "κάτω"
+  },
+  "ba54df2eb5218e3a5d48": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "bishop",
+    "translation": "αξιωματικό"
+  },
+  "ba5f35e98c8af991665b": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Couldn't open your latest screenshot. Try Photos instead.",
+    "translation": "Το τελευταίο στιγμιότυπο δεν άνοιξε. Δοκιμάστε από τις Φωτογραφίες."
+  },
+  "ba9524a075f7823ae3e2": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "New chess screenshot found. Tap Analyze to continue. Individual analyses are used only after you tap.",
+    "translation": "Βρέθηκε νέο σκακιστικό στιγμιότυπο. Αγγίξτε «Ανάλυση» για να συνεχίσετε. Μια ανάλυση χρησιμοποιείται μόνο αφού αγγίξετε το κουμπί."
+  },
+  "bc12bdfca63cb6bf4358": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Try Again",
+    "translation": "Δοκιμή ξανά"
+  },
+  "bc33f7c195058e337012": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Yearly",
+    "translation": "Ετήσια"
+  },
+  "bc74d52136e61330dc17": {
+    "origin": "Modern Greek editorial translation",
+    "plural": {
+      "one": "Πριν από %lld λεπτό",
+      "other": "Πριν από %lld λεπτά"
+    },
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%lld minutes ago",
+    "translation": "Πριν από %lld λεπτά"
+  },
+  "bc92a4b71fdf2bd27d58": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Tap squares to place %@",
+    "translation": "Αγγίξτε τετράγωνα για να τοποθετήσετε %@"
+  },
+  "bcb2b478013fbe0de671": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Flip board",
+    "translation": "Αναστροφή σκακιέρας"
+  },
+  "bd27d75311ebe85fa349": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "On an iPhone with a Home button, press the side button and the Home button at the same time.",
+    "translation": "Σε iPhone με κουμπί Αφετηρίας, πατήστε ταυτόχρονα το πλευρικό κουμπί και το κουμπί Αφετηρίας."
+  },
+  "bd33623895d3718a6086": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Come back here.",
+    "translation": "Επιστρέψτε εδώ."
+  },
+  "bd399341b1ccd0cf5342": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "15 Analyses",
+    "translation": "15 αναλύσεις"
+  },
+  "bddf56c6be7dbafbbacd": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Add “Find Best Move” from Chess Best Next Move. Tap its Screenshot input, choose Select Variable, and select the output of Take Screenshot. It should read “Find the best move in Screenshot”, with Screenshot shown as a variable token with the screenshot icon, like the input in Save to Photo Album. A pale Screenshot placeholder is not a connected image. Do not type the word Screenshot or leave the input set to Ask Each Time. The app receives this image directly, without looking it up in Photos.",
+    "translation": "Στις Συντομεύσεις προσθέστε την ενέργεια «Εύρεση καλύτερης κίνησης» του Chess Best Next Move. Αγγίξτε την είσοδο «Στιγμιότυπο», επιλέξτε «Επιλογή μεταβλητής» και διαλέξτε το αποτέλεσμα της ενέργειας «Λήψη στιγμιότυπου οθόνης». Θα εμφανιστεί «Εύρεση καλύτερης κίνησης σε Στιγμιότυπο», με το Στιγμιότυπο ως μεταβλητή με εικονίδιο, όπως στην είσοδο της «Αποθήκευσης σε άλμπουμ φωτογραφιών». Το αχνό κείμενο στη θέση του στιγμιότυπου σημαίνει ότι δεν έχει συνδεθεί εικόνα. Μην πληκτρολογήσετε τη λέξη «Στιγμιότυπο» και μην αφήσετε την είσοδο στη ρύθμιση «Ερώτηση κάθε φορά». Η εφαρμογή λαμβάνει την εικόνα απευθείας από τη συντόμευση."
+  },
+  "bdeb37d13704a9213f4b": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "The pawn on %@ can't stand on the back rank.",
+    "translation": "Το πιόνι στο %@ δεν μπορεί να βρίσκεται στην ακραία οριζόντια γραμμή."
+  },
+  "bed787f84e05bb36228a": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Choose a screenshot from Photos.",
+    "translation": "Επιλέξτε ένα στιγμιότυπο από τις Φωτογραφίες."
+  },
+  "bf24a220f2beab4eca7a": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Best move so far: ",
+    "translation": "Καλύτερη κίνηση μέχρι τώρα: "
+  },
+  "bf4cf391452ff391634f": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Lifetime",
+    "translation": "Εφ’ όρου ζωής"
+  },
+  "bf57ac94f3c721537f33": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "The payment went through, but the analyses couldn't be added yet. They are added the next time you open the app.",
+    "translation": "Η πληρωμή ολοκληρώθηκε, αλλά οι αναλύσεις δεν προστέθηκαν ακόμη. Θα προστεθούν την επόμενη φορά που θα ανοίξετε την εφαρμογή."
+  },
+  "bf62c09c51d76ad963fd": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Typefaces",
+    "translation": "Γραμματοσειρές"
+  },
+  "bf73ec2ed0246c725147": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "The whole board must be visible.",
+    "translation": "Πρέπει να φαίνεται ολόκληρη η σκακιέρα."
+  },
+  "c0b21a1b11bdff761d7c": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Default Think Time",
+    "translation": "Προεπιλεγμένος χρόνος σκέψης"
+  },
+  "c11bdc89be60d8487b51": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "No previous purchases found.",
+    "translation": "Δεν βρέθηκαν προηγούμενες αγορές."
+  },
+  "c15d40f71f35d8603532": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%1$@, %2$lld left",
+    "translation": "%1$@, απομένουν %2$lld"
+  },
+  "c1ae1274933d7443b024": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "These controls are in TestFlight builds and never in an App Store build. They grant analyses, never Pro: Pro comes from a purchase, which costs nothing in the TestFlight sandbox.",
+    "translation": "Αυτές οι επιλογές υπάρχουν μόνο στις εκδόσεις TestFlight. Προσθέτουν αναλύσεις. Η πρόσβαση Pro ενεργοποιείται μέσω αγοράς, η οποία δεν χρεώνεται στο δοκιμαστικό περιβάλλον TestFlight."
+  },
+  "c1ce37fd19571d60c7ae": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Analyzing on iPhone…",
+    "translation": "Ανάλυση στο iPhone…"
+  },
+  "c35f12c4a2f33312cb50": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Your yearly subscription is still active",
+    "translation": "Η ετήσια συνδρομή σας είναι ακόμη ενεργή"
+  },
+  "c387cfce614b01daab24": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Open Chess Best Next Move to see the best move.",
+    "translation": "Ανοίξτε το Chess Best Next Move για να δείτε την καλύτερη κίνηση."
+  },
+  "c3f254b58f195e20f9cf": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Reset to recognized",
+    "translation": "Επαναφορά αναγνωρισμένης θέσης"
+  },
+  "c44dab0aea47b3f177f4": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Fix the problems listed above first",
+    "translation": "Διορθώστε πρώτα τα παραπάνω προβλήματα"
+  },
+  "c4a56e0ea8b74af1ded0": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Line",
+    "translation": "Συνέχεια"
+  },
+  "c4d55f91f28b25ac8503": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Knight to f6",
+    "translation": "Ίππος στο f6"
+  },
+  "c54996e63716961c3bec": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%@, checkmate",
+    "translation": "%@, ματ"
+  },
+  "c56cbd29da31e662ae11": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "pawn",
+    "translation": "το πιόνι"
+  },
+  "c5b2aa0e828e1a3a9b90": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Restoring...",
+    "translation": "Επαναφορά…"
+  },
+  "c5f4a36f673c34fdd619": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Take a screenshot of the position: press the side button and the Home button together.",
+    "translation": "Για στιγμιότυπο της θέσης, πατήστε ταυτόχρονα το πλευρικό κουμπί και το κουμπί Αφετηρίας."
+  },
+  "c629d3d12e6b7cfec1ca": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Check Position",
+    "translation": "Έλεγχος θέσης"
+  },
+  "c692561f04f48391ef19": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Run Again: %@",
+    "translation": "Επανάληψη: %@"
+  },
+  "c70520fbb95d0976c4d6": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Couldn't open this screenshot. Try again, or use Choose from Photos on the start screen.",
+    "translation": "Το στιγμιότυπο δεν άνοιξε. Δοκιμάστε ξανά ή πατήστε «Επιλογή από Φωτογραφίες» στην αρχική οθόνη."
+  },
+  "c71a21cd5495c30c8238": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Turns the board around and analyzes again.",
+    "translation": "Αναστρέφει τη σκακιέρα και αναλύει ξανά."
+  },
+  "c74f209188178832127e": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "1%@day ago",
+    "translation": "Πριν από 1%@ημέρα"
+  },
+  "c7f01441a336513ef483": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "The chess engine's neural network is missing from the app.",
+    "translation": "Το νευρωνικό δίκτυο της σκακιστικής μηχανής λείπει από την εφαρμογή."
+  },
+  "c9659dffbae58ec49868": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "One-Step Shortcut",
+    "translation": "Συντόμευση ενός βήματος"
+  },
+  "c99df402a1f78bf033f0": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Compare with Your Screenshot",
+    "translation": "Σύγκριση με το στιγμιότυπο"
+  },
+  "ca45c5be79c65d1ec084": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Chess Engine",
+    "translation": "Σκακιστική μηχανή"
+  },
+  "caf47f6242e3eab33378": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Stalemate",
+    "translation": "Πατ"
+  },
+  "cb24b0c9a7102d9d8235": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Open Chess Best Next Move and analyze your latest saved screenshot.",
+    "translation": "Ανοίξτε το Chess Best Next Move και αναλύστε το τελευταίο αποθηκευμένο στιγμιότυπό σας."
+  },
+  "cb818ec90b391252d98c": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Chess Best Next Move, Copyright (C) 2026 Motomatic LLC",
+    "translation": "Chess Best Next Move, Copyright (C) 2026 Motomatic LLC"
+  },
+  "cbf240dce89ba6223c75": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Switches the side to move",
+    "translation": "Αλλάζει ποιος έχει σειρά"
+  },
+  "cc62bddd9cda7794eec7": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Plan",
+    "translation": "Πρόγραμμα"
+  },
+  "cc6f7fcffaef3f0767af": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%@ are kept, and you can spend them if Pro ends.",
+    "translation": "Οι %@ διατηρούνται και μπορείτε να τις χρησιμοποιήσετε αν λήξει το Pro."
+  },
+  "ce0e23b6ec1c52d32846": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "No screenshot was found in your iPhone photo library. Take a screenshot, then tap Analyze again.",
+    "translation": "Δεν βρέθηκε στιγμιότυπο στις Φωτογραφίες του iPhone. Πάρτε ένα στιγμιότυπο και αγγίξτε ξανά το κουμπί ανάλυσης."
+  },
+  "ce9976b2455cdbbf1b4b": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "One-time payment. No renewal.",
+    "translation": "Εφάπαξ πληρωμή χωρίς ανανέωση."
+  },
+  "cf05f14d49f7c223d607": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Best move: ",
+    "translation": "Καλύτερη κίνηση: "
+  },
+  "cf0998b5f5f4c68ffcbc": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Take a new screenshot on iPhone first.",
+    "translation": "Πάρτε πρώτα ένα νέο στιγμιότυπο στο iPhone."
+  },
+  "cf119788804288753a44": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": ", not sure",
+    "translation": ", αβέβαιο"
+  },
+  "cf217128eb5b3fdf6b2b": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Their move",
+    "translation": "Κίνηση αντιπάλου"
+  },
+  "cf2ab26f35bbea370d30": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Allow Full Access in Settings",
+    "translation": "Επιτρέψτε την πλήρη πρόσβαση στις Ρυθμίσεις"
+  },
+  "cf56d85cb6c1a8735408": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Black to move",
+    "translation": "Παίζουν τα μαύρα"
+  },
+  "d025bf04c27d7b110648": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Start Position",
+    "translation": "Αρχική θέση"
+  },
+  "d0527405a038825ab3d4": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "History could not be read. The saved file has been kept. Clear History to start again.",
+    "translation": "Το ιστορικό δεν διαβάστηκε. Το αποθηκευμένο αρχείο διατηρήθηκε. Εκκαθαρίστε το ιστορικό για να ξεκινήσετε από την αρχή."
+  },
+  "d0d22f8f53d1d85313d4": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Compare with Your Photo",
+    "translation": "Σύγκριση με τη φωτογραφία"
+  },
+  "d0df18c25448324ffe56": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Continue: %1$@ / %2$@",
+    "translation": "Συνέχεια: %1$@ / %2$@"
+  },
+  "d0e62292494c3da51c8f": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "1 minute ago",
+    "translation": "Πριν από 1 λεπτό"
+  },
+  "d0f811b988ccf3b52309": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Choose your screenshot",
+    "translation": "Επιλέξτε το στιγμιότυπό σας"
+  },
+  "d1128ff2e1ec462d48b3": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Take a screenshot, save it, and find the best move from Control Center, the Action button, or Back Tap.",
+    "translation": "Πάρτε και αποθηκεύστε ένα στιγμιότυπο και βρείτε την καλύτερη κίνηση από το Κέντρο ελέγχου, το κουμπί Δράσης ή το «Άγγιγμα πίσω»."
+  },
+  "d13aeb1fa75cf36814fa": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Add “Save to Photo Album”. Choose Recents as the album. For its input, select the Screenshot variable produced by Take Screenshot. This saves a copy to Photos; Take Screenshot alone does not save one.",
+    "translation": "Προσθέστε «Αποθήκευση σε άλμπουμ φωτογραφιών». Επιλέξτε το άλμπουμ «Πρόσφατα». Για την είσοδο χρησιμοποιήστε τη μεταβλητή «Στιγμιότυπο» της ενέργειας λήψης. Αυτό αποθηκεύει ένα αντίγραφο στις Φωτογραφίες. Η λήψη από μόνη της δεν το αποθηκεύει."
+  },
+  "d2455cac5dfb201414c6": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%@ to move",
+    "translation": "Παίζουν: %@"
+  },
+  "d257928b89a64e912a3f": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "New screenshot, taken %1$@. %2$@ is at the %3$@ of the screen.",
+    "translation": "Νέο στιγμιότυπο. Λήψη: %1$@. Στην πλευρά %3$@ της οθόνης βρίσκεται η παράταξη %2$@."
+  },
+  "d28afeceb111a6cc7991": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Two arrows so far. Their likely move first: %1$@. Then your best reply, which holds only if they play it: %2$@.",
+    "translation": "Δύο βέλη μέχρι τώρα. Πρώτα η πιθανή κίνηση του αντιπάλου: %1$@. Έπειτα η καλύτερη απάντησή σας αν παίξει αυτή την κίνηση: %2$@."
+  },
+  "d2e2694f422e616d2610": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "You've used your first %lld analyses.",
+    "translation": "Χρησιμοποιήσατε τις πρώτες %lld αναλύσεις."
+  },
+  "d2f53d1981ac1460b08d": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Think",
+    "translation": "Σκέψη"
+  },
+  "d30b0c23d181ee222997": {
+    "origin": "Modern Greek editorial translation",
+    "plural": {
+      "one": "Ελέγξτε %lld τετράγωνο",
+      "other": "Ελέγξτε %lld τετράγωνα"
+    },
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%lld Squares Need a Look",
+    "translation": "Ελέγξτε %lld τετράγωνα"
+  },
+  "d34b6a5e25fa6c4b8960": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Unlimited analyses, billed weekly",
+    "translation": "Απεριόριστες αναλύσεις με εβδομαδιαία χρέωση"
+  },
+  "d3707a2a2e1e511e4383": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Only in your board app",
+    "translation": "Μόνο στην εφαρμογή της σκακιέρας σας"
+  },
+  "d391207f3e96047bbecb": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Fix %@",
+    "translation": "Διόρθωση: %@"
+  },
+  "d3edc7c6b17e60085c36": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%@ has more queens, rooks, bishops or knights than its missing pawns could have promoted to.",
+    "translation": "Παράταξη: %@. Υπάρχουν περισσότερες βασίλισσες, πύργοι, αξιωματικοί ή ίπποι από όσα πιόνια θα μπορούσαν να έχουν προαχθεί."
+  },
+  "d4c951990a067fb4f21f": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "1 minute",
+    "translation": "1 λεπτό"
+  },
+  "d5b98d1dcbc95b2b0002": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%@ is checkmated.",
+    "translation": "Ματ για την παράταξη: %@."
+  },
+  "d5d2bc1e507978500d7c": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "One payment. Not a subscription.",
+    "translation": "Εφάπαξ πληρωμή χωρίς συνδρομή."
+  },
+  "d5f6095a4985398a57ad": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Your last 500 positions and results are saved only on this device. Original screenshots are not saved. Deleting history does not restore spent analyses.",
+    "translation": "Οι τελευταίες 500 θέσεις και τα αποτελέσματά τους αποθηκεύονται μόνο σε αυτή τη συσκευή. Τα αρχικά στιγμιότυπα δεν αποθηκεύονται. Η διαγραφή του ιστορικού δεν επιστρέφει χρησιμοποιημένες αναλύσεις."
+  },
+  "d6083f8052ed2dac745a": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Set Up the One-Step Shortcut",
+    "translation": "Ρύθμιση συντόμευσης ενός βήματος"
+  },
+  "d63489f6889b742e26b7": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "The Action button is a physical button on the left side of supported iPhones, above the volume buttons. It replaces the Ring/Silent switch and can run a shortcut when you press and hold it. If your iPhone has a Ring/Silent switch instead, use Back Tap or another option.",
+    "translation": "Το κουμπί Δράσης βρίσκεται στην αριστερή πλευρά των υποστηριζόμενων iPhone, πάνω από τα κουμπιά έντασης. Αντικαθιστά τον διακόπτη κουδουνίσματος και σίγασης και μπορεί να εκτελεί μια συντόμευση όταν το κρατάτε πατημένο. Αν το iPhone σας έχει διακόπτη κουδουνίσματος και σίγασης, χρησιμοποιήστε το «Άγγιγμα πίσω» ή άλλη επιλογή."
+  },
+  "d6495a57c7ebe72c0c1a": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Stop",
+    "translation": "Διακοπή"
+  },
+  "d677602289a626246a1a": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "By default, the board and pieces match each screenshot. Without a screenshot, they use the Classic Green style. Choose Classic Green or Standard Board to always use that style instead.",
+    "translation": "Η σκακιέρα και τα κομμάτια ακολουθούν την εμφάνιση του στιγμιότυπου. Χωρίς στιγμιότυπο χρησιμοποιείται το κλασικό πράσινο. Επιλέξτε «Κλασικό πράσινο» ή «Τυπική σκακιέρα» για να χρησιμοποιείται πάντα αυτό το στυλ."
+  },
+  "d67eeb70cb36cb44cda7": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Latest screenshot",
+    "translation": "Τελευταίο στιγμιότυπο"
+  },
+  "d70ac59e47e56c1addd2": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Tap a marked square to fix it, or analyze as recognized.",
+    "translation": "Αγγίξτε ένα επισημασμένο τετράγωνο για διόρθωση ή αναλύστε τη θέση όπως αναγνωρίστηκε."
+  },
+  "d79e3c4d75439386aede": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Screenshots",
+    "translation": "Στιγμιότυπα"
+  },
+  "d7e69d5fde2ffff73c27": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "This board has colored squares that do not add up to a move, so the last move could not be read. Check the side to move.",
+    "translation": "Τα χρωματισμένα τετράγωνα δεν αντιστοιχούν σε κίνηση, οπότε δεν αναγνωρίστηκε η τελευταία κίνηση. Ελέγξτε ποιος έχει σειρά."
+  },
+  "d811ee014378dcf0784b": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Take a chess screenshot, then open this app. Analysis starts automatically with unlimited access; otherwise, tap Analyze when asked.",
+    "translation": "Πάρτε στιγμιότυπο μιας σκακιστικής θέσης και ανοίξτε την εφαρμογή. Με απεριόριστη πρόσβαση η ανάλυση ξεκινά αυτόματα. Διαφορετικά, αγγίξτε «Ανάλυση» όταν σας ζητηθεί."
+  },
+  "d85037b742734e1a64a0": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Checkmate",
+    "translation": "Ματ"
+  },
+  "d8922d6556481e6ec2fc": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Couldn't load purchase options.",
+    "translation": "Δεν φορτώθηκαν οι επιλογές αγοράς."
+  },
+  "d8e9380a825ed6c4f8cf": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Home and Lock Screen widgets",
+    "translation": "Widget αρχικής οθόνης και οθόνης κλειδώματος"
+  },
+  "d9a43d005864ec0190ce": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Stalemate",
+    "translation": "Πατ"
+  },
+  "db1660a24ce7dafda93f": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Analyze",
+    "translation": "Ανάλυση"
+  },
+  "db4c999b99830a8e3a37": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%@ has more than 16 pieces.",
+    "translation": "Παράταξη: %@. Υπάρχουν πάνω από 16 κομμάτια."
+  },
+  "dba6a7d0fda4eb0f03bd": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Black rook",
+    "translation": "Μαύρος πύργος"
+  },
+  "dbd7ee39720af424a22e": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Swipe up or down to change the piece. Double tap to select it for the palette.",
+    "translation": "Σαρώστε πάνω ή κάτω για αλλαγή κομματιού. Αγγίξτε δύο φορές για να το επιλέξετε στην παλέτα."
+  },
+  "dd60aea6c2d9fafd5354": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Stockfish — ",
+    "translation": "Stockfish — "
+  },
+  "ddc680fb1fcd987d2970": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "The engine keeps searching the same board after the first move appears.",
+    "translation": "Η μηχανή συνεχίζει την αναζήτηση στην ίδια θέση αφού εμφανιστεί η πρώτη κίνηση."
+  },
+  "dea0b9cf923466b9b590": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Ready to Analyze",
+    "translation": "Έτοιμο για ανάλυση"
+  },
+  "ded9584866966b8e185a": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "No Saved Analyses",
+    "translation": "Καμία αποθηκευμένη ανάλυση"
+  },
+  "dee3ca0f80485f21bb12": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Pawn",
+    "translation": "Πιόνι"
+  },
+  "df104219e21ad039f896": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Take a screenshot, save it to Photos, and analyze it with one shortcut.",
+    "translation": "Πάρτε στιγμιότυπο, αποθηκεύστε το στις Φωτογραφίες και αναλύστε το με μία συντόμευση."
+  },
+  "df1eef77e201fa39c343": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "queen",
+    "translation": "βασίλισσα"
+  },
+  "df90399987f65b2ee2af": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%@ of the three that come with the app",
+    "translation": "%@ από τις τρεις που περιλαμβάνονται στην εφαρμογή"
+  },
+  "e06a6a0ce46571dfbea1": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Unlimited analyses, billed yearly",
+    "translation": "Απεριόριστες αναλύσεις με ετήσια χρέωση"
+  },
+  "e0a41bca7bc6a1d87a52": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Most chess sites do not allow engine help in games you are playing.",
+    "translation": "Οι περισσότεροι σκακιστικοί ιστότοποι απαγορεύουν τη βοήθεια από μηχανή σε παρτίδες που παίζετε."
+  },
+  "e0f3a238e95ab51001a3": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Uses your latest iPhone screenshot.",
+    "translation": "Χρησιμοποιεί το τελευταίο στιγμιότυπο του iPhone."
+  },
+  "e1041f5bce845741990e": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Move the board cursor left",
+    "translation": "Μετακινήστε τον δείκτη της σκακιέρας αριστερά"
+  },
+  "e1490b8842819c4b962b": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Continue",
+    "translation": "Συνέχεια"
+  },
+  "e15a96028995fc1bc8e9": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Run with the Action button",
+    "translation": "Εκτέλεση με το κουμπί Δράσης"
+  },
+  "e17f1b855686714bc12b": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Black knight",
+    "translation": "Μαύρος ίππος"
+  },
+  "e1fc61d27ebe5899c153": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Screenshot a position, then tap Use latest screenshot.",
+    "translation": "Πάρτε ένα στιγμιότυπο της θέσης και αγγίξτε «Χρήση τελευταίου στιγμιότυπου»."
+  },
+  "e287382e05cb4952e8af": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": " Other marked squares were hard to read.",
+    "translation": " Τα υπόλοιπα επισημασμένα τετράγωνα δεν διαβάστηκαν καθαρά."
+  },
+  "e2b757ff330302322765": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Best Move from Screenshot",
+    "translation": "Καλύτερη κίνηση από στιγμιότυπο"
+  },
+  "e2eb2f07795837bcbb54": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "pawn",
+    "translation": "πιόνι"
+  },
+  "e2f731493d190c16b57a": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%1$lld of %2$lld",
+    "translation": "%1$lld από %2$lld"
+  },
+  "e3455804cebe1a4f0891": {
+    "origin": "Modern Greek editorial translation",
+    "plural": {
+      "one": "%lld σκακιέρα",
+      "other": "%lld σκακιέρες"
+    },
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%lld boards",
+    "translation": "%lld σκακιέρες"
+  },
+  "e445c6f18a49f84eab6d": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Moving…",
+    "translation": "Κίνηση…"
+  },
+  "e4555aa78fc29ac842bd": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Pro Weekly",
+    "translation": "Εβδομαδιαίο Pro"
+  },
+  "e4f33ab47b4141f1e610": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Chess Best Next Move uses the camera to capture a chessboard for analysis on your device.",
+    "translation": "Το Chess Best Next Move χρησιμοποιεί την κάμερα για να φωτογραφίσετε μια σκακιέρα και να την αναλύσετε στη συσκευή σας."
+  },
+  "e58646d13a80d165c919": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Run with Siri",
+    "translation": "Εκτέλεση με το Siri"
+  },
+  "e59cf4c987982efd0947": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "+2.35  −1.20  M3",
+    "translation": "+2,35  −1,20  M3"
+  },
+  "e5c21247165c39983b03": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "That isn't an image.",
+    "translation": "Το αρχείο δεν είναι εικόνα."
+  },
+  "e6664b42ad9101a0cdee": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "A longer search still prefers this move.",
+    "translation": "Η εκτενέστερη αναζήτηση εξακολουθεί να προτιμά αυτή την κίνηση."
+  },
+  "e716ab98fbe379faf996": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "A row a free user can read but not change.",
+    "translation": "Μια γραμμή που οι χρήστες της δωρεάν έκδοσης μπορούν να διαβάσουν, χωρίς δυνατότητα αλλαγής."
+  },
+  "e795b200998876359e94": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%1$@ added. %2$lld purchased now.",
+    "translation": "Προστέθηκαν: %1$@. Αγορασμένες αναλύσεις τώρα: %2$lld."
+  },
+  "e7eeecc28dfdc97a452c": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Choose Another Screenshot",
+    "translation": "Επιλογή άλλου στιγμιότυπου"
+  },
+  "e9883fc5680190638e5f": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "After Move",
+    "translation": "Μετά την κίνηση"
+  },
+  "e99c4aa63377d0d59d54": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "The shortcut uses the same free analyses as the app. Board not found never uses one.",
+    "translation": "Η συντόμευση χρησιμοποιεί τις ίδιες δωρεάν αναλύσεις με την εφαρμογή. Αν δεν βρεθεί σκακιέρα, δεν χρησιμοποιείται ανάλυση."
+  },
+  "ead5b1a70bc71388f873": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "You're offline. Connect to the internet to see purchase options.",
+    "translation": "Δεν υπάρχει σύνδεση. Συνδεθείτε στο διαδίκτυο για τις επιλογές αγοράς."
+  },
+  "eb416a033d2c639d2de1": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "The purchase is waiting for approval. The analysis starts in Chess Best Next Move when it is approved.",
+    "translation": "Η αγορά περιμένει έγκριση. Μόλις εγκριθεί, η ανάλυση ξεκινά στο Chess Best Next Move."
+  },
+  "eb96926e0610bc0638ae": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "After Move",
+    "translation": "Μετά την κίνηση"
+  },
+  "ec4eebe8803eed5f87bf": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Black",
+    "translation": "Μαύρα"
+  },
+  "ec745537d66627b545f2": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Paste",
+    "translation": "Επικόλληση"
+  },
+  "ecc65fca178a06bdde4a": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Analysis failed. ",
+    "translation": "Η ανάλυση απέτυχε. "
+  },
+  "edf1e96c2ca0f9e3c574": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": " The other marked squares were hard to read.",
+    "translation": " Τα υπόλοιπα επισημασμένα τετράγωνα δεν διαβάστηκαν καθαρά."
+  },
+  "ee087cba71b09594f6bf": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Opening Chess Best Next Move",
+    "translation": "Ανοίγει το Chess Best Next Move"
+  },
+  "ee319dc3b330501b374a": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Stealth Mode",
+    "translation": "Διακριτική λειτουργία"
+  },
+  "eef8340673b1d4365cc5": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Manage Subscription",
+    "translation": "Διαχείριση συνδρομής"
+  },
+  "ef06085810beb2d35264": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Purchases",
+    "translation": "Αγορές"
+  },
+  "ef61ce3e8944ecb20edd": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Unlock Unlimited",
+    "translation": "Ξεκλείδωμα απεριόριστων αναλύσεων"
+  },
+  "f0826ec96d9e44a761a2": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Drop to analyze",
+    "translation": "Αποθέστε για ανάλυση"
+  },
+  "f0f0e633bd15a07013db": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Expand chessboard",
+    "translation": "Μεγέθυνση σκακιέρας"
+  },
+  "f1ef1715d942f72e1abe": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Source Code of the Version in This App",
+    "translation": "Πηγαίος κώδικας της έκδοσης στην εφαρμογή"
+  },
+  "f2588b0ada339a1671b5": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Step %1$lld: %2$@",
+    "translation": "Βήμα %1$lld: %2$@"
+  },
+  "f27f1e6ed774791bc639": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Switch to the Player at the Bottom",
+    "translation": "Σειρά στον παίκτη της κάτω πλευράς"
+  },
+  "f2d1a1e8e9c4f06348a0": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Shows the board full screen. Tap again to return.",
+    "translation": "Εμφανίζει τη σκακιέρα σε πλήρη οθόνη. Αγγίξτε ξανά για επιστροφή."
+  },
+  "f2dd0e37c1d1211e5b1d": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Their likely move so far: %@.",
+    "translation": "Πιθανή κίνηση του αντιπάλου μέχρι τώρα: %@."
+  },
+  "f3162f6f42f27dedba34": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Keep the chess position on screen and press and hold the Action button. You do not need to open Control Center or add a three-second wait. The button now runs this shortcut instead of its previous action.",
+    "translation": "Αφήστε τη θέση ορατή στην οθόνη και κρατήστε πατημένο το κουμπί Δράσης. Δεν χρειάζεται να ανοίξετε το Κέντρο ελέγχου ή να προσθέσετε αναμονή τριών δευτερολέπτων. Το κουμπί εκτελεί τώρα τη συντόμευση αντί της προηγούμενης ενέργειάς του."
+  },
+  "f3885976e6de5a315666": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%1$@: read as %2$@",
+    "translation": "%1$@: αναγνωρίστηκε ως %2$@"
+  },
+  "f38d92940a9f54630697": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Board Style",
+    "translation": "Στυλ σκακιέρας"
+  },
+  "f45dffd45c7cb6c39c54": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "See Options",
+    "translation": "Προβολή επιλογών"
+  },
+  "f4d54f15444739ad54a6": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Reset free analyses?",
+    "translation": "Να επανέλθουν οι δωρεάν αναλύσεις;"
+  },
+  "f4fd75173d8a7fc8311e": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Evaluation bar",
+    "translation": "Γραμμή αξιολόγησης"
+  },
+  "f50ce373ac095a75824c": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Castles queenside",
+    "translation": "Μεγάλο ροκέ"
+  },
+  "f6923e9169ba2255d36f": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Weekly",
+    "translation": "Εβδομαδιαία"
+  },
+  "f6ef16f1bbe248dead93": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Suggestions may be weaker. Turn off for Stockfish’s strongest choice. Stealth Mode does not guarantee avoiding detection.",
+    "translation": "Οι προτάσεις μπορεί να είναι πιο αδύναμες. Απενεργοποιήστε τη λειτουργία για την ισχυρότερη επιλογή του Stockfish. Η διακριτική λειτουργία δεν εγγυάται αποφυγή εντοπισμού."
+  },
+  "f776e7e8f0a46e46c3d2": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "White queen",
+    "translation": "Λευκή βασίλισσα"
+  },
+  "f780f517f4f720559ff4": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Black castles queenside",
+    "translation": "Τα μαύρα κάνουν μεγάλο ροκέ"
+  },
+  "f8b99826b6ea8fdae70c": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": " Something in your screenshot covers the other marked squares.",
+    "translation": " Κάτι στο στιγμιότυπό σας καλύπτει τα υπόλοιπα επισημασμένα τετράγωνα."
+  },
+  "f94df632c7953eb8b752": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Checkmate.",
+    "translation": "Ματ."
+  },
+  "f9b4198941d36a32d73e": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "king",
+    "translation": "τον βασιλιά"
+  },
+  "f9ce998d7ffca752a146": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "The person who approves purchases for your Apple Account needs to confirm it. Pro unlocks as soon as it's approved.",
+    "translation": "Το άτομο που εγκρίνει αγορές για τον λογαριασμό Apple σας πρέπει να επιβεβαιώσει την αγορά. Το Pro ενεργοποιείται μόλις εγκριθεί."
+  },
+  "fa42cc05fdb500ea4cb1": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "The light and dark squares are the other way round on this board. Some board themes look like that; so does a mirrored screenshot, and then the pieces sit on mirrored squares.",
+    "translation": "Τα ανοιχτόχρωμα και τα σκούρα τετράγωνα είναι αντεστραμμένα. Αυτό μπορεί να οφείλεται στο στυλ της σκακιέρας ή σε κατοπτρισμένο στιγμιότυπο, όπου και οι θέσεις των κομματιών είναι αντεστραμμένες."
+  },
+  "fa45f0288e119657242d": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "This text is missing from the app. It is available at %@.",
+    "translation": "Το κείμενο δεν περιλαμβάνεται στην εφαρμογή. Θα το βρείτε στο %@."
+  },
+  "fab1dcd2d1af3e7e9e56": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "a b c d e f g h",
+    "translation": "a b c d e f g h"
+  },
+  "fb4c0d1a1e65bb8821c2": {
+    "origin": "Modern Greek editorial translation",
+    "plural": {
+      "one": "%lld ανάλυση",
+      "other": "%lld αναλύσεις"
+    },
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%lld analyses",
+    "translation": "%lld αναλύσεις"
+  },
+  "fb924016c86869523093": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Boards Already Paid For",
+    "translation": "Ήδη αναλυμένες σκακιέρες"
+  },
+  "fbd268a25bdae97a2076": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "No legal moves: it's stalemate.",
+    "translation": "Καμία νόμιμη κίνηση: πατ."
+  },
+  "fc2642b22ec645a68b49": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Replaces the board on this screen.",
+    "translation": "Αντικαθιστά τη σκακιέρα σε αυτή την οθόνη."
+  },
+  "fd0b77ff1a4781e67c30": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "%@ is ahead by 1 pawn",
+    "translation": "Παράταξη: %@. Προβάδισμα 1 πιονιού"
+  },
+  "fdceecdbf50d36eabb35": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "New positions use one analysis or Pro access.",
+    "translation": "Κάθε νέα θέση χρησιμοποιεί μία ανάλυση ή πρόσβαση Pro."
+  },
+  "fe5dec5d30fb5fe59c33": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Pieces",
+    "translation": "Κομμάτια"
+  },
+  "ff58679170268d0c0c5f": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Ready to analyze",
+    "translation": "Έτοιμο για ανάλυση"
+  },
+  "ffb44cbb1aee1f3ea122": {
+    "origin": "Modern Greek editorial translation",
+    "reviewedAt": "2026-12-14T20:20:55.785240+00:00",
+    "source": "Included",
+    "translation": "Περιλαμβάνεται"
+  }
+}

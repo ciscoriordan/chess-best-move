@@ -15,6 +15,17 @@
             ]
           }
         },
+        "el": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Βρες την καλύτερη κίνηση με το ${applicationName}",
+              "Βρες την καλύτερη κίνηση στο ${applicationName}",
+              "Πρότεινε την καλύτερη κίνηση από το ${applicationName}",
+              "${applicationName}, βρες την καλύτερη κίνηση"
+            ]
+          }
+        },
         "en": {
           "stringSet": {
             "state": "new",

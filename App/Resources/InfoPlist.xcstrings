@@ -10,6 +10,12 @@
             "value": "Chess Best Next Move verwendet die Kamera, um ein Schachbrett aufzunehmen und auf deinem Gerät zu analysieren."
           }
         },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το Chess Best Next Move χρησιμοποιεί την κάμερα για να φωτογραφίσετε μια σκακιέρα και να την αναλύσετε στη συσκευή σας."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -91,6 +97,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Chess Best Next Move liest deinen neuesten Screenshot, um das Schachbrett darin zu finden. Die Analyse erfolgt auf deinem Gerät. Wenn du sie von deiner Apple Watch aus anforderst, wird ein zugeschnittenes Ergebnis an deine gekoppelte Watch gesendet."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το Chess Best Next Move διαβάζει το πιο πρόσφατο στιγμιότυπο οθόνης για να εντοπίσει τη σκακιέρα. Η ανάλυση γίνεται στη συσκευή σας. Αν τη ζητήσετε από το Apple Watch, αποστέλλεται στο ζευγοποιημένο ρολόι μια περικομμένη εικόνα του αποτελέσματος."
           }
         },
         "en": {

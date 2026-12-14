@@ -245,12 +245,12 @@ published source; that check then asks about your repository and your tag, not t
 ## Languages and translation sources
 
 The iPhone, iPad, and Apple Watch apps support English, Spanish (Spain and Latin America),
-Brazilian Portuguese, French, German, Italian, Turkish, Hindi, Filipino, Polish, Dutch, and Swedish.
+Brazilian Portuguese, French, German, Italian, Turkish, Hindi, Filipino, Polish, Dutch, Swedish, and Modern Greek.
 The iPhone and iPad localizations include the share extension, widgets, App Shortcuts, and the
 photo and camera permission prompts. iOS chooses the app language. You can override it under
 Settings > Apps > Chess Best Next Move > Language. Polish, Dutch, and Swedish support and legal links
 open `/pl/`, `/nl/`, and `/sv/` on chessbestnextmove.com. Move descriptions, piece names, purchase controls,
-and VoiceOver text use the selected language.
+and VoiceOver text use the selected language. Greek support and legal links open the English website.
 
 The string catalogs in `App/Resources/` and `WatchApp/Resources/` are generated from records in
 `localization/`. The share and widget extensions bundle the appropriate `Localizable.xcstrings`.
