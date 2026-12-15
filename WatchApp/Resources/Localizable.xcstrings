@@ -6,6 +6,12 @@
     },
     "After Move": {
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بعد النقلة"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -141,6 +147,12 @@
     },
     "Analysis Timed Out": {
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "انتهت مهلة التحليل"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -230,6 +242,12 @@
     "Analyze Latest": {
       "comment": "Short Apple Watch button label. Latest refers to the latest iPhone screenshot.",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تحليل الأخيرة"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -319,6 +337,12 @@
     "Analyze latest screenshot": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تحليل آخر لقطة شاشة"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -408,6 +432,12 @@
     "Analyze screenshot": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تحليل لقطة الشاشة"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -497,6 +527,12 @@
     "Analyzing on iPhone…": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جارٍ التحليل على iPhone..."
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -586,6 +622,12 @@
     "Best Move": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أفضل نقلة"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -675,6 +717,12 @@
     "Black to move": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الدور للأسود"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -764,6 +812,12 @@
     "Both": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الكلمات والترميز"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -852,6 +906,12 @@
     },
     "Check the Position on iPhone": {
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "راجع الوضعية على iPhone"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -941,6 +1001,12 @@
     "Checkmate": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "كش مات"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -1029,6 +1095,12 @@
     },
     "Chess Notation": {
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الترميز الشطرنجي"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -1117,6 +1189,12 @@
     },
     "Close": {
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إغلاق"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -1206,6 +1284,12 @@
     "Connecting to iPhone…": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جارٍ الاتصال بجهاز iPhone…"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -1294,6 +1378,12 @@
     },
     "Could Not Analyze": {
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يمكن تحليل"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -1382,6 +1472,12 @@
     },
     "Could Not Reach iPhone": {
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يمكن الوصول إلى iPhone"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -1471,6 +1567,12 @@
     "Could not reach the iPhone app. Check the connection and open Chess Best Next Move on iPhone once.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يمكن الوصول إلى تطبيق iPhone. تحقق من الاتصال وافتح Chess Best Next Move على iPhone مرة واحدة."
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -1559,6 +1661,12 @@
     },
     "Expand chessboard": {
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "توسيع رقعة الشطرنج"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -1647,6 +1755,12 @@
     },
     "Expanded chessboard": {
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رقعة الشطرنج بملء الشاشة"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -1736,6 +1850,12 @@
     "For puzzles, study, and reviewing games.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "للألغاز والدراسة ومراجعة الألعاب."
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -1824,6 +1944,12 @@
     },
     "Moving…": {
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نقل…"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -1912,6 +2038,12 @@
     },
     "New positions use one analysis or Pro access.": {
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تستخدم المناصب الجديدة تحليلاً واحدًا أو وصولاً احترافيًا."
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -2000,6 +2132,12 @@
     },
     "No Analyses Remaining": {
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد تحليلات المتبقية"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -2088,6 +2226,12 @@
     },
     "No Chessboard Found": {
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يُعثر على رقعة شطرنج"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -2223,6 +2367,12 @@
     },
     "No Screenshot Found": {
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يتم العثور على لقطة شاشة"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -2312,6 +2462,12 @@
     "No analyses remaining. Open Chess Best Next Move on iPhone for Pro or more analyses.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد تحليلات متبقية. افتح تطبيق Chess Best Next Move على iPhone لـ Pro أو المزيد من التحليلات."
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -2401,6 +2557,12 @@
     "No clear chessboard found. Take a screenshot showing the whole board.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يتم العثور على رقعة شطرنج واضحة. التقط لقطة شاشة تظهر الرقعة بأكملها."
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -2489,6 +2651,12 @@
     },
     "No screenshot was found in your iPhone photo library. Take a screenshot, then tap Analyze again.": {
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يتم العثور على لقطة شاشة في مكتبة صور iPhone الخاصة بك. التقط لقطة شاشة، ثم اضغط على \"تحليل\" مرة أخرى."
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -2578,6 +2746,12 @@
     "Open Chess Best Next Move on iPhone and allow full Photos access to read new screenshots.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "افتح Chess Best Next Move على iPhone واسمح بالوصول الكامل للصور لقراءة لقطات الشاشة الجديدة."
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -2667,6 +2841,12 @@
     "Open screenshot analysis on your Watch.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "افتح تحليل لقطة الشاشة على ساعتك."
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -2756,6 +2936,12 @@
     "Plain English": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وصف بالكلمات"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -2845,6 +3031,12 @@
     "Preview": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "معاينة"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -2934,6 +3126,12 @@
     "Previous result": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "النتيجة السابقة"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -3023,6 +3221,12 @@
     "Reconnect": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أعد الاتصال"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -3112,6 +3316,12 @@
     "Screenshot": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لقطة الشاشة"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -3200,6 +3410,12 @@
     },
     "Shows the board full screen and plays the move. Tap again to return.": {
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يظهر الرقعة بملء الشاشة ويلعب هذه الخطوة. اضغط مرة أخرى للعودة."
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -3288,6 +3504,12 @@
     },
     "Shows the board full screen. Tap again to return.": {
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يظهر الرقعة كاملة الشاشة. اضغط مرة أخرى للعودة."
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -3377,6 +3599,12 @@
     "Stalemate": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعادل بالجمود"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -3465,6 +3693,12 @@
     },
     "Start Position": {
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وضع البداية"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -3601,6 +3835,12 @@
     "Stealth Mode": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الوضع البشري"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -3690,6 +3930,12 @@
     "Take a new iPhone screenshot, then tap Analyze within 30 seconds.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التقط لقطة شاشة جديدة لجهاز iPhone، ثم اضغط على \"تحليل\" في غضون 30 ثانية."
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -3779,6 +4025,12 @@
     "Take a new screenshot on iPhone first.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التقط لقطة شاشة جديدة على iPhone أولاً."
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -3867,6 +4119,12 @@
     },
     "Tap to return to the result.": {
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "انقر للعودة إلى النتيجة."
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -3956,6 +4214,12 @@
     "The iPhone app is busy. Leave Chess Best Next Move on iPhone, then try again.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تطبيق iPhone مشغول. اترك أفضل نقلة تالية في لعبة الشطرنج على iPhone، ثم حاول مرة أخرى."
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -4044,6 +4308,12 @@
     },
     "The iPhone did not finish in time. Open Chess Best Next Move on iPhone once, then try again.": {
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم ينته iPhone في الوقت المناسب. افتح تطبيق Chess Best Next Move على iPhone مرة واحدة، ثم حاول مرة أخرى."
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -4133,6 +4403,12 @@
     "The iPhone did not finish in time. Open it once, then try again with a new screenshot.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم ينته iPhone في الوقت المناسب. افتحه مرة واحدة، ثم حاول مرة أخرى باستخدام لقطة شاشة جديدة."
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -4221,6 +4497,12 @@
     },
     "The move repeats. Tap to return to the result.": {
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تتكرر هذه الخطوة. انقر للعودة إلى النتيجة."
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -4310,6 +4592,12 @@
     "This position needs confirmation. Open the screenshot in Chess Best Next Move on iPhone.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هذا الوضعية يحتاج إلى تأكيد. افتح لقطة الشاشة في تطبيق Chess Best Next Move على iPhone."
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -4398,6 +4686,12 @@
     },
     "Try Again": {
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إعادة المحاولة"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -4487,6 +4781,12 @@
     "Uses one analysis or Pro access. Reanalysis may be free.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يستخدم تحليلًا واحدًا أو وصولاً احترافيًا. قد تكون إعادة التحليل مجانية."
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -4576,6 +4876,12 @@
     "Uses your latest iPhone screenshot.": {
       "comment": "VoiceOver hint for the Analyze Latest button on Apple Watch.",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يستخدم أحدث لقطة شاشة لجهاز iPhone الخاص بك."
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -4665,6 +4971,12 @@
     "White to move": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الدور للأبيض"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -4818,6 +5130,12 @@
     },
     "Your iPhone could not finish the analysis. Try again.": {
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يتمكن جهاز iPhone الخاص بك من إنهاء التحليل. حاول ثانية."
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -4906,6 +5224,12 @@
     },
     "iPhone Is Busy": {
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ايفون مشغول"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -4994,6 +5318,12 @@
     },
     "iPhone Setup Needed": {
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يلزم إعداد iPhone"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",

@@ -4,6 +4,12 @@
     "NSCameraUsageDescription": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يستخدم Chess Best Next Move الكاميرا لالتقاط صورة لرقعة شطرنج وتحليلها على جهازك."
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -93,6 +99,12 @@
     "NSPhotoLibraryUsageDescription": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يقرأ Chess Best Next Move آخر لقطة شاشة للعثور على رقعة الشطرنج فيها. يجري التحليل على جهازك. إذا طلبت التحليل من Apple Watch، تُرسل النتيجة المقصوصة إلى الساعة المقترنة."
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",

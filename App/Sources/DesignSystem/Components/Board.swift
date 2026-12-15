@@ -50,6 +50,7 @@ struct BoardFrame<Content: View>: View {
             .frame(maxWidth: Layout.maximumBoardSide)
             .clipShape(shape)
             .overlay(shape.strokeBorder(Palette.rule2, lineWidth: LineWidth.hairline(displayScale: displayScale)))
+            .environment(\.layoutDirection, .leftToRight)
             .accessibilityIgnoresInvertColors()
     }
 }

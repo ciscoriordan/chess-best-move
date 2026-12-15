@@ -4,6 +4,17 @@
     "Find the best move with ${applicationName}": {
       "extractionState": "extracted_with_value",
       "localizations": {
+        "ar": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "اعثر على أفضل نقلة باستخدام ${applicationName}",
+              "${applicationName} ابحث عن أفضل نقلة",
+              "ما أفضل نقلة في ${applicationName}",
+              "اقترح نقلة شطرنج باستخدام ${applicationName}"
+            ]
+          }
+        },
         "de": {
           "stringSet": {
             "state": "translated",

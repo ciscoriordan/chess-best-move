@@ -89,6 +89,7 @@ struct CaptureEditorBoard: View {
                 .accessibilityElement(children: .contain)
             }
         }
+        .environment(\.layoutDirection, .leftToRight)
         .boardTapTargetRelief()
         .sensoryFeedback(.selection, trigger: model.placementCount)
         .accessibilityIdentifier(CaptureAccessibilityID.editorBoard)
