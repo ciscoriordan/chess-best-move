@@ -4656,7 +4656,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "لوحات %1$lld"
+            "value": "عدد الرقع: %1$lld"
           }
         },
         "de": {
@@ -8706,7 +8706,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "1 مربع يحتاج إلى نظرة"
+            "value": "مربع واحد يحتاج إلى مراجعة"
           }
         },
         "de": {
@@ -8970,7 +8970,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "1 لوحة"
+            "value": "رقعة واحدة"
           }
         },
         "de": {
@@ -10854,7 +10854,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عن"
+            "value": "حول التطبيق"
           }
         },
         "de": {
@@ -11030,7 +11030,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "يضيف"
+            "value": "إضافة"
           }
         },
         "de": {
@@ -12580,7 +12580,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "لم يتم تشغيل التحليل."
+            "value": "لم يبدأ التحليل."
           }
         },
         "de": {
@@ -13243,7 +13243,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "تحليل على فتح"
+            "value": "التحليل عند الفتح"
           }
         },
         "de": {
@@ -14306,7 +14306,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "أفضل نقل من لقطة الشاشة"
+            "value": "أفضل نقلة من لقطة شاشة"
           }
         },
         "de": {
@@ -15010,7 +15010,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "تم العثور على حركة أفضل"
+            "value": "عُثر على نقلة أفضل"
           }
         },
         "de": {
@@ -15275,7 +15275,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "أسود أوو"
+            "value": "الأسود O-O"
           }
         },
         "de": {
@@ -15363,7 +15363,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "أسود أوو"
+            "value": "الأسود O-O-O"
           }
         },
         "de": {
@@ -17224,7 +17224,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "يلغي"
+            "value": "إلغاء"
           }
         },
         "de": {
@@ -21041,7 +21041,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "يكمل"
+            "value": "متابعة"
           }
         },
         "de": {
@@ -22191,7 +22191,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "يمسح"
+            "value": "حذف"
           }
         },
         "de": {
@@ -22279,7 +22279,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "ينبذ"
+            "value": "تجاهل"
           }
         },
         "de": {
@@ -22455,7 +22455,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "رفض"
+            "value": "إغلاق"
           }
         },
         "de": {
@@ -22719,7 +22719,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "يحرر"
+            "value": "تعديل"
           }
         },
         "de": {
@@ -22983,7 +22983,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "تم تحريره"
+            "value": "عُدّلت"
           }
         },
         "de": {
@@ -24570,7 +24570,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "نقف"
+            "value": "قلب الرقعة"
           }
         },
         "de": {
@@ -24922,7 +24922,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "حر"
+            "value": "مجاني"
           }
         },
         "de": {
@@ -25551,7 +25551,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "يساعد"
+            "value": "المساعدة"
           }
         },
         "de": {
@@ -27941,7 +27941,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "حياة"
+            "value": "مدى الحياة"
           }
         },
         "de": {
@@ -28029,7 +28029,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "تم فتح مدى الحياة"
+            "value": "الوصول مدى الحياة مفعّل"
           }
         },
         "de": {
@@ -28205,7 +28205,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "خط"
+            "value": "تسلسل النقلات"
           }
         },
         "de": {
@@ -28645,7 +28645,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "يبدو صحيحا"
+            "value": "تبدو صحيحة"
           }
         },
         "de": {
@@ -29145,7 +29145,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "أكثر"
+            "value": "المزيد"
           }
         },
         "de": {
@@ -29937,7 +29937,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "نقل…"
+            "value": "جارٍ عرض النقلة…"
           }
         },
         "de": {
@@ -31439,7 +31439,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "لا تحركات قانونية"
+            "value": "لا توجد نقلات قانونية"
           }
         },
         "de": {
@@ -32495,7 +32495,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عن"
+            "value": "إيقاف"
           }
         },
         "de": {
@@ -32583,7 +32583,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "على"
+            "value": "تشغيل"
           }
         },
         "de": {
@@ -33199,7 +33199,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "فقط في تطبيق منتداك"
+            "value": "في تطبيق الشطرنج فقط"
           }
         },
         "de": {
@@ -37790,7 +37790,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "الاعتراف غير متوفر"
+            "value": "التعرّف على الرقعة غير متاح"
           }
         },
         "de": {
@@ -37878,7 +37878,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "الاعتراف ليس متأكدا من الاتجاه الذي يواجهه المجلس. تأكد من وجود اللون المناسب في الأسفل، وقم بقلبه إذا لم يكن كذلك."
+            "value": "تعذّر تحديد اتجاه الرقعة. تأكّد من أن اللون الصحيح في الأسفل، واقلب الرقعة عند الحاجة."
           }
         },
         "de": {
@@ -38676,7 +38676,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "إعادة تعيين إلى المعترف بها"
+            "value": "استعادة الرقعة قبل التعديل"
           }
         },
         "de": {
@@ -39299,7 +39299,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "تشغيل مع الحنفية الخلفية"
+            "value": "التشغيل بالنقر على ظهر الجهاز"
           }
         },
         "de": {
@@ -39886,7 +39886,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "التحليل المحفوظ. لم يستخدم أي تحليل."
+            "value": "تحليل محفوظ. لم يُخصم من الرصيد."
           }
         },
         "de": {
@@ -40414,7 +40414,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "انظر الخيارات"
+            "value": "عرض الخيارات"
           }
         },
         "de": {
@@ -40508,7 +40508,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "انظر برو"
+            "value": "عرض خيارات Pro"
           }
         },
         "de": {
@@ -40960,7 +40960,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عرض حركة أفضل"
+            "value": "عرض النقلة الأفضل"
           }
         },
         "de": {
@@ -41095,7 +41095,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "عرض الرقعة المعترف بها"
+            "value": "عرض الرقعة التي تعرّف عليها التطبيق"
           }
         },
         "de": {
@@ -41277,7 +41277,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "يظهر تحركات أقل"
+            "value": "عرض نقلات أقل"
           }
         },
         "de": {
@@ -41365,7 +41365,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "يظهر الخط بأكمله"
+            "value": "عرض تسلسل النقلات كاملًا"
           }
         },
         "de": {
@@ -42157,7 +42157,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "الجمود."
+            "value": "تعادل بالجمود."
           }
         },
         "de": {
@@ -42422,7 +42422,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "ابدأ النسخة التجريبية المجانية"
+            "value": "بدء الفترة التجريبية المجانية"
           }
         },
         "de": {
@@ -42510,7 +42510,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "وضع البداية"
+            "value": "وضعية البداية"
           }
         },
         "de": {
@@ -42598,7 +42598,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "وضع البداية"
+            "value": "وضعية البداية"
           }
         },
         "de": {
@@ -43491,7 +43491,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "قف"
+            "value": "إيقاف"
           }
         },
         "de": {
@@ -44127,7 +44127,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "يدعم"
+            "value": "الدعم"
           }
         },
         "de": {
@@ -49900,7 +49900,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "تحركهم المحتمل"
+            "value": "نقلة الخصم المرجّحة"
           }
         },
         "de": {
@@ -49988,7 +49988,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "تحركهم المحتمل حتى الآن: %1$@."
+            "value": "نقلة الخصم المرجّحة حتى الآن: %1$@."
           }
         },
         "de": {
@@ -50076,7 +50076,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "حركتهم المحتملة: %1$@."
+            "value": "نقلة الخصم المرجّحة: %1$@."
           }
         },
         "de": {
@@ -50258,7 +50258,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "تحركهم"
+            "value": "نقلة الخصم"
           }
         },
         "de": {
@@ -51496,7 +51496,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "هذا لم يستخدم تحليل مجاني."
+            "value": "لم يُخصم شيء من رصيدك المجاني."
           }
         },
         "de": {
@@ -53186,7 +53186,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "فتح غير محدود"
+            "value": "فتح التحليلات غير المحدودة"
           }
         },
         "de": {
@@ -54336,7 +54336,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "الأبيض أوو"
+            "value": "الأبيض O-O"
           }
         },
         "de": {
@@ -54424,7 +54424,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "الأبيض أوو"
+            "value": "الأبيض O-O-O"
           }
         },
         "de": {
@@ -55392,7 +55392,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "تخطيطات القطعة"
+            "value": "تخطيطات الأدوات"
           }
         },
         "de": {
@@ -57563,7 +57563,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "اي بي سي ديفغ 1.0 (1)"
+            "value": "a b c d e f g h  1.0 (1)"
           }
         },
         "de": {
@@ -58709,7 +58709,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "exd8=س#"
+            "value": "exd8=Q#"
           }
         },
         "de": {

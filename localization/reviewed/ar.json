@@ -7,9 +7,9 @@
   },
   "007c61ca2efa377fe6e1": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599676+00:00",
     "source": "Stalemate.",
-    "translation": "الجمود."
+    "translation": "تعادل بالجمود."
   },
   "00986616ee2a1e0d5e55": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -25,9 +25,9 @@
   },
   "00e6391d64001dfe0cd5": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599831+00:00",
     "source": "Off",
-    "translation": "عن"
+    "translation": "إيقاف"
   },
   "0187a339e5ca6ddd774c": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -109,9 +109,9 @@
   },
   "06a44a7a62b13832a255": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599836+00:00",
     "source": "Start position",
-    "translation": "وضع البداية"
+    "translation": "وضعية البداية"
   },
   "06ece4c42faf8985aa64": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -139,9 +139,9 @@
   },
   "08228bed0e2d0e56cb83": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599837+00:00",
     "source": "No legal moves",
-    "translation": "لا تحركات قانونية"
+    "translation": "لا توجد نقلات قانونية"
   },
   "0892b10b8d3de4c7cd39": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -157,9 +157,9 @@
   },
   "0a04aae9ba0156694e01": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599839+00:00",
     "source": "More",
-    "translation": "أكثر"
+    "translation": "المزيد"
   },
   "0a92bbd282da82546251": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -193,9 +193,9 @@
   },
   "0bae0bf9808958bcded1": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599841+00:00",
     "source": "Support",
-    "translation": "يدعم"
+    "translation": "الدعم"
   },
   "0bfe023410db144139fc": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -217,9 +217,9 @@
   },
   "0dac740991ff133beb2b": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599842+00:00",
     "source": "Cancel",
-    "translation": "يلغي"
+    "translation": "إلغاء"
   },
   "0dd968779af61a2e559a": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -241,9 +241,9 @@
   },
   "0f01a1a8cc6f6a349c54": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599843+00:00",
     "source": "Black O-O-O",
-    "translation": "أسود أوو"
+    "translation": "الأسود O-O-O"
   },
   "0f12bc70d61b3ec39146": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -277,9 +277,9 @@
   },
   "10d1b6824baebe2ff02e": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599845+00:00",
     "source": "1 board",
-    "translation": "1 لوحة"
+    "translation": "رقعة واحدة"
   },
   "10deaa84b331ee980dd9": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -475,9 +475,9 @@
   },
   "1dfb3aeac731011a1347": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599849+00:00",
     "source": "Show the Recognized Board",
-    "translation": "عرض الرقعة المعترف بها"
+    "translation": "عرض الرقعة التي تعرّف عليها التطبيق"
   },
   "1e457ffc8d678b8b888f": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -505,9 +505,9 @@
   },
   "1f3283b3953812c24142": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599850+00:00",
     "source": "Black O-O",
-    "translation": "أسود أوو"
+    "translation": "الأسود O-O"
   },
   "1f982027eb8954fce4a0": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -529,9 +529,9 @@
   },
   "1fc6cc648dcac64cdd3f": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599852+00:00",
     "source": "Edit",
-    "translation": "يحرر"
+    "translation": "تعديل"
   },
   "2077cf00f9bc50a43c74": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -583,9 +583,9 @@
   },
   "233b0a28a2eaaf6096fd": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599853+00:00",
     "source": "Widget layouts",
-    "translation": "تخطيطات القطعة"
+    "translation": "تخطيطات الأدوات"
   },
   "233f8f0c4becc60ba5fe": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -661,9 +661,9 @@
   },
   "27341b226accc0e0e4bf": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599856+00:00",
     "source": "Start Position",
-    "translation": "وضع البداية"
+    "translation": "وضعية البداية"
   },
   "273a5d99c600ab4c0fa6": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -763,9 +763,9 @@
   },
   "2c376f854a6c83925135": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599858+00:00",
     "source": "Add",
-    "translation": "يضيف"
+    "translation": "إضافة"
   },
   "2c4071921346a6476f99": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -835,9 +835,9 @@
   },
   "2e9c90b8cc8b518ba0de": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599860+00:00",
     "source": "White O-O-O",
-    "translation": "الأبيض أوو"
+    "translation": "الأبيض O-O-O"
   },
   "2ed7924c9766abc3d727": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -1231,9 +1231,9 @@
   },
   "45926917dce5c1a0638c": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599867+00:00",
     "source": "Recognition is not sure which way the board faces. Check that the right color is at the bottom, and flip it if it is not.",
-    "translation": "الاعتراف ليس متأكدا من الاتجاه الذي يواجهه المجلس. تأكد من وجود اللون المناسب في الأسفل، وقم بقلبه إذا لم يكن كذلك."
+    "translation": "تعذّر تحديد اتجاه الرقعة. تأكّد من أن اللون الصحيح في الأسفل، واقلب الرقعة عند الحاجة."
   },
   "460ea97ea8d1083e044a": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -1267,9 +1267,9 @@
   },
   "470e089415ad7667c4b0": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599868+00:00",
     "source": "Moving…",
-    "translation": "نقل…"
+    "translation": "جارٍ عرض النقلة…"
   },
   "4751a140c214370167ed": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -1671,15 +1671,15 @@
   },
   "5d483a2a98693c68626a": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599875+00:00",
     "source": "exd8=Q#",
-    "translation": "exd8=س#"
+    "translation": "exd8=Q#"
   },
   "5d95c8891f389e1e9b9d": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599877+00:00",
     "source": "a b c d e f g h  1.0 (1)",
-    "translation": "اي بي سي ديفغ 1.0 (1)"
+    "translation": "a b c d e f g h  1.0 (1)"
   },
   "5dac7363d8fb6f3b41c8": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -1731,9 +1731,9 @@
   },
   "61221d47069dfa1d32d2": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599878+00:00",
     "source": "Recognition Isn't Available",
-    "translation": "الاعتراف غير متوفر"
+    "translation": "التعرّف على الرقعة غير متاح"
   },
   "614fe6a4430ad2779c22": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -1785,9 +1785,9 @@
   },
   "63a6ac2b728cf771a5d2": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599880+00:00",
     "source": "1 Square Needs a Look",
-    "translation": "1 مربع يحتاج إلى نظرة"
+    "translation": "مربع واحد يحتاج إلى مراجعة"
   },
   "63d75508d071e117828f": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -1797,9 +1797,9 @@
   },
   "63e2d541f4386c18b94e": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599881+00:00",
     "source": "Delete",
-    "translation": "يمسح"
+    "translation": "حذف"
   },
   "640e656d6c901c2a0a28": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -1827,9 +1827,9 @@
   },
   "652801d62697912e4623": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599882+00:00",
     "source": "Analysis not run.",
-    "translation": "لم يتم تشغيل التحليل."
+    "translation": "لم يبدأ التحليل."
   },
   "6583067c2a2a4c9e23f9": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -1857,9 +1857,9 @@
   },
   "6733e7cb1f741b9c0bf5": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599883+00:00",
     "source": "On",
-    "translation": "على"
+    "translation": "تشغيل"
   },
   "6741733797aebfeadf42": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -2007,9 +2007,9 @@
   },
   "70038ea50f35c80af88c": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599886+00:00",
     "source": "See Pro",
-    "translation": "انظر برو"
+    "translation": "عرض خيارات Pro"
   },
   "7026d5c8337f4a14f308": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -2067,9 +2067,9 @@
   },
   "737a2cbd406241db1b05": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599888+00:00",
     "source": "Flip",
-    "translation": "نقف"
+    "translation": "قلب الرقعة"
   },
   "73ad9327a36656ffcf9d": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -2181,9 +2181,9 @@
   },
   "7bae0c65e93e04699b70": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599891+00:00",
     "source": "Dismiss",
-    "translation": "رفض"
+    "translation": "إغلاق"
   },
   "7bb2fec23dc9d1f62cdf": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -2199,9 +2199,9 @@
   },
   "7bf1ebd7a8ee3c118454": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599892+00:00",
     "source": "Their likely move: %@.",
-    "translation": "حركتهم المحتملة: %1$@."
+    "translation": "نقلة الخصم المرجّحة: %1$@."
   },
   "7c7ad931cc4fa0d3c303": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -2253,15 +2253,15 @@
   },
   "7faa7019894d7b773f99": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599893+00:00",
     "source": "White O-O",
-    "translation": "الأبيض أوو"
+    "translation": "الأبيض O-O"
   },
   "8043a6e43f92709522c0": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599894+00:00",
     "source": "Saved analysis. No analysis used.",
-    "translation": "التحليل المحفوظ. لم يستخدم أي تحليل."
+    "translation": "تحليل محفوظ. لم يُخصم من الرصيد."
   },
   "80b9afb974b45fe0a9eb": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -2325,9 +2325,9 @@
   },
   "831ac2523dd1535cb351": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599896+00:00",
     "source": "Looks Right",
-    "translation": "يبدو صحيحا"
+    "translation": "تبدو صحيحة"
   },
   "832bd01668310a53e09a": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -2373,15 +2373,15 @@
   },
   "857137f093e0e14ab880": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599898+00:00",
     "source": "Lifetime Is Unlocked",
-    "translation": "تم فتح مدى الحياة"
+    "translation": "الوصول مدى الحياة مفعّل"
   },
   "859059436ba9e962f747": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599899+00:00",
     "source": "Better Move Found",
-    "translation": "تم العثور على حركة أفضل"
+    "translation": "عُثر على نقلة أفضل"
   },
   "85a656cee46268df0615": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -2481,9 +2481,9 @@
   },
   "8c0e600246bb7d2aab96": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599901+00:00",
     "source": "Help",
-    "translation": "يساعد"
+    "translation": "المساعدة"
   },
   "8c19d5b9fa1fb7b28925": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -2583,9 +2583,9 @@
   },
   "928e1d60f399462a63b1": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599904+00:00",
     "source": "Run with Back Tap",
-    "translation": "تشغيل مع الحنفية الخلفية"
+    "translation": "التشغيل بالنقر على ظهر الجهاز"
   },
   "92aa806b22330a936028": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -2733,9 +2733,9 @@
   },
   "9b416ce17873386e99b5": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599907+00:00",
     "source": "About",
-    "translation": "عن"
+    "translation": "حول التطبيق"
   },
   "9c2646b2ed7985ee9ab9": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -2829,9 +2829,9 @@
   },
   "a094f3ba8e223226d6ed": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599909+00:00",
     "source": "Their likely move",
-    "translation": "تحركهم المحتمل"
+    "translation": "نقلة الخصم المرجّحة"
   },
   "a0c61be8e2b0c85387bc": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -2841,9 +2841,9 @@
   },
   "a105ea1685297b8088e3": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599911+00:00",
     "source": "Analyze on Open",
-    "translation": "تحليل على فتح"
+    "translation": "التحليل عند الفتح"
   },
   "a15ecb28c2864404d4cf": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -2853,9 +2853,9 @@
   },
   "a17dbcf65dc84988ad01": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599911+00:00",
     "source": "Discard",
-    "translation": "ينبذ"
+    "translation": "تجاهل"
   },
   "a1b515dfdaa69b9bb5cd": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -2871,9 +2871,9 @@
   },
   "a2960b9ff94d3fe45185": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599913+00:00",
     "source": "Free",
-    "translation": "حر"
+    "translation": "مجاني"
   },
   "a2c2ba0d198cc83e3a6e": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -2919,9 +2919,9 @@
   },
   "a72331674cc7698afc46": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599914+00:00",
     "source": "Edited",
-    "translation": "تم تحريره"
+    "translation": "عُدّلت"
   },
   "a73e187a0f797cb5423b": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -2955,9 +2955,9 @@
   },
   "a971baf40a9f840f561d": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599915+00:00",
     "source": "Shows fewer moves",
-    "translation": "يظهر تحركات أقل"
+    "translation": "عرض نقلات أقل"
   },
   "a9e1e0f5322889310fe7": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -3081,9 +3081,9 @@
   },
   "af0a2f11226d747cbacf": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599918+00:00",
     "source": "This didn't use a free analysis.",
-    "translation": "هذا لم يستخدم تحليل مجاني."
+    "translation": "لم يُخصم شيء من رصيدك المجاني."
   },
   "af972a5193874f4370ab": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -3213,9 +3213,9 @@
   },
   "b6c66c4869cf001e6066": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599921+00:00",
     "source": "Shows the whole line",
-    "translation": "يظهر الخط بأكمله"
+    "translation": "عرض تسلسل النقلات كاملًا"
   },
   "b7b5eb5f9e51152440f8": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -3231,9 +3231,9 @@
   },
   "b843d9ce8392dd9b65d0": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599922+00:00",
     "source": "Start Free Trial",
-    "translation": "ابدأ النسخة التجريبية المجانية"
+    "translation": "بدء الفترة التجريبية المجانية"
   },
   "b8c7d4197ddc1b726a76": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -3243,9 +3243,9 @@
   },
   "b97bdedcb6d5fded120f": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599923+00:00",
     "source": "Show Better Move",
-    "translation": "عرض حركة أفضل"
+    "translation": "عرض النقلة الأفضل"
   },
   "b994f52449076e53aedb": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -3351,9 +3351,9 @@
   },
   "bf4cf391452ff391634f": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599926+00:00",
     "source": "Lifetime",
-    "translation": "حياة"
+    "translation": "مدى الحياة"
   },
   "bf57ac94f3c721537f33": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -3417,9 +3417,9 @@
   },
   "c3f254b58f195e20f9cf": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599927+00:00",
     "source": "Reset to recognized",
-    "translation": "إعادة تعيين إلى المعترف بها"
+    "translation": "استعادة الرقعة قبل التعديل"
   },
   "c44dab0aea47b3f177f4": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -3429,9 +3429,9 @@
   },
   "c4a56e0ea8b74af1ded0": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599928+00:00",
     "source": "Line",
-    "translation": "خط"
+    "translation": "تسلسل النقلات"
   },
   "c4d55f91f28b25ac8503": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -3585,9 +3585,9 @@
   },
   "cf217128eb5b3fdf6b2b": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599932+00:00",
     "source": "Their move",
-    "translation": "تحركهم"
+    "translation": "نقلة الخصم"
   },
   "cf2ab26f35bbea370d30": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -3603,9 +3603,9 @@
   },
   "d025bf04c27d7b110648": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599933+00:00",
     "source": "Start Position",
-    "translation": "وضع البداية"
+    "translation": "وضعية البداية"
   },
   "d0527405a038825ab3d4": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -3693,9 +3693,9 @@
   },
   "d3707a2a2e1e511e4383": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599935+00:00",
     "source": "Only in your board app",
-    "translation": "فقط في تطبيق منتداك"
+    "translation": "في تطبيق الشطرنج فقط"
   },
   "d391207f3e96047bbecb": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -3747,9 +3747,9 @@
   },
   "d6495a57c7ebe72c0c1a": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599937+00:00",
     "source": "Stop",
-    "translation": "قف"
+    "translation": "إيقاف"
   },
   "d677602289a626246a1a": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -3909,9 +3909,9 @@
   },
   "e1490b8842819c4b962b": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599940+00:00",
     "source": "Continue",
-    "translation": "يكمل"
+    "translation": "متابعة"
   },
   "e15a96028995fc1bc8e9": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -3939,9 +3939,9 @@
   },
   "e2b757ff330302322765": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599941+00:00",
     "source": "Best Move from Screenshot",
-    "translation": "أفضل نقل من لقطة الشاشة"
+    "translation": "أفضل نقلة من لقطة شاشة"
   },
   "e2eb2f07795837bcbb54": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -3957,15 +3957,15 @@
   },
   "e3455804cebe1a4f0891": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599942+00:00",
     "source": "%lld boards",
-    "translation": "لوحات %1$lld"
+    "translation": "عدد الرقع: %1$lld"
   },
   "e445c6f18a49f84eab6d": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599943+00:00",
     "source": "Moving…",
-    "translation": "نقل…"
+    "translation": "جارٍ عرض النقلة…"
   },
   "e4555aa78fc29ac842bd": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -4101,9 +4101,9 @@
   },
   "ef61ce3e8944ecb20edd": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599946+00:00",
     "source": "Unlock Unlimited",
-    "translation": "فتح غير محدود"
+    "translation": "فتح التحليلات غير المحدودة"
   },
   "f0826ec96d9e44a761a2": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -4143,9 +4143,9 @@
   },
   "f2dd0e37c1d1211e5b1d": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599947+00:00",
     "source": "Their likely move so far: %@.",
-    "translation": "تحركهم المحتمل حتى الآن: %1$@."
+    "translation": "نقلة الخصم المرجّحة حتى الآن: %1$@."
   },
   "f3162f6f42f27dedba34": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
@@ -4167,9 +4167,9 @@
   },
   "f45dffd45c7cb6c39c54": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
-    "reviewedAt": "2026-12-15T17:07:44.815520+00:00",
+    "reviewedAt": "2026-12-15T17:24:05.599948+00:00",
     "source": "See Options",
-    "translation": "انظر الخيارات"
+    "translation": "عرض الخيارات"
   },
   "f4d54f15444739ad54a6": {
     "origin": "Modern Standard Arabic editorial review of a machine draft",
