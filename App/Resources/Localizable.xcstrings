@@ -4093,7 +4093,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Siirtovuoro: %1$@"
+            "value": "Vuoro: %1$@"
           }
         },
         "fil": {
@@ -4135,7 +4135,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@ i trekket"
+            "value": "%1$@ trekker"
           }
         },
         "nl": {
@@ -4165,7 +4165,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Na ťahu: %1$@"
+            "value": "%1$@ na ťahu"
           }
         },
         "sv": {
@@ -41999,7 +41999,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Linja"
+            "value": "Siirtosarja"
           }
         },
         "fil": {
@@ -42041,7 +42041,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Linje"
+            "value": "Trekkfølge"
           }
         },
         "nl": {
@@ -42071,7 +42071,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Linka"
+            "value": "Variant"
           }
         },
         "sv": {
@@ -74816,7 +74816,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ajatella"
+            "value": "Aika"
           }
         },
         "fil": {
@@ -74858,7 +74858,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Synes"
+            "value": "Tenketid"
           }
         },
         "nl": {
@@ -74888,7 +74888,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Premýšľajte"
+            "value": "Čas"
           }
         },
         "sv": {

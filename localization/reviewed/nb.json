@@ -1065,9 +1065,9 @@
   },
   "3cb7995d982cddcd11f5": {
     "origin": "Editorial pass on the locale draft",
-    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "reviewedAt": "2026-12-16T15:10:52.463709+00:00",
     "source": "White to move",
-    "translation": "Hvit i trekket"
+    "translation": "Hvit trekker"
   },
   "3d1d4bc28319adea88c9": {
     "origin": "Editorial pass on the locale draft",
@@ -3453,9 +3453,9 @@
   },
   "c4a56e0ea8b74af1ded0": {
     "origin": "Editorial pass on the locale draft",
-    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "reviewedAt": "2026-12-16T15:10:52.463709+00:00",
     "source": "Line",
-    "translation": "Linje"
+    "translation": "Trekkfølge"
   },
   "c4d55f91f28b25ac8503": {
     "origin": "Editorial pass on the locale draft",
@@ -3621,9 +3621,9 @@
   },
   "cf56d85cb6c1a8735408": {
     "origin": "Editorial pass on the locale draft",
-    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "reviewedAt": "2026-12-16T15:10:52.463709+00:00",
     "source": "Black to move",
-    "translation": "Svart i trekket"
+    "translation": "Svart trekker"
   },
   "d025bf04c27d7b110648": {
     "origin": "Editorial pass on the locale draft",
@@ -3675,9 +3675,9 @@
   },
   "d2455cac5dfb201414c6": {
     "origin": "Editorial pass on the locale draft",
-    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "reviewedAt": "2026-12-16T15:10:52.463709+00:00",
     "source": "%@ to move",
-    "translation": "%1$@ i trekket"
+    "translation": "%1$@ trekker"
   },
   "d257928b89a64e912a3f": {
     "origin": "Editorial pass on the locale draft",
@@ -3699,9 +3699,9 @@
   },
   "d2f53d1981ac1460b08d": {
     "origin": "Editorial pass on the locale draft",
-    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "reviewedAt": "2026-12-16T15:10:52.463709+00:00",
     "source": "Think",
-    "translation": "Synes"
+    "translation": "Tenketid"
   },
   "d30b0c23d181ee222997": {
     "origin": "Editorial pass on the locale draft",
