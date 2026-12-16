@@ -18415,7 +18415,7 @@
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Board stil"
+            "value": "Brætstil"
           }
         },
         "de": {
@@ -31933,7 +31933,7 @@
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Garis"
+            "value": "Variasi"
           }
         },
         "it": {
@@ -33345,7 +33345,7 @@
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Flyt format"
+            "value": "Trækformat"
           }
         },
         "de": {
@@ -33393,7 +33393,7 @@
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pindahkan Format"
+            "value": "Format Langkah"
           }
         },
         "it": {
@@ -42914,7 +42914,7 @@
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pengakuan tidak pasti ke arah mana dewan menghadap. Periksa apakah warna yang tepat ada di bagian bawah, dan balikkan jika tidak."
+            "value": "Arah papan belum bisa dipastikan. Periksa apakah warna yang benar ada di bagian bawah. Jika tidak, balik papan."
           }
         },
         "it": {
@@ -61232,7 +61232,7 @@
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Når du åbner Watch-appen, skal du analysere dit seneste iPhone-skærmbillede. Nye stillinger bruger én analyse eller Pro-adgang. Gemte resultater genbruges uden yderligere analyse."
+            "value": "Når du åbner appen på Apple Watch, analyseres dit seneste iPhone-skærmbillede. En ny stilling bruger én analyse eller Pro-adgang. Gemte resultater åbnes igen uden at bruge en ny analyse."
           }
         },
         "de": {
@@ -61280,7 +61280,7 @@
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Saat Anda membuka aplikasi Tonton, analisis tangkapan layar iPhone terbaru Anda. Posisi baru menggunakan satu analisis atau akses Pro. Hasil yang disimpan digunakan kembali tanpa analisis lain."
+            "value": "Saat aplikasi dibuka di Apple Watch, tangkapan layar iPhone terakhir akan dianalisis. Posisi baru menggunakan satu analisis atau akses Pro. Hasil tersimpan dapat dibuka kembali tanpa analisis baru."
           }
         },
         "it": {

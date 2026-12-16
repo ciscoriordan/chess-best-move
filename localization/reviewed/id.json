@@ -1231,9 +1231,9 @@
   },
   "45926917dce5c1a0638c": {
     "origin": "Danish and Indonesian editorial review of a machine draft",
-    "reviewedAt": "2026-12-16T05:14:55.760955+00:00",
+    "reviewedAt": "2026-12-16T05:35:51.962498+00:00",
     "source": "Recognition is not sure which way the board faces. Check that the right color is at the bottom, and flip it if it is not.",
-    "translation": "Pengakuan tidak pasti ke arah mana dewan menghadap. Periksa apakah warna yang tepat ada di bagian bawah, dan balikkan jika tidak."
+    "translation": "Arah papan belum bisa dipastikan. Periksa apakah warna yang benar ada di bagian bawah. Jika tidak, balik papan."
   },
   "460ea97ea8d1083e044a": {
     "origin": "Danish and Indonesian editorial review of a machine draft",
@@ -1693,9 +1693,9 @@
   },
   "5e07f1f30c77cc99d02d": {
     "origin": "Danish and Indonesian editorial review of a machine draft",
-    "reviewedAt": "2026-12-16T05:14:55.760955+00:00",
+    "reviewedAt": "2026-12-16T05:35:51.962512+00:00",
     "source": "Move Format",
-    "translation": "Pindahkan Format"
+    "translation": "Format Langkah"
   },
   "5f61dfeb93aed5c52cdc": {
     "origin": "Danish and Indonesian editorial review of a machine draft",
@@ -2905,9 +2905,9 @@
   },
   "a66fdafdb4af4ecad163": {
     "origin": "Danish and Indonesian editorial review of a machine draft",
-    "reviewedAt": "2026-12-16T05:14:55.760955+00:00",
+    "reviewedAt": "2026-12-16T05:35:51.962533+00:00",
     "source": "When you open the Watch app, analyze your latest iPhone screenshot. New positions use one analysis or Pro access. Saved results are reused without another analysis.",
-    "translation": "Saat Anda membuka aplikasi Tonton, analisis tangkapan layar iPhone terbaru Anda. Posisi baru menggunakan satu analisis atau akses Pro. Hasil yang disimpan digunakan kembali tanpa analisis lain."
+    "translation": "Saat aplikasi dibuka di Apple Watch, tangkapan layar iPhone terakhir akan dianalisis. Posisi baru menggunakan satu analisis atau akses Pro. Hasil tersimpan dapat dibuka kembali tanpa analisis baru."
   },
   "a72331674cc7698afc46": {
     "origin": "Danish and Indonesian editorial review of a machine draft",
@@ -3421,9 +3421,9 @@
   },
   "c4a56e0ea8b74af1ded0": {
     "origin": "Danish and Indonesian editorial review of a machine draft",
-    "reviewedAt": "2026-12-16T05:14:55.760955+00:00",
+    "reviewedAt": "2026-12-16T05:35:51.962543+00:00",
     "source": "Line",
-    "translation": "Garis"
+    "translation": "Variasi"
   },
   "c4d55f91f28b25ac8503": {
     "origin": "Danish and Indonesian editorial review of a machine draft",
