@@ -48,6 +48,12 @@
             "value": "Después de la jugada"
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Siirron jälkeen"
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -84,6 +90,12 @@
             "value": "Dopo la mossa"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Etter trekket"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -106,6 +118,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "După mutare"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Po ťahu"
           }
         },
         "sv": {
@@ -213,6 +231,12 @@
             "value": "Se agotó el tiempo del análisis"
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyysin aikakatkaisu"
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -249,6 +273,12 @@
             "value": "Tempo di analisi scaduto"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analysen tok for lang tid"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -271,6 +301,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Analiza a expirat"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vypršal čas analýzy"
           }
         },
         "sv": {
@@ -332,6 +368,12 @@
             "value": "Analizar última"
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analysoi uusin"
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -368,6 +410,12 @@
             "value": "Analizza l’ultima"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyser siste"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -390,6 +438,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Analizează ultima"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyzovať poslednú"
           }
         },
         "sv": {
@@ -451,6 +505,12 @@
             "value": "Analizar última captura"
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analysoi uusin kuvakaappaus"
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -487,6 +547,12 @@
             "value": "Analizza ultimo screenshot"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyser siste skjermbilde"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -509,6 +575,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Analizează ultima captură"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyzovať poslednú snímku"
           }
         },
         "sv": {
@@ -570,6 +642,12 @@
             "value": "Analizar captura"
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analysoi kuvakaappaus"
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -606,6 +684,12 @@
             "value": "Analizza screenshot"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyser skjermbilde"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -628,6 +712,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Analizează captura"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyzovať snímku"
           }
         },
         "sv": {
@@ -689,6 +779,12 @@
             "value": "Analizando en el iPhone…"
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analysoidaan iPhonella…"
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -725,6 +821,12 @@
             "value": "Analisi su iPhone…"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyserer på iPhone …"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -747,6 +849,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Se analizează pe iPhone..."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analýza na iPhone…"
           }
         },
         "sv": {
@@ -808,6 +916,12 @@
             "value": "Mejor jugada"
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paras siirto"
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -844,6 +958,12 @@
             "value": "Mossa migliore"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beste trekk"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -866,6 +986,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Cea mai bună mutare"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Najlepší ťah"
           }
         },
         "sv": {
@@ -927,6 +1053,12 @@
             "value": "Juegan negras"
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mustan vuoro"
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -963,6 +1095,12 @@
             "value": "Muove il Nero"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Svart i trekket"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -985,6 +1123,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Negrul la mutare"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Čierny na ťahu"
           }
         },
         "sv": {
@@ -1046,6 +1190,12 @@
             "value": "Ambos"
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Molemmat"
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -1082,6 +1232,12 @@
             "value": "Entrambi"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Begge"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -1104,6 +1260,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ambele"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oboje"
           }
         },
         "sv": {
@@ -1164,6 +1326,12 @@
             "value": "Revisa la posición en el iPhone"
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tarkista asema iPhonessa"
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -1200,6 +1368,12 @@
             "value": "Controlla la posizione su iPhone"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kontroller stillingen på iPhone"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -1222,6 +1396,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Verifică poziția pe iPhone"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Overiť pozíciu na iPhone"
           }
         },
         "sv": {
@@ -1283,6 +1463,12 @@
             "value": "Jaque mate"
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Matti"
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -1319,6 +1505,12 @@
             "value": "Scacco matto"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sjakkmatt"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -1341,6 +1533,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Șah mat"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mat"
           }
         },
         "sv": {
@@ -1401,6 +1599,12 @@
             "value": "Notación de ajedrez"
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shakkimerkintä"
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -1437,6 +1641,12 @@
             "value": "Notazione scacchistica"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sjakknotasjon"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -1459,6 +1669,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Notație de șah"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Šachová notácia"
           }
         },
         "sv": {
@@ -1519,6 +1735,12 @@
             "value": "Cerrar"
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sulje"
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -1555,6 +1777,12 @@
             "value": "Chiudi"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lukk"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -1577,6 +1805,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Închide"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zavrieť"
           }
         },
         "sv": {
@@ -1638,6 +1872,12 @@
             "value": "Conectando al iPhone…"
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yhdistetään iPhoneen…"
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -1674,6 +1914,12 @@
             "value": "Connessione a iPhone…"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kobler til iPhone …"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -1696,6 +1942,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Se conectează la iPhone..."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pripája sa k iPhone…"
           }
         },
         "sv": {
@@ -1756,6 +2008,12 @@
             "value": "No se pudo analizar"
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyysi ei onnistunut"
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -1792,6 +2050,12 @@
             "value": "Analisi non riuscita"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kunne ikke analysere"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -1814,6 +2078,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nu s-a putut analiza"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analýza sa nepodarila"
           }
         },
         "sv": {
@@ -1874,6 +2144,12 @@
             "value": "No se pudo conectar con el iPhone"
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhoneen ei saatu yhteyttä"
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -1910,6 +2186,12 @@
             "value": "Impossibile raggiungere iPhone"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fikk ikke kontakt med iPhone"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -1932,6 +2214,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nu ne-am conectat la iPhone"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "S iPhonom sa nepodarilo spojiť"
           }
         },
         "sv": {
@@ -1993,6 +2281,12 @@
             "value": "No se pudo conectar con la app del iPhone. Revisa la conexión y abre Chess Best Next Move una vez en el iPhone."
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone-sovellukseen ei saada yhteyttä. Tarkista yhteys ja avaa Chess Best Next Move kerran iPhonessa."
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -2029,6 +2323,12 @@
             "value": "Impossibile raggiungere l’app iPhone. Controlla la connessione e apri Chess Best Next Move una volta su iPhone."
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kunne ikke nå iPhone-appen. Sjekk tilkoblingen og åpne Chess Best Next Move på iPhone én gang."
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -2051,6 +2351,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nu s-a putut accesa aplicația pentru iPhone. Verificați conexiunea și deschideți Chess Best Next Move pe iPhone o dată."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nepodarilo sa získať prístup k aplikácii pre iPhone. Skontrolujte pripojenie a raz otvorte Chess Best Next Move na iPhone."
           }
         },
         "sv": {
@@ -2111,6 +2417,12 @@
             "value": "Ampliar el tablero"
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laajenna shakkilautaa"
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -2147,6 +2459,12 @@
             "value": "Ingrandisci la scacchiera"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utvid sjakkbrettet"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -2169,6 +2487,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Extindeți tabla de șah"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rozbaliť šachovnicu"
           }
         },
         "sv": {
@@ -2229,6 +2553,12 @@
             "value": "Tablero ampliado"
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laajennettu shakkilauta"
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -2265,6 +2595,12 @@
             "value": "Scacchiera ingrandita"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utvidet sjakkbrett"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -2287,6 +2623,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tabla de șah extinsă"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rozšírená šachovnica"
           }
         },
         "sv": {
@@ -2348,6 +2690,12 @@
             "value": "Para problemas, estudio y revisión de partidas."
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shakkitehtäviin, harjoitteluun ja pelattujen pelien analysointiin."
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -2384,6 +2732,12 @@
             "value": "Per problemi, studio e analisi delle partite."
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For sjakkoppgaver, studier og gjennomgang av partier."
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -2406,6 +2760,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Pentru probleme de șah, studiu și analiza partidelor încheiate."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Na riešenie šachových úloh, štúdium a rozbor odohraných partií."
           }
         },
         "sv": {
@@ -2466,6 +2826,12 @@
             "value": "Moviendo…"
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Siirretään…"
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -2502,6 +2868,12 @@
             "value": "Mossa in corso…"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Flytter …"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -2524,6 +2896,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Se mută…"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Presúva sa…"
           }
         },
         "sv": {
@@ -2584,6 +2962,12 @@
             "value": "Las posiciones nuevas usan un análisis o acceso Pro."
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uudet paikat käyttävät yhtä analyysiä tai Pro-pääsyä."
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -2620,6 +3004,12 @@
             "value": "Le nuove posizioni usano un’analisi o l’accesso Pro."
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nye stillinger bruker én analyse eller Pro-tilgang."
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -2642,6 +3032,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Noile poziții folosesc o singură analiză sau acces Pro."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nové pozície využívajú jednu analýzu alebo Pro prístup."
           }
         },
         "sv": {
@@ -2702,6 +3098,12 @@
             "value": "No quedan análisis"
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ei analyyseja jäljellä"
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -2738,6 +3140,12 @@
             "value": "Nessuna analisi rimasta"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingen analyser igjen"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -2760,6 +3168,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nu mai ai analize"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nezostáva žiadna analýza"
           }
         },
         "sv": {
@@ -2820,6 +3234,12 @@
             "value": "No se encontró ningún tablero"
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shakkilautaa ei löytynyt"
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -2856,6 +3276,12 @@
             "value": "Nessuna scacchiera trovata"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fant ikke noe sjakkbrett"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -2878,6 +3304,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nu am găsit tabla de șah"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Šachovnica sa nenašla"
           }
         },
         "sv": {
@@ -2985,6 +3417,12 @@
             "value": "No se encontró ninguna captura"
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kuvakaappausta ei löytynyt"
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -3021,6 +3459,12 @@
             "value": "Nessuno screenshot trovato"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fant ikke noe skjermbilde"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -3043,6 +3487,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nu am găsit nicio captură"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenašla sa žiadna snímka"
           }
         },
         "sv": {
@@ -3104,6 +3554,12 @@
             "value": "No quedan análisis. Abre Chess Best Next Move en el iPhone para obtener Pro o más análisis."
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ei analyysejä jäljellä. Avaa Chess Best Next Move -sovelluksessa iPhone Prolle tai useampia analyyseja."
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -3140,6 +3596,12 @@
             "value": "Nessuna analisi rimasta. Apri Chess Best Next Move su iPhone per Pro o altre analisi."
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingen analyser gjenstår. Åpne Chess Best Next Move på iPhone for Pro eller flere analyser."
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -3162,6 +3624,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nu mai ai analize. Deschide Chess Best Next Move pe iPhone pentru Pro sau pentru mai multe analize."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nezostávajú žiadne analýzy. Otvorte Chess Best Next Move na iPhone pre Pro alebo ďalšie analýzy."
           }
         },
         "sv": {
@@ -3223,6 +3691,12 @@
             "value": "No se encontró un tablero claro. Toma una captura que muestre el tablero entero."
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selkeää shakkilautaa ei löytynyt. Ota kuvakaappaus, jossa näkyy koko taulu."
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -3259,6 +3733,12 @@
             "value": "Nessuna scacchiera chiara trovata. Fai uno screenshot dell’intera scacchiera."
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fant ikke noe tydelig sjakkbrett. Ta et skjermbilde som viser hele brettet."
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -3281,6 +3761,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nu a fost găsită nicio tablă de șah clară. Faceți o captură de ecran care arată întregul panou."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenašla sa žiadna jasná šachovnica. Urobte snímku obrazovky zobrazujúcu celú dosku."
           }
         },
         "sv": {
@@ -3341,6 +3827,12 @@
             "value": "No se encontró ninguna captura en la fototeca del iPhone. Toma una captura y toca Analizar de nuevo."
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhonesi valokuvakirjastosta ei löytynyt kuvakaappausta. Ota kuvakaappaus ja napauta sitten Analysoi uudelleen."
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -3377,6 +3869,12 @@
             "value": "Nessuno screenshot trovato nella libreria foto dell’iPhone. Fai uno screenshot, poi tocca di nuovo Analizza."
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingen skjermdump ble funnet i iPhone-bildebiblioteket ditt. Ta et skjermbilde, og trykk deretter på Analyser igjen."
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -3399,6 +3897,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nu a fost găsită nicio captură de ecran în biblioteca dvs. de fotografii iPhone. Faceți o captură de ecran, apoi atingeți din nou Analizați."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vo vašej knižnici fotografií iPhone sa nenašla žiadna snímka obrazovky. Urobte snímku obrazovky a potom znova klepnite na Analyzovať."
           }
         },
         "sv": {
@@ -3460,6 +3964,12 @@
             "value": "Abre Chess Best Next Move en el iPhone y permite acceso completo a Fotos para leer nuevas capturas."
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avaa Chess Best Next Move iPhonessa ja salli valokuvien täysi käyttöoikeus lukeaksesi uusia kuvakaappauksia."
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -3496,6 +4006,12 @@
             "value": "Apri Chess Best Next Move su iPhone e consenti l’accesso completo a Foto per leggere i nuovi screenshot."
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Åpne Chess Best Next Move på iPhone og gi full bilder tilgang for å lese nye skjermbilder."
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -3518,6 +4034,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Deschideți Chess Best Next Move pe iPhone și permiteți accesul complet la Poze pentru a citi noi capturi de ecran."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otvorte Chess Best Next Move na iPhone a povoľte úplný prístup k fotografiám na čítanie nových snímok obrazovky."
           }
         },
         "sv": {
@@ -3579,6 +4101,12 @@
             "value": "Abre el análisis de capturas en el Watch."
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avaa kuvakaappausanalyysi kellossasi."
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -3615,6 +4143,12 @@
             "value": "Apri l’analisi degli screenshot su Watch."
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Åpne skjermbildeanalyse på klokken din."
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -3637,6 +4171,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Deschideți analiza capturii de ecran pe ceasul dvs."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otvorte analýzu snímky obrazovky na hodinkách."
           }
         },
         "sv": {
@@ -3698,6 +4238,12 @@
             "value": "Lenguaje sencillo"
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sanallinen kuvaus"
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -3734,6 +4280,12 @@
             "value": "Linguaggio semplice"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Med ord"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -3756,6 +4308,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Descriere în cuvinte"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slovný opis"
           }
         },
         "sv": {
@@ -3817,6 +4375,12 @@
             "value": "Vista previa"
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esikatselu"
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -3853,6 +4417,12 @@
             "value": "Anteprima"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Forhåndsvisning"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -3875,6 +4445,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Previzualizare"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ukážka"
           }
         },
         "sv": {
@@ -3936,6 +4512,12 @@
             "value": "Resultado anterior"
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edellinen tulos"
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -3972,6 +4554,12 @@
             "value": "Risultato precedente"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Forrige resultat"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -3994,6 +4582,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Rezultatul anterior"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Predchádzajúci výsledok"
           }
         },
         "sv": {
@@ -4055,6 +4649,12 @@
             "value": "Reconectar"
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yhdistä uudelleen"
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -4091,6 +4691,12 @@
             "value": "Riconnetti"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Koble til på nytt"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -4113,6 +4719,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Reconectați-vă"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Znovu sa pripojte"
           }
         },
         "sv": {
@@ -4174,6 +4786,12 @@
             "value": "Captura"
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kuvakaappaus"
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -4210,6 +4828,12 @@
             "value": "Screenshot"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skjermdump"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -4232,6 +4856,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Captură de ecran"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snímka obrazovky"
           }
         },
         "sv": {
@@ -4292,6 +4922,12 @@
             "value": "Muestra el tablero a pantalla completa y anima la jugada. Toca de nuevo para volver."
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Näyttää laudan koko näytön ja toistaa liikkeen. Palaa napauttamalla uudelleen."
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -4328,6 +4964,12 @@
             "value": "Mostra la scacchiera a schermo intero e anima la mossa. Tocca di nuovo per tornare indietro."
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viser brettet i full skjerm og spiller trekket. Trykk igjen for å gå tilbake."
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -4350,6 +4992,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Afișează panoul pe tot ecranul și redă mutarea. Atingeți din nou pentru a reveni."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zobrazí hraciu plochu na celej obrazovke a prehrá ťah. Opätovným klepnutím sa vrátite."
           }
         },
         "sv": {
@@ -4410,6 +5058,12 @@
             "value": "Muestra el tablero a pantalla completa. Toca de nuevo para volver."
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Näyttää taulun koko näytön. Palaa napauttamalla uudelleen."
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -4446,6 +5100,12 @@
             "value": "Mostra la scacchiera a schermo intero. Tocca di nuovo per tornare indietro."
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viser brettet i full skjerm. Trykk igjen for å gå tilbake."
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -4468,6 +5128,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Afișează panoul pe tot ecranul. Atingeți din nou pentru a reveni."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zobrazí tabuľu na celej obrazovke. Opätovným klepnutím sa vrátite."
           }
         },
         "sv": {
@@ -4529,6 +5195,12 @@
             "value": "Ahogado"
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Patti"
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -4565,6 +5237,12 @@
             "value": "Stallo"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Patt"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -4584,6 +5262,12 @@
           }
         },
         "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pat"
+          }
+        },
+        "sk": {
           "stringUnit": {
             "state": "translated",
             "value": "Pat"
@@ -4647,6 +5331,12 @@
             "value": "Posición inicial"
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alkuasema"
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -4683,6 +5373,12 @@
             "value": "Posizione iniziale"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Startstilling"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -4705,6 +5401,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Poziția inițială"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Východisková pozícia"
           }
         },
         "sv": {
@@ -4813,6 +5515,12 @@
             "value": "Modo discreto"
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Luonnolliset siirrot"
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -4849,6 +5557,12 @@
             "value": "Modalità discreta"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menneskelige trekk"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -4871,6 +5585,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Mod de joc natural"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prirodzené ťahy"
           }
         },
         "sv": {
@@ -4932,6 +5652,12 @@
             "value": "Toma una nueva captura en el iPhone y toca Analizar antes de 30 segundos."
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ota uusi iPhone-kuvakaappaus ja napauta sitten Analysoi 30 sekunnin kuluessa."
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -4968,6 +5694,12 @@
             "value": "Fai un nuovo screenshot su iPhone, poi tocca Analizza entro 30 secondi."
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ta et nytt iPhone-skjermbilde, og trykk deretter på Analyser innen 30 sekunder."
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -4990,6 +5722,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Faceți o nouă captură de ecran iPhone, apoi atingeți Analizați în 30 de secunde."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Urobte novú snímku obrazovky iPhone a potom do 30 sekúnd klepnite na Analyzovať."
           }
         },
         "sv": {
@@ -5051,6 +5789,12 @@
             "value": "Primero toma una nueva captura en el iPhone."
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ota ensin uusi kuvakaappaus iPhonessa."
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -5087,6 +5831,12 @@
             "value": "Prima fai un nuovo screenshot su iPhone."
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ta et nytt skjermbilde på iPhone først."
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -5109,6 +5859,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Mai întâi faceți o nouă captură de ecran pe iPhone."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Najprv urobte novú snímku obrazovky na iPhone."
           }
         },
         "sv": {
@@ -5169,6 +5925,12 @@
             "value": "Toca para volver al resultado."
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palaa tulokseen napauttamalla."
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -5205,6 +5967,12 @@
             "value": "Tocca per tornare al risultato."
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trykk for å gå tilbake til resultatet."
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -5227,6 +5995,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Atingeți pentru a reveni la rezultat."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klepnutím sa vrátite k výsledku."
           }
         },
         "sv": {
@@ -5288,6 +6062,12 @@
             "value": "La app del iPhone está ocupada. Sal de Chess Best Next Move en el iPhone e inténtalo de nuevo."
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone-sovellus on varattu. Jätä Shakki Paras seuraava siirto iPhonessa ja yritä sitten uudelleen."
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -5324,6 +6104,12 @@
             "value": "L’app iPhone è occupata. Esci da Chess Best Next Move su iPhone, poi riprova."
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone-appen er opptatt. La Chess Best Next Move være på iPhone, og prøv igjen."
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -5346,6 +6132,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Aplicația de pe iPhone este ocupată. Ieși din Chess Best Next Move pe iPhone, apoi încearcă din nou."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikácia pre iPhone je zaneprázdnená. Nechajte Chess Best Next Move na iPhone a skúste to znova."
           }
         },
         "sv": {
@@ -5406,6 +6198,12 @@
             "value": "El iPhone no terminó a tiempo. Abre Chess Best Next Move en el iPhone una vez y vuelve a intentarlo."
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IPhone ei valmistunut ajoissa. Avaa Chess Best Next Move kerran iPhonessa ja yritä sitten uudelleen."
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -5442,6 +6240,12 @@
             "value": "L’iPhone non ha terminato in tempo. Apri Chess Best Next Move una volta su iPhone, poi riprova."
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone ble ikke ferdig i tide. Åpne Chess Best Next Move på iPhone én gang, og prøv på nytt."
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -5464,6 +6268,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Analiza nu s-a terminat la timp. Deschide Chess Best Next Move pe iPhone, apoi încearcă din nou."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone nedokončil včas. Na iPhone raz otvorte Chess Best Next Move a skúste to znova."
           }
         },
         "sv": {
@@ -5525,6 +6335,12 @@
             "value": "El iPhone no terminó a tiempo. Abre la app una vez y vuelve a intentarlo con una nueva captura."
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IPhone ei valmistunut ajoissa. Avaa se kerran ja yritä sitten uudelleen uudella kuvakaappauksella."
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -5561,6 +6377,12 @@
             "value": "L’iPhone non ha finito in tempo. Apri l’app una volta, poi riprova con un nuovo screenshot."
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone ble ikke ferdig i tide. Åpne den én gang, og prøv igjen med et nytt skjermbilde."
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -5583,6 +6405,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Analiza nu s-a terminat la timp. Deschide aplicația pe iPhone și încearcă din nou cu o captură nouă."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone nedokončil včas. Otvorte ho raz a skúste to znova s ​​novou snímkou ​​obrazovky."
           }
         },
         "sv": {
@@ -5643,6 +6471,12 @@
             "value": "El movimiento se repite. Toca para volver al resultado."
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liike toistuu. Palaa tulokseen napauttamalla."
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -5679,6 +6513,12 @@
             "value": "La mossa si ripete. Tocca per tornare al risultato."
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bevegelsen gjentas. Trykk for å gå tilbake til resultatet."
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -5701,6 +6541,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Mișcarea se repetă. Atingeți pentru a reveni la rezultat."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pohyb sa opakuje. Klepnutím sa vrátite k výsledku."
           }
         },
         "sv": {
@@ -5762,6 +6608,12 @@
             "value": "Esta posición necesita confirmación. Abre la captura en Chess Best Next Move en el iPhone."
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tämä asema vaatii vahvistusta. Avaa kuvakaappaus iPhonen Chess Best Next Move -sovelluksessa."
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -5798,6 +6650,12 @@
             "value": "Questa posizione richiede una conferma. Apri lo screenshot in Chess Best Next Move su iPhone."
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Denne posisjonen trenger bekreftelse. Åpne skjermbildet i Chess Best Next Move på iPhone."
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -5820,6 +6678,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Această poziție necesită confirmare. Deschideți captura de ecran în Chess Best Next Move pe iPhone."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Táto pozícia potrebuje potvrdenie. Otvorte snímku obrazovky v Chess Best Next Move na iPhone."
           }
         },
         "sv": {
@@ -5880,6 +6744,12 @@
             "value": "Reintentar"
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yritä uudelleen"
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -5916,6 +6786,12 @@
             "value": "Riprova"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prøv igjen"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -5938,6 +6814,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Încearcă din nou"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skúsiť znova"
           }
         },
         "sv": {
@@ -5999,6 +6881,12 @@
             "value": "Usa un análisis o Pro. El nuevo análisis puede ser gratis."
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käyttää yhtä analyysiä tai Pro-käyttöä. Uudelleenanalyysi voi olla ilmainen."
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -6035,6 +6923,12 @@
             "value": "Usa un’analisi o Pro. La nuova analisi può essere gratuita."
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bruker én analyse eller Pro-tilgang. Reanalyse kan være gratis."
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -6057,6 +6951,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Utilizează o singură analiză sau acces Pro. Reanaliza poate fi gratuită."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Používa jednu analýzu alebo Pro prístup. Reanalýza môže byť bezplatná."
           }
         },
         "sv": {
@@ -6118,6 +7018,12 @@
             "value": "Usa la captura de pantalla más reciente del iPhone."
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käyttää iPhonen uusinta kuvakaappausta."
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -6154,6 +7060,12 @@
             "value": "Usa l’ultima schermata acquisita su iPhone."
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bruker siste skjermbilde fra iPhone."
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -6176,6 +7088,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Folosește ultima captură de pe iPhone."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Používa poslednú snímku z iPhonu."
           }
         },
         "sv": {
@@ -6237,6 +7155,12 @@
             "value": "Juegan blancas"
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valkoisen vuoro"
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -6273,6 +7197,12 @@
             "value": "Muove il Bianco"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hvit i trekket"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -6295,6 +7225,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Albul la mutare"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Biely na ťahu"
           }
         },
         "sv": {
@@ -6420,6 +7356,12 @@
             "value": "El iPhone no pudo completar el análisis. Inténtalo de nuevo."
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhonesi ei voinut viimeistellä analyysiä. Yritä uudelleen."
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -6456,6 +7398,12 @@
             "value": "L’iPhone non è riuscito a completare l’analisi. Riprova."
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone-en din kunne ikke fullføre analysen. Prøv igjen."
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -6478,6 +7426,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "iPhone-ul nu a terminat analiza. Încearcă din nou."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Váš iPhone nemohol dokončiť analýzu. Skúste to znova."
           }
         },
         "sv": {
@@ -6538,6 +7492,12 @@
             "value": "El iPhone está ocupado"
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone on varattu"
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -6574,6 +7534,12 @@
             "value": "iPhone occupato"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone er opptatt"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -6596,6 +7562,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "iPhone-ul este ocupat"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone je zaneprázdnený"
           }
         },
         "sv": {
@@ -6656,6 +7628,12 @@
             "value": "Configura el iPhone"
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tee käyttöönotto iPhonessa"
+          }
+        },
         "fil": {
           "stringUnit": {
             "state": "translated",
@@ -6692,6 +7670,12 @@
             "value": "Configura iPhone"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oppsett på iPhone kreves"
+          }
+        },
         "nl": {
           "stringUnit": {
             "state": "translated",
@@ -6714,6 +7698,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Configurează aplicația pe iPhone"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Treba nastaviť iPhone"
           }
         },
         "sv": {

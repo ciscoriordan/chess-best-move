@@ -1,0 +1,4344 @@
+{
+  "007974afac170444eacf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "No Board Found",
+    "translation": "Fant ikke noe sjakkbrett"
+  },
+  "007c61ca2efa377fe6e1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Stalemate.",
+    "translation": "Patt."
+  },
+  "00986616ee2a1e0d5e55": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Match Screenshot",
+    "translation": "Som på skjermbildet"
+  },
+  "009c6524a33736da0fda": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Opens purchase options.",
+    "translation": "Åpner kjøpsalternativer."
+  },
+  "00e6391d64001dfe0cd5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Off",
+    "translation": "Av"
+  },
+  "0187a339e5ca6ddd774c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Tap Use latest screenshot.",
+    "translation": "Trykk på Bruk siste skjermbilde."
+  },
+  "027181fddd448e651a00": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "1 analysis left",
+    "translation": "1 analyse igjen"
+  },
+  "02ae84b85ede5fa01a13": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Stockfish is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.",
+    "translation": "Tørrfisk distribueres i håp om at den skal være nyttig, men UTEN NOEN GARANTI; selv uten den underforståtte garantien for SALGBARHET eller EGNETHET FOR ET BESTEMT FORMÅL. Se GNU General Public License for flere detaljer."
+  },
+  "02eb0cb6873c203b8652": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "No analyses left.",
+    "translation": "Ingen analyser igjen."
+  },
+  "032e5a15d90e7646611b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Keep Editing",
+    "translation": "Fortsett å redigere"
+  },
+  "03b0f6bbda9b26e2d5ee": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Tap squares to clear them",
+    "translation": "Trykk på firkantene for å fjerne dem"
+  },
+  "03ecf4f51a7ef23b8090": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Couldn't read that image",
+    "translation": "Kunne ikke lese det bildet"
+  },
+  "0403b09f47d667370194": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Leela Chess Zero Training Data",
+    "translation": "Leela Chess Zero Training Data"
+  },
+  "0424f00c92c6850d0074": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "on %@",
+    "translation": "på %1$@"
+  },
+  "054616e04fd8e84ede0c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Add %lld analyses?",
+    "translation": "Vil du legge til %1$lld -analyser?"
+  },
+  "0549a3a0adf16be325b6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "This app contains a modified version of Stockfish 19 (release tag sf_19). On September 13, 2026, src/shm.h was changed so that an app embedding Stockfish can turn off its cross-process shared-memory store for the neural network. That store creates files in /tmp, a socket server thread and an exit handler, which do not belong in an app. With the store turned off, the network is kept in ordinary app memory, which is Stockfish's existing fallback. Without the switch, the source behaves exactly like the release.",
+    "translation": "Denne appen inneholder en modifisert versjon av Stockfish 19 (release tag sf_19). 13. september 2026 ble src/shm.h endret slik at en app som bygger inn Stockfish kan slå av sin delt minnelager på tvers av prosesser for det nevrale nettverket. Den butikken lager filer i /tmp, en socketservertråd og en exit-behandler, som ikke hører hjemme i en app. Med butikken slått av holdes nettverket i ordinært appminne, som er Stockfishs eksisterende reserve. Uten bryteren oppfører kilden seg akkurat som utgivelsen."
+  },
+  "058ef25c75bc92d1e49c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Take a screenshot of the position.",
+    "translation": "Ta et skjermbilde av posisjonen."
+  },
+  "0677621edf693ea299fb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "How it works",
+    "translation": "Hvordan det fungerer"
+  },
+  "06a44a7a62b13832a255": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Start position",
+    "translation": "Startstilling"
+  },
+  "06ece4c42faf8985aa64": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Keep the chess position you want to analyze on screen. Say “Siri, analyze my chess screenshot”, using the exact name of the shortcut you created.",
+    "translation": "Hold sjakkposisjonen du vil analysere på skjermen. Si \"Siri, analyser skjermbildet mitt for sjakk\", bruk det nøyaktige navnet på snarveien du opprettet."
+  },
+  "074b3292bd81b2cefcbd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Take a screenshot of the position: press the top button and the Home button together.",
+    "translation": "Ta et skjermbilde av posisjonen: trykk på den øverste knappen og Hjem-knappen samtidig."
+  },
+  "07cd9a7dacd8e221c7c0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "no pieces",
+    "translation": "ingen brikker"
+  },
+  "07f6b2aedf3ea8ea1626": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "rook",
+    "translation": "tårn"
+  },
+  "08228bed0e2d0e56cb83": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "No legal moves",
+    "translation": "Ingen lovlige trekk"
+  },
+  "0892b10b8d3de4c7cd39": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Switch to a Better Move Automatically",
+    "translation": "Bytt til et bedre trekk automatisk"
+  },
+  "09779c722155ed14295b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "the app transaction named an environment this build does not know",
+    "translation": "apptransaksjonen heter et miljø som denne bygningen ikke kjenner"
+  },
+  "0a04aae9ba0156694e01": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "More",
+    "translation": "Flere"
+  },
+  "0a92bbd282da82546251": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Save a screenshot first. Touch and hold the Home Screen, then choose Edit > Add Widget > Chess Best Next Move. On the Lock Screen, touch and hold, choose Customize, then Add Widgets. Tap the widget to open the app and analyze your latest saved screenshot. With limited Photos access, choose the screenshot when prompted.",
+    "translation": "Lagre et skjermbilde først. Trykk og hold på startskjermen, og velg Rediger > Legg til widget > Chess Best Next Move. På låseskjermen, trykk og hold, velg Tilpass og deretter Legg til widgets. Trykk på widgeten for å åpne appen og analysere det siste lagrede skjermbildet ditt. Med begrenset Bilder-tilgang, velg skjermbildet når du blir bedt om det."
+  },
+  "0acc1ec9328d9d08b986": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "knight",
+    "translation": "springer"
+  },
+  "0ad4ed023ca426403778": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "For the best result",
+    "translation": "For det beste resultatet"
+  },
+  "0b6254ff69bc66a58cb3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Stopped before the think time was up. Run it again for the full think time.",
+    "translation": "Stoppet før tenketiden var ute. Kjør den igjen for full tenketid."
+  },
+  "0b8016d4fa1ef6bb760b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Check the pieces, then tap Analyze when you’re ready.",
+    "translation": "Sjekk brikkene, og trykk deretter på Analyser når du er klar."
+  },
+  "0bae0bf9808958bcded1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Support",
+    "translation": "Støtte"
+  },
+  "0bfe023410db144139fc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Castling",
+    "translation": "Rokade"
+  },
+  "0c53f61082949683b25e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Stockfish is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.",
+    "translation": "Stockfish er fri programvare: du kan omdistribuere den og/eller endre den under vilkårene i GNU General Public License som publisert av Free Software Foundation, enten versjon 3 av lisensen, eller (etter eget valg) en hvilken som helst senere versjon."
+  },
+  "0cdb35f6b90c84ee81ba": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "the player at the top",
+    "translation": "spilleren på toppen"
+  },
+  "0dac740991ff133beb2b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Cancel",
+    "translation": "Avbryt"
+  },
+  "0dd968779af61a2e559a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Taken 59 min ago",
+    "translation": "Tatt for 59 minutter siden"
+  },
+  "0eb2df13db53236ced00": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Apple doesn't cancel it for you. Cancel it in your subscriptions to stop the renewals.",
+    "translation": "Apple kansellerer det ikke for deg. Avbryt det i abonnementene dine for å stoppe fornyelsene."
+  },
+  "0ef34df19fe1d577969b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Your current plan.",
+    "translation": "Din nåværende plan."
+  },
+  "0f01a1a8cc6f6a349c54": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Black O-O-O",
+    "translation": "Svart O-O-O"
+  },
+  "0f12bc70d61b3ec39146": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Nxf7+",
+    "translation": "Nxf7+"
+  },
+  "0f504c4081aa0f2e6344": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Their likely move: %1$@. Best reply: %2$@.",
+    "translation": "Deres sannsynlige trekk: %1$@. Beste svar: %2$@."
+  },
+  "0fe851a09430612d485d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Analyze New Screenshot",
+    "translation": "Analyser nytt skjermbilde"
+  },
+  "0ffbb7b15649bbf3aa9a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Thinking.",
+    "translation": "Beregner."
+  },
+  "100c2557c667df48e598": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "1 day ago",
+    "translation": "1 dag siden"
+  },
+  "10d1b6824baebe2ff02e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "1 board",
+    "translation": "1 brett"
+  },
+  "10deaa84b331ee980dd9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Analyze screenshot",
+    "translation": "Analyser skjermbilde"
+  },
+  "11947776992fd53831f3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "2 minutes",
+    "translation": "2 minutter"
+  },
+  "12677ab516e8275a1897": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "the player at the bottom",
+    "translation": "spilleren nederst"
+  },
+  "129d5b8591cda5a1d3fd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Apple Watch uses up to 3 seconds of think time.",
+    "translation": "Apple Watch bruker opptil 3 sekunders tenketid."
+  },
+  "129e71a42eae5c12fb18": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "bishop",
+    "translation": "løper"
+  },
+  "12b23b0ffc1ba0ad7662": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "You've used your free analyses. Open Chess Best Next Move to continue.",
+    "translation": "Du har brukt gratisanalysene dine. Åpne Chess Best Next Move for å fortsette."
+  },
+  "12d45490d397e45d5332": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "The camera is unavailable on this device.",
+    "translation": "Kameraet er utilgjengelig på denne enheten."
+  },
+  "13645bf6138ae0040355": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "GNU General Public License v3 (Full Text)",
+    "translation": "GNU General Public License v3 (fulltekst)"
+  },
+  "13f64ede233d78bcaf52": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Expanded chessboard",
+    "translation": "Utvidet sjakkbrett"
+  },
+  "14639c911d27a09a6459": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Reconnect",
+    "translation": "Koble til på nytt"
+  },
+  "146661ba8a518347b3df": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Couldn't open that image.",
+    "translation": "Kunne ikke åpne det bildet."
+  },
+  "1468beeaf6d0def04c93": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "the app transaction could not be read",
+    "translation": "apptransaksjonen kunne ikke leses"
+  },
+  "14b55054c36bcc34a181": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "queen",
+    "translation": "dronning"
+  },
+  "1580aaef1ca173a0b74b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Clear History",
+    "translation": "Tøm historikk"
+  },
+  "15b1e164872f801468d5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Swaps the side to move and analyzes again.",
+    "translation": "Bytter side for å flytte og analyserer på nytt."
+  },
+  "15f2b82c40088322ef56": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%1$lld of %2$lld analyses left.",
+    "translation": "%1$lld av %2$lld analyser igjen."
+  },
+  "1601660955debed8f960": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Move the board cursor down",
+    "translation": "Flytt tavlemarkøren ned"
+  },
+  "16fadb9bb33ccc894531": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "The engine keeps searching the same board after the first move appears, and stops at this time at the latest. It stops earlier once the move has held for several depths, and right away when the device is saving power or has warmed up.",
+    "translation": "Motoren fortsetter å søke på samme brettet etter at det første trekket dukker opp, og stopper senest på dette tidspunktet. Den stopper tidligere når bevegelsen har holdt i flere dybder, og umiddelbart når enheten sparer strøm eller har varmet opp."
+  },
+  "1773a59b5cb9ef4ddfb2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%1$@ promotes to %2$@",
+    "translation": "%1$@ forvandles til %2$@"
+  },
+  "17781e0a5e7c8cdc64ef": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Think longer: 10 s",
+    "translation": "Tenk lenger: 10 s"
+  },
+  "17dab9c4590cedb406e0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Check the pieces and whose turn it is, then tap Analyze.",
+    "translation": "Sjekk brikkene og hvem sin tur det er, og trykk deretter på Analyser."
+  },
+  "18546381211cd8783844": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "depth 24    3.0 s    2.3 M n/s",
+    "translation": "dybde 24 3,0 s 2,3 M n/s"
+  },
+  "19e6c99d9f8b6cdf12f6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%1$lld%2$@s ago",
+    "translation": "%1$lld %2$@ for s siden"
+  },
+  "1a422bcdad2d0aaf7a6e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Take a new iPhone screenshot, then tap Analyze within 30 seconds.",
+    "translation": "Ta et nytt iPhone-skjermbilde, og trykk deretter på Analyser innen 30 sekunder."
+  },
+  "1abdcf413b6aa956817b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "1. Nxf7+ Kxf7 2. Qh5+ g6 3. Qxe5",
+    "translation": "1. Nxf7+ Kxf7 2. Qh5+ g6 3. Qxe5"
+  },
+  "1b3dd144a38b1fe23be5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Best value",
+    "translation": "Best verdi"
+  },
+  "1b96ad3e5c5f393a8572": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "More thinking found a better move: ",
+    "translation": "Mer tenking fant et bedre trekk: "
+  },
+  "1be398e115ff7bfb69a2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "bishop",
+    "translation": "løper"
+  },
+  "1c97a7a5bb4d26281b12": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "The chess engine can't analyze this position. Use Edit to check the pieces.",
+    "translation": "Sjakkmotoren kan ikke analysere denne posisjonen. Bruk Rediger for å sjekke brikkene."
+  },
+  "1cab76b1d361166d2bd4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "History could not be saved. Your current results are still available while the app is open.",
+    "translation": "Historien kunne ikke lagres. Dine nåværende resultater er fortsatt tilgjengelige mens appen er åpen."
+  },
+  "1d9c01efb003924f425a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Connecting to iPhone…",
+    "translation": "Kobler til iPhone …"
+  },
+  "1dcb2a12854f0e750611": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "${applicationName} find best move",
+    "translation": "${applicationName} finne beste trekk"
+  },
+  "1dfb3aeac731011a1347": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Show the Recognized Board",
+    "translation": "Vis det anerkjente styret"
+  },
+  "1e457ffc8d678b8b888f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Your screenshot shows %lld boards. If this is not the one you want, crop the screenshot to that board and import it again.",
+    "translation": "Skjermbildet ditt viser %1$lld -kort. Hvis dette ikke er den du vil ha, beskjær skjermbildet til det brettet og importer det på nytt."
+  },
+  "1e5eec716b6e4aee5049": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%1$@ takes %2$@",
+    "translation": "%1$@ slår på %2$@"
+  },
+  "1ee52f5482efacf123d6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Limited access can't see new screenshots. Pick it yourself, or use Photos or Paste.",
+    "translation": "Begrenset tilgang kan ikke se nye skjermbilder. Velg det selv, eller bruk Bilder eller Lim inn."
+  },
+  "1f14d2fa33e4ebd48483": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%@ you bought",
+    "translation": "%1$@ du kjøpte"
+  },
+  "1f3283b3953812c24142": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Black O-O",
+    "translation": "Svart O-O"
+  },
+  "1f982027eb8954fce4a0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "No clear chessboard found. Take a screenshot showing the whole board.",
+    "translation": "Fant ikke noe tydelig sjakkbrett. Ta et skjermbilde som viser hele brettet."
+  },
+  "1f99c6c4d889c2f64017": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Taken %@",
+    "translation": "Tatt %1$@"
+  },
+  "1fa77558440a6f2b2f6e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "A Pro subscription, which renews until you cancel it.",
+    "translation": "Et Pro-abonnement, som fornyes til du sier opp det."
+  },
+  "1fc6cc648dcac64cdd3f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Edit",
+    "translation": "Rediger"
+  },
+  "2077cf00f9bc50a43c74": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Open Control Center, tap +, and choose Add a Control > Shortcut. Tap Choose and select the version of your shortcut with the wait. With a chess position on screen, open Control Center and tap your shortcut control. Immediately dismiss Control Center so the board is visible before the wait ends. Take Screenshot captures whatever is visible, including Control Center if it is still open. Increase the wait if you need more time.",
+    "translation": "Åpne kontrollsenter, trykk på + og velg Legg til en kontroll > Snarvei. Trykk på Velg og velg versjonen av snarveien mens du venter. Med en sjakkposisjon på skjermen, åpne Kontrollsenter og trykk på snarveikontrollen. Avvis kontrollsenteret umiddelbart slik at brettet er synlig før ventetiden er over. Ta skjermbilde fanger opp det som er synlig, inkludert kontrollsenteret hvis det fortsatt er åpent. Øk ventetiden hvis du trenger mer tid."
+  },
+  "209729a584d8ed19c09e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Just Need a Few?",
+    "translation": "Trenger du bare noen?"
+  },
+  "20e87725ecd425978477": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "empty",
+    "translation": "tømme"
+  },
+  "211995faf032a8d34134": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Checkmate. There are no legal moves.",
+    "translation": "Sjakkmatt. Ingen lovlige trekk."
+  },
+  "212a2552ea7bcab0a375": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Reset Free Analyses",
+    "translation": "Tilbakestill gratis analyser"
+  },
+  "2159efbd15d68244e187": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Best move",
+    "translation": "Beste trekk"
+  },
+  "22aa50cb345272a4ec12": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Full Text",
+    "translation": "Fulltekst"
+  },
+  "22cb803d6d8ef79c4aa6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Board, %@ at bottom",
+    "translation": "Board, %1$@ nederst"
+  },
+  "233b0a28a2eaaf6096fd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Widget layouts",
+    "translation": "Widget-oppsett"
+  },
+  "233f8f0c4becc60ba5fe": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Source Code of This Version",
+    "translation": "Kildekoden til denne versjonen"
+  },
+  "241c4f144e363a91eaee": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "knight",
+    "translation": "springer"
+  },
+  "2482418fee77ecbc2dcf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Source code",
+    "translation": "Kildekode"
+  },
+  "24992166253cec8f9001": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "ODbL Data",
+    "translation": "ODbL-data"
+  },
+  "24b02dbe58fef218ce5c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Take a screenshot of the position: press the side button and volume up together.",
+    "translation": "Ta et skjermbilde av posisjonen: Trykk på sideknappen og volum opp samtidig."
+  },
+  "25352df419001705be32": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Think time",
+    "translation": "Tenketid"
+  },
+  "256c8d374fc4c10397a6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Loading purchase options",
+    "translation": "Laster inn kjøpsalternativer"
+  },
+  "25864b10dfa3882bef09": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Queen",
+    "translation": "Dronning"
+  },
+  "25acdbba03e74422a3c3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Chess Best Next Move reads your most recent screenshot to find the chessboard in it. Analysis runs on your device. If you request it from your Apple Watch, a cropped result is sent to your paired Watch.",
+    "translation": "Chess Best Next Move leser det siste skjermbildet ditt for å finne sjakkbrettet i det. Analyse kjører på enheten din. Hvis du ber om det fra Apple Watch, sendes et beskåret resultat til den sammenkoblede klokken."
+  },
+  "261a382bd2ca0ea10bfb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Previous result",
+    "translation": "Forrige resultat"
+  },
+  "26336eb38bf024047a48": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Couldn't restore purchases. Please try again.",
+    "translation": "Kunne ikke gjenopprette kjøp. Vennligst prøv igjen."
+  },
+  "2678f09a1d196035c32a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Testing",
+    "translation": "Testing"
+  },
+  "27341b226accc0e0e4bf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Start Position",
+    "translation": "Startstilling"
+  },
+  "273a5d99c600ab4c0fa6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "depth %lld",
+    "translation": "dybde %1$lld"
+  },
+  "27a630cfeab731824158": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Chess Best Next Move analyzes positions with Stockfish, a free and open-source chess engine by the Stockfish developers. It runs on your %@; screenshots and positions are never uploaded.",
+    "translation": "Chess Best Next Move analyserer posisjoner med Stockfish, en gratis og åpen kildekode-sjakkmotor fra Stockfish-utviklerne. Den kjører på din %1$@; skjermbilder og posisjoner blir aldri lastet opp."
+  },
+  "27da7b0048ff3dc508e3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Chess Best Next Move is free software: you can use it, study how it works, change it and share it, changed or unchanged, under the terms of version 3 of the GNU General Public License as published by the Free Software Foundation. The app includes Stockfish, which is under the same license, so the app as a whole is distributed under it.",
+    "translation": "Chess Best Next Move er gratis programvare: du kan bruke den, studere hvordan den fungerer, endre den og dele den, endret eller uendret, under vilkårene i versjon 3 av GNU General Public License som publisert av Free Software Foundation. Appen inkluderer Stockfish, som er under samme lisens, så appen som helhet distribueres under den."
+  },
+  "27fb6bdff5c34fc4de32": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "one": "%1$lld gratis analyse igjen",
+      "other": "%1$lld gratis analyser igjen"
+    },
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%lld free remaining",
+    "translation": "%1$lld gratis analyser igjen"
+  },
+  "28710ad8ab38f2e871ba": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Adds the same %1$lld analyses the pack grants, without a purchase. \"%2$@\" takes them back.",
+    "translation": "Legger til samme %1$lld analyserer pakken bevilgninger, uten kjøp. \" %2$@ \" tar dem tilbake."
+  },
+  "28d5401157ece996fff2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Analysis failed.",
+    "translation": "Analyse mislyktes."
+  },
+  "28f856758613e727b1d0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Pro Lifetime",
+    "translation": "Pro Livstid"
+  },
+  "2910133281bab79b32de": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Analysis Timed Out",
+    "translation": "Analysen tok for lang tid"
+  },
+  "291cfbdc85c10d3c9545": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Clears %@",
+    "translation": "Fjerner %1$@"
+  },
+  "29efc36d1d312129bec1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "30 seconds",
+    "translation": "30 sekunder"
+  },
+  "2a15c3f80976cb703227": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Keeps %@ as recognized",
+    "translation": "Holder %1$@ som gjenkjent"
+  },
+  "2a4ec2b732f672fa9a87": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "That isn't an image",
+    "translation": "Det er ikke et bilde"
+  },
+  "2a82d963622cbe51143d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Free analyses go back to 3, the boards already paid for are forgotten, and analyses added here are taken back. Bought analyses and Pro are not touched.",
+    "translation": "Gratis analyser går tilbake til 3, brettene som allerede er betalt for er glemt, og analyser lagt til her tas tilbake. Kjøpte analyser og Pro berøres ikke."
+  },
+  "2b2055913ff4f2294155": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Only used to find your newest screenshot.",
+    "translation": "Kun brukt til å finne det nyeste skjermbildet ditt."
+  },
+  "2b99aabc04b50c7d5355": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Suggested move: ",
+    "translation": "Foreslått trekk: "
+  },
+  "2c078b492eb43806e746": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%lld hours ago",
+    "translation": "%1$lld timer siden"
+  },
+  "2c376f854a6c83925135": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Add",
+    "translation": "Legge til"
+  },
+  "2c4071921346a6476f99": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Edit Position",
+    "translation": "Rediger posisjon"
+  },
+  "2c44292c1b932a8f01e0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "1 second",
+    "translation": "1 sekund"
+  },
+  "2c62caca8fddb27bab57": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Preview",
+    "translation": "Forhåndsvisning"
+  },
+  "2ca92ea6fc826b79bd73": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Knight",
+    "translation": "Springer"
+  },
+  "2cc4c08985ce6edd7438": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Screenshots saved in Photos work best.",
+    "translation": "Skjermbilder lagret i Bilder fungerer best."
+  },
+  "2cd5885585eede5e7b87": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Allow access to your screenshots",
+    "translation": "Gi tilgang til skjermbildene dine"
+  },
+  "2d1300cd8d36a3daf3f9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%1$lld%2$@h ago",
+    "translation": "%1$lld %2$@ for t siden"
+  },
+  "2dcfdb8c6e9baa6ac6c0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Find the best move in ${screenshot}",
+    "translation": "Finn det beste trekket i ${screenshot}"
+  },
+  "2e30b66c15a10b7113cb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Share a screenshot that shows a chessboard.",
+    "translation": "Del et skjermbilde som viser et sjakkbrett."
+  },
+  "2e39af28e8c942e9815f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "No screenshots yet",
+    "translation": "Ingen skjermbilder ennå"
+  },
+  "2e3f4c9b95150ceff0f8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "pawn",
+    "translation": "bonde"
+  },
+  "2e9c90b8cc8b518ba0de": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "White O-O-O",
+    "translation": "Hvit O-O-O"
+  },
+  "2ed7924c9766abc3d727": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Plain English",
+    "translation": "Med ord"
+  },
+  "2f1ba14a0b52a16ce1a4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Pro Yearly",
+    "translation": "Pro Årlig"
+  },
+  "2f369c1b8ae0c0d289be": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Pro Yearly, which renews every year until you cancel it.",
+    "translation": "Pro Årlig, som fornyes hvert år til du kansellerer den."
+  },
+  "2f4ce54c19a6034b7297": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Empty",
+    "translation": "Tømme"
+  },
+  "2f616b622eaaef1e545b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Every analysis is unlimited, at no cost. Restore purchases is here for anything you bought on another device.",
+    "translation": "Hver analyse er ubegrenset, uten kostnad. Gjenopprettingskjøp er her for alt du har kjøpt på en annen enhet."
+  },
+  "2fdba261a29a0419c058": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%@ has more than one king.",
+    "translation": "%1$@ har mer enn én konge."
+  },
+  "2ffc8adfbeb26dc9ef3d": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "one": "%1$lld måned",
+      "other": "%1$lld måneder"
+    },
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%lld months",
+    "translation": "%1$lld måneder"
+  },
+  "3049b08e5c73229eb355": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Pro Lifetime, bought once. It does not renew and it does not expire.",
+    "translation": "Pro Livstid, kjøpt en gang. Den fornyes ikke og utløper ikke."
+  },
+  "3091e21e96a9aa07dd8a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Places it on %@",
+    "translation": "Plasserer den på %1$@"
+  },
+  "30d6c00b714cdc4e5bb9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Bishop",
+    "translation": "Løper"
+  },
+  "315a5e30427b741ec2f2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Apple Watch",
+    "translation": "Apple Watch"
+  },
+  "316ba0c132f86044c59a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Use the square the board cursor is on",
+    "translation": "Bruk firkanten brettmarkøren er på"
+  },
+  "31e13ba25287077eeea1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Could Not Analyze",
+    "translation": "Kunne ikke analysere"
+  },
+  "31fa484caf119329073e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "White knight",
+    "translation": "Hvit springer"
+  },
+  "32e8183686cc90e55b3a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "The iPhone did not finish in time. Open it once, then try again with a new screenshot.",
+    "translation": "iPhone ble ikke ferdig i tide. Åpne den én gang, og prøv igjen med et nytt skjermbilde."
+  },
+  "33698b9ed1e411a48093": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Find Best Move",
+    "translation": "Finn beste trekk"
+  },
+  "339039870fce22c89b05": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "For puzzles, study, and reviewing games.",
+    "translation": "For sjakkoppgaver, studier og gjennomgang av partier."
+  },
+  "3428bcc46141d84ee515": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "White bishop",
+    "translation": "Hvit løper"
+  },
+  "346b741e88e3f4d397a0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%@ is checkmated",
+    "translation": "%1$@ er sjakkmatt"
+  },
+  "34a6dd2a4b64246452c4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Restoring…",
+    "translation": "Gjenoppretter …"
+  },
+  "34e6bece1a4cda8858e4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Recognition wasn't sure it read the right board. Press and hold the board to compare it with your screenshot, then analyze.",
+    "translation": "Gjenkjennelse var ikke sikker på at den leste riktig tavle. Trykk og hold på brettet for å sammenligne det med skjermbildet ditt, og analyser deretter."
+  },
+  "3506dfd2c29dbb66a96d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Both",
+    "translation": "Begge"
+  },
+  "354a9df0257659c20a7e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "The move on screen switches to a better one by itself, if you ask it to.",
+    "translation": "Flyttingen på skjermen bytter til en bedre av seg selv, hvis du ber den om det."
+  },
+  "372edd9bb965f3f5f81b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Open Chess Best Next Move. With automatic analysis and Full Access to Photos enabled, the app recognizes your new chess screenshot. Tap Analyze if asked. Otherwise, tap Use latest screenshot.",
+    "translation": "Åpne Chess Best Next Move. Med automatisk analyse og full tilgang til bilder aktivert, gjenkjenner appen ditt nye sjakkskjermbilde. Trykk på Analyser hvis du blir spurt. Ellers trykker du på Bruk siste skjermbilde."
+  },
+  "3743137866cea1acab93": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "15 seconds",
+    "translation": "15 sekunder"
+  },
+  "379903159723d70e240b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "With the position on screen, press the top button and either volume button at the same time.",
+    "translation": "Med posisjonen på skjermen, trykk på den øverste knappen og en av volumknappene samtidig."
+  },
+  "384eb19d6aaf9b0e9633": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Board themes with textures may not be recognized yet.",
+    "translation": "Bretttemaer med teksturer blir kanskje ikke gjenkjent ennå."
+  },
+  "38b52056774d59d7a63f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Allow access in Settings",
+    "translation": "Tillat tilgang i Innstillinger"
+  },
+  "38f3a0fe4819d9ddedab": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Optional: create a separate shortcut named Chess Action Button. Add Get Current App, then an If action that compares the current app’s Name with the name of your board app. Inside If, add Run Shortcut and choose Analyze my chess screenshot without the Wait action. Leave Otherwise empty. Assign Chess Action Button to the Action button. It will do nothing in other apps, rather than return to the button’s previous function.",
+    "translation": "Valgfritt: lag en egen snarvei kalt Chess Action Button. Legg til Get Current App, og deretter en If-handling som sammenligner den gjeldende appens navn med navnet på board-appen din. Inside If, ​​legg til Run Shortcut og velg Analyser my chess screenshot uten Vent-handlingen. La ellers stå tomt. Tilordne sjakkhandlingsknapp til handlingsknappen. Den vil ikke gjøre noe i andre apper, i stedet for å gå tilbake til knappens forrige funksjon."
+  },
+  "3ab788dc9efe79eaa771": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Analyze Sample Screenshot",
+    "translation": "Analyser et eksempel"
+  },
+  "3b74d45b4ec6d3cea58e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Source Code of Stockfish",
+    "translation": "Kildekode for Tørrfisk"
+  },
+  "3b92b4d34b06f5de8bad": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "White castling queenside",
+    "translation": "Lang rokade for hvit"
+  },
+  "3bb2f08055958d6f4312": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "You're offline. Connect to the internet and try again.",
+    "translation": "Du er frakoblet. Koble til internett og prøv igjen."
+  },
+  "3c0ce43317d218badeb0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "The side to move has no legal moves.",
+    "translation": "Siden som skal flytte har ingen lovlige trekk."
+  },
+  "3c8fc96bf1a29921c609": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Add %lld Analyses",
+    "translation": "Legg til %1$lld -analyser"
+  },
+  "3c95790657e7889c3dd3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%1$@ to %2$@",
+    "translation": "%1$@ til %2$@"
+  },
+  "3cb7995d982cddcd11f5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "White to move",
+    "translation": "Hvit i trekket"
+  },
+  "3d1d4bc28319adea88c9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Check the Position",
+    "translation": "Kontroller stillingen"
+  },
+  "3d2416eec10357fca8e4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "With the position on screen, press the side button and the volume up button at the same time.",
+    "translation": "Med posisjonen på skjermen, trykk på sideknappen og volum opp-knappen samtidig."
+  },
+  "3d3dabafab4bba34d619": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Analyze latest screenshot",
+    "translation": "Analyser siste skjermbilde"
+  },
+  "3d9b2632efac1ceb17cc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Photo access is off. Use Photos or Paste instead.",
+    "translation": "Bildetilgang er av. Bruk Bilder eller Lim inn i stedet."
+  },
+  "3df8ab587ee1c1996b05": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "rook",
+    "translation": "tårn"
+  },
+  "3e17aeb07eccf536b940": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Couldn't Read This Image",
+    "translation": "Kunne ikke lese dette bildet"
+  },
+  "3e8dcd1ff986437b7336": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "The purchase didn't go through. Please try again.",
+    "translation": "Kjøpet gikk ikke igjennom. Vennligst prøv igjen."
+  },
+  "3ec6e7763f9b75742706": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Best move: %@.",
+    "translation": "Beste trekk: %1$@."
+  },
+  "3ec8c7f6d164efab7e97": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Settings",
+    "translation": "Innstillinger"
+  },
+  "3f38eeffa9f8c5978844": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "month",
+    "translation": "måned"
+  },
+  "3f4570ba899e77893c59": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Finding the board...",
+    "translation": "Finner brettet..."
+  },
+  "3f5bd7395e779be85720": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Analyzes %@ to move instead. Re-running is free.",
+    "translation": "Analyserer %1$@ for å flytte i stedet. Gjenkjøring er gratis."
+  },
+  "3fa20c3bb030ed094bad": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Keep Searching After the Answer",
+    "translation": "Fortsett å søke etter svaret"
+  },
+  "3ff6f7858a0bb538090e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%1$@ mates in %2$lld",
+    "translation": "%1$@ setter matt i %2$lld trekk"
+  },
+  "400b9cc6fbc041c9f3f5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Copyright (C) 2004-2026 The Stockfish developers (see the list of authors).",
+    "translation": "Copyright (C) 2004-2026 Stockfish-utviklerne (se listen over forfattere)."
+  },
+  "404e8804634f813b2079": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Buy %1$lld analyses: %2$@",
+    "translation": "Kjøp %1$lld analyser: %2$@"
+  },
+  "4057ebf26e77bd54e825": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Saved analysis",
+    "translation": "Lagret analyse"
+  },
+  "40c1ba017a653b81f275": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%@ has no king.",
+    "translation": "%1$@ har ingen konge."
+  },
+  "41ceac55b63ca4436488": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": ", now shown.",
+    "translation": ", nå vist."
+  },
+  "41dff48ce8c94d9b3fb4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Half a second",
+    "translation": "Et halvt sekund"
+  },
+  "41ffb8c66795d8e3abc0": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "one": "%1$lld dag",
+      "other": "%1$lld dager"
+    },
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%lld days",
+    "translation": "%1$lld dager"
+  },
+  "420561b9014f1a323b88": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "White castles kingside",
+    "translation": "Hvit gjør kort rokade"
+  },
+  "4225e39d48c0f9555aed": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Screenshot",
+    "translation": "Skjermdump"
+  },
+  "423b8ea192c86cc81134": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Terms of Use",
+    "translation": "Vilkår for bruk"
+  },
+  "428d3af832ea3e7cdb6a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Comes with Pro",
+    "translation": "Kommer med Pro"
+  },
+  "4293f639c8634ec0be30": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "No legal moves: checkmate or stalemate.",
+    "translation": "Ingen lovlige trekk. Sjakkmatt eller patt."
+  },
+  "42d647f647364baa0089": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Find the best move in your latest saved screenshot",
+    "translation": "Finn det beste trekket i det siste lagrede skjermbildet ditt"
+  },
+  "4445be496451ba32af00": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Run from Control Center",
+    "translation": "Kjør fra kontrollsenteret"
+  },
+  "45926917dce5c1a0638c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Recognition is not sure which way the board faces. Check that the right color is at the bottom, and flip it if it is not.",
+    "translation": "Anerkjennelse er ikke sikker på hvilken vei styret vender. Sjekk at riktig farge er nederst, og snu den hvis den ikke er det."
+  },
+  "460ea97ea8d1083e044a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Pay as You Go",
+    "translation": "Betal mens du går"
+  },
+  "463819cac0fd4e019ef6": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "one": "%1$lld analyse igjen",
+      "other": "%1$lld analyser igjen"
+    },
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%lld analyses left",
+    "translation": "%1$lld analyser igjen"
+  },
+  "46b806594b00fdf970d1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%1$lld analyses for %2$@. One-time purchase, not a subscription. They never expire.",
+    "translation": "%1$lld analyser for %2$@. Engangskjøp, ikke et abonnement. De utløper aldri."
+  },
+  "46d04966f6850a78668b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Choose Another Image",
+    "translation": "Velg et annet bilde"
+  },
+  "46ea13be918e93565ceb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "No Analyses Remaining",
+    "translation": "Ingen analyser igjen"
+  },
+  "470e089415ad7667c4b0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Moving…",
+    "translation": "Flytter …"
+  },
+  "4751a140c214370167ed": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Remove Piece",
+    "translation": "Fjern brikken"
+  },
+  "48162f937f1117d89bdc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "7 days free, then %@/year",
+    "translation": "7 dager gratis, deretter %1$@ per år"
+  },
+  "48472222ea39617f8bb3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Use Latest Screenshot",
+    "translation": "Bruk siste skjermbilde"
+  },
+  "4865cf2cfedfe285c1bd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Analyze any position from a screenshot: a game you are reviewing, a puzzle or a study.",
+    "translation": "Analyser hvilken som helst posisjon fra et skjermbilde: et spill du anmelder, et puslespill eller en studie."
+  },
+  "49c1fc898a3e0c6e6dcf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "rook",
+    "translation": "tårn"
+  },
+  "4a010dbebf56e69553ad": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Needs a look: ",
+    "translation": "Trenger en titt: "
+  },
+  "4aba6710fac685f9b5ad": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Photo access is restricted on this %@. Use Photos or Paste instead.",
+    "translation": "Bildetilgang er begrenset på denne %1$@. Bruk Bilder eller Lim inn i stedet."
+  },
+  "4b114f98a06dcfff6ed6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Black castling kingside",
+    "translation": "Kort rokade for svart"
+  },
+  "4b19fe9ee7488f769f31": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Unlimited analyses, one payment",
+    "translation": "Ubegrensede analyser, én betaling"
+  },
+  "4b237c36a369bb8fa1c7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Engine error",
+    "translation": "Motorfeil"
+  },
+  "4c395ddb1182a0fdf9e0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Unlimited",
+    "translation": "Ubegrenset"
+  },
+  "4c81f1da0d4cc238c00c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Importing",
+    "translation": "Importerer"
+  },
+  "4c8f627469be3980db94": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Camera access is restricted on this device.",
+    "translation": "Kameratilgang er begrenset på denne enheten."
+  },
+  "4c9336b5f557f3856642": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Finding the board",
+    "translation": "Finner brettet"
+  },
+  "4d78df0bd643416845a7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "queen",
+    "translation": "dronning"
+  },
+  "4dda5e24d3764d8baec6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Opens the position editor",
+    "translation": "Åpner stillingsredaktøren"
+  },
+  "4e1660e8c6f5ede2fcf3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "For a photo, face the screen straight on and avoid glare. A screenshot also works.",
+    "translation": "For et bilde, vend skjermen rett på og unngå gjenskinn. Et skjermbilde fungerer også."
+  },
+  "4e172ca1303d88490e5b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%@ positions a second",
+    "translation": "%1$@ posisjonerer et sekund"
+  },
+  "4ecb6995c000437cba1a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Renews every %@. Cancel anytime.",
+    "translation": "Fornyer hver %1$@. Avbryt når som helst."
+  },
+  "4ee240c5831f2084d505": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Pro Weekly, which renews every week until you cancel it.",
+    "translation": "Pro Ukentlig, som fornyes hver uke til du kansellerer den."
+  },
+  "4f2bad8512fe942d4add": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "With Pro",
+    "translation": "Med Pro"
+  },
+  "4f56f1ce8bd4efe2ef5a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Chess Notation",
+    "translation": "Sjakknotasjon"
+  },
+  "4f6f8d95ddfee8b27edd": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "one": "%1$lld sekund",
+      "other": "%1$lld sekunder"
+    },
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%lld seconds",
+    "translation": "%1$lld sekunder"
+  },
+  "4f80b4c12caef78cd90c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%@ pieces",
+    "translation": "%1$@ stykker"
+  },
+  "4fce6c3916cd644d1250": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Can’t Castle That Way",
+    "translation": "Kan ikke rokere den veien"
+  },
+  "4feb854ed01ae2bb98ca": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%@ added here taken back.",
+    "translation": "%1$@ lagt til her tatt tilbake."
+  },
+  "502b7eca89962c0207bb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Play Move Animation",
+    "translation": "Spill Move Animation"
+  },
+  "5047829ca0c669a496fa": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": ", edited",
+    "translation": ", redigert"
+  },
+  "505d97e045fce6daef1c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Purchased Analyses",
+    "translation": "Innkjøpte analyser"
+  },
+  "505fef72a1d85e5da5ae": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "No free analyses left",
+    "translation": "Ingen gratis analyser igjen"
+  },
+  "50b88b7d24cd26ff36b2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Could Not Reach iPhone",
+    "translation": "Fikk ikke kontakt med iPhone"
+  },
+  "50cb2104f5e6ab9a119b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Stopped",
+    "translation": "Stoppet"
+  },
+  "510a9b8e04417f86183d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Updated after more thinking: ",
+    "translation": "Oppdatert etter mer tenking: "
+  },
+  "52a8cad2e968eab8877f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Side to move",
+    "translation": "Side i trekket"
+  },
+  "52ab2dd9749c1a504fde": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Runs on your %@: works offline, screenshots are never uploaded",
+    "translation": "Kjører på din %1$@: fungerer offline, skjermbilder blir aldri lastet opp"
+  },
+  "52cf195b4cfbd0ddd891": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Best Move",
+    "translation": "Beste trekk"
+  },
+  "534e6486895ac02d1ea8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Clear History?",
+    "translation": "Vil du slette loggen?"
+  },
+  "549342cc819bac01d613": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Analyze every new screenshot and position, with no limit",
+    "translation": "Analyser hvert nytt skjermbilde og posisjon, uten grenser"
+  },
+  "54d6025515e5c164d8f9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "The king or rook is not on its starting square",
+    "translation": "Kongen eller tårnet er ikke på startfeltet"
+  },
+  "54e3721c08f302df291e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Payment is charged to your Apple Account when you confirm. The subscription renews automatically at the same price %@ unless you cancel at least 24 hours before the current period ends. Manage or cancel in Settings > Apple Account > Subscriptions.",
+    "translation": "Betaling belastes Apple-kontoen din når du bekrefter. Abonnementet fornyes automatisk til samme pris %1$@ med mindre du sier opp minst 24 timer før gjeldende periode slutter. Administrer eller avbryt i Innstillinger > Apple-konto > Abonnementer."
+  },
+  "5500cc5a7d89d26c4065": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "History",
+    "translation": "Historikk"
+  },
+  "554a70b65bb954910299": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "This board style is unfamiliar, so pieces on it are easier to misread. Check the pieces against your screenshot.",
+    "translation": "Denne tavlestilen er ukjent, så brikkene på den er lettere å feillese. Sjekk brikkene mot skjermbildet ditt."
+  },
+  "559f04965e6bef90840c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Black bishop",
+    "translation": "Svart løper"
+  },
+  "55d9ec5fec759f5a9368": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Your weekly subscription is still active",
+    "translation": "Ditt ukentlige abonnement er fortsatt aktivt"
+  },
+  "562b8b71ca2436b81f58": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "White castles queenside",
+    "translation": "Hvit gjør lang rokade"
+  },
+  "565a2f0bd4c04f44d895": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "assumed: you are at the bottom",
+    "translation": "antatt: du er på bunnen"
+  },
+  "5682dfc843181d3f26e7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Originally: %@",
+    "translation": "Opprinnelig: %1$@"
+  },
+  "56d8a4ea9b81b17b3bac": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Allow camera access in Settings to take a photo of a chessboard.",
+    "translation": "Gi kameratilgang i Innstillinger for å ta et bilde av et sjakkbrett."
+  },
+  "57a7324faf715c561929": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Some squares need a look. Check the position in Chess Best Next Move.",
+    "translation": "Noen firkanter trenger en titt. Sjekk posisjonen i Chess Best Next Move."
+  },
+  "57b1a1b6aad0a13ead0f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Black castling queenside",
+    "translation": "Lang rokade for svart"
+  },
+  "586abfc611fa3491df9a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "White rook",
+    "translation": "Hvitt tårn"
+  },
+  "58988684c09444e71889": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Find the best move with ${applicationName}",
+    "translation": "Finn det beste trekket med ${applicationName}"
+  },
+  "5a0c146da5f59124de16": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Find the best move in ${applicationName}",
+    "translation": "Finn det beste trekket i ${applicationName}"
+  },
+  "5a4c52ac958c621c955a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "every %@",
+    "translation": "hver %1$@"
+  },
+  "5a5d27a76be0e32a14a6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Pro, weekly",
+    "translation": "Pro Ukentlig"
+  },
+  "5ad93a37f8f83d6f82b4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Turns the board around.",
+    "translation": "Snu brettet rundt."
+  },
+  "5ad9754cdbae5479abf0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Fix the Position",
+    "translation": "Rett stillingen"
+  },
+  "5b4d0c120adf8cbd2262": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "The Change in the Published Source",
+    "translation": "Endringen i den publiserte kilden"
+  },
+  "5ba4fbbe84be617cc251": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "iPhone Setup Needed",
+    "translation": "Oppsett på iPhone kreves"
+  },
+  "5bacd811417f205a5ef3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Authors",
+    "translation": "Forfattere"
+  },
+  "5c17d3346a2d1b8f6a4f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Black castles kingside",
+    "translation": "Svart gjør kort rokade"
+  },
+  "5c22ba1cd41609c671e7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Recognition is not sure who is to move. Check the side to move.",
+    "translation": "Anerkjennelse er ikke sikker på hvem som skal flytte. Sjekk siden for å flytte."
+  },
+  "5c25a56fd8ec010216eb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Swaps which side is at the bottom",
+    "translation": "Bytter hvilken side som er nederst"
+  },
+  "5c5275547801b67b8388": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Showing the Better Move",
+    "translation": "Viser det bedre trekket"
+  },
+  "5c5fc224db6811288bcc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "week",
+    "translation": "uke"
+  },
+  "5d483a2a98693c68626a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "exd8=Q#",
+    "translation": "exd8=Q#"
+  },
+  "5d95c8891f389e1e9b9d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "a b c d e f g h  1.0 (1)",
+    "translation": "a b c d e f g h  1.0 (1)"
+  },
+  "5dac7363d8fb6f3b41c8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Puts that move in the badge. Nothing is spent.",
+    "translation": "Setter det trekket i merket. Ingenting blir brukt."
+  },
+  "5db0039e2699c1162539": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Works on every device signed in to your Apple Account",
+    "translation": "Fungerer på alle enheter som er logget på Apple-kontoen din"
+  },
+  "5de73f04e367b67a3d2a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Thinking",
+    "translation": "Beregner"
+  },
+  "5e07f1f30c77cc99d02d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Move Format",
+    "translation": "Trekkformat"
+  },
+  "5f61dfeb93aed5c52cdc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Analyze Latest",
+    "translation": "Analyser siste"
+  },
+  "5fea4386604ca48e0509": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "White",
+    "translation": "Hvit"
+  },
+  "600a3470ba1043cc7509": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Equal",
+    "translation": "Lik"
+  },
+  "603910b7d36bd24f1184": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "1 second ago",
+    "translation": "1 sekund siden"
+  },
+  "61221d47069dfa1d32d2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Recognition Isn't Available",
+    "translation": "Anerkjennelse er ikke tilgjengelig"
+  },
+  "614fe6a4430ad2779c22": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "White pawn",
+    "translation": "Hvit bonde"
+  },
+  "617e648e76d276ab4ee5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Move the board cursor up",
+    "translation": "Flytt tavlemarkøren opp"
+  },
+  "619c93441f7bdaa8ffc1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "The iPhone did not finish in time. Open Chess Best Next Move on iPhone once, then try again.",
+    "translation": "iPhone ble ikke ferdig i tide. Åpne Chess Best Next Move på iPhone én gang, og prøv på nytt."
+  },
+  "6264d5b9f1930a60a77a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "The complete source code of this version is published, as the license requires, with a tag for each App Store version.",
+    "translation": "Den fullstendige kildekoden til denne versjonen publiseres, slik lisensen krever, med en tag for hver App Store-versjon."
+  },
+  "62fb472abbc1909f12b4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Take a screenshot of the position: press the top button and a volume button together.",
+    "translation": "Ta et skjermbilde av posisjonen: trykk på den øverste knappen og en volumknapp samtidig."
+  },
+  "635a9c9198b90d714703": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "This copy of the app is missing its piece recognition model, so boards can't be read from images.",
+    "translation": "Denne kopien av appen mangler brikkegjenkjenningsmodellen, så tavler kan ikke leses fra bilder."
+  },
+  "639a29e00d919a30bee6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Confirming...",
+    "translation": "Bekrefter..."
+  },
+  "639b396d22536ae16edd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Camera Access Needed",
+    "translation": "Kameratilgang nødvendig"
+  },
+  "63a6ac2b728cf771a5d2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "1 Square Needs a Look",
+    "translation": "1 kvadrat trenger en titt"
+  },
+  "63d75508d071e117828f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "king",
+    "translation": "konge"
+  },
+  "63e2d541f4386c18b94e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Delete",
+    "translation": "Slett"
+  },
+  "640e656d6c901c2a0a28": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Stockfish Authors",
+    "translation": "Tørrfiskforfattere"
+  },
+  "6411e8805c708baa1173": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "No Chessboard Found",
+    "translation": "Fant ikke noe sjakkbrett"
+  },
+  "64e585029e8501952659": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Taken 12 seconds ago",
+    "translation": "Tatt for 12 sekunder siden"
+  },
+  "64fae4bca4b889b23fa0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Black king",
+    "translation": "Svart konge"
+  },
+  "652801d62697912e4623": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Analysis not run.",
+    "translation": "Analyse kjøres ikke."
+  },
+  "6583067c2a2a4c9e23f9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Engine line",
+    "translation": "Motorvariant"
+  },
+  "65cf1e2cba02164e695a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Your iPhone could not finish the analysis. Try again.",
+    "translation": "iPhone-en din kunne ikke fullføre analysen. Prøv igjen."
+  },
+  "65cfb7d46f6e0bd0a6e5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "In the Shortcuts app, create a shortcut named “Analyze my chess screenshot”. Add “Take Screenshot” as its first action.",
+    "translation": "I Snarveier-appen lager du en snarvei som heter \"Analyser skjermbildet for sjakken min\". Legg til \"Ta skjermbilde\" som den første handlingen."
+  },
+  "663db260526dac9b16f8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Check the Position on iPhone",
+    "translation": "Kontroller stillingen på iPhone"
+  },
+  "6733e7cb1f741b9c0bf5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "On",
+    "translation": "På"
+  },
+  "6741733797aebfeadf42": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "a %@",
+    "translation": "en %1$@"
+  },
+  "67a58bcd5a7fc2ad3fce": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Quick answer",
+    "translation": "Raskt svar"
+  },
+  "67b5dc887ad7225fd214": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": ", low confidence",
+    "translation": ", lav selvtillit"
+  },
+  "67d23f0c63ef05b20d50": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Your board is ready.",
+    "translation": "Brettet ditt er klart."
+  },
+  "69355cb5e586d4168a6e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Opens the start screen to choose a screenshot.",
+    "translation": "Åpner startskjermen for å velge et skjermbilde."
+  },
+  "6960c25d76fb1facea60": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "New chess screenshots are recognized automatically. Tap Analyze if asked.",
+    "translation": "Nye sjakk-skjermbilder gjenkjennes automatisk. Trykk på Analyser hvis du blir spurt."
+  },
+  "696d240e9b497feee049": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "iPhone Is Busy",
+    "translation": "iPhone er opptatt"
+  },
+  "69c15e9d2e3542c71551": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Turn off %@",
+    "translation": "Slå av %1$@"
+  },
+  "6a420a97ee8fd68325b5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Unlimited analyses, at every think time.",
+    "translation": "Ubegrensede analyser, til enhver tid."
+  },
+  "6a72c6479458520c732f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Neural network",
+    "translation": "Nevrale nettverk"
+  },
+  "6a982379d19f4d2434a8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "The think time is not valid.",
+    "translation": "Tanketiden er ikke gyldig."
+  },
+  "6ad65af4d4cbbcb58e13": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Tap a square to check or correct the piece read there.",
+    "translation": "Trykk på en firkant for å kontrollere eller korrigere brikken som er lest der."
+  },
+  "6afb6c18b32902446c59": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Loading the engine.",
+    "translation": "Laster motoren."
+  },
+  "6b09c080f2efb0998c85": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Taken ",
+    "translation": "Tatt "
+  },
+  "6b2121a9ddff472f7193": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Completed analyses appear here. Reopen a saved result without using another analysis.",
+    "translation": "Ferdige analyser vises her. Åpne et lagret resultat på nytt uten å bruke en annen analyse."
+  },
+  "6b38e2d9c0ac9816c3a6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Apple's subscription settings didn't open. Manage your subscription in the Settings app, under your Apple Account.",
+    "translation": "Apples abonnementsinnstillinger åpnet ikke. Administrer abonnementet ditt i Innstillinger-appen, under Apple-kontoen din."
+  },
+  "6b8d405809f08a4d0804": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "About %@ a week. The change starts at your next renewal.",
+    "translation": "Omtrent %1$@ i uken. Endringen starter ved neste fornyelse."
+  },
+  "6b9bb782c7a8ee36dbc7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Marked squares were hard to read. Something may cover them in your screenshot, such as a banner, an arrow or a menu.",
+    "translation": "Markerte ruter var vanskelige å lese. Noe kan dekke dem i skjermbildet ditt, for eksempel et banner, en pil eller en meny."
+  },
+  "6c4a73a8a4a0f439163d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "The file may be damaged, too small, or in a format this app can't open.",
+    "translation": "Filen kan være skadet, for liten eller i et format som denne appen ikke kan åpne."
+  },
+  "6c4efb32ce0c9f51af9a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Switch Side to Move",
+    "translation": "Bytt side i trekket"
+  },
+  "6cb943ee731f603b7374": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Analysis",
+    "translation": "Analyse"
+  },
+  "6cd9a061e2169392df33": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%1$@ takes %2$@ on %3$@",
+    "translation": "%1$@ slår %2$@ på %3$@"
+  },
+  "6e2d8e266a94c5aae8ed": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Tap a square, then a piece. Or tap a piece, then squares.",
+    "translation": "Trykk på en firkant og deretter en brikke. Eller trykk på en brikke og deretter firkanter."
+  },
+  "6f831fc7738454a4966d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "White king",
+    "translation": "Hvit konge"
+  },
+  "70038ea50f35c80af88c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "See Pro",
+    "translation": "Se Pro"
+  },
+  "7026d5c8337f4a14f308": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "top",
+    "translation": "topp"
+  },
+  "7073440d12be404f77e1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "White castling kingside",
+    "translation": "Kort rokade for hvit"
+  },
+  "70ac200f3e7ab4da02eb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "A longer search that keeps running after the answer, up to 2 minutes.",
+    "translation": "Et lengre søk som fortsetter å kjøre etter svaret, opptil 2 minutter."
+  },
+  "70fc9c034ee26e003b77": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Mark as Correct",
+    "translation": "Merk som riktig"
+  },
+  "7126cbfe690ae7fcd3bc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Automatically Analyze New Screenshots",
+    "translation": "Analyser nye skjermbilder automatisk"
+  },
+  "7162071d3eaa15c0019c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%@, check",
+    "translation": "%1$@, sjakk"
+  },
+  "7213480c268ebe0bbbb5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Shows the board full screen and plays the move. Tap again to return.",
+    "translation": "Viser brettet i full skjerm og spiller trekket. Trykk igjen for å gå tilbake."
+  },
+  "727e45b78149119cd649": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Tap Find Best Move in Siri Suggestions to open Photos, then select a screenshot to analyze. This opens a saved image; it does not take a new screenshot. To capture the board on screen, create the shortcut below.",
+    "translation": "Trykk på Finn beste trekk i Siri-forslag for å åpne Bilder, og velg deretter et skjermbilde du vil analysere. Dette åpner et lagret bilde; den tar ikke et nytt skjermbilde. For å fange brettet på skjermen, lag snarveien nedenfor."
+  },
+  "728262d94deea2888725": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Chess engine",
+    "translation": "Sjakkmotor"
+  },
+  "737a2cbd406241db1b05": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Flip",
+    "translation": "Vend"
+  },
+  "73ad9327a36656ffcf9d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "No analyses remaining. Open Chess Best Next Move on iPhone for Pro or more analyses.",
+    "translation": "Ingen analyser gjenstår. Åpne Chess Best Next Move på iPhone for Pro eller flere analyser."
+  },
+  "73b1e853726b33712d03": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "No best move.",
+    "translation": "Ikke noe beste trekk."
+  },
+  "73d4318d453d91b4f39c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "With the position on screen, take a screenshot.",
+    "translation": "Med posisjonen på skjermen, ta et skjermbilde."
+  },
+  "74607185f921c4306728": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "depth —",
+    "translation": "dybde -"
+  },
+  "752ad3721c9ca8121ac3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%@ has no legal moves. The game is drawn.",
+    "translation": "%1$@ har ingen lovlige trekk. Partiet ender remis."
+  },
+  "75a96793c8e3929b3f6b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Version",
+    "translation": "Versjon"
+  },
+  "75d8d2a5dfa765faf1bc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Chess Best Next Move is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.",
+    "translation": "Chess Best Next Move distribueres i håp om at det skal være nyttig, men UTEN NOEN GARANTI; selv uten den underforståtte garantien for SALGBARHET eller EGNETHET FOR ET BESTEMT FORMÅL. Se GNU General Public License for flere detaljer."
+  },
+  "760c54035e53d1958f63": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "The person who approves purchases for your Apple Account needs to confirm it. Your board is analyzed as soon as it's approved.",
+    "translation": "Personen som godkjenner kjøp for Apple-kontoen din må bekrefte det. Styret ditt blir analysert så snart det er godkjent."
+  },
+  "7673853074fe3a3b7be0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "No free analyses left, and %@.",
+    "translation": "Ingen gratis analyser igjen, og %1$@."
+  },
+  "767c675b007435223c55": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "billing period",
+    "translation": "faktureringsperiode"
+  },
+  "77120fc6b5f4f2db783b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Analyze latest screenshot",
+    "translation": "Analyser siste skjermbilde"
+  },
+  "7767a063ae62bb4146f2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Move the board cursor right",
+    "translation": "Flytt tavlemarkøren til høyre"
+  },
+  "77cdda461ea3e09357a8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Open Chess Best Next Move on iPhone and allow full Photos access to read new screenshots.",
+    "translation": "Åpne Chess Best Next Move på iPhone og gi full bilder tilgang for å lese nye skjermbilder."
+  },
+  "78356393817438eac772": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Free analyses back to %1$lld of %2$lld.",
+    "translation": "Gratis analyser tilbake til %1$lld av %2$lld."
+  },
+  "792280911fffbd80f19b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "1 hour ago",
+    "translation": "1 time siden"
+  },
+  "793d04740f95955874b6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Tap to return to the result.",
+    "translation": "Trykk for å gå tilbake til resultatet."
+  },
+  "798e5b9d329da41834be": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Only for the Control Center path: add Wait (3 seconds) before Take Screenshot. Do not add this delay for Siri, the Action button, or Back Tap. If you use both paths, duplicate the shortcut, name the copy Chess Screenshot Control, and add Wait only to that copy. A Wait action runs every time its shortcut runs.",
+    "translation": "Bare for kontrollsenterbanen: legg til Vent (3 sekunder) før du tar skjermbilde. Ikke legg til denne forsinkelsen for Siri, handlingsknappen eller Tilbaketrykk. Hvis du bruker begge banene, dupliser snarveien, navngi kopien Chess Screenshot Control og legg til Wait only i den kopien. En Vent-handling kjører hver gang snarveien kjører."
+  },
+  "7ad510ef25a7364907bc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Chess Notation",
+    "translation": "Sjakknotasjon"
+  },
+  "7bae0c65e93e04699b70": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Dismiss",
+    "translation": "Avskjedige"
+  },
+  "7bb2fec23dc9d1f62cdf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "With this off, a notice offers the move instead, so the move on screen does not change while you are reading it.",
+    "translation": "Når denne er av, tilbyr en merknad flyttingen i stedet, slik at flyttingen på skjermen ikke endres mens du leser den."
+  },
+  "7bcf08061753c2eb3eb1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Board appearance",
+    "translation": "Brettets utseende"
+  },
+  "7bf1ebd7a8ee3c118454": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Their likely move: %@.",
+    "translation": "Deres sannsynlige trekk: %1$@."
+  },
+  "7c7ad931cc4fa0d3c303": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "An analysis is spent on a position you have not analyzed before. Re-running the same board, at any think time, is free.",
+    "translation": "En analyse brukes på en stilling du ikke har analysert før. Å kjøre det samme styret på nytt, når som helst, er gratis."
+  },
+  "7c877a90aa52826e9497": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Open Chess Best Next Move and import the screenshot from Photos.",
+    "translation": "Åpne Chess Best Next Move og importer skjermbildet fra Bilder."
+  },
+  "7c8bceb6d0d55aad7cfc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%1$@ is ahead by %2$@ pawns",
+    "translation": "%1$@ er foran med %2$@ -bønder"
+  },
+  "7cbf387c84cfcbdfe369": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Chess Best Next Move isn't ready. Open the app, then run the shortcut again.",
+    "translation": "Chess Best Next Move er ikke klar. Åpne appen, og kjør deretter snarveien på nytt."
+  },
+  "7d67ddb8ae65f954b980": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "1 analysis",
+    "translation": "1 analyse"
+  },
+  "7e4d22971b5986575357": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Waiting for approval",
+    "translation": "Venter på godkjenning"
+  },
+  "7e78fe1b484430d6c26d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Uses one analysis or Pro access. Reanalysis may be free.",
+    "translation": "Bruker én analyse eller Pro-tilgang. Reanalyse kan være gratis."
+  },
+  "7eb6f52a9496dc0e0366": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Check the pieces, then analyze.",
+    "translation": "Sjekk brikkene, analyser deretter."
+  },
+  "7faa7019894d7b773f99": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "White O-O",
+    "translation": "Hvit O-O"
+  },
+  "8043a6e43f92709522c0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Saved analysis. No analysis used.",
+    "translation": "Lagret analyse. Ingen analyse brukt."
+  },
+  "80b9afb974b45fe0a9eb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "This removes saved positions and results from this device. It does not restore spent analyses.",
+    "translation": "Dette fjerner lagrede posisjoner og resultater fra denne enheten. Den gjenoppretter ikke brukte analyser."
+  },
+  "81298ba6b748cae97c27": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%1$@ is in check but it's %2$@'s move.",
+    "translation": "%1$@ står i sjakk, men %2$@ er i trekket."
+  },
+  "8153c63fc00b1a27b9ba": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Both",
+    "translation": "Begge"
+  },
+  "8194473d181df1f094b1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Nothing in your screenshot says who is to move: no highlighted last move and no clock. Check the side to move.",
+    "translation": "Ingenting i skjermbildet ditt sier hvem som skal flytte: ingen uthevet siste trekk og ingen klokke. Sjekk siden for å flytte."
+  },
+  "81f73575043a79927118": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Stop Move Animation",
+    "translation": "Stop Move-animasjon"
+  },
+  "820c3bc2222a7d0281d3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Clear board",
+    "translation": "Tøm brettet"
+  },
+  "8232b373b9abe3c061d7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Opens Chess Best Next Move to analyze it",
+    "translation": "Åpner Chess Best Next Move for å analysere det"
+  },
+  "82bae0ce69dffb1e093b": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "one": "%1$lld uke",
+      "other": "%1$lld uker"
+    },
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%lld weeks",
+    "translation": "%1$lld uker"
+  },
+  "82cc3d6d984025195684": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "No free analyses",
+    "translation": "Ingen gratis analyser"
+  },
+  "83145e8acb57c967964b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Finds the best move in a screenshot of a chess position. Pass a screenshot, or choose one from Photos when Chess Best Next Move opens.",
+    "translation": "Finner det beste trekket i et skjermbilde av en sjakkposisjon. Send et skjermbilde, eller velg et fra Bilder når Chess Best Next Move åpnes."
+  },
+  "831ac2523dd1535cb351": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Looks Right",
+    "translation": "Ser riktig ut"
+  },
+  "832bd01668310a53e09a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Screenshot",
+    "translation": "Skjermdump"
+  },
+  "83c681f5761337efd935": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Choose a saved screenshot",
+    "translation": "Velg et lagret skjermbilde"
+  },
+  "83ff7f715e5a2efd38ed": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%@; and so on",
+    "translation": "%1$@; og så videre"
+  },
+  "8447d13b35a04b52c36b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "day",
+    "translation": "dag"
+  },
+  "849bf0c228477a5d7a2d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Stockfish's neural network (nn-1a298aa575a0.nnue) is trained on data provided by the Leela Chess Zero project, which is made available under the Open Database License (ODbL).",
+    "translation": "Stockfish sitt nevrale nettverk (nn-1a298aa575a0.nnue) er trent på data levert av Leela Chess Zero-prosjektet, som er gjort tilgjengelig under Open Database License (ODbL)."
+  },
+  "85345deb4e1e542d4adf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%@ has more than 8 pawns.",
+    "translation": "%1$@ har mer enn 8 bønder."
+  },
+  "856d2112cbf0b108cbfc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Opens in Safari.",
+    "translation": "Åpnes i Safari."
+  },
+  "857137f093e0e14ab880": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Lifetime Is Unlocked",
+    "translation": "Livstidstilgangen er aktiv"
+  },
+  "859059436ba9e962f747": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Better Move Found",
+    "translation": "Better Move funnet"
+  },
+  "85a656cee46268df0615": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "On an iPad with a Home button, press the top button and the Home button at the same time.",
+    "translation": "På en iPad med Hjem-knapp trykker du på den øverste knappen og Hjem-knappen samtidig."
+  },
+  "866adb7843d564c0c460": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%1$lld%2$@min ago",
+    "translation": "%1$lld %2$@ min siden"
+  },
+  "86a5c013902bd91b7872": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "A screenshot of a chess position. Leave empty to choose from Photos.",
+    "translation": "Et skjermbilde av en sjakkposisjon. La stå tomt for å velge fra Bilder."
+  },
+  "86ac161fa2e72255a7a1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "No best move yet.",
+    "translation": "Ingen beste trekk ennå."
+  },
+  "8717b07025278440cf7a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Put the board cursor away",
+    "translation": "Sett bort tavlemarkøren"
+  },
+  "875163eff219232bd981": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Reset",
+    "translation": "Tilbakestill"
+  },
+  "87572165e9fa7107f0e0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Steps",
+    "translation": "Trinn"
+  },
+  "87cbb7f2c7804a8fe49d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Part of the board is outside your screenshot, so pieces on the marked edge squares may be missing.",
+    "translation": "En del av brettet er utenfor skjermbildet ditt, så brikker på de merkede kantrutene kan mangle."
+  },
+  "886987f7f3ec81942e11": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Open Settings > Accessibility > Touch > Back Tap. Choose Double Tap or Triple Tap, scroll to Shortcuts, and select Analyze my chess screenshot without the Wait action.",
+    "translation": "Åpne Innstillinger > Tilgjengelighet > Berør > Tilbaketrykk. Velg Dobbelttrykk eller Trippeltrykk, rull til Snarveier, og velg Analyser skjermbildet mitt for sjakk uten Vent-handlingen."
+  },
+  "88f3d6668540f57e4b24": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "king",
+    "translation": "konge"
+  },
+  "89940af61c6f09a6b6e1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Knight takes f7, check",
+    "translation": "Springer slår på f7, sjakk"
+  },
+  "89b6c21f76fb8bbca1ab": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Stalemate. There are no legal moves.",
+    "translation": "Patt. Ingen lovlige trekk."
+  },
+  "89c41428fcdb4ebdce7a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Stealth Mode",
+    "translation": "Menneskelige trekk"
+  },
+  "8a6d71a3398988ca9a87": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%@ is in check from more than two pieces.",
+    "translation": "%1$@ er i sjakk fra mer enn to stykker."
+  },
+  "8adab263a1ae1c73e880": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Chess Best Next Move couldn't analyze this position.",
+    "translation": "Chess Best Next Move kunne ikke analysere denne posisjonen."
+  },
+  "8b6207c3be40244768b9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Analyzes again without it. Re-running is free.",
+    "translation": "Analyser igjen uten. Gjenkjøring er gratis."
+  },
+  "8c0e600246bb7d2aab96": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Help",
+    "translation": "Hjelp"
+  },
+  "8c19d5b9fa1fb7b28925": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Neural Network",
+    "translation": "Nevralt nettverk"
+  },
+  "8ca1cab617c915346c6a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Plain English",
+    "translation": "Med ord"
+  },
+  "8d9709a97c374dc375f8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "knight",
+    "translation": "springer"
+  },
+  "8e0abfe5ed0c8fd09e95": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Restore Purchases",
+    "translation": "Gjenopprett kjøp"
+  },
+  "8e2798d03ff659459b2c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%@ forgotten.",
+    "translation": "%1$@ glemt."
+  },
+  "8e8981c6ef9af745a2f9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Open Settings > Action Button. Swipe to Shortcut, tap Choose a Shortcut, and select Analyze my chess screenshot without the Wait action.",
+    "translation": "Åpne Innstillinger > Handlingsknapp. Sveip til snarvei, trykk på Velg en snarvei, og velg Analyser skjermbildet mitt i sjakk uten Vent-handlingen."
+  },
+  "8ed29140af7c8240ec11": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Unlock your device and allow any requested permissions. When Siri runs the shortcut, it takes the screenshot, saves it to Recents, and opens Chess Best Next Move to analyze it.",
+    "translation": "Lås opp enheten din og tillat eventuelle forespurte tillatelser. Når Siri kjører snarveien, tar den skjermbildet, lagrer det i Recents, og åpner Chess Best Next Move for å analysere det."
+  },
+  "8eed1aaf22da724a1929": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "This position needs confirmation. Open the screenshot in Chess Best Next Move on iPhone.",
+    "translation": "Denne posisjonen trenger bekreftelse. Åpne skjermbildet i Chess Best Next Move på iPhone."
+  },
+  "8f95380e7baa068f365e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "No chessboard found in that image. This didn't use a free analysis.",
+    "translation": "Fant ingen sjakkbrett i det bildet. Dette brukte ikke en gratis analyse."
+  },
+  "8ff8022759c2586908b5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Close",
+    "translation": "Lukk"
+  },
+  "903a4800c31fe1193ae8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Open Shortcuts",
+    "translation": "Åpne snarveier"
+  },
+  "907fe985378fbd6c5fb6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Chess Best Next Move couldn't read that image. Pass a screenshot to the shortcut.",
+    "translation": "Chess Best Next Move kunne ikke lese det bildet. Send et skjermbilde til snarveien."
+  },
+  "909fae6f5b46b2f3ac41": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Check",
+    "translation": "Sjakk"
+  },
+  "912113e1b96740a5a48d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Standard Board",
+    "translation": "Standardbrett"
+  },
+  "91abea317998f7502dd8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "depth not reported yet",
+    "translation": "dybde ikke rapportert ennå"
+  },
+  "91d804d27d00db4c17e1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Assumes castling is still allowed.",
+    "translation": "Analysen forutsetter at rokade fortsatt er tillatt."
+  },
+  "928e1d60f399462a63b1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Run with Back Tap",
+    "translation": "Løp med Back Tap"
+  },
+  "92aa806b22330a936028": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Black queen",
+    "translation": "Svart dronning"
+  },
+  "92ba91841f0db6444af8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%.1f of %@",
+    "translation": "%1$.1f av %2$@"
+  },
+  "934c1900fec600cad798": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Tap a square to fix it. You can analyze once the problems below are fixed.",
+    "translation": "Trykk på en firkant for å fikse den. Du kan analysere når problemene nedenfor er løst."
+  },
+  "939f6f75e17a4853b8fd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "If Siri offers ChatGPT instead, try saying “Siri, run the shortcut Analyze my chess screenshot”. If it still does not run your shortcut, use one of the controls above. If Siri asks for a screenshot, check that you are running your saved shortcut and that both image inputs use the Screenshot variable from Take Screenshot.",
+    "translation": "Hvis Siri tilbyr ChatGPT i stedet, kan du prøve å si \"Siri, kjør snarveien Analyser skjermbildet for sjakken min\". Hvis den fortsatt ikke kjører snarveien, bruk en av kontrollene ovenfor. Hvis Siri ber om et skjermbilde, sjekk at du kjører den lagrede snarveien og at begge bildeinndataene bruker Screenshot-variabelen fra Take Screenshot."
+  },
+  "9421050e59edfc2bcb8b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Best value, about %@ a week",
+    "translation": "Best verdi, omtrent %1$@ i uken"
+  },
+  "9459d472b0c5506eaad0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Unlimited Best Moves",
+    "translation": "Ubegrenset beste trekk"
+  },
+  "947c52f09359a8f7cc17": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Could not reach the iPhone app. Check the connection and open Chess Best Next Move on iPhone once.",
+    "translation": "Kunne ikke nå iPhone-appen. Sjekk tilkoblingen og åpne Chess Best Next Move på iPhone én gang."
+  },
+  "954a58172de86aba72f8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "The chess engine did not start.",
+    "translation": "Sjakkmotoren startet ikke."
+  },
+  "95528a8cde698638c712": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "The board is small in your screenshot, about %lld pixels a square, which makes the pieces hard to read. A screenshot with the board larger reads better.",
+    "translation": "Brettet er lite i skjermbildet ditt, omtrent %1$lld piksler en firkant, noe som gjør brikkene vanskelige å lese. Et skjermbilde med brettet større leser bedre."
+  },
+  "95e9363ed7686175f07d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "The chess engine could not start.",
+    "translation": "Sjakkmotoren kunne ikke starte."
+  },
+  "961c3ad0961e5ad2dc8a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Invalid position: ",
+    "translation": "Ugyldig stilling: "
+  },
+  "96f42601047b145aabba": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Double tap to see the purchase options.",
+    "translation": "Dobbelttrykk for å se kjøpsalternativene."
+  },
+  "9743cc7d960f588c0f7c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Your board",
+    "translation": "Brettet ditt"
+  },
+  "978946309bfc24b9cfca": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Purchases restored.",
+    "translation": "Kjøp gjenopprettet."
+  },
+  "97be1605c9ca6064e0ff": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Best reply",
+    "translation": "Beste svar"
+  },
+  "97ef46163e9a6bf4be42": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Open Settings",
+    "translation": "Åpne Innstillinger"
+  },
+  "981598a7f7276138c432": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "After 7 days, your Apple Account is charged %@ per year unless you cancel at least 24 hours before the trial ends. Manage or cancel in Settings > Apple Account > Subscriptions.",
+    "translation": "Etter 7 dager belastes Apple-kontoen din %1$@ per år med mindre du kansellerer minst 24 timer før prøveperioden avsluttes. Administrer eller avbryt i Innstillinger > Apple-konto > Abonnementer."
+  },
+  "981b6537d90062639b33": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "More thinking found a better move. The quick result is still shown. Pro unlocks the improvement.",
+    "translation": "Mer tenkning fant et bedre trekk. Det raske resultatet vises fortsatt. Pro låser opp forbedringen."
+  },
+  "98b4e785361ece333132": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Create the shortcut",
+    "translation": "Lag snarveien"
+  },
+  "98ccfd32dfc9ef54626b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Get the best move from ${applicationName}",
+    "translation": "Få det beste trekket fra ${applicationName}"
+  },
+  "9a55ff7a921ff515efb7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Free Analyses",
+    "translation": "Gratis analyser"
+  },
+  "9b1a3c68e73fd4b17192": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "The analysis is still running in Chess Best Next Move.",
+    "translation": "Analysen kjører fortsatt i Chess Best Next Move."
+  },
+  "9b362ab8b1ca3fc9f8f6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%1$@ from %2$@",
+    "translation": "%1$@ fra %2$@"
+  },
+  "9b3e6a5792164172a913": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "one": "%1$lld gratis analyse igjen av %2$lld",
+      "other": "%1$lld gratis analyser igjen av %2$lld"
+    },
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%1$lld of %2$lld free analyses left",
+    "translation": "%1$lld gratis analyser igjen av %2$lld"
+  },
+  "9b416ce17873386e99b5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "About",
+    "translation": "Om"
+  },
+  "9c2646b2ed7985ee9ab9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Continue: %@ once",
+    "translation": "Fortsett: %1$@ én gang"
+  },
+  "9c3374e8eb4fa79c5ea4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Engine",
+    "translation": "Motor"
+  },
+  "9c55c0d8512760820bf3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Longer think times find deeper moves. Re-running a board with another think time is free.",
+    "translation": "Lengre tenketider finner dypere trekk. Å kjøre et styre på nytt med en annen tror tid er gratis."
+  },
+  "9c5a8dbbc95fc9d576af": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Training Data and License",
+    "translation": "Treningsdata og lisens"
+  },
+  "9c8d8f9368b064f05143": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Discard changes?",
+    "translation": "Vil du forkaste endringer?"
+  },
+  "9c96ee7b8891330a88ee": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Waiting for purchase approval. The analysis starts when it is approved.",
+    "translation": "Venter på kjøpsgodkjenning. Analysen starter når den er godkjent."
+  },
+  "9d70cda159108bfc4849": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Black pawn",
+    "translation": "Svart bonde"
+  },
+  "9da24b77ca0b41632bf2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Their move is a guess from the engine's own line. This answer holds only if they play it.",
+    "translation": "Trekningen deres er en gjetning fra motorens egen linje. Dette svaret gjelder bare hvis de spiller det."
+  },
+  "9da44f04484df27ce333": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%@, none left",
+    "translation": "%1$@, ingen igjen"
+  },
+  "9dbc0788f34f50fa78a7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Something in your screenshot covers the marked squares, such as a banner, a card or a menu.",
+    "translation": "Noe i skjermbildet ditt dekker de merkede rutene, for eksempel et banner, et kort eller en meny."
+  },
+  "9e1ebd87b738808636de": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "The app reads the board and finds the best move.",
+    "translation": "Appen leser tavlen og finner det beste trekket."
+  },
+  "9e780715634c3939a922": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Think Longer: %@",
+    "translation": "Søk lenger: %1$@"
+  },
+  "9eeb44a68fb0da0bdb2a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Switch to yearly: %@/year",
+    "translation": "Bytt til årlig: %1$@ /år"
+  },
+  "9efe4741cc7a1bb0a6ba": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Troubleshooting",
+    "translation": "Feilsøking"
+  },
+  "9f3de5998533211e1319": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "15 analyses that never expire",
+    "translation": "15 analyser som aldri utløper"
+  },
+  "a094f3ba8e223226d6ed": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Their likely move",
+    "translation": "Deres sannsynlige trekk"
+  },
+  "a0c61be8e2b0c85387bc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Edit position",
+    "translation": "Rediger posisjon"
+  },
+  "a105ea1685297b8088e3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Analyze on Open",
+    "translation": "Analyser ved åpning"
+  },
+  "a15ecb28c2864404d4cf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "The chess engine stopped unexpectedly.",
+    "translation": "Sjakkmotoren stoppet uventet."
+  },
+  "a17dbcf65dc84988ad01": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Discard",
+    "translation": "Kast"
+  },
+  "a1b515dfdaa69b9bb5cd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Your subscriptions opened in the App Store.",
+    "translation": "Abonnementene dine åpnet i App Store."
+  },
+  "a265db5838f08c669aa4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Opens the saved result without starting a new search.",
+    "translation": "Åpner det lagrede resultatet uten å starte et nytt søk."
+  },
+  "a2960b9ff94d3fe45185": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Free",
+    "translation": "Gratis"
+  },
+  "a2c2ba0d198cc83e3a6e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": ", if they play ",
+    "translation": ", hvis de spiller "
+  },
+  "a2c3126b61c8afd29a5b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Choose from Photos",
+    "translation": "Velg fra Bilder"
+  },
+  "a39dbad0ea5e98a95cf9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Think longer: 10 s",
+    "translation": "Tenk lenger: 10 s"
+  },
+  "a3eba77f151a7836f040": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Try Again",
+    "translation": "Prøv igjen"
+  },
+  "a5b36aede10d2667dc0f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "King",
+    "translation": "Konge"
+  },
+  "a665846ee616ee6cfe46": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Two arrows. Their likely move first: %1$@. Then your best reply, which holds only if they play it: %2$@.",
+    "translation": "To piler. Deres sannsynlige trekk først: %1$@. Så ditt beste svar, som bare gjelder hvis de spiller det: %2$@."
+  },
+  "a66fdafdb4af4ecad163": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "When you open the Watch app, analyze your latest iPhone screenshot. New positions use one analysis or Pro access. Saved results are reused without another analysis.",
+    "translation": "Når du åpner Watch-appen, analyser det siste iPhone-skjermbildet ditt. Nye stillinger bruker én analyse eller Pro-tilgang. Lagrede resultater gjenbrukes uten ny analyse."
+  },
+  "a72331674cc7698afc46": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Edited",
+    "translation": "Redigert"
+  },
+  "a73e187a0f797cb5423b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Search moves or positions",
+    "translation": "Søk trekk eller posisjoner"
+  },
+  "a745d75f624a87d78e2a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Longest Search",
+    "translation": "Lengste søk"
+  },
+  "a7eaadbcd22646ad6ffd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Keychain %1$@ failed with status %2$d (%3$@)",
+    "translation": "Nøkkelring %1$@ mislyktes med status %2$d ( %3$@ )"
+  },
+  "a837f5e7924d9ca39ea4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "When you open the app, look for a new chess screenshot and analyze it automatically. Requires Full Access to Photos. Individual analyses are used only after you tap Analyze.",
+    "translation": "Når du åpner appen, se etter et nytt sjakkskjermbilde og analyser det automatisk. Krever full tilgang til bilder. Individuelle analyser brukes bare etter at du trykker på Analyser."
+  },
+  "a8c250f71ea2c6a16434": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Nothing changed: the stored analyses could not be read.",
+    "translation": "Ingenting endret seg: de lagrede analysene kunne ikke leses."
+  },
+  "a971baf40a9f840f561d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Shows fewer moves",
+    "translation": "Viser færre trekk"
+  },
+  "a9e1e0f5322889310fe7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Open screenshot analysis on your Watch.",
+    "translation": "Åpne skjermbildeanalyse på klokken din."
+  },
+  "aa8e4d22a630fafd9a7a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Checkmate",
+    "translation": "Sjakkmatt"
+  },
+  "aaead9d7cd525402b68c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Classic Green",
+    "translation": "Klassisk grønn"
+  },
+  "ab3500ca75a622bd6216": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%1$lld%2$@days ago",
+    "translation": "%1$lld %2$@ dager siden"
+  },
+  "ab3a9011928e21529d82": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Pro, lifetime",
+    "translation": "Pro Livstid"
+  },
+  "ab3e0b7ab147a4fb75be": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "That was your last free analysis.",
+    "translation": "Det var din siste gratis analyse."
+  },
+  "ab78367e1fadefd53594": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%1$@, %2$@ per %3$@. %4$@",
+    "translation": "%1$@, %2$@ per %3$@. %4$@"
+  },
+  "ab9d92769c80eccdad01": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "How to Take a Screenshot",
+    "translation": "Hvordan ta et skjermbilde"
+  },
+  "ac188e469c563badc4b2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Not evaluated yet",
+    "translation": "Ikke evaluert ennå"
+  },
+  "ac9f60d2888961121261": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Stockfish Neural Network",
+    "translation": "Stockfish Neural Network"
+  },
+  "acc13c5ed87a9cbdc06b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Evaluation",
+    "translation": "Evaluering"
+  },
+  "acd23dcc21df7ecd69c7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Licenses",
+    "translation": "Lisenser"
+  },
+  "ace1520e0d39b009e597": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Use the name reported by Get Current App, which may differ from the App Store title. To check it, temporarily add Show Result with the current app’s Name after Get Current App, then run it with the Action button while your board app is visible. Remove Show Result after checking. Test the finished shortcut with your board app visible and again in another app. Running it from the shortcut editor checks Shortcuts instead of your board app.",
+    "translation": "Bruk navnet rapportert av Get Current App, som kan avvike fra App Store-tittelen. For å sjekke det, legg midlertidig til Vis resultat med den gjeldende appens navn etter Hent gjeldende app, og kjør den med handlingsknappen mens tavleappen din er synlig. Fjern Vis resultat etter kontroll. Test den ferdige snarveien med brettappen din synlig og igjen i en annen app. Når du kjører den fra snarveisredigereren, sjekkes snarveier i stedet for tavleappen din."
+  },
+  "ad0dca3d3ce2fa7ddfe0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%lld days ago",
+    "translation": "%1$lld dager siden"
+  },
+  "ad3c3e9b53e744260661": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Tap to start or stop the repeating move animation.",
+    "translation": "Trykk for å starte eller stoppe den gjentatte bevegelsesanimasjonen."
+  },
+  "adc598f9e585613296c1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "year",
+    "translation": "år"
+  },
+  "adde2435cdd5eb6a0773": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Privacy Policy",
+    "translation": "Personvernerklæring"
+  },
+  "ae2b728f8e8445ab95ee": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Rook",
+    "translation": "Tårn"
+  },
+  "ae500eff6c2e9a03b7ad": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Take Photo",
+    "translation": "Ta bilde"
+  },
+  "aec9c15441247fed8fd6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "The iPhone app is busy. Leave Chess Best Next Move on iPhone, then try again.",
+    "translation": "iPhone-appen er opptatt. La Chess Best Next Move være på iPhone, og prøv igjen."
+  },
+  "af0a2f11226d747cbacf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "This didn't use a free analysis.",
+    "translation": "Dette brukte ikke en gratis analyse."
+  },
+  "af972a5193874f4370ab": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Without Pro the longer search still runs, stops at %@, and says when it finds a better move. What you choose here is saved for when you get Pro.",
+    "translation": "Uten Pro kjører det lengre søket fortsatt, stopper ved %1$@ og sier når det finner et bedre trekk. Det du velger her lagres til når du får Pro."
+  },
+  "afa06d6753ccb6cfea3c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Opens purchase options",
+    "translation": "Åpner kjøpsalternativer"
+  },
+  "b00af019473cdb95c123": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "The move repeats. Tap to return to the result.",
+    "translation": "Bevegelsen gjentas. Trykk for å gå tilbake til resultatet."
+  },
+  "b0195811fc38ee9f929e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Changes in this app",
+    "translation": "Endringer i denne appen"
+  },
+  "b0336f0645d90184847a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Castles kingside",
+    "translation": "Kort rokade"
+  },
+  "b155a28ac6f029fb6e7c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "No Screenshot Found",
+    "translation": "Fant ikke noe skjermbilde"
+  },
+  "b166d382e19c6badd884": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Keep the chess position on screen, then quickly tap the back of your iPhone two or three times, matching your setting. You do not need to open Control Center or add a three-second wait.",
+    "translation": "Hold sjakkposisjonen på skjermen, og trykk deretter raskt på baksiden av iPhone to eller tre ganger, i samsvar med innstillingen din. Du trenger ikke å åpne kontrollsenteret eller legge til tre sekunders ventetid."
+  },
+  "b1673e38ed8243d7ed5b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%1$@, plus %2$@",
+    "translation": "%1$@, pluss %2$@"
+  },
+  "b1cabfbc0168a110e6bb": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "one": "%1$lld år",
+      "other": "%1$lld år"
+    },
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%lld years",
+    "translation": "%1$lld år"
+  },
+  "b2882b47d84f37eb1630": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Set Up the Position by Hand",
+    "translation": "Sett opp posisjonen for hånd"
+  },
+  "b2c6ef07f853d793100a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Arms it: then every square you tap gets it",
+    "translation": "Bevæpner den: så får hver rute du trykker på den"
+  },
+  "b32b286a1187f3b038dc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%1$@, %2$lld of %3$lld left",
+    "translation": "%1$@, %2$lld av %3$lld venstre"
+  },
+  "b3fc6b71331f9bb46562": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Undo",
+    "translation": "Angre"
+  },
+  "b471e33644a8abfc7a9f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "No legal moves: it's checkmate.",
+    "translation": "Ingen lovlige trekk. Sjakkmatt."
+  },
+  "b4864aef5a4d974950ae": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "New screenshot",
+    "translation": "Nytt skjermbilde"
+  },
+  "b4ceb317eeb8d6bc3df5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Pro, yearly",
+    "translation": "Pro Årlig"
+  },
+  "b5f6556910a08b38ac41": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Stopped when the app went to the background. Run it again for the full think time.",
+    "translation": "Stoppet da appen gikk i bakgrunnen. Kjør den igjen for full tenketid."
+  },
+  "b61106566308373f8ec3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "None yet",
+    "translation": "Ingen ennå"
+  },
+  "b62594f5b58d9b8afc6b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%1$lld of %2$lld free analyses left, plus %3$@.",
+    "translation": "%1$lld av %2$lld gratis analyser igjen, pluss %3$@."
+  },
+  "b656924b03dc5f4fa78d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Back Tap lets you run a shortcut by quickly tapping the back of your iPhone with your finger two or three times. It is a gesture on the back of the phone, not a button on the screen.",
+    "translation": "Back Tap lar deg kjøre en snarvei ved å trykke raskt på baksiden av iPhone med fingeren to eller tre ganger. Det er en gest på baksiden av telefonen, ikke en knapp på skjermen."
+  },
+  "b6723e8e7153f782f191": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%1$@ takes %2$@ on %3$@ and moves to %4$@, en passant",
+    "translation": "%1$@ slår %2$@ på %3$@ og går til %4$@, en passant"
+  },
+  "b6c66c4869cf001e6066": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Shows the whole line",
+    "translation": "Viser hele linjen"
+  },
+  "b7b5eb5f9e51152440f8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "You can still set up the position by hand and analyze it.",
+    "translation": "Du kan fortsatt sette opp posisjonen for hånd og analysere den."
+  },
+  "b7b93905479d667c7621": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "The analysis was canceled.",
+    "translation": "Analysen ble kansellert."
+  },
+  "b843d9ce8392dd9b65d0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Start Free Trial",
+    "translation": "Start gratis prøveversjon"
+  },
+  "b8c7d4197ddc1b726a76": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "each %@",
+    "translation": "hver %1$@"
+  },
+  "b97bdedcb6d5fded120f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Show Better Move",
+    "translation": "Vis Better Move"
+  },
+  "b994f52449076e53aedb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%lld seconds ago",
+    "translation": "%1$lld sekunder siden"
+  },
+  "b9b3ebb2a6abcc2b3c03": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "bottom",
+    "translation": "bunn"
+  },
+  "ba54df2eb5218e3a5d48": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "bishop",
+    "translation": "løper"
+  },
+  "ba5f35e98c8af991665b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Couldn't open your latest screenshot. Try Photos instead.",
+    "translation": "Kunne ikke åpne det siste skjermbildet ditt. Prøv Bilder i stedet."
+  },
+  "ba9524a075f7823ae3e2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "New chess screenshot found. Tap Analyze to continue. Individual analyses are used only after you tap.",
+    "translation": "Nytt skjermbilde for sjakk funnet. Trykk på Analyser for å fortsette. Individuelle analyser brukes bare etter at du trykker."
+  },
+  "bc12bdfca63cb6bf4358": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Try Again",
+    "translation": "Prøv igjen"
+  },
+  "bc33f7c195058e337012": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Yearly",
+    "translation": "Årlig"
+  },
+  "bc74d52136e61330dc17": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%lld minutes ago",
+    "translation": "%1$lld minutter siden"
+  },
+  "bc92a4b71fdf2bd27d58": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Tap squares to place %@",
+    "translation": "Trykk på rutene for å plassere %1$@"
+  },
+  "bcb2b478013fbe0de671": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Flip board",
+    "translation": "Snu brettet"
+  },
+  "bd27d75311ebe85fa349": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "On an iPhone with a Home button, press the side button and the Home button at the same time.",
+    "translation": "På en iPhone med Hjem-knapp trykker du på sideknappen og Hjem-knappen samtidig."
+  },
+  "bd33623895d3718a6086": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Come back here.",
+    "translation": "Kom tilbake hit."
+  },
+  "bd399341b1ccd0cf5342": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "15 Analyses",
+    "translation": "15 analyser"
+  },
+  "bddf56c6be7dbafbbacd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Add “Find Best Move” from Chess Best Next Move. Tap its Screenshot input, choose Select Variable, and select the output of Take Screenshot. It should read “Find the best move in Screenshot”, with Screenshot shown as a variable token with the screenshot icon, like the input in Save to Photo Album. A pale Screenshot placeholder is not a connected image. Do not type the word Screenshot or leave the input set to Ask Each Time. The app receives this image directly, without looking it up in Photos.",
+    "translation": "Legg til \"Finn beste trekk\" fra Chess Best Next Move. Trykk på skjermbildeinngangen, velg Velg variabel, og velg utdata fra Ta skjermbilde. Det skal stå \"Finn det beste trekket i skjermbilde\", med skjermbilde vist som et variabelt token med skjermbildeikonet, som inngangen i Lagre til fotoalbum. En blek skjermbildeplassholder er ikke et tilkoblet bilde. Ikke skriv ordet Skjermbilde eller la inndata stilles inn på Spør hver gang. Appen mottar dette bildet direkte, uten å slå det opp i Bilder."
+  },
+  "bdeb37d13704a9213f4b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "The pawn on %@ can't stand on the back rank.",
+    "translation": "Bonden på %1$@ kan ikke stå på bakerste rang."
+  },
+  "bed787f84e05bb36228a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Choose a screenshot from Photos.",
+    "translation": "Velg et skjermbilde fra Bilder."
+  },
+  "bf24a220f2beab4eca7a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Best move so far: ",
+    "translation": "Beste trekk så langt: "
+  },
+  "bf4cf391452ff391634f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Lifetime",
+    "translation": "Levetid"
+  },
+  "bf57ac94f3c721537f33": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "The payment went through, but the analyses couldn't be added yet. They are added the next time you open the app.",
+    "translation": "Betalingen gikk gjennom, men analysene kunne ikke legges til ennå. De legges til neste gang du åpner appen."
+  },
+  "bf62c09c51d76ad963fd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Typefaces",
+    "translation": "Skrifttyper"
+  },
+  "bf73ec2ed0246c725147": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "The whole board must be visible.",
+    "translation": "Hele brettet skal være synlig."
+  },
+  "c0b21a1b11bdff761d7c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Default Think Time",
+    "translation": "Standard tenketid"
+  },
+  "c11bdc89be60d8487b51": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "No previous purchases found.",
+    "translation": "Ingen tidligere kjøp funnet."
+  },
+  "c15d40f71f35d8603532": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%1$@, %2$lld left",
+    "translation": "%1$@, %2$lld venstre"
+  },
+  "c1ae1274933d7443b024": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "These controls are in TestFlight builds and never in an App Store build. They grant analyses, never Pro: Pro comes from a purchase, which costs nothing in the TestFlight sandbox.",
+    "translation": "Disse kontrollene er i TestFlight-bygg og aldri i en App Store-bygg. De gir analyser, aldri Pro: Pro kommer fra et kjøp, som ikke koster noe i TestFlight-sandkassen."
+  },
+  "c1ce37fd19571d60c7ae": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Analyzing on iPhone…",
+    "translation": "Analyserer på iPhone …"
+  },
+  "c35f12c4a2f33312cb50": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Your yearly subscription is still active",
+    "translation": "Årsabonnementet ditt er fortsatt aktivt"
+  },
+  "c387cfce614b01daab24": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Open Chess Best Next Move to see the best move.",
+    "translation": "Åpne Chess Best Next Move for å se det beste trekket."
+  },
+  "c3f254b58f195e20f9cf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Reset to recognized",
+    "translation": "Tilbakestill til gjenkjent"
+  },
+  "c44dab0aea47b3f177f4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Fix the problems listed above first",
+    "translation": "Løs problemene oppført ovenfor først"
+  },
+  "c4a56e0ea8b74af1ded0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Line",
+    "translation": "Linje"
+  },
+  "c4d55f91f28b25ac8503": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Knight to f6",
+    "translation": "Springer til f6"
+  },
+  "c54996e63716961c3bec": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%@, checkmate",
+    "translation": "%1$@, sjakkmatt"
+  },
+  "c56cbd29da31e662ae11": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "pawn",
+    "translation": "bonde"
+  },
+  "c5b2aa0e828e1a3a9b90": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Restoring...",
+    "translation": "Gjenoppretter..."
+  },
+  "c5f4a36f673c34fdd619": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Take a screenshot of the position: press the side button and the Home button together.",
+    "translation": "Ta et skjermbilde av posisjonen: trykk sideknappen og Hjem-knappen sammen."
+  },
+  "c629d3d12e6b7cfec1ca": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Check Position",
+    "translation": "Kontroller stillingen"
+  },
+  "c692561f04f48391ef19": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Run Again: %@",
+    "translation": "Kjør igjen: %1$@"
+  },
+  "c70520fbb95d0976c4d6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Couldn't open this screenshot. Try again, or use Choose from Photos on the start screen.",
+    "translation": "Kunne ikke åpne dette skjermbildet. Prøv igjen, eller bruk Velg fra bilder på startskjermen."
+  },
+  "c71a21cd5495c30c8238": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Turns the board around and analyzes again.",
+    "translation": "Snuer brettet og analyserer igjen."
+  },
+  "c74f209188178832127e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "1%@day ago",
+    "translation": "1 %1$@ dag siden"
+  },
+  "c7f01441a336513ef483": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "The chess engine's neural network is missing from the app.",
+    "translation": "Sjakkmotorens nevrale nettverk mangler i appen."
+  },
+  "c9659dffbae58ec49868": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "One-Step Shortcut",
+    "translation": "Ett-trinns snarvei"
+  },
+  "c99df402a1f78bf033f0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Compare with Your Screenshot",
+    "translation": "Sammenlign med skjermbildet ditt"
+  },
+  "ca45c5be79c65d1ec084": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Chess Engine",
+    "translation": "Sjakkmotor"
+  },
+  "caf47f6242e3eab33378": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Stalemate",
+    "translation": "Patt"
+  },
+  "cb24b0c9a7102d9d8235": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Open Chess Best Next Move and analyze your latest saved screenshot.",
+    "translation": "Åpne Chess Best Next Move og analyser det siste lagrede skjermbildet ditt."
+  },
+  "cb818ec90b391252d98c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Chess Best Next Move, Copyright (C) 2026 Motomatic LLC",
+    "translation": "Chess Best Next Move, Copyright (C) 2026 Motomatic LLC"
+  },
+  "cbf240dce89ba6223c75": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Switches the side to move",
+    "translation": "Bytter side for å bevege seg"
+  },
+  "cc62bddd9cda7794eec7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Plan",
+    "translation": "Plan"
+  },
+  "cc6f7fcffaef3f0767af": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%@ are kept, and you can spend them if Pro ends.",
+    "translation": "%1$@ beholdes, og du kan bruke dem hvis Pro slutter."
+  },
+  "ce0e23b6ec1c52d32846": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "No screenshot was found in your iPhone photo library. Take a screenshot, then tap Analyze again.",
+    "translation": "Ingen skjermdump ble funnet i iPhone-bildebiblioteket ditt. Ta et skjermbilde, og trykk deretter på Analyser igjen."
+  },
+  "ce9976b2455cdbbf1b4b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "One-time payment. No renewal.",
+    "translation": "Engangsbetaling. Ingen fornyelse."
+  },
+  "cf05f14d49f7c223d607": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Best move: ",
+    "translation": "Beste trekk: "
+  },
+  "cf0998b5f5f4c68ffcbc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Take a new screenshot on iPhone first.",
+    "translation": "Ta et nytt skjermbilde på iPhone først."
+  },
+  "cf119788804288753a44": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": ", not sure",
+    "translation": ", ikke sikker"
+  },
+  "cf217128eb5b3fdf6b2b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Their move",
+    "translation": "Trekningen deres"
+  },
+  "cf2ab26f35bbea370d30": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Allow Full Access in Settings",
+    "translation": "Gi full tilgang i Innstillinger"
+  },
+  "cf56d85cb6c1a8735408": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Black to move",
+    "translation": "Svart i trekket"
+  },
+  "d025bf04c27d7b110648": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Start Position",
+    "translation": "Startstilling"
+  },
+  "d0527405a038825ab3d4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "History could not be read. The saved file has been kept. Clear History to start again.",
+    "translation": "Historien kunne ikke leses. Den lagrede filen har blitt beholdt. Tøm loggen for å starte på nytt."
+  },
+  "d0d22f8f53d1d85313d4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Compare with Your Photo",
+    "translation": "Sammenlign med ditt bilde"
+  },
+  "d0df18c25448324ffe56": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Continue: %1$@ / %2$@",
+    "translation": "Fortsett: %1$@ / %2$@"
+  },
+  "d0e62292494c3da51c8f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "1 minute ago",
+    "translation": "1 minutt siden"
+  },
+  "d0f811b988ccf3b52309": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Choose your screenshot",
+    "translation": "Velg skjermbildet ditt"
+  },
+  "d1128ff2e1ec462d48b3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Take a screenshot, save it, and find the best move from Control Center, the Action button, or Back Tap.",
+    "translation": "Ta et skjermbilde, lagre det og finn det beste trekket fra kontrollsenteret, handlingsknappen eller Tilbaketrykk."
+  },
+  "d13aeb1fa75cf36814fa": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Add “Save to Photo Album”. Choose Recents as the album. For its input, select the Screenshot variable produced by Take Screenshot. This saves a copy to Photos; Take Screenshot alone does not save one.",
+    "translation": "Legg til \"Lagre i fotoalbum\". Velg Nylig som album. For input, velg Screenshot-variabelen produsert av Take Screenshot. Dette lagrer en kopi til Bilder; Ta skjermbilde alene lagrer ikke en."
+  },
+  "d2455cac5dfb201414c6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%@ to move",
+    "translation": "%1$@ i trekket"
+  },
+  "d257928b89a64e912a3f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "New screenshot, taken %1$@. %2$@ is at the %3$@ of the screen.",
+    "translation": "Nytt skjermbilde, tatt %1$@. %2$@ er ved %3$@ på skjermen."
+  },
+  "d28afeceb111a6cc7991": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Two arrows so far. Their likely move first: %1$@. Then your best reply, which holds only if they play it: %2$@.",
+    "translation": "To piler så langt. Deres sannsynlige trekk først: %1$@. Så ditt beste svar, som bare gjelder hvis de spiller det: %2$@."
+  },
+  "d2e2694f422e616d2610": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "You've used your first %lld analyses.",
+    "translation": "Du har brukt dine første %1$lld -analyser."
+  },
+  "d2f53d1981ac1460b08d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Think",
+    "translation": "Synes"
+  },
+  "d30b0c23d181ee222997": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%lld Squares Need a Look",
+    "translation": "%1$lld Firkanter trenger en titt"
+  },
+  "d34b6a5e25fa6c4b8960": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Unlimited analyses, billed weekly",
+    "translation": "Ubegrensede analyser, faktureres ukentlig"
+  },
+  "d3707a2a2e1e511e4383": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Only in your board app",
+    "translation": "Bare i tavleappen din"
+  },
+  "d391207f3e96047bbecb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Fix %@",
+    "translation": "Fiks %1$@"
+  },
+  "d3edc7c6b17e60085c36": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%@ has more queens, rooks, bishops or knights than its missing pawns could have promoted to.",
+    "translation": "%1$@ har flere dronninger, tårn, biskoper eller riddere enn de manglende bønderne kunne ha forfremmet til."
+  },
+  "d4c951990a067fb4f21f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "1 minute",
+    "translation": "1 minutt"
+  },
+  "d5b98d1dcbc95b2b0002": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%@ is checkmated.",
+    "translation": "%1$@ er sjakkmatt."
+  },
+  "d5d2bc1e507978500d7c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "One payment. Not a subscription.",
+    "translation": "Én betaling. Ikke et abonnement."
+  },
+  "d5f6095a4985398a57ad": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Your last 500 positions and results are saved only on this device. Original screenshots are not saved. Deleting history does not restore spent analyses.",
+    "translation": "Dine siste 500 posisjoner og resultater lagres kun på denne enheten. Originale skjermbilder lagres ikke. Sletting av historikk gjenoppretter ikke brukte analyser."
+  },
+  "d6083f8052ed2dac745a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Set Up the One-Step Shortcut",
+    "translation": "Sett opp ett-trinns snarveien"
+  },
+  "d63489f6889b742e26b7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "The Action button is a physical button on the left side of supported iPhones, above the volume buttons. It replaces the Ring/Silent switch and can run a shortcut when you press and hold it. If your iPhone has a Ring/Silent switch instead, use Back Tap or another option.",
+    "translation": "Handlingsknappen er en fysisk knapp på venstre side av støttede iPhones, over volumknappene. Den erstatter Ring/Silent-bryteren og kan kjøre en snarvei når du trykker og holder den. Hvis iPhone-en din har en ringe-/lydløs-bryter i stedet, bruk Back Tap eller et annet alternativ."
+  },
+  "d6495a57c7ebe72c0c1a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Stop",
+    "translation": "Stoppe"
+  },
+  "d677602289a626246a1a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "By default, the board and pieces match each screenshot. Without a screenshot, they use the Classic Green style. Choose Classic Green or Standard Board to always use that style instead.",
+    "translation": "Som standard samsvarer brettet og brikkene med hvert skjermbilde. Uten et skjermbilde bruker de klassisk grønn stil. Velg Classic Green eller Standard Board for alltid å bruke den stilen i stedet."
+  },
+  "d67eeb70cb36cb44cda7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Latest screenshot",
+    "translation": "Siste skjermbilde"
+  },
+  "d70ac59e47e56c1addd2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Tap a marked square to fix it, or analyze as recognized.",
+    "translation": "Trykk på en markert firkant for å fikse den, eller analyser som gjenkjent."
+  },
+  "d79e3c4d75439386aede": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Screenshots",
+    "translation": "Skjermbilder"
+  },
+  "d7e69d5fde2ffff73c27": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "This board has colored squares that do not add up to a move, so the last move could not be read. Check the side to move.",
+    "translation": "Dette brettet har fargede firkanter som ikke utgjør et trekk, så det siste trekket kunne ikke leses. Sjekk siden for å flytte."
+  },
+  "d811ee014378dcf0784b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Take a chess screenshot, then open this app. Analysis starts automatically with unlimited access; otherwise, tap Analyze when asked.",
+    "translation": "Ta et sjakkskjermbilde, og åpne deretter denne appen. Analyse starter automatisk med ubegrenset tilgang; ellers trykker du på Analyser når du blir spurt."
+  },
+  "d85037b742734e1a64a0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Checkmate",
+    "translation": "Sjakkmatt"
+  },
+  "d8922d6556481e6ec2fc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Couldn't load purchase options.",
+    "translation": "Kunne ikke laste inn kjøpsalternativer."
+  },
+  "d8e9380a825ed6c4f8cf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Home and Lock Screen widgets",
+    "translation": "Home- og låseskjermwidgeter"
+  },
+  "d9a43d005864ec0190ce": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Stalemate",
+    "translation": "Patt"
+  },
+  "db1660a24ce7dafda93f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Analyze",
+    "translation": "Analyser"
+  },
+  "db4c999b99830a8e3a37": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%@ has more than 16 pieces.",
+    "translation": "%1$@ har mer enn 16 stykker."
+  },
+  "dba6a7d0fda4eb0f03bd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Black rook",
+    "translation": "Svart tårn"
+  },
+  "dbd7ee39720af424a22e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Swipe up or down to change the piece. Double tap to select it for the palette.",
+    "translation": "Sveip opp eller ned for å endre stykket. Dobbelttrykk for å velge den for paletten."
+  },
+  "dd60aea6c2d9fafd5354": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Stockfish — ",
+    "translation": "Tørrfisk — "
+  },
+  "ddc680fb1fcd987d2970": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "The engine keeps searching the same board after the first move appears.",
+    "translation": "Motoren fortsetter å søke på samme brettet etter at det første trekket dukker opp."
+  },
+  "dea0b9cf923466b9b590": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Ready to Analyze",
+    "translation": "Klar til å analysere"
+  },
+  "ded9584866966b8e185a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "No Saved Analyses",
+    "translation": "Ingen lagrede analyser"
+  },
+  "dee3ca0f80485f21bb12": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Pawn",
+    "translation": "Bonde"
+  },
+  "df104219e21ad039f896": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Take a screenshot, save it to Photos, and analyze it with one shortcut.",
+    "translation": "Ta et skjermbilde, lagre det i Bilder, og analyser det med én snarvei."
+  },
+  "df1eef77e201fa39c343": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "queen",
+    "translation": "dronning"
+  },
+  "df90399987f65b2ee2af": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%@ of the three that come with the app",
+    "translation": "%1$@ av de tre som følger med appen"
+  },
+  "e06a6a0ce46571dfbea1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Unlimited analyses, billed yearly",
+    "translation": "Ubegrensede analyser, faktureres årlig"
+  },
+  "e0a41bca7bc6a1d87a52": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Most chess sites do not allow engine help in games you are playing.",
+    "translation": "De fleste sjakksider tillater ikke motorhjelp i spill du spiller."
+  },
+  "e0f3a238e95ab51001a3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Uses your latest iPhone screenshot.",
+    "translation": "Bruker siste skjermbilde fra iPhone."
+  },
+  "e1041f5bce845741990e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Move the board cursor left",
+    "translation": "Flytt tavlemarkøren til venstre"
+  },
+  "e1490b8842819c4b962b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Continue",
+    "translation": "Fortsette"
+  },
+  "e15a96028995fc1bc8e9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Run with the Action button",
+    "translation": "Kjør med handlingsknappen"
+  },
+  "e17f1b855686714bc12b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Black knight",
+    "translation": "Svart springer"
+  },
+  "e1fc61d27ebe5899c153": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Screenshot a position, then tap Use latest screenshot.",
+    "translation": "Skjermbilde en posisjon, og trykk deretter på Bruk siste skjermbilde."
+  },
+  "e287382e05cb4952e8af": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": " Other marked squares were hard to read.",
+    "translation": " Andre markerte ruter var vanskelige å lese."
+  },
+  "e2b757ff330302322765": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Best Move from Screenshot",
+    "translation": "Beste trekk fra skjermbildet"
+  },
+  "e2eb2f07795837bcbb54": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "pawn",
+    "translation": "bonde"
+  },
+  "e2f731493d190c16b57a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%1$lld of %2$lld",
+    "translation": "%1$lld av %2$lld"
+  },
+  "e3455804cebe1a4f0891": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "one": "%1$lld brett",
+      "other": "%1$lld brett"
+    },
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%lld boards",
+    "translation": "%1$lld brett"
+  },
+  "e445c6f18a49f84eab6d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Moving…",
+    "translation": "Flytter …"
+  },
+  "e4555aa78fc29ac842bd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Pro Weekly",
+    "translation": "Pro Ukentlig"
+  },
+  "e4f33ab47b4141f1e610": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Chess Best Next Move uses the camera to capture a chessboard for analysis on your device.",
+    "translation": "Chess Best Next Move bruker kameraet til å fange et sjakkbrett for analyse på enheten din."
+  },
+  "e58646d13a80d165c919": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Run with Siri",
+    "translation": "Løp med Siri"
+  },
+  "e59cf4c987982efd0947": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "+2.35  −1.20  M3",
+    "translation": "+2,35 −1,20 M3"
+  },
+  "e5c21247165c39983b03": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "That isn't an image.",
+    "translation": "Det er ikke et bilde."
+  },
+  "e6664b42ad9101a0cdee": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "A longer search still prefers this move.",
+    "translation": "Et lengre søk foretrekker fortsatt dette trekket."
+  },
+  "e716ab98fbe379faf996": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "A row a free user can read but not change.",
+    "translation": "En rad en gratis bruker kan lese, men ikke endre."
+  },
+  "e795b200998876359e94": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%1$@ added. %2$lld purchased now.",
+    "translation": "%1$@ lagt til. %2$lld kjøpt nå."
+  },
+  "e7eeecc28dfdc97a452c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Choose Another Screenshot",
+    "translation": "Velg et annet skjermbilde"
+  },
+  "e9883fc5680190638e5f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "After Move",
+    "translation": "Etter trekket"
+  },
+  "e99c4aa63377d0d59d54": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "The shortcut uses the same free analyses as the app. Board not found never uses one.",
+    "translation": "Snarveien bruker de samme gratis analysene som appen. Brettet ikke funnet bruker aldri en."
+  },
+  "ead5b1a70bc71388f873": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "You're offline. Connect to the internet to see purchase options.",
+    "translation": "Du er frakoblet. Koble til internett for å se kjøpsalternativer."
+  },
+  "eb416a033d2c639d2de1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "The purchase is waiting for approval. The analysis starts in Chess Best Next Move when it is approved.",
+    "translation": "Kjøpet venter på godkjenning. Analysen starter i Chess Best Next Move når den er godkjent."
+  },
+  "eb96926e0610bc0638ae": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "After Move",
+    "translation": "Etter trekket"
+  },
+  "ec4eebe8803eed5f87bf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Black",
+    "translation": "Svart"
+  },
+  "ec745537d66627b545f2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Paste",
+    "translation": "Lim inn"
+  },
+  "ecc65fca178a06bdde4a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Analysis failed. ",
+    "translation": "Analyse mislyktes. "
+  },
+  "edf1e96c2ca0f9e3c574": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": " The other marked squares were hard to read.",
+    "translation": " De andre markerte rutene var vanskelige å lese."
+  },
+  "ee087cba71b09594f6bf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Opening Chess Best Next Move",
+    "translation": "Åpning av Chess Best Next Move"
+  },
+  "ee319dc3b330501b374a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Stealth Mode",
+    "translation": "Menneskelige trekk"
+  },
+  "eef8340673b1d4365cc5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Manage Subscription",
+    "translation": "Administrer abonnement"
+  },
+  "ef06085810beb2d35264": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Purchases",
+    "translation": "Kjøp"
+  },
+  "ef61ce3e8944ecb20edd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Unlock Unlimited",
+    "translation": "Lås opp ubegrenset"
+  },
+  "f0826ec96d9e44a761a2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Drop to analyze",
+    "translation": "Slipp for å analysere"
+  },
+  "f0f0e633bd15a07013db": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Expand chessboard",
+    "translation": "Utvid sjakkbrettet"
+  },
+  "f1ef1715d942f72e1abe": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Source Code of the Version in This App",
+    "translation": "Kildekoden til versjonen i denne appen"
+  },
+  "f2588b0ada339a1671b5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Step %1$lld: %2$@",
+    "translation": "Trinn %1$lld: %2$@"
+  },
+  "f27f1e6ed774791bc639": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Switch to the Player at the Bottom",
+    "translation": "Bytt til spilleren nederst"
+  },
+  "f2d1a1e8e9c4f06348a0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Shows the board full screen. Tap again to return.",
+    "translation": "Viser brettet i full skjerm. Trykk igjen for å gå tilbake."
+  },
+  "f2dd0e37c1d1211e5b1d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Their likely move so far: %@.",
+    "translation": "Deres sannsynlige trekk så langt: %1$@."
+  },
+  "f3162f6f42f27dedba34": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Keep the chess position on screen and press and hold the Action button. You do not need to open Control Center or add a three-second wait. The button now runs this shortcut instead of its previous action.",
+    "translation": "Hold sjakkposisjonen på skjermen og trykk og hold nede handlingsknappen. Du trenger ikke å åpne kontrollsenteret eller legge til tre sekunders ventetid. Knappen kjører nå denne snarveien i stedet for den forrige handlingen."
+  },
+  "f3885976e6de5a315666": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%1$@: read as %2$@",
+    "translation": "%1$@: les som %2$@"
+  },
+  "f38d92940a9f54630697": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Board Style",
+    "translation": "Brettstil"
+  },
+  "f45dffd45c7cb6c39c54": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "See Options",
+    "translation": "Se Alternativer"
+  },
+  "f4d54f15444739ad54a6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Reset free analyses?",
+    "translation": "Tilbakestille gratis analyser?"
+  },
+  "f4fd75173d8a7fc8311e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Evaluation bar",
+    "translation": "Evalueringslinje"
+  },
+  "f50ce373ac095a75824c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Castles queenside",
+    "translation": "Lang rokade"
+  },
+  "f6923e9169ba2255d36f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Weekly",
+    "translation": "Ukentlig"
+  },
+  "f6ef16f1bbe248dead93": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Suggestions may be weaker. Turn off for Stockfish’s strongest choice. Stealth Mode does not guarantee avoiding detection.",
+    "translation": "Forslagene kan være svakere. Slå av for Stockfishs sterkeste valg. Menneskelige trekk garanterer ikke å unngå oppdagelse."
+  },
+  "f776e7e8f0a46e46c3d2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "White queen",
+    "translation": "Hvit dronning"
+  },
+  "f780f517f4f720559ff4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Black castles queenside",
+    "translation": "Svart gjør lang rokade"
+  },
+  "f8b99826b6ea8fdae70c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": " Something in your screenshot covers the other marked squares.",
+    "translation": " Noe i skjermbildet ditt dekker de andre markerte rutene."
+  },
+  "f94df632c7953eb8b752": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Checkmate.",
+    "translation": "Sjakkmatt."
+  },
+  "f9b4198941d36a32d73e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "king",
+    "translation": "konge"
+  },
+  "f9ce998d7ffca752a146": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "The person who approves purchases for your Apple Account needs to confirm it. Pro unlocks as soon as it's approved.",
+    "translation": "Personen som godkjenner kjøp for Apple-kontoen din må bekrefte det. Pro låser opp så snart den er godkjent."
+  },
+  "fa42cc05fdb500ea4cb1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "The light and dark squares are the other way round on this board. Some board themes look like that; so does a mirrored screenshot, and then the pieces sit on mirrored squares.",
+    "translation": "De lyse og mørke rutene er omvendt på dette brettet. Noen styretemaer ser slik ut; det samme gjør et speilvendt skjermbilde, og så sitter brikkene på speilvendte ruter."
+  },
+  "fa45f0288e119657242d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "This text is missing from the app. It is available at %@.",
+    "translation": "Denne teksten mangler i appen. Den er tilgjengelig på %1$@."
+  },
+  "fab1dcd2d1af3e7e9e56": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "a b c d e f g h",
+    "translation": "a b c d e f g h"
+  },
+  "fb4c0d1a1e65bb8821c2": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "one": "%1$lld analyse",
+      "other": "%1$lld analyser"
+    },
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%lld analyses",
+    "translation": "%1$lld analyser"
+  },
+  "fb924016c86869523093": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Boards Already Paid For",
+    "translation": "Styrer som allerede er betalt for"
+  },
+  "fbd268a25bdae97a2076": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "No legal moves: it's stalemate.",
+    "translation": "Ingen lovlige trekk. Patt."
+  },
+  "fc2642b22ec645a68b49": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Replaces the board on this screen.",
+    "translation": "Erstatter brettet på denne skjermen."
+  },
+  "fd0b77ff1a4781e67c30": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "%@ is ahead by 1 pawn",
+    "translation": "%1$@ er foran med 1 bonde"
+  },
+  "fdceecdbf50d36eabb35": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "New positions use one analysis or Pro access.",
+    "translation": "Nye stillinger bruker én analyse eller Pro-tilgang."
+  },
+  "fe5dec5d30fb5fe59c33": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Pieces",
+    "translation": "Brikker"
+  },
+  "ff58679170268d0c0c5f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Ready to analyze",
+    "translation": "Klar til å analysere"
+  },
+  "ffb44cbb1aee1f3ea122": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:56:49.987838+00:00",
+    "source": "Included",
+    "translation": "Inkludert"
+  }
+}

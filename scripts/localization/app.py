@@ -20,7 +20,7 @@ DATA = ROOT / 'localization'
 RESOURCES = ROOT / 'App/Resources'
 DEEPL_TARGETS = {'es':'ES','pt-BR':'PT-BR','fr':'FR','de':'DE','it':'IT','tr':'TR','es-419':'ES',
                  'da':'DA','id':'ID'}
-TARGETS = (*DEEPL_TARGETS, 'hi', 'fil', 'pl', 'nl', 'sv', 'el', 'ar', 'he', 'ro')
+TARGETS = (*DEEPL_TARGETS, 'hi', 'fil', 'pl', 'nl', 'sv', 'el', 'ar', 'he', 'ro', 'nb', 'fi', 'sk')
 CATALOGS = {name:RESOURCES/f'{name}.xcstrings' for name in ['Localizable','AppShortcuts','InfoPlist']}
 CATALOGS['WatchLocalizable'] = ROOT/'WatchApp/Resources/Localizable.xcstrings'
 PLACEHOLDER = re.compile(r'%(?:\d+\$)?[-+#0 ]*(?:\d+)?(?:\.\d+)?(?:ll|l|h|z)?[@diufgse]|\$\{[^}]+\}')

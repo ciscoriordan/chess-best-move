@@ -81,6 +81,17 @@
             ]
           }
         },
+        "fi": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Löydä paras liike ${applicationName} avulla",
+              "Löydä paras liike ${applicationName}",
+              "Hanki paras liike ${applicationName}",
+              "${applicationName} löydä paras liike"
+            ]
+          }
+        },
         "fil": {
           "stringSet": {
             "state": "translated",
@@ -147,6 +158,17 @@
             ]
           }
         },
+        "nb": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Finn det beste trekket med ${applicationName}",
+              "Finn det beste trekket i ${applicationName}",
+              "Få det beste trekket fra ${applicationName}",
+              "${applicationName} finne beste trekk"
+            ]
+          }
+        },
         "nl": {
           "stringSet": {
             "state": "translated",
@@ -188,6 +210,17 @@
               "Găsiți cea mai bună mișcare în ${applicationName}",
               "Obțineți cea mai bună mișcare de la ${applicationName}",
               "${applicationName} găsi cea mai bună mișcare"
+            ]
+          }
+        },
+        "sk": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Nájdite ten najlepší ťah so ${applicationName}",
+              "Nájdite najlepší pohyb v ${applicationName}",
+              "Získajte najlepší pohyb od ${applicationName}",
+              "${applicationName} nájdite najlepší ťah"
             ]
           }
         },
