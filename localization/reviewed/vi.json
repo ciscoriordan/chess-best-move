@@ -637,9 +637,9 @@
   },
   "25acdbba03e74422a3c3": {
     "origin": "Editorial pass on the locale draft",
-    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "reviewedAt": "2026-12-16T21:51:21.290936+00:00",
     "source": "Chess Best Next Move reads your most recent screenshot to find the chessboard in it. Analysis runs on your device. If you request it from your Apple Watch, a cropped result is sent to your paired Watch.",
-    "translation": "Cờ vua Best Next Move đọc ảnh chụp màn hình gần đây nhất của bạn để tìm bàn cờ trong đó. Phân tích chạy trên thiết bị của bạn. Nếu bạn yêu cầu điều đó từ Apple Watch, kết quả đã cắt sẽ được gửi đến Đồng hồ đã ghép nối của bạn."
+    "translation": "Chess Best Next Move đọc ảnh chụp màn hình mới nhất để tìm bàn cờ. Phân tích chạy trên thiết bị. Khi bạn yêu cầu từ Apple Watch, ứng dụng gửi phần ảnh kết quả đã cắt đến đồng hồ đã ghép đôi."
   },
   "261a382bd2ca0ea10bfb": {
     "origin": "Editorial pass on the locale draft",
@@ -3967,9 +3967,9 @@
   },
   "e4f33ab47b4141f1e610": {
     "origin": "Editorial pass on the locale draft",
-    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "reviewedAt": "2026-12-16T21:51:21.290936+00:00",
     "source": "Chess Best Next Move uses the camera to capture a chessboard for analysis on your device.",
-    "translation": "Cờ vua Best Next Move sử dụng camera để chụp bàn cờ để phân tích trên thiết bị của bạn."
+    "translation": "Chess Best Next Move dùng camera để chụp ảnh bàn cờ và phân tích ngay trên thiết bị."
   },
   "e58646d13a80d165c919": {
     "origin": "Editorial pass on the locale draft",

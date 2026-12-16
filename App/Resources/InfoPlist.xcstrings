@@ -151,7 +151,7 @@
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cờ vua Best Next Move sử dụng camera để chụp bàn cờ để phân tích trên thiết bị của bạn."
+            "value": "Chess Best Next Move dùng camera để chụp ảnh bàn cờ và phân tích ngay trên thiết bị."
           }
         }
       }
@@ -306,7 +306,7 @@
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cờ vua Best Next Move đọc ảnh chụp màn hình gần đây nhất của bạn để tìm bàn cờ trong đó. Phân tích chạy trên thiết bị của bạn. Nếu bạn yêu cầu điều đó từ Apple Watch, kết quả đã cắt sẽ được gửi đến Đồng hồ đã ghép nối của bạn."
+            "value": "Chess Best Next Move đọc ảnh chụp màn hình mới nhất để tìm bàn cờ. Phân tích chạy trên thiết bị. Khi bạn yêu cầu từ Apple Watch, ứng dụng gửi phần ảnh kết quả đã cắt đến đồng hồ đã ghép đôi."
           }
         }
       }
