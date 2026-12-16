@@ -12,6 +12,12 @@
             "value": "بعد النقلة"
           }
         },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Efter trækket"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -58,6 +64,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "चाल के बाद"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Setelah Langkah"
           }
         },
         "it": {
@@ -153,6 +165,12 @@
             "value": "انتهت مهلة التحليل"
           }
         },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyse timeout"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -201,6 +219,12 @@
             "value": "विश्लेषण की समय-सीमा पूरी हुई"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waktu Analisis Habis"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -246,6 +270,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "تحليل الأخيرة"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analysér seneste"
           }
         },
         "de": {
@@ -296,6 +326,12 @@
             "value": "नवीनतम का विश्लेषण"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analisis Terbaru"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -341,6 +377,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "تحليل آخر لقطة شاشة"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analysér seneste skærmbillede"
           }
         },
         "de": {
@@ -391,6 +433,12 @@
             "value": "नवीनतम स्क्रीनशॉट का विश्लेषण करें"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analisis tangkapan layar terbaru"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -436,6 +484,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "تحليل لقطة الشاشة"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analysér skærmbillede"
           }
         },
         "de": {
@@ -486,6 +540,12 @@
             "value": "स्क्रीनशॉट का विश्लेषण करें"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analisis tangkapan layar"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -531,6 +591,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "جارٍ التحليل على iPhone..."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyserer på iPhone..."
           }
         },
         "de": {
@@ -581,6 +647,12 @@
             "value": "iPhone पर विश्लेषण हो रहा है…"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menganalisis di iPhone…"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -626,6 +698,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "أفضل نقلة"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bedste træk"
           }
         },
         "de": {
@@ -676,6 +754,12 @@
             "value": "सबसे अच्छी चाल"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Langkah Terbaik"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -721,6 +805,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "الدور للأسود"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sort i trækket"
           }
         },
         "de": {
@@ -771,6 +861,12 @@
             "value": "काले की चाल"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giliran hitam"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -816,6 +912,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "الكلمات والترميز"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Begge"
           }
         },
         "de": {
@@ -866,6 +968,12 @@
             "value": "दोनों"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keduanya"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -910,6 +1018,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "راجع الوضعية على iPhone"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kontrollér stillingen på iPhone"
           }
         },
         "de": {
@@ -960,6 +1074,12 @@
             "value": "iPhone पर स्थिति जाँचें"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Periksa Posisi di iPhone"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -1005,6 +1125,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "كش مات"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skakmat"
           }
         },
         "de": {
@@ -1055,6 +1181,12 @@
             "value": "शह और मात"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skakmat"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -1099,6 +1231,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "الترميز الشطرنجي"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skaknotation"
           }
         },
         "de": {
@@ -1149,6 +1287,12 @@
             "value": "शतरंज संकेतन"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notasi Catur"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -1193,6 +1337,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "إغلاق"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Luk"
           }
         },
         "de": {
@@ -1243,6 +1393,12 @@
             "value": "बंद करें"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tutup"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -1288,6 +1444,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "جارٍ الاتصال بجهاز iPhone…"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opretter forbindelse til iPhone..."
           }
         },
         "de": {
@@ -1338,6 +1500,12 @@
             "value": "iPhone से जुड़ रहा है…"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menyambungkan ke iPhone…"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -1382,6 +1550,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "لا يمكن تحليل"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kunne ikke analysere"
           }
         },
         "de": {
@@ -1432,6 +1606,12 @@
             "value": "विश्लेषण नहीं हो सका"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak Dapat Menganalisis"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -1476,6 +1656,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "لا يمكن الوصول إلى iPhone"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kunne ikke nå iPhone"
           }
         },
         "de": {
@@ -1526,6 +1712,12 @@
             "value": "iPhone से संपर्क नहीं हुआ"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak Dapat Menjangkau iPhone"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -1571,6 +1763,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "لا يمكن الوصول إلى تطبيق iPhone. تحقق من الاتصال وافتح Chess Best Next Move على iPhone مرة واحدة."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kunne ikke nå iPhone-appen. Tjek forbindelsen, og åbn Chess Best Next Move på iPhone én gang."
           }
         },
         "de": {
@@ -1621,6 +1819,12 @@
             "value": "iPhone ऐप से संपर्क नहीं हुआ। कनेक्शन जाँचें और iPhone पर Chess Best Next Move एक बार खोलें।"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak dapat menjangkau aplikasi iPhone. Periksa koneksi dan buka Chess Best Next Move di iPhone satu kali."
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -1665,6 +1869,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "توسيع رقعة الشطرنج"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Udvid skakbrættet"
           }
         },
         "de": {
@@ -1715,6 +1925,12 @@
             "value": "शतरंज बोर्ड बड़ा करें"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perluas papan catur"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -1759,6 +1975,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "رقعة الشطرنج بملء الشاشة"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Udvidet skakbræt"
           }
         },
         "de": {
@@ -1809,6 +2031,12 @@
             "value": "बड़ा शतरंज बोर्ड"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Papan catur yang diperluas"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -1854,6 +2082,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "للألغاز والدراسة ومراجعة الألعاب."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Til puslespil, studie og gennemgang af spil."
           }
         },
         "de": {
@@ -1904,6 +2138,12 @@
             "value": "पहेलियों, अभ्यास और बाज़ियों की समीक्षा के लिए।"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Untuk teka-teki, belajar, dan mengulas permainan."
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -1948,6 +2188,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "جارٍ عرض النقلة…"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afspiller trækket…"
           }
         },
         "de": {
@@ -1998,6 +2244,12 @@
             "value": "चाल चल रहा है…"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memutar langkah…"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -2042,6 +2294,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "تستخدم المناصب الجديدة تحليلاً واحدًا أو وصولاً احترافيًا."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nye stillinger bruger én analyse eller Pro-adgang."
           }
         },
         "de": {
@@ -2092,6 +2350,12 @@
             "value": "नई स्थिति के लिए एक विश्लेषण या Pro ऐक्सेस चाहिए।"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Posisi baru menggunakan satu analisis atau akses Pro."
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -2136,6 +2400,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "لا توجد تحليلات المتبقية"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingen analyser tilbage"
           }
         },
         "de": {
@@ -2186,6 +2456,12 @@
             "value": "कोई विश्लेषण बाकी नहीं"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak Ada Analisis Tersisa"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -2230,6 +2506,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "لم يُعثر على رقعة شطرنج"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Intet skakbræt fundet"
           }
         },
         "de": {
@@ -2278,6 +2560,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "शतरंज का बोर्ड नहीं मिला"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Papan catur tidak ditemukan"
           }
         },
         "it": {
@@ -2373,6 +2661,12 @@
             "value": "لم يتم العثور على لقطة شاشة"
           }
         },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Intet skærmbillede fundet"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -2421,6 +2715,12 @@
             "value": "स्क्रीनशॉट नहीं मिला"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tangkapan layar tidak ditemukan"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -2466,6 +2766,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "لا توجد تحليلات متبقية. افتح تطبيق Chess Best Next Move على iPhone لـ Pro أو المزيد من التحليلات."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingen analyser tilbage. Åbn Chess Best Next Move på iPhone for Pro eller flere analyser."
           }
         },
         "de": {
@@ -2516,6 +2822,12 @@
             "value": "कोई विश्लेषण बाकी नहीं है। Pro या और विश्लेषण के लिए iPhone पर Chess Best Next Move खोलें।"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak ada analisis yang tersisa. Buka Chess Best Next Move di iPhone untuk analisis Pro atau lebih banyak lagi."
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -2561,6 +2873,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "لم يتم العثور على رقعة شطرنج واضحة. التقط لقطة شاشة تظهر الرقعة بأكملها."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der blev ikke fundet noget tydeligt skakbræt. Tag et skærmbillede, der viser hele tavlen."
           }
         },
         "de": {
@@ -2611,6 +2929,12 @@
             "value": "साफ़ शतरंज बोर्ड नहीं मिला। ऐसा स्क्रीनशॉट लें जिसमें पूरा बोर्ड दिखे।"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak ditemukan papan catur yang jelas. Ambil tangkapan layar yang memperlihatkan seluruh papan."
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -2655,6 +2979,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "لم يتم العثور على لقطة شاشة في مكتبة صور iPhone الخاصة بك. التقط لقطة شاشة، ثم اضغط على \"تحليل\" مرة أخرى."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der blev ikke fundet noget skærmbillede i dit iPhone-fotobibliotek. Tag et skærmbillede, og tryk derefter på Analyser igen."
           }
         },
         "de": {
@@ -2705,6 +3035,12 @@
             "value": "iPhone की फ़ोटो लाइब्रेरी में कोई स्क्रीनशॉट नहीं मिला। स्क्रीनशॉट लें, फिर “विश्लेषण करें” पर टैप करें।"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak ada tangkapan layar yang ditemukan di perpustakaan foto iPhone Anda. Ambil tangkapan layar, lalu ketuk Analisis lagi."
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -2750,6 +3086,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "افتح Chess Best Next Move على iPhone واسمح بالوصول الكامل للصور لقراءة لقطات الشاشة الجديدة."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Åbn Chess Best Next Move på iPhone, og tillad fuld adgang til Fotos for at læse nye skærmbilleder."
           }
         },
         "de": {
@@ -2800,6 +3142,12 @@
             "value": "iPhone पर Chess Best Next Move खोलें और नए स्क्रीनशॉट पढ़ने के लिए Photos का पूरा ऐक्सेस दें।"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buka Chess Best Next Move di iPhone dan izinkan akses Foto penuh untuk membaca tangkapan layar baru."
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -2845,6 +3193,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "افتح تحليل لقطة الشاشة على ساعتك."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Åbn screenshotanalyse på dit ur."
           }
         },
         "de": {
@@ -2895,6 +3249,12 @@
             "value": "Watch पर स्क्रीनशॉट का विश्लेषण खोलें।"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buka analisis tangkapan layar di Arloji Anda."
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -2940,6 +3300,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "وصف بالكلمات"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Med ord"
           }
         },
         "de": {
@@ -2990,6 +3356,12 @@
             "value": "सरल भाषा"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dengan Kata-kata"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -3035,6 +3407,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "معاينة"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Forhåndsvisning"
           }
         },
         "de": {
@@ -3085,6 +3463,12 @@
             "value": "प्रीव्यू"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pratinjau"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -3130,6 +3514,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "النتيجة السابقة"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidligere resultat"
           }
         },
         "de": {
@@ -3180,6 +3570,12 @@
             "value": "पिछला नतीजा"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hasil sebelumnya"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -3225,6 +3621,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "أعد الاتصال"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tilslut igen"
           }
         },
         "de": {
@@ -3275,6 +3677,12 @@
             "value": "फिर कनेक्ट करें"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hubungkan kembali"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -3320,6 +3728,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "لقطة الشاشة"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skærmbillede"
           }
         },
         "de": {
@@ -3370,6 +3784,12 @@
             "value": "स्क्रीनशॉट"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tangkapan layar"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -3414,6 +3834,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "يظهر الرقعة بملء الشاشة ويلعب هذه الخطوة. اضغط مرة أخرى للعودة."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viser brættet på hele skærmen og afspiller trækket. Tryk igen for at gå tilbage."
           }
         },
         "de": {
@@ -3464,6 +3890,12 @@
             "value": "बोर्ड पूरी स्क्रीन पर दिखाकर चाल चलाता है। लौटने के लिए फिर टैप करें।"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menampilkan papan dalam layar penuh dan memutar langkah. Ketuk lagi untuk kembali."
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -3508,6 +3940,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "يظهر الرقعة كاملة الشاشة. اضغط مرة أخرى للعودة."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viser brættet på hele skærmen. Tryk igen for at gå tilbage."
           }
         },
         "de": {
@@ -3558,6 +3996,12 @@
             "value": "बोर्ड पूरी स्क्रीन पर दिखाता है। लौटने के लिए फिर टैप करें।"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menampilkan papan dalam layar penuh. Ketuk lagi untuk kembali."
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -3603,6 +4047,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "تعادل بالجمود"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pat"
           }
         },
         "de": {
@@ -3653,6 +4103,12 @@
             "value": "गतिरोध"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pat"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -3697,6 +4153,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "وضعية البداية"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Udgangsstilling"
           }
         },
         "de": {
@@ -3745,6 +4207,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "शुरुआती स्थिति"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Posisi Awal"
           }
         },
         "it": {
@@ -3841,6 +4309,12 @@
             "value": "الوضع البشري"
           }
         },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Naturlige træk"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -3889,6 +4363,12 @@
             "value": "स्टेल्थ मोड"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mode Langkah Alami"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -3934,6 +4414,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "التقط لقطة شاشة جديدة لجهاز iPhone، ثم اضغط على \"تحليل\" في غضون 30 ثانية."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tag et nyt iPhone-skærmbillede, og tryk derefter på Analyser inden for 30 sekunder."
           }
         },
         "de": {
@@ -3984,6 +4470,12 @@
             "value": "iPhone पर नया स्क्रीनशॉट लें, फिर 30 सेकंड के भीतर “विश्लेषण करें” पर टैप करें।"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ambil tangkapan layar iPhone baru, lalu ketuk Analisis dalam 30 detik."
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -4029,6 +4521,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "التقط لقطة شاشة جديدة على iPhone أولاً."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tag først et nyt skærmbillede på iPhone."
           }
         },
         "de": {
@@ -4079,6 +4577,12 @@
             "value": "पहले iPhone पर नया स्क्रीनशॉट लें।"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ambil tangkapan layar baru di iPhone terlebih dahulu."
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -4123,6 +4627,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "انقر للعودة إلى النتيجة."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tryk for at vende tilbage til resultatet."
           }
         },
         "de": {
@@ -4173,6 +4683,12 @@
             "value": "नतीजे पर लौटने के लिए टैप करें।"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ketuk untuk kembali ke hasilnya."
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -4218,6 +4734,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "تطبيق iPhone مشغول. اترك أفضل نقلة تالية في لعبة الشطرنج على iPhone، ثم حاول مرة أخرى."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone-appen er optaget. Forlad Chess Best Next Move på iPhone, og prøv derefter igen."
           }
         },
         "de": {
@@ -4268,6 +4790,12 @@
             "value": "iPhone ऐप व्यस्त है। iPhone पर Chess Best Next Move खुला रहने दें और फिर कोशिश करें।"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikasi iPhone sedang sibuk. Tinggalkan Chess Best Next Move di iPhone, lalu coba lagi."
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -4312,6 +4840,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "لم ينته iPhone في الوقت المناسب. افتح تطبيق Chess Best Next Move على iPhone مرة واحدة، ثم حاول مرة أخرى."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone blev ikke færdig i tide. Åbn Chess Best Next Move på iPhone én gang, og prøv derefter igen."
           }
         },
         "de": {
@@ -4362,6 +4896,12 @@
             "value": "iPhone समय पर पूरा नहीं कर सका। iPhone पर Chess Best Next Move एक बार खोलें, फिर कोशिश करें।"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone tidak selesai tepat waktu. Buka Chess Best Next Move di iPhone satu kali, lalu coba lagi."
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -4407,6 +4947,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "لم ينته iPhone في الوقت المناسب. افتحه مرة واحدة، ثم حاول مرة أخرى باستخدام لقطة شاشة جديدة."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone blev ikke færdig i tide. Åbn den én gang, og prøv derefter igen med et nyt skærmbillede."
           }
         },
         "de": {
@@ -4457,6 +5003,12 @@
             "value": "iPhone समय पर पूरा नहीं कर सका। ऐप एक बार खोलें, फिर नए स्क्रीनशॉट से कोशिश करें।"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone tidak selesai tepat waktu. Buka sekali, lalu coba lagi dengan tangkapan layar baru."
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -4501,6 +5053,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "تتكرر هذه الخطوة. انقر للعودة إلى النتيجة."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trækket gentages. Tryk for at vende tilbage til resultatet."
           }
         },
         "de": {
@@ -4551,6 +5109,12 @@
             "value": "चाल बार-बार चलती है। नतीजे पर लौटने के लिए टैप करें।"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Langkah diputar berulang. Ketuk untuk kembali ke hasil."
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -4596,6 +5160,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "هذا الوضعية يحتاج إلى تأكيد. افتح لقطة الشاشة في تطبيق Chess Best Next Move على iPhone."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Denne holdning skal bekræftes. Åbn skærmbilledet i Chess Best Next Move på iPhone."
           }
         },
         "de": {
@@ -4646,6 +5216,12 @@
             "value": "इस स्थिति की पुष्टि ज़रूरी है। iPhone पर Chess Best Next Move में स्क्रीनशॉट खोलें।"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Posisi ini perlu konfirmasi. Buka tangkapan layar di Chess Best Next Move di iPhone."
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -4690,6 +5266,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "إعادة المحاولة"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prøv igen"
           }
         },
         "de": {
@@ -4740,6 +5322,12 @@
             "value": "फिर कोशिश करें"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coba Lagi"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -4785,6 +5373,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "يستخدم تحليلًا واحدًا أو وصولاً احترافيًا. قد تكون إعادة التحليل مجانية."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bruger én analyse eller Pro-adgang. Genanalyse kan være gratis."
           }
         },
         "de": {
@@ -4835,6 +5429,12 @@
             "value": "एक विश्लेषण या Pro ऐक्सेस इस्तेमाल होता है। दोबारा विश्लेषण मुफ़्त हो सकता है।"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menggunakan satu analisis atau akses Pro. Analisis ulang mungkin gratis."
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -4880,6 +5480,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "يستخدم أحدث لقطة شاشة لجهاز iPhone الخاص بك."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bruger dit seneste iPhone-skærmbillede."
           }
         },
         "de": {
@@ -4930,6 +5536,12 @@
             "value": "आपके iPhone का सबसे नया स्क्रीनशॉट इस्तेमाल होता है।"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menggunakan tangkapan layar iPhone terbaru Anda."
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -4975,6 +5587,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "الدور للأبيض"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hvid i trækket"
           }
         },
         "de": {
@@ -5023,6 +5641,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "सफ़ेद की चाल"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giliran putih"
           }
         },
         "it": {
@@ -5136,6 +5760,12 @@
             "value": "لم يتمكن جهاز iPhone الخاص بك من إنهاء التحليل. حاول ثانية."
           }
         },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Din iPhone kunne ikke afslutte analysen. Prøv igen."
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -5184,6 +5814,12 @@
             "value": "iPhone विश्लेषण पूरा नहीं कर सका। फिर कोशिश करें।"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone Anda tidak dapat menyelesaikan analisis. Coba lagi."
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -5228,6 +5864,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ايفون مشغول"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone er optaget"
           }
         },
         "de": {
@@ -5278,6 +5920,12 @@
             "value": "iPhone व्यस्त है"
           }
         },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone Sedang Sibuk"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -5322,6 +5970,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "يلزم إعداد iPhone"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone-opsætning nødvendig"
           }
         },
         "de": {
@@ -5370,6 +6024,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "iPhone पर सेटअप ज़रूरी है"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diperlukan Pengaturan iPhone"
           }
         },
         "it": {

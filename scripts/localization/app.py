@@ -18,7 +18,8 @@ import yaml
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / 'localization'
 RESOURCES = ROOT / 'App/Resources'
-DEEPL_TARGETS = {'es':'ES','pt-BR':'PT-BR','fr':'FR','de':'DE','it':'IT','tr':'TR','es-419':'ES'}
+DEEPL_TARGETS = {'es':'ES','pt-BR':'PT-BR','fr':'FR','de':'DE','it':'IT','tr':'TR','es-419':'ES',
+                 'da':'DA','id':'ID'}
 TARGETS = (*DEEPL_TARGETS, 'hi', 'fil', 'pl', 'nl', 'sv', 'el', 'ar')
 CATALOGS = {name:RESOURCES/f'{name}.xcstrings' for name in ['Localizable','AppShortcuts','InfoPlist']}
 CATALOGS['WatchLocalizable'] = ROOT/'WatchApp/Resources/Localizable.xcstrings'

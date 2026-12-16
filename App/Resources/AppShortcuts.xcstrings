@@ -15,6 +15,17 @@
             ]
           }
         },
+        "da": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Find det bedste træk med ${applicationName}",
+              "Find det bedste træk i ${applicationName}",
+              "Få det bedste træk fra ${applicationName}",
+              "${applicationName} finde bedste træk"
+            ]
+          }
+        },
         "de": {
           "stringSet": {
             "state": "translated",
@@ -100,6 +111,17 @@
               "${applicationName} में सबसे अच्छी चाल ढूँढें",
               "${applicationName} से सबसे अच्छी चाल पाएँ",
               "${applicationName} से सबसे अच्छी चाल ढूँढो"
+            ]
+          }
+        },
+        "id": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Temukan langkah terbaik dengan ${applicationName}",
+              "Temukan langkah terbaik di ${applicationName}",
+              "Dapatkan langkah terbaik dari ${applicationName}",
+              "${applicationName} menemukan langkah terbaik"
             ]
           }
         },

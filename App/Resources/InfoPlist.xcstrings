@@ -10,6 +10,12 @@
             "value": "يستخدم Chess Best Next Move الكاميرا لالتقاط صورة لرقعة شطرنج وتحليلها على جهازك."
           }
         },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chess Best Next Move bruger kameraet til at fotografere et skakbræt og analysere det på din enhed."
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -56,6 +62,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Chess Best Next Move शतरंज की बिसात की फ़ोटो लेने के लिए कैमरे का इस्तेमाल करता है और आपके डिवाइस पर बिसात का विश्लेषण करता है।"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chess Best Next Move menggunakan kamera untuk memotret papan catur dan menganalisisnya di perangkat Anda."
           }
         },
         "it": {
@@ -105,6 +117,12 @@
             "value": "يقرأ Chess Best Next Move آخر لقطة شاشة للعثور على رقعة الشطرنج فيها. يجري التحليل على جهازك. إذا طلبت التحليل من Apple Watch، تُرسل النتيجة المقصوصة إلى الساعة المقترنة."
           }
         },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chess Best Next Move finder skakbrættet i dit seneste skærmbillede. Analysen foregår på din enhed. Hvis du beder om en analyse på Apple Watch, sendes et beskåret resultat til det parrede ur."
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -151,6 +169,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Chess Best Next Move आपके सबसे नए स्क्रीनशॉट में शतरंज का बोर्ड ढूँढता है। विश्लेषण आपके डिवाइस पर होता है। Apple Watch से अनुरोध करने पर नतीजे का काटा हुआ हिस्सा आपकी पेयर की हुई Watch पर भेजा जाता है।"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chess Best Next Move mencari papan catur dalam tangkapan layar terakhir Anda. Analisis berlangsung di perangkat Anda. Jika Anda meminta analisis lewat Apple Watch, hasil yang dipotong akan dikirim ke jam yang dipasangkan."
           }
         },
         "it": {
