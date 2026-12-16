@@ -103,6 +103,17 @@
             ]
           }
         },
+        "he": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "מצא את המהלך הטוב ביותר עם ${applicationName}",
+              "מצא את המהלך הטוב ביותר ב- ${applicationName}",
+              "קבל את המהלך הטוב ביותר מ- ${applicationName}",
+              "${applicationName} למצוא את המהלך הטוב ביותר"
+            ]
+          }
+        },
         "hi": {
           "stringSet": {
             "state": "translated",
@@ -166,6 +177,17 @@
               "Encontre o melhor lance no ${applicationName}",
               "Mostre o melhor lance com ${applicationName}",
               "${applicationName}, encontre o melhor lance"
+            ]
+          }
+        },
+        "ro": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Găsiți cea mai bună mișcare cu ${applicationName}",
+              "Găsiți cea mai bună mișcare în ${applicationName}",
+              "Obțineți cea mai bună mișcare de la ${applicationName}",
+              "${applicationName} găsi cea mai bună mișcare"
             ]
           }
         },

@@ -60,6 +60,12 @@
             "value": "Après le coup"
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "אחרי המהלך"
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -94,6 +100,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Após a jogada"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "După mutare"
           }
         },
         "sv": {
@@ -213,6 +225,12 @@
             "value": "Délai d’analyse dépassé"
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "זמן הניתוח הסתיים"
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -247,6 +265,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "O tempo da análise se esgotou"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analiza a expirat"
           }
         },
         "sv": {
@@ -320,6 +344,12 @@
             "value": "Analyser la dernière"
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ניתוח הצילום האחרון"
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -354,6 +384,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Analisar última"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analizează ultima"
           }
         },
         "sv": {
@@ -427,6 +463,12 @@
             "value": "Analyser la dernière capture"
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ניתוח צילום המסך האחרון"
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -461,6 +503,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Analisar última captura"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analizează ultima captură"
           }
         },
         "sv": {
@@ -534,6 +582,12 @@
             "value": "Analyser une capture"
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ניתוח צילום מסך"
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -568,6 +622,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Analisar captura"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analizează captura"
           }
         },
         "sv": {
@@ -641,6 +701,12 @@
             "value": "Analyse sur l’iPhone…"
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "מנתח באייפון..."
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -675,6 +741,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Analisando no iPhone…"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se analizează pe iPhone..."
           }
         },
         "sv": {
@@ -748,6 +820,12 @@
             "value": "Meilleur coup"
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "המהלך הטוב ביותר"
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -782,6 +860,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Melhor lance"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cea mai bună mutare"
           }
         },
         "sv": {
@@ -855,6 +939,12 @@
             "value": "Trait aux noirs"
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "תור השחור"
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -889,6 +979,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Vez das pretas"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Negrul la mutare"
           }
         },
         "sv": {
@@ -962,6 +1058,12 @@
             "value": "Les deux"
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "שניהם"
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -996,6 +1098,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ambos"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ambele"
           }
         },
         "sv": {
@@ -1068,6 +1176,12 @@
             "value": "Vérifiez la position sur l’iPhone"
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "בדיקת העמדה ב-iPhone"
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -1102,6 +1216,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Confira a posição no iPhone"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verifică poziția pe iPhone"
           }
         },
         "sv": {
@@ -1175,6 +1295,12 @@
             "value": "Échec et mat"
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "מט"
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -1209,6 +1335,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Xeque-mate"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Șah mat"
           }
         },
         "sv": {
@@ -1281,6 +1413,12 @@
             "value": "Notation échiquéenne"
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "רישום שחמט"
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -1315,6 +1453,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Notação de xadrez"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notație de șah"
           }
         },
         "sv": {
@@ -1387,6 +1531,12 @@
             "value": "Fermer"
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "סגירה"
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -1421,6 +1571,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Fechar"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Închide"
           }
         },
         "sv": {
@@ -1494,6 +1650,12 @@
             "value": "Connexion à l’iPhone…"
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "מתחבר לאייפון..."
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -1528,6 +1690,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Conectando ao iPhone…"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se conectează la iPhone..."
           }
         },
         "sv": {
@@ -1600,6 +1768,12 @@
             "value": "Analyse impossible"
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "לא ניתן לנתח"
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -1634,6 +1808,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Não foi possível analisar"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nu s-a putut analiza"
           }
         },
         "sv": {
@@ -1706,6 +1886,12 @@
             "value": "Impossible de joindre l’iPhone"
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "אין חיבור ל-iPhone"
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -1740,6 +1926,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Não foi possível conectar ao iPhone"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nu ne-am conectat la iPhone"
           }
         },
         "sv": {
@@ -1813,6 +2005,12 @@
             "value": "Impossible de joindre l’app iPhone. Vérifiez la connexion et ouvrez Chess Best Next Move une fois sur l’iPhone."
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "לא ניתן היה להגיע לאפליקציית האייפון. בדוק את החיבור ופתח את Chess Best Next Move ב-iPhone פעם אחת."
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -1847,6 +2045,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Não foi possível acessar o app do iPhone. Verifique a conexão e abra Chess Best Next Move uma vez no iPhone."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nu s-a putut accesa aplicația pentru iPhone. Verificați conexiunea și deschideți Chess Best Next Move pe iPhone o dată."
           }
         },
         "sv": {
@@ -1919,6 +2123,12 @@
             "value": "Agrandir l’échiquier"
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "הרחב את לוח השחמט"
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -1953,6 +2163,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ampliar o tabuleiro"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Extindeți tabla de șah"
           }
         },
         "sv": {
@@ -2025,6 +2241,12 @@
             "value": "Échiquier agrandi"
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "לוח שחמט מורחב"
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -2059,6 +2281,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tabuleiro ampliado"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tabla de șah extinsă"
           }
         },
         "sv": {
@@ -2132,6 +2360,12 @@
             "value": "Pour les problèmes, l’étude et l’analyse de parties."
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "לחידות, ללימוד ולניתוח משחקים."
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -2166,6 +2400,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Para problemas, estudo e análise de partidas."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pentru probleme de șah, studiu și analiza partidelor încheiate."
           }
         },
         "sv": {
@@ -2238,6 +2478,12 @@
             "value": "Déplacement…"
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "נע…"
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -2272,6 +2518,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Movendo…"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se mută…"
           }
         },
         "sv": {
@@ -2344,6 +2596,12 @@
             "value": "Une nouvelle position utilise une analyse ou l’accès Pro."
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "עמדות חדשות משתמשות בניתוח אחד או גישת Pro."
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -2378,6 +2636,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Novas posições usam uma análise ou acesso Pro."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noile poziții folosesc o singură analiză sau acces Pro."
           }
         },
         "sv": {
@@ -2450,6 +2714,12 @@
             "value": "Aucune analyse restante"
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "לא נותרו ניתוחים"
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -2484,6 +2754,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nenhuma análise restante"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nu mai ai analize"
           }
         },
         "sv": {
@@ -2556,6 +2832,12 @@
             "value": "Aucun échiquier trouvé"
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "לא נמצא לוח שחמט"
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -2590,6 +2872,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nenhum tabuleiro encontrado"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nu am găsit tabla de șah"
           }
         },
         "sv": {
@@ -2709,6 +2997,12 @@
             "value": "Aucune capture trouvée"
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "לא נמצא צילום מסך"
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -2743,6 +3037,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nenhuma captura encontrada"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nu am găsit nicio captură"
           }
         },
         "sv": {
@@ -2816,6 +3116,12 @@
             "value": "Aucune analyse restante. Ouvrez Chess Best Next Move sur l’iPhone pour Pro ou plus d’analyses."
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "לא נותרו ניתוחים. לקבלת עוד ניתוחים או גישת Pro, פתחו את Chess Best Next Move ב-iPhone."
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -2850,6 +3156,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nenhuma análise restante. Abra Chess Best Next Move no iPhone para obter Pro ou mais análises."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nu mai ai analize. Deschide Chess Best Next Move pe iPhone pentru Pro sau pentru mai multe analize."
           }
         },
         "sv": {
@@ -2923,6 +3235,12 @@
             "value": "Aucun échiquier net trouvé. Prenez une capture de l’échiquier entier."
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "לא נמצא לוח שחמט ברור. צלם צילום מסך המציג את כל הלוח."
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -2957,6 +3275,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nenhum tabuleiro nítido encontrado. Faça uma captura do tabuleiro inteiro."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nu a fost găsită nicio tablă de șah clară. Faceți o captură de ecran care arată întregul panou."
           }
         },
         "sv": {
@@ -3029,6 +3353,12 @@
             "value": "Aucune capture d’écran n’a été trouvée dans la photothèque de votre iPhone. Prenez une capture, puis touchez à nouveau Analyser."
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "לא נמצא צילום מסך בספריית התמונות שלך באייפון. צלם צילום מסך ולאחר מכן הקש שוב על ניתוח."
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -3063,6 +3393,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nenhuma captura de tela foi encontrada na fototeca do iPhone. Faça uma captura e toque em Analisar novamente."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nu a fost găsită nicio captură de ecran în biblioteca dvs. de fotografii iPhone. Faceți o captură de ecran, apoi atingeți din nou Analizați."
           }
         },
         "sv": {
@@ -3136,6 +3472,12 @@
             "value": "Ouvrez Chess Best Next Move sur l’iPhone et autorisez l’accès complet aux photos pour lire les nouvelles captures."
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "פתח את Chess Best Next Move באייפון ואפשר גישה מלאה לתמונות כדי לקרוא צילומי מסך חדשים."
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -3170,6 +3512,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Abra Chess Best Next Move no iPhone e permita acesso completo às Fotos para ler novas capturas."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deschideți Chess Best Next Move pe iPhone și permiteți accesul complet la Poze pentru a citi noi capturi de ecran."
           }
         },
         "sv": {
@@ -3243,6 +3591,12 @@
             "value": "Ouvrez l’analyse de captures sur votre Watch."
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "פתח ניתוח צילום מסך בשעון שלך."
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -3277,6 +3631,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Abra a análise de capturas no Watch."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deschideți analiza capturii de ecran pe ceasul dvs."
           }
         },
         "sv": {
@@ -3350,6 +3710,12 @@
             "value": "Langage courant"
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "תיאור במילים"
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -3384,6 +3750,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Linguagem simples"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descriere în cuvinte"
           }
         },
         "sv": {
@@ -3457,6 +3829,12 @@
             "value": "Aperçu"
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "תצוגה מקדימה"
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -3491,6 +3869,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Prévia"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Previzualizare"
           }
         },
         "sv": {
@@ -3564,6 +3948,12 @@
             "value": "Résultat précédent"
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "תוצאה קודמת"
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -3598,6 +3988,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Resultado anterior"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rezultatul anterior"
           }
         },
         "sv": {
@@ -3671,6 +4067,12 @@
             "value": "Reconnecter"
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "התחבר מחדש"
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -3705,6 +4107,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Reconectar"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reconectați-vă"
           }
         },
         "sv": {
@@ -3778,6 +4186,12 @@
             "value": "Capture d’écran"
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "צילום מסך"
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -3812,6 +4226,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Captura"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Captură de ecran"
           }
         },
         "sv": {
@@ -3884,6 +4304,12 @@
             "value": "Affiche l’échiquier en plein écran et anime le coup. Touchez à nouveau pour revenir."
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "מציג את הלוח במסך מלא ומשחק את המהלך. הקש שוב כדי לחזור."
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -3918,6 +4344,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Mostra o tabuleiro em tela cheia e anima a jogada. Toque novamente para voltar."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afișează panoul pe tot ecranul și redă mutarea. Atingeți din nou pentru a reveni."
           }
         },
         "sv": {
@@ -3990,6 +4422,12 @@
             "value": "Affiche l’échiquier en plein écran. Touchez à nouveau pour revenir."
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "מציג את הלוח במסך מלא. הקש שוב כדי לחזור."
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -4024,6 +4462,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Mostra o tabuleiro em tela cheia. Toque novamente para voltar."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afișează panoul pe tot ecranul. Atingeți din nou pentru a reveni."
           }
         },
         "sv": {
@@ -4097,6 +4541,12 @@
             "value": "Pat"
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "פט"
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -4131,6 +4581,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Afogamento"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pat"
           }
         },
         "sv": {
@@ -4203,6 +4659,12 @@
             "value": "Position de départ"
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "עמדת פתיחה"
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -4237,6 +4699,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Posição inicial"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poziția inițială"
           }
         },
         "sv": {
@@ -4357,6 +4825,12 @@
             "value": "Mode furtif"
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "מצב מהלכים טבעיים"
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -4391,6 +4865,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Modo discreto"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mod de joc natural"
           }
         },
         "sv": {
@@ -4464,6 +4944,12 @@
             "value": "Prenez une nouvelle capture sur l’iPhone, puis touchez Analyser dans les 30 secondes."
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "צלם צילום מסך חדש של iPhone ולאחר מכן הקש על ניתוח תוך 30 שניות."
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -4498,6 +4984,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Faça uma nova captura no iPhone e toque em Analisar em até 30 segundos."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Faceți o nouă captură de ecran iPhone, apoi atingeți Analizați în 30 de secunde."
           }
         },
         "sv": {
@@ -4571,6 +5063,12 @@
             "value": "Prenez d’abord une nouvelle capture sur l’iPhone."
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "צלם תחילה צילום מסך חדש באייפון."
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -4605,6 +5103,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Primeiro, faça uma nova captura no iPhone."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mai întâi faceți o nouă captură de ecran pe iPhone."
           }
         },
         "sv": {
@@ -4677,6 +5181,12 @@
             "value": "Touchez pour revenir au résultat."
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "הקש כדי לחזור לתוצאה."
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -4711,6 +5221,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Toque para voltar ao resultado."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atingeți pentru a reveni la rezultat."
           }
         },
         "sv": {
@@ -4784,6 +5300,12 @@
             "value": "L’app iPhone est occupée. Quittez Chess Best Next Move sur l’iPhone, puis réessayez."
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "האפליקציה ב-iPhone עסוקה. צאו מ-Chess Best Next Move ב-iPhone ונסו שוב."
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -4818,6 +5340,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "O app do iPhone está ocupado. Saia do Chess Best Next Move no iPhone e tente novamente."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplicația de pe iPhone este ocupată. Ieși din Chess Best Next Move pe iPhone, apoi încearcă din nou."
           }
         },
         "sv": {
@@ -4890,6 +5418,12 @@
             "value": "L’iPhone n’a pas terminé à temps. Ouvrez une fois Chess Best Next Move sur l’iPhone, puis réessayez."
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ה-iPhone לא סיים את הניתוח בזמן. פתחו את Chess Best Next Move ב-iPhone ונסו שוב."
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -4924,6 +5458,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "O iPhone não terminou a tempo. Abra Chess Best Next Move no iPhone uma vez e tente novamente."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analiza nu s-a terminat la timp. Deschide Chess Best Next Move pe iPhone, apoi încearcă din nou."
           }
         },
         "sv": {
@@ -4997,6 +5537,12 @@
             "value": "L’iPhone n’a pas terminé à temps. Ouvrez l’app une fois, puis réessayez avec une nouvelle capture."
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ה-iPhone לא סיים את הניתוח בזמן. פתחו את האפליקציה ב-iPhone ונסו שוב עם צילום מסך חדש."
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -5031,6 +5577,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "O iPhone não terminou a tempo. Abra o app uma vez e tente de novo com uma nova captura."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analiza nu s-a terminat la timp. Deschide aplicația pe iPhone și încearcă din nou cu o captură nouă."
           }
         },
         "sv": {
@@ -5103,6 +5655,12 @@
             "value": "Le coup se répète. Touchez pour revenir au résultat."
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "המהלך חוזר על עצמו. הקש כדי לחזור לתוצאה."
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -5137,6 +5695,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "A jogada se repete. Toque para voltar ao resultado."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mișcarea se repetă. Atingeți pentru a reveni la rezultat."
           }
         },
         "sv": {
@@ -5210,6 +5774,12 @@
             "value": "Cette position doit être confirmée. Ouvrez la capture dans Chess Best Next Move sur l’iPhone."
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "עמדה זו זקוקה לאישור. פתח את צילום המסך ב-Chess Best Next Move באייפון."
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -5244,6 +5814,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Esta posição precisa de confirmação. Abra a captura no Chess Best Next Move no iPhone."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Această poziție necesită confirmare. Deschideți captura de ecran în Chess Best Next Move pe iPhone."
           }
         },
         "sv": {
@@ -5316,6 +5892,12 @@
             "value": "Réessayer"
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ניסיון נוסף"
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -5350,6 +5932,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tentar novamente"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Încearcă din nou"
           }
         },
         "sv": {
@@ -5423,6 +6011,12 @@
             "value": "Utilise une analyse ou Pro. Une nouvelle analyse peut être gratuite."
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "משתמש בניתוח אחד או גישת Pro. ניתוח מחדש עשוי להיות בחינם."
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -5457,6 +6051,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Usa uma análise ou Pro. A nova análise pode ser gratuita."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilizează o singură analiză sau acces Pro. Reanaliza poate fi gratuită."
           }
         },
         "sv": {
@@ -5530,6 +6130,12 @@
             "value": "Utilise la dernière capture d’écran de votre iPhone."
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "מנתח את צילום המסך האחרון מה-iPhone."
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -5564,6 +6170,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Usa a captura de tela mais recente do iPhone."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Folosește ultima captură de pe iPhone."
           }
         },
         "sv": {
@@ -5637,6 +6249,12 @@
             "value": "Trait aux blancs"
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "תור הלבן"
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -5671,6 +6289,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Vez das brancas"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Albul la mutare"
           }
         },
         "sv": {
@@ -5808,6 +6432,12 @@
             "value": "L’iPhone n’a pas pu terminer l’analyse. Réessayez."
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ה-iPhone לא הצליח לסיים את הניתוח. נסו שוב."
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -5842,6 +6472,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "O iPhone não conseguiu concluir a análise. Tente novamente."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone-ul nu a terminat analiza. Încearcă din nou."
           }
         },
         "sv": {
@@ -5914,6 +6550,12 @@
             "value": "L’iPhone est occupé"
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ה-iPhone עסוק"
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -5948,6 +6590,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "O iPhone está ocupado"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone-ul este ocupat"
           }
         },
         "sv": {
@@ -6020,6 +6668,12 @@
             "value": "Configuration de l’iPhone requise"
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "נדרשת הגדרה ב-iPhone"
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -6054,6 +6708,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Configure o iPhone"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configurează aplicația pe iPhone"
           }
         },
         "sv": {

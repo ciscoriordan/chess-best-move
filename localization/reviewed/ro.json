@@ -1,0 +1,4374 @@
+{
+  "007974afac170444eacf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "No Board Found",
+    "translation": "Nu am găsit tabla de șah"
+  },
+  "007c61ca2efa377fe6e1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Stalemate.",
+    "translation": "Pat."
+  },
+  "00986616ee2a1e0d5e55": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Match Screenshot",
+    "translation": "Ca în captura de ecran"
+  },
+  "009c6524a33736da0fda": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Opens purchase options.",
+    "translation": "Deschide opțiuni de cumpărare."
+  },
+  "00e6391d64001dfe0cd5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Off",
+    "translation": "Off"
+  },
+  "0187a339e5ca6ddd774c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Tap Use latest screenshot.",
+    "translation": "Atinge „Deschide ultima captură”."
+  },
+  "027181fddd448e651a00": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "1 analysis left",
+    "translation": "1 analiză rămasă"
+  },
+  "02ae84b85ede5fa01a13": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Stockfish is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.",
+    "translation": "Stockfish este distribuit in speranta ca va fi de folos, dar FARA NICIO GARANTIE; fără nici măcar garanția implicită de VANTABILITATE sau ADECVARE PENTRU UN ANUMIT SCOP. Consultați Licența publică generală GNU pentru mai multe detalii."
+  },
+  "02eb0cb6873c203b8652": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "No analyses left.",
+    "translation": "Nu au mai rămas analize."
+  },
+  "032e5a15d90e7646611b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Keep Editing",
+    "translation": "Continuați să editați"
+  },
+  "03b0f6bbda9b26e2d5ee": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Tap squares to clear them",
+    "translation": "Atingeți pătrate pentru a le șterge"
+  },
+  "03ecf4f51a7ef23b8090": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Couldn't read that image",
+    "translation": "Nu am putut citi acea imagine"
+  },
+  "0403b09f47d667370194": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Leela Chess Zero Training Data",
+    "translation": "Date de antrenament Leela Chess Zero"
+  },
+  "0424f00c92c6850d0074": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "on %@",
+    "translation": "pe %1$@"
+  },
+  "054616e04fd8e84ede0c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Add %lld analyses?",
+    "translation": "Adăugați analize %1$lld?"
+  },
+  "0549a3a0adf16be325b6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "This app contains a modified version of Stockfish 19 (release tag sf_19). On September 13, 2026, src/shm.h was changed so that an app embedding Stockfish can turn off its cross-process shared-memory store for the neural network. That store creates files in /tmp, a socket server thread and an exit handler, which do not belong in an app. With the store turned off, the network is kept in ordinary app memory, which is Stockfish's existing fallback. Without the switch, the source behaves exactly like the release.",
+    "translation": "Această aplicație conține o versiune modificată a Stockfish 19 (eticheta de lansare sf_19). Pe 13 septembrie 2026, src/shm.h a fost schimbat, astfel încât o aplicație care încorporează Stockfish să își poată dezactiva stocul de memorie partajată între procese pentru rețeaua neuronală. Magazinul respectiv creează fișiere în /tmp, un fir de execuție de server de socket și un handler de ieșire, care nu aparțin unei aplicații. Cu magazinul oprit, rețeaua este păstrată în memoria obișnuită a aplicației, care este soluția de rezervă existentă a Stockfish. Fără comutator, sursa se comportă exact ca lansarea."
+  },
+  "058ef25c75bc92d1e49c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Take a screenshot of the position.",
+    "translation": "Faceți o captură de ecran a poziției."
+  },
+  "0677621edf693ea299fb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "How it works",
+    "translation": "Cum funcționează"
+  },
+  "06a44a7a62b13832a255": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Start position",
+    "translation": "Poziția inițială"
+  },
+  "06ece4c42faf8985aa64": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Keep the chess position you want to analyze on screen. Say “Siri, analyze my chess screenshot”, using the exact name of the shortcut you created.",
+    "translation": "Păstrați poziția de șah pe care doriți să o analizați pe ecran. Spune „Siri, analizează-mi captura de ecran de șah”, folosind numele exact al comenzii rapide pe care ai creat-o."
+  },
+  "074b3292bd81b2cefcbd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Take a screenshot of the position: press the top button and the Home button together.",
+    "translation": "Faceți o captură de ecran a poziției: apăsați împreună butonul de sus și butonul Acasă."
+  },
+  "07cd9a7dacd8e221c7c0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "no pieces",
+    "translation": "nicio piesă"
+  },
+  "07f6b2aedf3ea8ea1626": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "rook",
+    "translation": "turn"
+  },
+  "08228bed0e2d0e56cb83": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "No legal moves",
+    "translation": "Nu există mutări legale"
+  },
+  "0892b10b8d3de4c7cd39": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Switch to a Better Move Automatically",
+    "translation": "Comutați automat la o mișcare mai bună"
+  },
+  "09779c722155ed14295b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "the app transaction named an environment this build does not know",
+    "translation": "tranzacția aplicației a numit un mediu pe care această versiune nu îl cunoaște"
+  },
+  "0a04aae9ba0156694e01": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "More",
+    "translation": "Mai mult"
+  },
+  "0a92bbd282da82546251": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Save a screenshot first. Touch and hold the Home Screen, then choose Edit > Add Widget > Chess Best Next Move. On the Lock Screen, touch and hold, choose Customize, then Add Widgets. Tap the widget to open the app and analyze your latest saved screenshot. With limited Photos access, choose the screenshot when prompted.",
+    "translation": "Salvați mai întâi o captură de ecran. Atingeți lung Ecranul de pornire, apoi alegeți Editare > Adăugați widget > Chess Best Next Move. Pe ecranul de blocare, atingeți lung, alegeți Personalizare, apoi Adăugați widget-uri. Atingeți widgetul pentru a deschide aplicația și a analiza cea mai recentă captură de ecran salvată. Cu acces limitat la Poze, alegeți captura de ecran când vi se solicită."
+  },
+  "0acc1ec9328d9d08b986": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "knight",
+    "translation": "cal"
+  },
+  "0ad4ed023ca426403778": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "For the best result",
+    "translation": "Pentru cel mai bun rezultat"
+  },
+  "0b6254ff69bc66a58cb3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Stopped before the think time was up. Run it again for the full think time.",
+    "translation": "S-a oprit înainte de expirarea timpului de gândire. Rulați-l din nou pentru tot timpul de gândire."
+  },
+  "0b8016d4fa1ef6bb760b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Check the pieces, then tap Analyze when you’re ready.",
+    "translation": "Verificați piesele, apoi atingeți Analizați când sunteți gata."
+  },
+  "0bae0bf9808958bcded1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Support",
+    "translation": "Sprijin"
+  },
+  "0bfe023410db144139fc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Castling",
+    "translation": "Rocadă"
+  },
+  "0c53f61082949683b25e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Stockfish is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.",
+    "translation": "Stockfish este un software gratuit: îl puteți redistribui și/sau modifica în conformitate cu termenii Licenței Publice Generale GNU publicate de Free Software Foundation, fie versiunea 3 a Licenței, fie (la alegerea dvs.) orice versiune ulterioară."
+  },
+  "0cdb35f6b90c84ee81ba": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "the player at the top",
+    "translation": "jucătorul din vârf"
+  },
+  "0dac740991ff133beb2b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Cancel",
+    "translation": "Anulează"
+  },
+  "0dd968779af61a2e559a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Taken 59 min ago",
+    "translation": "Luat acum 59 de minute"
+  },
+  "0eb2df13db53236ced00": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Apple doesn't cancel it for you. Cancel it in your subscriptions to stop the renewals.",
+    "translation": "Apple nu îl anulează pentru tine. Anulați-l în abonamentele dvs. pentru a opri reînnoirile."
+  },
+  "0ef34df19fe1d577969b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Your current plan.",
+    "translation": "Planul dvs. actual."
+  },
+  "0f01a1a8cc6f6a349c54": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Black O-O-O",
+    "translation": "Negru O-O-O"
+  },
+  "0f12bc70d61b3ec39146": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Nxf7+",
+    "translation": "Nxf7+"
+  },
+  "0f504c4081aa0f2e6344": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Their likely move: %1$@. Best reply: %2$@.",
+    "translation": "Mișcarea lor probabilă: %1$@. Cel mai bun răspuns: %2$@."
+  },
+  "0fe851a09430612d485d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Analyze New Screenshot",
+    "translation": "Analizează o captură nouă"
+  },
+  "0ffbb7b15649bbf3aa9a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Thinking.",
+    "translation": "Analiză în curs."
+  },
+  "100c2557c667df48e598": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "1 day ago",
+    "translation": "acum 1 zi"
+  },
+  "10d1b6824baebe2ff02e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "1 board",
+    "translation": "1 tablă"
+  },
+  "10deaa84b331ee980dd9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Analyze screenshot",
+    "translation": "Analizează captura"
+  },
+  "11947776992fd53831f3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "2 minutes",
+    "translation": "2 minute"
+  },
+  "12677ab516e8275a1897": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "the player at the bottom",
+    "translation": "jucătorul din partea de jos"
+  },
+  "129d5b8591cda5a1d3fd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Apple Watch uses up to 3 seconds of think time.",
+    "translation": "Apple Watch utilizează până la 3 secunde de timp de gândire."
+  },
+  "129e71a42eae5c12fb18": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "bishop",
+    "translation": "nebun"
+  },
+  "12b23b0ffc1ba0ad7662": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "You've used your free analyses. Open Chess Best Next Move to continue.",
+    "translation": "Ți-ai folosit analizele gratuite. Deschideți Chess Best Next Move pentru a continua."
+  },
+  "12d45490d397e45d5332": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "The camera is unavailable on this device.",
+    "translation": "Camera nu este disponibilă pe acest dispozitiv."
+  },
+  "13645bf6138ae0040355": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "GNU General Public License v3 (Full Text)",
+    "translation": "Licență publică generală GNU v3 (text integral)"
+  },
+  "13f64ede233d78bcaf52": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Expanded chessboard",
+    "translation": "Tabla de șah extinsă"
+  },
+  "14639c911d27a09a6459": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Reconnect",
+    "translation": "Reconectați-vă"
+  },
+  "146661ba8a518347b3df": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Couldn't open that image.",
+    "translation": "Nu am putut deschide acea imagine."
+  },
+  "1468beeaf6d0def04c93": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "the app transaction could not be read",
+    "translation": "tranzacția aplicației nu a putut fi citită"
+  },
+  "14b55054c36bcc34a181": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "queen",
+    "translation": "damă"
+  },
+  "1580aaef1ca173a0b74b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Clear History",
+    "translation": "Ștergeți istoricul"
+  },
+  "15b1e164872f801468d5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Swaps the side to move and analyzes again.",
+    "translation": "Schimbă partea pentru a se muta și analizează din nou."
+  },
+  "15f2b82c40088322ef56": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%1$lld of %2$lld analyses left.",
+    "translation": "%1$lld din %2$lld analize rămase."
+  },
+  "1601660955debed8f960": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Move the board cursor down",
+    "translation": "Mutați cursorul panoului în jos"
+  },
+  "16fadb9bb33ccc894531": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "The engine keeps searching the same board after the first move appears, and stops at this time at the latest. It stops earlier once the move has held for several depths, and right away when the device is saving power or has warmed up.",
+    "translation": "Motorul continuă să caute pe aceeași tablă după ce apare prima mișcare și se oprește cel mai târziu în acest moment. Se oprește mai devreme odată ce mutarea s-a menținut la câteva adâncimi și imediat când dispozitivul economisește energie sau s-a încălzit."
+  },
+  "1773a59b5cb9ef4ddfb2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%1$@ promotes to %2$@",
+    "translation": "%1$@ promovează în %2$@"
+  },
+  "17781e0a5e7c8cdc64ef": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Think longer: 10 s",
+    "translation": "Gândește-te mai mult: 10 s"
+  },
+  "17dab9c4590cedb406e0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Check the pieces and whose turn it is, then tap Analyze.",
+    "translation": "Verificați piesele și cui este rândul, apoi atingeți Analizați."
+  },
+  "18546381211cd8783844": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "depth 24    3.0 s    2.3 M n/s",
+    "translation": "adâncime 24 3,0 s 2,3 M n/s"
+  },
+  "19e6c99d9f8b6cdf12f6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%1$lld%2$@s ago",
+    "translation": "%1$lld %2$@ acum"
+  },
+  "1a422bcdad2d0aaf7a6e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Take a new iPhone screenshot, then tap Analyze within 30 seconds.",
+    "translation": "Faceți o nouă captură de ecran iPhone, apoi atingeți Analizați în 30 de secunde."
+  },
+  "1abdcf413b6aa956817b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "1. Nxf7+ Kxf7 2. Qh5+ g6 3. Qxe5",
+    "translation": "1. Nxf7+ Kxf7 2. Qh5+ g6 3. Qxe5"
+  },
+  "1b3dd144a38b1fe23be5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Best value",
+    "translation": "Cea mai bună valoare"
+  },
+  "1b96ad3e5c5f393a8572": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "More thinking found a better move: ",
+    "translation": "Mai multă gândire a găsit o mișcare mai bună: "
+  },
+  "1be398e115ff7bfb69a2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "bishop",
+    "translation": "nebun"
+  },
+  "1c97a7a5bb4d26281b12": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "The chess engine can't analyze this position. Use Edit to check the pieces.",
+    "translation": "Motorul de șah nu poate analiza această poziție. Folosiți Editare pentru a verifica piesele."
+  },
+  "1cab76b1d361166d2bd4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "History could not be saved. Your current results are still available while the app is open.",
+    "translation": "Istoria nu a putut fi salvată. Rezultatele dvs. actuale sunt încă disponibile cât timp aplicația este deschisă."
+  },
+  "1d9c01efb003924f425a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Connecting to iPhone…",
+    "translation": "Se conectează la iPhone..."
+  },
+  "1dcb2a12854f0e750611": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "${applicationName} find best move",
+    "translation": "${applicationName} găsi cea mai bună mișcare"
+  },
+  "1dfb3aeac731011a1347": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Show the Recognized Board",
+    "translation": "Afișați panoul recunoscut"
+  },
+  "1e457ffc8d678b8b888f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Your screenshot shows %lld boards. If this is not the one you want, crop the screenshot to that board and import it again.",
+    "translation": "Captura de ecran arată plăci %1$lld. Dacă acesta nu este cel pe care îl doriți, decupați captura de ecran pe acea placă și importați-o din nou."
+  },
+  "1e5eec716b6e4aee5049": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%1$@ takes %2$@",
+    "translation": "%1$@ capturează la %2$@"
+  },
+  "1ee52f5482efacf123d6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Limited access can't see new screenshots. Pick it yourself, or use Photos or Paste.",
+    "translation": "Accesul limitat nu poate vedea capturi de ecran noi. Alegeți-l singur sau folosiți Poze sau Lipiți."
+  },
+  "1f14d2fa33e4ebd48483": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%@ you bought",
+    "translation": "%1$@ pe care l-ați cumpărat"
+  },
+  "1f3283b3953812c24142": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Black O-O",
+    "translation": "Negru O-O"
+  },
+  "1f982027eb8954fce4a0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "No clear chessboard found. Take a screenshot showing the whole board.",
+    "translation": "Nu a fost găsită nicio tablă de șah clară. Faceți o captură de ecran care arată întregul panou."
+  },
+  "1f99c6c4d889c2f64017": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Taken %@",
+    "translation": "Luat %1$@"
+  },
+  "1fa77558440a6f2b2f6e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "A Pro subscription, which renews until you cancel it.",
+    "translation": "Un abonament Pro, care se reînnoiește până când îl anulezi."
+  },
+  "1fc6cc648dcac64cdd3f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Edit",
+    "translation": "Edita"
+  },
+  "2077cf00f9bc50a43c74": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Open Control Center, tap +, and choose Add a Control > Shortcut. Tap Choose and select the version of your shortcut with the wait. With a chess position on screen, open Control Center and tap your shortcut control. Immediately dismiss Control Center so the board is visible before the wait ends. Take Screenshot captures whatever is visible, including Control Center if it is still open. Increase the wait if you need more time.",
+    "translation": "Deschideți Centrul de control, atingeți + și alegeți Adăugați un control > Comandă rapidă. Atingeți Alegeți și selectați versiunea comenzii rapide cu așteptarea. Cu o poziție de șah pe ecran, deschideți Centrul de control și atingeți comanda comenzii rapide. Închideți imediat Centrul de control, astfel încât panoul să fie vizibil înainte ca așteptarea să se încheie. Faceți captură de ecran captează tot ce este vizibil, inclusiv Centrul de control dacă este încă deschis. Măriți așteptarea dacă aveți nevoie de mai mult timp."
+  },
+  "209729a584d8ed19c09e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Just Need a Few?",
+    "translation": "Ai nevoie doar de câteva?"
+  },
+  "20e87725ecd425978477": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "empty",
+    "translation": "gol"
+  },
+  "211995faf032a8d34134": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Checkmate. There are no legal moves.",
+    "translation": "Șah mat. Nu există mutări legale."
+  },
+  "212a2552ea7bcab0a375": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Reset Free Analyses",
+    "translation": "Resetați analizele gratuite"
+  },
+  "2159efbd15d68244e187": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Best move",
+    "translation": "Cea mai bună mișcare"
+  },
+  "22aa50cb345272a4ec12": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Full Text",
+    "translation": "Text complet"
+  },
+  "22cb803d6d8ef79c4aa6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Board, %@ at bottom",
+    "translation": "Placă, %1$@ în partea de jos"
+  },
+  "233b0a28a2eaaf6096fd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Widget layouts",
+    "translation": "Aspecte widget"
+  },
+  "233f8f0c4becc60ba5fe": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Source Code of This Version",
+    "translation": "Codul sursă al acestei versiuni"
+  },
+  "241c4f144e363a91eaee": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "knight",
+    "translation": "cal"
+  },
+  "2482418fee77ecbc2dcf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Source code",
+    "translation": "Cod sursă"
+  },
+  "24992166253cec8f9001": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "ODbL Data",
+    "translation": "Date ODbL"
+  },
+  "24b02dbe58fef218ce5c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Take a screenshot of the position: press the side button and volume up together.",
+    "translation": "Faceți o captură de ecran a poziției: apăsați butonul lateral și măriți volumul împreună."
+  },
+  "25352df419001705be32": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Think time",
+    "translation": "Timp de gândire"
+  },
+  "256c8d374fc4c10397a6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Loading purchase options",
+    "translation": "Se încarcă opțiunile de cumpărare"
+  },
+  "25864b10dfa3882bef09": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Queen",
+    "translation": "Damă"
+  },
+  "25acdbba03e74422a3c3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Chess Best Next Move reads your most recent screenshot to find the chessboard in it. Analysis runs on your device. If you request it from your Apple Watch, a cropped result is sent to your paired Watch.",
+    "translation": "Chess Best Next Move citește cea mai recentă captură de ecran pentru a găsi tabla de șah în ea. Analiza rulează pe dispozitivul dvs. Dacă îl solicitați de la Apple Watch, un rezultat decupat este trimis către ceasul asociat."
+  },
+  "261a382bd2ca0ea10bfb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Previous result",
+    "translation": "Rezultatul anterior"
+  },
+  "26336eb38bf024047a48": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Couldn't restore purchases. Please try again.",
+    "translation": "Nu s-au putut restabili achizițiile. Vă rugăm să încercați din nou."
+  },
+  "2678f09a1d196035c32a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Testing",
+    "translation": "Testare"
+  },
+  "27341b226accc0e0e4bf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Start Position",
+    "translation": "Poziția inițială"
+  },
+  "273a5d99c600ab4c0fa6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "depth %lld",
+    "translation": "adâncime %1$lld"
+  },
+  "27a630cfeab731824158": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Chess Best Next Move analyzes positions with Stockfish, a free and open-source chess engine by the Stockfish developers. It runs on your %@; screenshots and positions are never uploaded.",
+    "translation": "Chess Best Next Move analizează pozițiile cu Stockfish, un motor de șah gratuit și open-source al dezvoltatorilor Stockfish. Funcționează pe %1$@; capturile de ecran și pozițiile nu sunt încărcate niciodată."
+  },
+  "27da7b0048ff3dc508e3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Chess Best Next Move is free software: you can use it, study how it works, change it and share it, changed or unchanged, under the terms of version 3 of the GNU General Public License as published by the Free Software Foundation. The app includes Stockfish, which is under the same license, so the app as a whole is distributed under it.",
+    "translation": "Chess Best Next Move este un software gratuit: îl puteți utiliza, puteți studia cum funcționează, îl puteți schimba și îl puteți partaja, modificat sau neschimbat, în condițiile versiunii 3 a Licenței Publice Generale GNU, publicată de Free Software Foundation. Aplicația include Stockfish, care se află sub aceeași licență, astfel încât aplicația în ansamblu este distribuită sub ea."
+  },
+  "27fb6bdff5c34fc4de32": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "few": "Mai ai %1$lld analize gratuite",
+      "one": "Mai ai %1$lld analiză gratuită",
+      "other": "Mai ai %1$lld de analize gratuite"
+    },
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%lld free remaining",
+    "translation": "Mai ai %1$lld de analize gratuite"
+  },
+  "28710ad8ab38f2e871ba": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Adds the same %1$lld analyses the pack grants, without a purchase. \"%2$@\" takes them back.",
+    "translation": "Adaugă același %1$lld analizează pachetul de granturi, fără o achiziție. „ %2$@ ” îi ia înapoi."
+  },
+  "28d5401157ece996fff2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Analysis failed.",
+    "translation": "Analiza a eșuat."
+  },
+  "28f856758613e727b1d0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Pro Lifetime",
+    "translation": "Pro pe viață"
+  },
+  "2910133281bab79b32de": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Analysis Timed Out",
+    "translation": "Analiza a expirat"
+  },
+  "291cfbdc85c10d3c9545": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Clears %@",
+    "translation": "Șterge %1$@"
+  },
+  "29efc36d1d312129bec1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "30 seconds",
+    "translation": "30 de secunde"
+  },
+  "2a15c3f80976cb703227": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Keeps %@ as recognized",
+    "translation": "Păstrează %1$@ așa cum este recunoscut"
+  },
+  "2a4ec2b732f672fa9a87": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "That isn't an image",
+    "translation": "Asta nu este o imagine"
+  },
+  "2a82d963622cbe51143d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Free analyses go back to 3, the boards already paid for are forgotten, and analyses added here are taken back. Bought analyses and Pro are not touched.",
+    "translation": "Analizele gratuite revin la 3, plăcile deja plătite sunt uitate, iar analizele adăugate aici sunt luate înapoi. Analizele cumpărate și Pro nu sunt atinse."
+  },
+  "2b2055913ff4f2294155": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Only used to find your newest screenshot.",
+    "translation": "Folosit doar pentru a găsi cea mai nouă captură de ecran."
+  },
+  "2b99aabc04b50c7d5355": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Suggested move: ",
+    "translation": "Mișcare sugerată: "
+  },
+  "2c078b492eb43806e746": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "few": "acum %1$lld ore",
+      "one": "acum %1$lld oră",
+      "other": "acum %1$lld de ore"
+    },
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%lld hours ago",
+    "translation": "acum %1$lld de ore"
+  },
+  "2c376f854a6c83925135": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Add",
+    "translation": "Adăuga"
+  },
+  "2c4071921346a6476f99": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Edit Position",
+    "translation": "Editează poziția"
+  },
+  "2c44292c1b932a8f01e0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "1 second",
+    "translation": "1 secundă"
+  },
+  "2c62caca8fddb27bab57": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Preview",
+    "translation": "Previzualizare"
+  },
+  "2ca92ea6fc826b79bd73": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Knight",
+    "translation": "Cal"
+  },
+  "2cc4c08985ce6edd7438": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Screenshots saved in Photos work best.",
+    "translation": "Capturile de ecran salvate în Poze funcționează cel mai bine."
+  },
+  "2cd5885585eede5e7b87": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Allow access to your screenshots",
+    "translation": "Permite accesul la capturi"
+  },
+  "2d1300cd8d36a3daf3f9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%1$lld%2$@h ago",
+    "translation": "%1$lld %2$@ h în urmă"
+  },
+  "2dcfdb8c6e9baa6ac6c0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Find the best move in ${screenshot}",
+    "translation": "Găsiți cea mai bună mișcare în ${screenshot}"
+  },
+  "2e30b66c15a10b7113cb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Share a screenshot that shows a chessboard.",
+    "translation": "Partajați o captură de ecran care arată o tablă de șah."
+  },
+  "2e39af28e8c942e9815f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "No screenshots yet",
+    "translation": "Nicio captură de ecran încă"
+  },
+  "2e3f4c9b95150ceff0f8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "pawn",
+    "translation": "pion"
+  },
+  "2e9c90b8cc8b518ba0de": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "White O-O-O",
+    "translation": "Alb O-O-O"
+  },
+  "2ed7924c9766abc3d727": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Plain English",
+    "translation": "Descriere în cuvinte"
+  },
+  "2f1ba14a0b52a16ce1a4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Pro Yearly",
+    "translation": "Pro anual"
+  },
+  "2f369c1b8ae0c0d289be": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Pro Yearly, which renews every year until you cancel it.",
+    "translation": "Pro Anual, care se reînnoiește în fiecare an până când îl anulați."
+  },
+  "2f4ce54c19a6034b7297": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Empty",
+    "translation": "Gol"
+  },
+  "2f616b622eaaef1e545b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Every analysis is unlimited, at no cost. Restore purchases is here for anything you bought on another device.",
+    "translation": "Fiecare analiză este nelimitată, fără costuri. Restabilirea achizițiilor este aici pentru orice ați cumpărat de pe alt dispozitiv."
+  },
+  "2fdba261a29a0419c058": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%@ has more than one king.",
+    "translation": "%1$@ are mai mult de un rege."
+  },
+  "2ffc8adfbeb26dc9ef3d": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "few": "%1$lld luni",
+      "one": "%1$lld lună",
+      "other": "%1$lld de luni"
+    },
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%lld months",
+    "translation": "%1$lld de luni"
+  },
+  "3049b08e5c73229eb355": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Pro Lifetime, bought once. It does not renew and it does not expire.",
+    "translation": "Pro Lifetime, cumpărat o singură dată. Nu se reînnoiește și nu expiră."
+  },
+  "3091e21e96a9aa07dd8a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Places it on %@",
+    "translation": "Îl plasează pe %1$@"
+  },
+  "30d6c00b714cdc4e5bb9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Bishop",
+    "translation": "Nebun"
+  },
+  "315a5e30427b741ec2f2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Apple Watch",
+    "translation": "Apple Watch"
+  },
+  "316ba0c132f86044c59a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Use the square the board cursor is on",
+    "translation": "Folosiți pătratul pe care se află cursorul de pe tablă"
+  },
+  "31e13ba25287077eeea1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Could Not Analyze",
+    "translation": "Nu s-a putut analiza"
+  },
+  "31fa484caf119329073e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "White knight",
+    "translation": "Cal alb"
+  },
+  "32e8183686cc90e55b3a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "The iPhone did not finish in time. Open it once, then try again with a new screenshot.",
+    "translation": "Analiza nu s-a terminat la timp. Deschide aplicația pe iPhone și încearcă din nou cu o captură nouă."
+  },
+  "33698b9ed1e411a48093": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Find Best Move",
+    "translation": "Găsiți cea mai bună mișcare"
+  },
+  "339039870fce22c89b05": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "For puzzles, study, and reviewing games.",
+    "translation": "Pentru probleme de șah, studiu și analiza partidelor încheiate."
+  },
+  "3428bcc46141d84ee515": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "White bishop",
+    "translation": "Nebun alb"
+  },
+  "346b741e88e3f4d397a0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%@ is checkmated",
+    "translation": "%1$@: șah mat"
+  },
+  "34a6dd2a4b64246452c4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Restoring…",
+    "translation": "Se restabilește…"
+  },
+  "34e6bece1a4cda8858e4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Recognition wasn't sure it read the right board. Press and hold the board to compare it with your screenshot, then analyze.",
+    "translation": "Recunoașterea nu era sigur că a citit tabla potrivită. Apăsați și mențineți apăsată placa pentru a o compara cu captura de ecran, apoi analizați."
+  },
+  "3506dfd2c29dbb66a96d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Both",
+    "translation": "Ambele"
+  },
+  "354a9df0257659c20a7e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "The move on screen switches to a better one by itself, if you ask it to.",
+    "translation": "Mișcarea pe ecran trece la una mai bună de la sine, dacă o cereți."
+  },
+  "372edd9bb965f3f5f81b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Open Chess Best Next Move. With automatic analysis and Full Access to Photos enabled, the app recognizes your new chess screenshot. Tap Analyze if asked. Otherwise, tap Use latest screenshot.",
+    "translation": "Deschideți Chess Best Next Move. Cu analiza automată și Accesul complet la fotografii activate, aplicația vă recunoaște noua captură de ecran de șah. Atingeți Analizați dacă vi se cere. În caz contrar, atingeți Utilizați cea mai recentă captură de ecran."
+  },
+  "3743137866cea1acab93": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "15 seconds",
+    "translation": "15 secunde"
+  },
+  "379903159723d70e240b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "With the position on screen, press the top button and either volume button at the same time.",
+    "translation": "Cu poziția pe ecran, apăsați butonul de sus și oricare dintre butoanele de volum în același timp."
+  },
+  "384eb19d6aaf9b0e9633": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Board themes with textures may not be recognized yet.",
+    "translation": "Este posibil ca temele de tablă cu texturi să nu fie recunoscute încă."
+  },
+  "38b52056774d59d7a63f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Allow access in Settings",
+    "translation": "Permiteți accesul în Setări"
+  },
+  "38f3a0fe4819d9ddedab": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Optional: create a separate shortcut named Chess Action Button. Add Get Current App, then an If action that compares the current app’s Name with the name of your board app. Inside If, add Run Shortcut and choose Analyze my chess screenshot without the Wait action. Leave Otherwise empty. Assign Chess Action Button to the Action button. It will do nothing in other apps, rather than return to the button’s previous function.",
+    "translation": "Opțional: creați o comandă rapidă separată numită Chess Action Button. Adăugați Obțineți aplicația curentă, apoi o acțiune If care compară numele aplicației curente cu numele aplicației dvs. de bord. În interiorul Dacă, adăugați Comandă rapidă Run și alegeți Analizați captura de ecran de șah fără acțiunea Așteptați. Lasă Altfel gol. Atribuiți butonul de acțiune de șah butonul de acțiune. Nu va face nimic în alte aplicații, mai degrabă decât să revină la funcția anterioară a butonului."
+  },
+  "3ab788dc9efe79eaa771": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Analyze Sample Screenshot",
+    "translation": "Analizează captura de exemplu"
+  },
+  "3b74d45b4ec6d3cea58e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Source Code of Stockfish",
+    "translation": "Codul sursă al Stockfish"
+  },
+  "3b92b4d34b06f5de8bad": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "White castling queenside",
+    "translation": "Rocadă mare pentru alb"
+  },
+  "3bb2f08055958d6f4312": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "You're offline. Connect to the internet and try again.",
+    "translation": "Ești offline. Conectați-vă la internet și încercați din nou."
+  },
+  "3c0ce43317d218badeb0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "The side to move has no legal moves.",
+    "translation": "Partea care trebuie mutată nu are mutări legale."
+  },
+  "3c8fc96bf1a29921c609": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Add %lld Analyses",
+    "translation": "Adăugați analize %1$lld"
+  },
+  "3c95790657e7889c3dd3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%1$@ to %2$@",
+    "translation": "%1$@ la %2$@"
+  },
+  "3cb7995d982cddcd11f5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "White to move",
+    "translation": "Albul la mutare"
+  },
+  "3d1d4bc28319adea88c9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Check the Position",
+    "translation": "Verifică poziția"
+  },
+  "3d2416eec10357fca8e4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "With the position on screen, press the side button and the volume up button at the same time.",
+    "translation": "Cu poziția pe ecran, apăsați butonul lateral și butonul de creștere a volumului în același timp."
+  },
+  "3d3dabafab4bba34d619": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Analyze latest screenshot",
+    "translation": "Analizează ultima captură"
+  },
+  "3d9b2632efac1ceb17cc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Photo access is off. Use Photos or Paste instead.",
+    "translation": "Accesul la fotografii este dezactivat. Utilizați în schimb Poze sau Lipiți."
+  },
+  "3df8ab587ee1c1996b05": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "rook",
+    "translation": "turn"
+  },
+  "3e17aeb07eccf536b940": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Couldn't Read This Image",
+    "translation": "Nu am putut citi această imagine"
+  },
+  "3e8dcd1ff986437b7336": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "The purchase didn't go through. Please try again.",
+    "translation": "Achiziția nu a trecut. Vă rugăm să încercați din nou."
+  },
+  "3ec6e7763f9b75742706": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Best move: %@.",
+    "translation": "Cea mai bună mișcare: %1$@."
+  },
+  "3ec8c7f6d164efab7e97": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Settings",
+    "translation": "Configurări"
+  },
+  "3f38eeffa9f8c5978844": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "month",
+    "translation": "lună"
+  },
+  "3f4570ba899e77893c59": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Finding the board...",
+    "translation": "Găsirea tablei..."
+  },
+  "3f5bd7395e779be85720": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Analyzes %@ to move instead. Re-running is free.",
+    "translation": "Analizează %1$@ pentru a se muta în schimb. Reluarea este gratuită."
+  },
+  "3fa20c3bb030ed094bad": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Keep Searching After the Answer",
+    "translation": "Continuați să căutați după răspuns"
+  },
+  "3ff6f7858a0bb538090e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%1$@ mates in %2$lld",
+    "translation": "%1$@: mat în %2$lld"
+  },
+  "400b9cc6fbc041c9f3f5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Copyright (C) 2004-2026 The Stockfish developers (see the list of authors).",
+    "translation": "Copyright (C) 2004-2026 Dezvoltatorii The Stockfish (vezi lista autorilor)."
+  },
+  "404e8804634f813b2079": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Buy %1$lld analyses: %2$@",
+    "translation": "Cumpărați analize %1$lld: %2$@"
+  },
+  "4057ebf26e77bd54e825": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Saved analysis",
+    "translation": "Analiza salvată"
+  },
+  "40c1ba017a653b81f275": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%@ has no king.",
+    "translation": "%1$@ nu are rege."
+  },
+  "41ceac55b63ca4436488": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": ", now shown.",
+    "translation": ", acum afișat."
+  },
+  "41dff48ce8c94d9b3fb4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Half a second",
+    "translation": "O jumătate de secundă"
+  },
+  "41ffb8c66795d8e3abc0": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "few": "%1$lld zile",
+      "one": "%1$lld zi",
+      "other": "%1$lld de zile"
+    },
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%lld days",
+    "translation": "%1$lld de zile"
+  },
+  "420561b9014f1a323b88": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "White castles kingside",
+    "translation": "Albul face rocada mică"
+  },
+  "4225e39d48c0f9555aed": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Screenshot",
+    "translation": "Captură de ecran"
+  },
+  "423b8ea192c86cc81134": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Terms of Use",
+    "translation": "Termeni de utilizare"
+  },
+  "428d3af832ea3e7cdb6a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Comes with Pro",
+    "translation": "Vine cu Pro"
+  },
+  "4293f639c8634ec0be30": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "No legal moves: checkmate or stalemate.",
+    "translation": "Nu există mutări legale. Șah mat sau pat."
+  },
+  "42d647f647364baa0089": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Find the best move in your latest saved screenshot",
+    "translation": "Găsiți cea mai bună mișcare în cea mai recentă captură de ecran salvată"
+  },
+  "4445be496451ba32af00": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Run from Control Center",
+    "translation": "Rulați din Centrul de control"
+  },
+  "45926917dce5c1a0638c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Recognition is not sure which way the board faces. Check that the right color is at the bottom, and flip it if it is not.",
+    "translation": "Recunoașterea nu este sigură în ce direcție este orientată placa. Verificați dacă culoarea potrivită este în partea de jos și întoarceți-o dacă nu este."
+  },
+  "460ea97ea8d1083e044a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Pay as You Go",
+    "translation": "Plătiți pe măsură ce mergeți"
+  },
+  "463819cac0fd4e019ef6": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "few": "Mai ai %1$lld analize",
+      "one": "Mai ai %1$lld analiză",
+      "other": "Mai ai %1$lld de analize"
+    },
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%lld analyses left",
+    "translation": "Mai ai %1$lld de analize"
+  },
+  "46b806594b00fdf970d1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%1$lld analyses for %2$@. One-time purchase, not a subscription. They never expire.",
+    "translation": "%1$lld analize pentru %2$@. Achiziție o singură dată, nu abonament. Nu expiră niciodată."
+  },
+  "46d04966f6850a78668b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Choose Another Image",
+    "translation": "Alegeți o altă imagine"
+  },
+  "46ea13be918e93565ceb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "No Analyses Remaining",
+    "translation": "Nu mai ai analize"
+  },
+  "470e089415ad7667c4b0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Moving…",
+    "translation": "Se mută…"
+  },
+  "4751a140c214370167ed": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Remove Piece",
+    "translation": "Elimină piesa"
+  },
+  "48162f937f1117d89bdc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "7 days free, then %@/year",
+    "translation": "7 zile gratis, apoi %1$@ pe an"
+  },
+  "48472222ea39617f8bb3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Use Latest Screenshot",
+    "translation": "Deschide ultima captură"
+  },
+  "4865cf2cfedfe285c1bd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Analyze any position from a screenshot: a game you are reviewing, a puzzle or a study.",
+    "translation": "Analizați orice poziție dintr-o captură de ecran: un joc pe care îl revizuiți, un puzzle sau un studiu."
+  },
+  "49c1fc898a3e0c6e6dcf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "rook",
+    "translation": "turn"
+  },
+  "4a010dbebf56e69553ad": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Needs a look: ",
+    "translation": "Are nevoie de o privire: "
+  },
+  "4aba6710fac685f9b5ad": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Photo access is restricted on this %@. Use Photos or Paste instead.",
+    "translation": "Accesul la fotografii este restricționat pe acest %1$@. Utilizați în schimb Poze sau Lipiți."
+  },
+  "4b114f98a06dcfff6ed6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Black castling kingside",
+    "translation": "Rocadă mică pentru negru"
+  },
+  "4b19fe9ee7488f769f31": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Unlimited analyses, one payment",
+    "translation": "Analize nelimitate, o singură plată"
+  },
+  "4b237c36a369bb8fa1c7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Engine error",
+    "translation": "Eroare a motorului de șah"
+  },
+  "4c395ddb1182a0fdf9e0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Unlimited",
+    "translation": "Nelimitat"
+  },
+  "4c81f1da0d4cc238c00c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Importing",
+    "translation": "Import"
+  },
+  "4c8f627469be3980db94": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Camera access is restricted on this device.",
+    "translation": "Accesul la cameră este restricționat pe acest dispozitiv."
+  },
+  "4c9336b5f557f3856642": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Finding the board",
+    "translation": "Găsirea tablei"
+  },
+  "4d78df0bd643416845a7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "queen",
+    "translation": "damă"
+  },
+  "4dda5e24d3764d8baec6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Opens the position editor",
+    "translation": "Deschide editorul de poziții"
+  },
+  "4e1660e8c6f5ede2fcf3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "For a photo, face the screen straight on and avoid glare. A screenshot also works.",
+    "translation": "Pentru o fotografie, îndreptați-vă direct spre ecran și evitați strălucirea. Funcționează și o captură de ecran."
+  },
+  "4e172ca1303d88490e5b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%@ positions a second",
+    "translation": "%1$@ poziționează o secundă"
+  },
+  "4ecb6995c000437cba1a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Renews every %@. Cancel anytime.",
+    "translation": "Reînnoiește fiecare %1$@. Anulați oricând."
+  },
+  "4ee240c5831f2084d505": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Pro Weekly, which renews every week until you cancel it.",
+    "translation": "Pro Weekly, care se reînnoiește în fiecare săptămână până când îl anulați."
+  },
+  "4f2bad8512fe942d4add": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "With Pro",
+    "translation": "Cu Pro"
+  },
+  "4f56f1ce8bd4efe2ef5a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Chess Notation",
+    "translation": "Notație de șah"
+  },
+  "4f6f8d95ddfee8b27edd": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "few": "%1$lld secunde",
+      "one": "%1$lld secundă",
+      "other": "%1$lld de secunde"
+    },
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%lld seconds",
+    "translation": "%1$lld de secunde"
+  },
+  "4f80b4c12caef78cd90c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%@ pieces",
+    "translation": "%1$@ piese"
+  },
+  "4fce6c3916cd644d1250": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Can’t Castle That Way",
+    "translation": "Rocada nu e posibilă"
+  },
+  "4feb854ed01ae2bb98ca": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%@ added here taken back.",
+    "translation": "%1$@ adăugat aici luat înapoi."
+  },
+  "502b7eca89962c0207bb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Play Move Animation",
+    "translation": "Joacă Move Animation"
+  },
+  "5047829ca0c669a496fa": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": ", edited",
+    "translation": ", editat"
+  },
+  "505d97e045fce6daef1c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Purchased Analyses",
+    "translation": "Analize achiziționate"
+  },
+  "505fef72a1d85e5da5ae": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "No free analyses left",
+    "translation": "Nu au mai rămas analize gratuite"
+  },
+  "50b88b7d24cd26ff36b2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Could Not Reach iPhone",
+    "translation": "Nu ne-am conectat la iPhone"
+  },
+  "50cb2104f5e6ab9a119b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Stopped",
+    "translation": "oprit"
+  },
+  "510a9b8e04417f86183d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Updated after more thinking: ",
+    "translation": "Actualizat după o analiză mai lungă: "
+  },
+  "52a8cad2e968eab8877f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Side to move",
+    "translation": "Partea la mutare"
+  },
+  "52ab2dd9749c1a504fde": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Runs on your %@: works offline, screenshots are never uploaded",
+    "translation": "Rulează pe %1$@: funcționează offline, capturile de ecran nu sunt încărcate niciodată"
+  },
+  "52cf195b4cfbd0ddd891": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Best Move",
+    "translation": "Cea mai bună mutare"
+  },
+  "534e6486895ac02d1ea8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Clear History?",
+    "translation": "Ștergeți istoricul?"
+  },
+  "549342cc819bac01d613": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Analyze every new screenshot and position, with no limit",
+    "translation": "Analizați fiecare captură de ecran și poziție nouă, fără limită"
+  },
+  "54d6025515e5c164d8f9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "The king or rook is not on its starting square",
+    "translation": "Regele sau turnul nu se află pe careul său de pornire"
+  },
+  "54e3721c08f302df291e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Payment is charged to your Apple Account when you confirm. The subscription renews automatically at the same price %@ unless you cancel at least 24 hours before the current period ends. Manage or cancel in Settings > Apple Account > Subscriptions.",
+    "translation": "Plata este debitată în contul dvs. Apple atunci când confirmați. Abonamentul se reînnoiește automat la același preț %1$@ cu excepția cazului în care anulați cu cel puțin 24 de ore înainte de încheierea perioadei curente. Gestionați sau anulați în Setări > Cont Apple > Abonamente."
+  },
+  "5500cc5a7d89d26c4065": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "History",
+    "translation": "Istorie"
+  },
+  "554a70b65bb954910299": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "This board style is unfamiliar, so pieces on it are easier to misread. Check the pieces against your screenshot.",
+    "translation": "Acest stil de tablă nu este familiar, așa că piesele de pe el sunt mai ușor de citit greșit. Verificați piesele pe captură de ecran."
+  },
+  "559f04965e6bef90840c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Black bishop",
+    "translation": "Nebun negru"
+  },
+  "55d9ec5fec759f5a9368": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Your weekly subscription is still active",
+    "translation": "Abonamentul dvs. săptămânal este încă activ"
+  },
+  "562b8b71ca2436b81f58": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "White castles queenside",
+    "translation": "Albul face rocada mare"
+  },
+  "565a2f0bd4c04f44d895": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "assumed: you are at the bottom",
+    "translation": "presupus: ești la fund"
+  },
+  "5682dfc843181d3f26e7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Originally: %@",
+    "translation": "Inițial: %1$@"
+  },
+  "56d8a4ea9b81b17b3bac": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Allow camera access in Settings to take a photo of a chessboard.",
+    "translation": "Permiteți accesul camerei în Setări pentru a fotografia o tablă de șah."
+  },
+  "57a7324faf715c561929": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Some squares need a look. Check the position in Chess Best Next Move.",
+    "translation": "Unele pătrate au nevoie de o privire. Verificați poziția în Chess Best Next Move."
+  },
+  "57b1a1b6aad0a13ead0f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Black castling queenside",
+    "translation": "Rocadă mare pentru negru"
+  },
+  "586abfc611fa3491df9a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "White rook",
+    "translation": "Turn alb"
+  },
+  "58988684c09444e71889": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Find the best move with ${applicationName}",
+    "translation": "Găsiți cea mai bună mișcare cu ${applicationName}"
+  },
+  "5a0c146da5f59124de16": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Find the best move in ${applicationName}",
+    "translation": "Găsiți cea mai bună mișcare în ${applicationName}"
+  },
+  "5a4c52ac958c621c955a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "every %@",
+    "translation": "fiecare %1$@"
+  },
+  "5a5d27a76be0e32a14a6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Pro, weekly",
+    "translation": "Pro săptămânal"
+  },
+  "5ad93a37f8f83d6f82b4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Turns the board around.",
+    "translation": "Întoarce tabla."
+  },
+  "5ad9754cdbae5479abf0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Fix the Position",
+    "translation": "Corectează poziția"
+  },
+  "5b4d0c120adf8cbd2262": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "The Change in the Published Source",
+    "translation": "Modificarea sursei publicate"
+  },
+  "5ba4fbbe84be617cc251": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "iPhone Setup Needed",
+    "translation": "Configurează aplicația pe iPhone"
+  },
+  "5bacd811417f205a5ef3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Authors",
+    "translation": "Autorii"
+  },
+  "5c17d3346a2d1b8f6a4f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Black castles kingside",
+    "translation": "Negrul face rocada mică"
+  },
+  "5c22ba1cd41609c671e7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Recognition is not sure who is to move. Check the side to move.",
+    "translation": "Recunoașterea nu este sigură cine trebuie să se miște. Verificați partea de mișcare."
+  },
+  "5c25a56fd8ec010216eb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Swaps which side is at the bottom",
+    "translation": "Schimbă partea de jos"
+  },
+  "5c5275547801b67b8388": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Showing the Better Move",
+    "translation": "Arătând mutarea mai bună"
+  },
+  "5c5fc224db6811288bcc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "week",
+    "translation": "săptămână"
+  },
+  "5d483a2a98693c68626a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "exd8=Q#",
+    "translation": "exd8=Q#"
+  },
+  "5d95c8891f389e1e9b9d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "a b c d e f g h  1.0 (1)",
+    "translation": "a b c d e f g h  1.0 (1)"
+  },
+  "5dac7363d8fb6f3b41c8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Puts that move in the badge. Nothing is spent.",
+    "translation": "Pune acea mișcare în insignă. Nu se cheltuiește nimic."
+  },
+  "5db0039e2699c1162539": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Works on every device signed in to your Apple Account",
+    "translation": "Funcționează pe fiecare dispozitiv conectat la contul tău Apple"
+  },
+  "5de73f04e367b67a3d2a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Thinking",
+    "translation": "Analiză în curs"
+  },
+  "5e07f1f30c77cc99d02d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Move Format",
+    "translation": "Formatul mutării"
+  },
+  "5f61dfeb93aed5c52cdc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Analyze Latest",
+    "translation": "Analizează ultima"
+  },
+  "5fea4386604ca48e0509": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "White",
+    "translation": "Alb"
+  },
+  "600a3470ba1043cc7509": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Equal",
+    "translation": "Egal"
+  },
+  "603910b7d36bd24f1184": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "1 second ago",
+    "translation": "acum 1 secundă"
+  },
+  "61221d47069dfa1d32d2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Recognition Isn't Available",
+    "translation": "Recunoașterea nu este disponibilă"
+  },
+  "614fe6a4430ad2779c22": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "White pawn",
+    "translation": "Pion alb"
+  },
+  "617e648e76d276ab4ee5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Move the board cursor up",
+    "translation": "Mutați cursorul panoului în sus"
+  },
+  "619c93441f7bdaa8ffc1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "The iPhone did not finish in time. Open Chess Best Next Move on iPhone once, then try again.",
+    "translation": "Analiza nu s-a terminat la timp. Deschide Chess Best Next Move pe iPhone, apoi încearcă din nou."
+  },
+  "6264d5b9f1930a60a77a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "The complete source code of this version is published, as the license requires, with a tag for each App Store version.",
+    "translation": "Codul sursă complet al acestei versiuni este publicat, după cum cere licența, cu o etichetă pentru fiecare versiune App Store."
+  },
+  "62fb472abbc1909f12b4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Take a screenshot of the position: press the top button and a volume button together.",
+    "translation": "Faceți o captură de ecran a poziției: apăsați împreună butonul de sus și butonul de volum."
+  },
+  "635a9c9198b90d714703": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "This copy of the app is missing its piece recognition model, so boards can't be read from images.",
+    "translation": "Din această copie a aplicației îi lipsește modelul de recunoaștere a pieselor, așa că panourile nu pot fi citite din imagini."
+  },
+  "639a29e00d919a30bee6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Confirming...",
+    "translation": "Se confirmă..."
+  },
+  "639b396d22536ae16edd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Camera Access Needed",
+    "translation": "Este necesar accesul la cameră"
+  },
+  "63a6ac2b728cf771a5d2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "1 Square Needs a Look",
+    "translation": "1 Square are nevoie de o privire"
+  },
+  "63d75508d071e117828f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "king",
+    "translation": "rege"
+  },
+  "63e2d541f4386c18b94e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Delete",
+    "translation": "Șterge"
+  },
+  "640e656d6c901c2a0a28": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Stockfish Authors",
+    "translation": "Autorii Stockfish"
+  },
+  "6411e8805c708baa1173": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "No Chessboard Found",
+    "translation": "Nu am găsit tabla de șah"
+  },
+  "64e585029e8501952659": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Taken 12 seconds ago",
+    "translation": "Luat acum 12 secunde"
+  },
+  "64fae4bca4b889b23fa0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Black king",
+    "translation": "Rege negru"
+  },
+  "652801d62697912e4623": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Analysis not run.",
+    "translation": "Analiza nu se execută."
+  },
+  "6583067c2a2a4c9e23f9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Engine line",
+    "translation": "Varianta calculată"
+  },
+  "65cf1e2cba02164e695a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Your iPhone could not finish the analysis. Try again.",
+    "translation": "iPhone-ul nu a terminat analiza. Încearcă din nou."
+  },
+  "65cfb7d46f6e0bd0a6e5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "In the Shortcuts app, create a shortcut named “Analyze my chess screenshot”. Add “Take Screenshot” as its first action.",
+    "translation": "În aplicația Comenzi rapide, creați o comandă rapidă numită „Analizați captura de ecran de șah”. Adăugați „Fă captură de ecran” ca primă acțiune."
+  },
+  "663db260526dac9b16f8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Check the Position on iPhone",
+    "translation": "Verifică poziția pe iPhone"
+  },
+  "6733e7cb1f741b9c0bf5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "On",
+    "translation": "Pe"
+  },
+  "6741733797aebfeadf42": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "a %@",
+    "translation": "un %1$@"
+  },
+  "67a58bcd5a7fc2ad3fce": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Quick answer",
+    "translation": "Răspuns rapid"
+  },
+  "67b5dc887ad7225fd214": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": ", low confidence",
+    "translation": ", încredere scăzută"
+  },
+  "67d23f0c63ef05b20d50": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Your board is ready.",
+    "translation": "Tabla este gata."
+  },
+  "69355cb5e586d4168a6e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Opens the start screen to choose a screenshot.",
+    "translation": "Deschide ecranul de pornire pentru a alege o captură de ecran."
+  },
+  "6960c25d76fb1facea60": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "New chess screenshots are recognized automatically. Tap Analyze if asked.",
+    "translation": "Noile capturi de ecran de șah sunt recunoscute automat. Atingeți Analizați dacă vi se cere."
+  },
+  "696d240e9b497feee049": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "iPhone Is Busy",
+    "translation": "iPhone-ul este ocupat"
+  },
+  "69c15e9d2e3542c71551": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Turn off %@",
+    "translation": "Opriți %1$@"
+  },
+  "6a420a97ee8fd68325b5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Unlimited analyses, at every think time.",
+    "translation": "Analize nelimitate, la fiecare moment de gândire."
+  },
+  "6a72c6479458520c732f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Neural network",
+    "translation": "Rețeaua neuronală"
+  },
+  "6a982379d19f4d2434a8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "The think time is not valid.",
+    "translation": "Timpul de gândire nu este valabil."
+  },
+  "6ad65af4d4cbbcb58e13": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Tap a square to check or correct the piece read there.",
+    "translation": "Atingeți un pătrat pentru a verifica sau corecta piesa citită acolo."
+  },
+  "6afb6c18b32902446c59": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Loading the engine.",
+    "translation": "Încărcarea motorului."
+  },
+  "6b09c080f2efb0998c85": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Taken ",
+    "translation": "Luat "
+  },
+  "6b2121a9ddff472f7193": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Completed analyses appear here. Reopen a saved result without using another analysis.",
+    "translation": "Analizele finalizate apar aici. Redeschideți un rezultat salvat fără a utiliza altă analiză."
+  },
+  "6b38e2d9c0ac9816c3a6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Apple's subscription settings didn't open. Manage your subscription in the Settings app, under your Apple Account.",
+    "translation": "Setările de abonament ale Apple nu s-au deschis. Gestionați-vă abonamentul în aplicația Setări, sub Contul Apple."
+  },
+  "6b8d405809f08a4d0804": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "About %@ a week. The change starts at your next renewal.",
+    "translation": "Despre %1$@ pe săptămână. Schimbarea începe la următoarea reînnoire."
+  },
+  "6b9bb782c7a8ee36dbc7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Marked squares were hard to read. Something may cover them in your screenshot, such as a banner, an arrow or a menu.",
+    "translation": "Pătratele marcate erau greu de citit. Ceva le poate acoperi în captura de ecran, cum ar fi un banner, o săgeată sau un meniu."
+  },
+  "6c4a73a8a4a0f439163d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "The file may be damaged, too small, or in a format this app can't open.",
+    "translation": "Fișierul poate fi deteriorat, prea mic sau într-un format pe care această aplicație nu îl poate deschide."
+  },
+  "6c4efb32ce0c9f51af9a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Switch Side to Move",
+    "translation": "Schimbă partea la mutare"
+  },
+  "6cb943ee731f603b7374": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Analysis",
+    "translation": "Analiză"
+  },
+  "6cd9a061e2169392df33": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%1$@ takes %2$@ on %3$@",
+    "translation": "%1$@ capturează %2$@ la %3$@"
+  },
+  "6e2d8e266a94c5aae8ed": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Tap a square, then a piece. Or tap a piece, then squares.",
+    "translation": "Atingeți un pătrat, apoi o bucată. Sau atingeți o bucată, apoi pătrate."
+  },
+  "6f831fc7738454a4966d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "White king",
+    "translation": "Rege alb"
+  },
+  "70038ea50f35c80af88c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "See Pro",
+    "translation": "Vezi Pro"
+  },
+  "7026d5c8337f4a14f308": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "top",
+    "translation": "top"
+  },
+  "7073440d12be404f77e1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "White castling kingside",
+    "translation": "Rocadă mică pentru alb"
+  },
+  "70ac200f3e7ab4da02eb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "A longer search that keeps running after the answer, up to 2 minutes.",
+    "translation": "O căutare mai lungă care continuă să ruleze după răspuns, până la 2 minute."
+  },
+  "70fc9c034ee26e003b77": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Mark as Correct",
+    "translation": "Marcați drept corect"
+  },
+  "7126cbfe690ae7fcd3bc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Automatically Analyze New Screenshots",
+    "translation": "Analizează automat capturile noi"
+  },
+  "7162071d3eaa15c0019c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%@, check",
+    "translation": "%1$@, șah"
+  },
+  "7213480c268ebe0bbbb5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Shows the board full screen and plays the move. Tap again to return.",
+    "translation": "Afișează panoul pe tot ecranul și redă mutarea. Atingeți din nou pentru a reveni."
+  },
+  "727e45b78149119cd649": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Tap Find Best Move in Siri Suggestions to open Photos, then select a screenshot to analyze. This opens a saved image; it does not take a new screenshot. To capture the board on screen, create the shortcut below.",
+    "translation": "Atinge Găsește cea mai bună mișcare în Sugestii Siri pentru a deschide Poze, apoi selectează o captură de ecran pentru a o analiza. Aceasta deschide o imagine salvată; nu ia o nouă captură de ecran. Pentru a captura tabla pe ecran, creați comanda rapidă de mai jos."
+  },
+  "728262d94deea2888725": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Chess engine",
+    "translation": "Motor de șah"
+  },
+  "737a2cbd406241db1b05": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Flip",
+    "translation": "Flip"
+  },
+  "73ad9327a36656ffcf9d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "No analyses remaining. Open Chess Best Next Move on iPhone for Pro or more analyses.",
+    "translation": "Nu mai ai analize. Deschide Chess Best Next Move pe iPhone pentru Pro sau pentru mai multe analize."
+  },
+  "73b1e853726b33712d03": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "No best move.",
+    "translation": "Nicio mișcare cea mai bună."
+  },
+  "73d4318d453d91b4f39c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "With the position on screen, take a screenshot.",
+    "translation": "Cu poziția pe ecran, faceți o captură de ecran."
+  },
+  "74607185f921c4306728": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "depth —",
+    "translation": "adâncime -"
+  },
+  "752ad3721c9ca8121ac3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%@ has no legal moves. The game is drawn.",
+    "translation": "%1$@ nu are mutări legale. Partida se încheie cu remiză."
+  },
+  "75a96793c8e3929b3f6b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Version",
+    "translation": "Versiune"
+  },
+  "75d8d2a5dfa765faf1bc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Chess Best Next Move is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.",
+    "translation": "Chess Best Next Move este distribuit în speranța că va fi util, dar FĂRĂ NICIO GARANȚIE; fără nici măcar garanția implicită de VANTABILITATE sau ADECVARE PENTRU UN ANUMIT SCOP. Consultați Licența publică generală GNU pentru mai multe detalii."
+  },
+  "760c54035e53d1958f63": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "The person who approves purchases for your Apple Account needs to confirm it. Your board is analyzed as soon as it's approved.",
+    "translation": "Persoana care aprobă achizițiile pentru contul tău Apple trebuie să confirme acest lucru. Tabloul tău este analizat de îndată ce este aprobat."
+  },
+  "7673853074fe3a3b7be0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "No free analyses left, and %@.",
+    "translation": "Nu au mai rămas analize gratuite și %1$@."
+  },
+  "767c675b007435223c55": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "billing period",
+    "translation": "perioada de facturare"
+  },
+  "77120fc6b5f4f2db783b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Analyze latest screenshot",
+    "translation": "Analizează ultima captură"
+  },
+  "7767a063ae62bb4146f2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Move the board cursor right",
+    "translation": "Mutați cursorul panoului la dreapta"
+  },
+  "77cdda461ea3e09357a8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Open Chess Best Next Move on iPhone and allow full Photos access to read new screenshots.",
+    "translation": "Deschideți Chess Best Next Move pe iPhone și permiteți accesul complet la Poze pentru a citi noi capturi de ecran."
+  },
+  "78356393817438eac772": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Free analyses back to %1$lld of %2$lld.",
+    "translation": "Analize gratuite înapoi la %1$lld de %2$lld."
+  },
+  "792280911fffbd80f19b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "1 hour ago",
+    "translation": "acum 1 oră"
+  },
+  "793d04740f95955874b6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Tap to return to the result.",
+    "translation": "Atingeți pentru a reveni la rezultat."
+  },
+  "798e5b9d329da41834be": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Only for the Control Center path: add Wait (3 seconds) before Take Screenshot. Do not add this delay for Siri, the Action button, or Back Tap. If you use both paths, duplicate the shortcut, name the copy Chess Screenshot Control, and add Wait only to that copy. A Wait action runs every time its shortcut runs.",
+    "translation": "Numai pentru calea Centrului de control: adăugați Așteptați (3 secunde) înainte de a face captură de ecran. Nu adăugați această întârziere pentru Siri, butonul Acțiune sau Back Tap. Dacă utilizați ambele căi, duplicați comanda rapidă, denumiți copierea Chess Screenshot Control și adăugați Wait only la acea copie. O acțiune de așteptare se execută de fiecare dată când se execută comanda rapidă."
+  },
+  "7ad510ef25a7364907bc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Chess Notation",
+    "translation": "Notație de șah"
+  },
+  "7bae0c65e93e04699b70": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Dismiss",
+    "translation": "Respingeți"
+  },
+  "7bb2fec23dc9d1f62cdf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "With this off, a notice offers the move instead, so the move on screen does not change while you are reading it.",
+    "translation": "Cu această opțiune dezactivată, o notificare oferă mutarea, astfel încât mutarea pe ecran nu se schimbă în timp ce o citiți."
+  },
+  "7bcf08061753c2eb3eb1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Board appearance",
+    "translation": "Aspectul tablei"
+  },
+  "7bf1ebd7a8ee3c118454": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Their likely move: %@.",
+    "translation": "Mișcarea lor probabilă: %1$@."
+  },
+  "7c7ad931cc4fa0d3c303": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "An analysis is spent on a position you have not analyzed before. Re-running the same board, at any think time, is free.",
+    "translation": "O analiză este cheltuită pe o poziție pe care nu ați analizat-o înainte. Reluarea aceleiași plăci, în orice moment, este gratuită."
+  },
+  "7c877a90aa52826e9497": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Open Chess Best Next Move and import the screenshot from Photos.",
+    "translation": "Deschideți Chess Best Next Move și importați captura de ecran din Poze."
+  },
+  "7c8bceb6d0d55aad7cfc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%1$@ is ahead by %2$@ pawns",
+    "translation": "%1$@ este în fața cu pionii %2$@"
+  },
+  "7cbf387c84cfcbdfe369": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Chess Best Next Move isn't ready. Open the app, then run the shortcut again.",
+    "translation": "Chess Best Next Move nu este gata. Deschideți aplicația, apoi rulați din nou comanda rapidă."
+  },
+  "7d67ddb8ae65f954b980": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "1 analysis",
+    "translation": "1 analiză"
+  },
+  "7e4d22971b5986575357": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Waiting for approval",
+    "translation": "În așteptarea aprobării"
+  },
+  "7e78fe1b484430d6c26d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Uses one analysis or Pro access. Reanalysis may be free.",
+    "translation": "Utilizează o singură analiză sau acces Pro. Reanaliza poate fi gratuită."
+  },
+  "7eb6f52a9496dc0e0366": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Check the pieces, then analyze.",
+    "translation": "Verificați piesele, apoi analizați."
+  },
+  "7faa7019894d7b773f99": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "White O-O",
+    "translation": "Alb O-O"
+  },
+  "8043a6e43f92709522c0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Saved analysis. No analysis used.",
+    "translation": "Analiza salvată. Nu a fost folosită nicio analiză."
+  },
+  "80b9afb974b45fe0a9eb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "This removes saved positions and results from this device. It does not restore spent analyses.",
+    "translation": "Aceasta elimină pozițiile salvate și rezultatele de pe acest dispozitiv. Nu restabilește analizele uzate."
+  },
+  "81298ba6b748cae97c27": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%1$@ is in check but it's %2$@'s move.",
+    "translation": "%1$@ este în șah, dar %2$@ este la mutare."
+  },
+  "8153c63fc00b1a27b9ba": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Both",
+    "translation": "Ambele"
+  },
+  "8194473d181df1f094b1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Nothing in your screenshot says who is to move: no highlighted last move and no clock. Check the side to move.",
+    "translation": "Nimic din captura de ecran nu spune cine trebuie să se miște: nicio ultima mișcare evidențiată și nici ceas. Verificați partea de mișcare."
+  },
+  "81f73575043a79927118": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Stop Move Animation",
+    "translation": "Opriți animația de mutare"
+  },
+  "820c3bc2222a7d0281d3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Clear board",
+    "translation": "Golește tabla"
+  },
+  "8232b373b9abe3c061d7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Opens Chess Best Next Move to analyze it",
+    "translation": "Deschide Chess Best Next Move pentru a o analiza"
+  },
+  "82bae0ce69dffb1e093b": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "few": "%1$lld săptămâni",
+      "one": "%1$lld săptămână",
+      "other": "%1$lld de săptămâni"
+    },
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%lld weeks",
+    "translation": "%1$lld de săptămâni"
+  },
+  "82cc3d6d984025195684": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "No free analyses",
+    "translation": "Fără analize gratuite"
+  },
+  "83145e8acb57c967964b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Finds the best move in a screenshot of a chess position. Pass a screenshot, or choose one from Photos when Chess Best Next Move opens.",
+    "translation": "Găsește cea mai bună mișcare într-o captură de ecran a unei poziții de șah. Transmiteți o captură de ecran sau alegeți una din Poze când se deschide Chess Best Next Move."
+  },
+  "831ac2523dd1535cb351": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Looks Right",
+    "translation": "Arata corect"
+  },
+  "832bd01668310a53e09a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Screenshot",
+    "translation": "Captură de ecran"
+  },
+  "83c681f5761337efd935": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Choose a saved screenshot",
+    "translation": "Alege o captură salvată"
+  },
+  "83ff7f715e5a2efd38ed": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%@; and so on",
+    "translation": "%1$@; și așa mai departe"
+  },
+  "8447d13b35a04b52c36b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "day",
+    "translation": "zi"
+  },
+  "849bf0c228477a5d7a2d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Stockfish's neural network (nn-1a298aa575a0.nnue) is trained on data provided by the Leela Chess Zero project, which is made available under the Open Database License (ODbL).",
+    "translation": "Rețeaua neuronală a lui Stockfish (nn-1a298aa575a0.nnue) este instruită pe baza datelor furnizate de proiectul Leela Chess Zero, care este pus la dispoziție sub Licența Open Database License (ODbL)."
+  },
+  "85345deb4e1e542d4adf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%@ has more than 8 pawns.",
+    "translation": "%1$@ are mai mult de 8 pioni."
+  },
+  "856d2112cbf0b108cbfc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Opens in Safari.",
+    "translation": "Se deschide în Safari."
+  },
+  "857137f093e0e14ab880": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Lifetime Is Unlocked",
+    "translation": "Accesul Pro pe viață este activ"
+  },
+  "859059436ba9e962f747": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Better Move Found",
+    "translation": "S-a găsit o mișcare mai bună"
+  },
+  "85a656cee46268df0615": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "On an iPad with a Home button, press the top button and the Home button at the same time.",
+    "translation": "Pe un iPad cu un buton Acasă, apăsați butonul de sus și butonul Acasă în același timp."
+  },
+  "866adb7843d564c0c460": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%1$lld%2$@min ago",
+    "translation": "%1$lld %2$@ min în urmă"
+  },
+  "86a5c013902bd91b7872": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "A screenshot of a chess position. Leave empty to choose from Photos.",
+    "translation": "O captură de ecran a unei poziții de șah. Lăsați gol pentru a alege din Poze."
+  },
+  "86ac161fa2e72255a7a1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "No best move yet.",
+    "translation": "Nicio mișcare cea mai bună încă."
+  },
+  "8717b07025278440cf7a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Put the board cursor away",
+    "translation": "Pune cursorul de pe tablă departe"
+  },
+  "875163eff219232bd981": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Reset",
+    "translation": "Resetați"
+  },
+  "87572165e9fa7107f0e0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Steps",
+    "translation": "Pași"
+  },
+  "87cbb7f2c7804a8fe49d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Part of the board is outside your screenshot, so pieces on the marked edge squares may be missing.",
+    "translation": "O parte a tablei se află în afara capturii de ecran, așa că piese de pe pătratele de margine marcate pot lipsi."
+  },
+  "886987f7f3ec81942e11": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Open Settings > Accessibility > Touch > Back Tap. Choose Double Tap or Triple Tap, scroll to Shortcuts, and select Analyze my chess screenshot without the Wait action.",
+    "translation": "Deschide Setări > Accesibilitate > Atinge > Atinge înapoi. Alegeți Atingeți de două ori sau Atingeți de trei ori, derulați la Comenzi rapide și selectați Analizați captura de ecran de șah fără acțiunea Așteptați."
+  },
+  "88f3d6668540f57e4b24": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "king",
+    "translation": "rege"
+  },
+  "89940af61c6f09a6b6e1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Knight takes f7, check",
+    "translation": "Calul capturează la f7, șah"
+  },
+  "89b6c21f76fb8bbca1ab": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Stalemate. There are no legal moves.",
+    "translation": "Pat. Nu există mutări legale."
+  },
+  "89c41428fcdb4ebdce7a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Stealth Mode",
+    "translation": "Mod de joc natural"
+  },
+  "8a6d71a3398988ca9a87": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%@ is in check from more than two pieces.",
+    "translation": "%1$@ este în șah din mai mult de două piese."
+  },
+  "8adab263a1ae1c73e880": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Chess Best Next Move couldn't analyze this position.",
+    "translation": "Chess Best Next Move nu a putut analiza această poziție."
+  },
+  "8b6207c3be40244768b9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Analyzes again without it. Re-running is free.",
+    "translation": "Analizează din nou fără el. Reluarea este gratuită."
+  },
+  "8c0e600246bb7d2aab96": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Help",
+    "translation": "Ajutor"
+  },
+  "8c19d5b9fa1fb7b28925": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Neural Network",
+    "translation": "Rețeaua neuronală"
+  },
+  "8ca1cab617c915346c6a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Plain English",
+    "translation": "Descriere în cuvinte"
+  },
+  "8d9709a97c374dc375f8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "knight",
+    "translation": "cal"
+  },
+  "8e0abfe5ed0c8fd09e95": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Restore Purchases",
+    "translation": "Restaurează achizițiile"
+  },
+  "8e2798d03ff659459b2c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%@ forgotten.",
+    "translation": "%1$@ uitat."
+  },
+  "8e8981c6ef9af745a2f9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Open Settings > Action Button. Swipe to Shortcut, tap Choose a Shortcut, and select Analyze my chess screenshot without the Wait action.",
+    "translation": "Deschide Setări > Buton de acțiune. Glisați la Comandă rapidă, atingeți Alegeți o comandă rapidă și selectați Analizați captura de ecran de șah fără acțiunea Așteptați."
+  },
+  "8ed29140af7c8240ec11": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Unlock your device and allow any requested permissions. When Siri runs the shortcut, it takes the screenshot, saves it to Recents, and opens Chess Best Next Move to analyze it.",
+    "translation": "Deblocați dispozitivul și permiteți orice permisiuni solicitate. Când Siri rulează comanda rapidă, face captura de ecran, o salvează în Recente și deschide Chess Best Next Move pentru a o analiza."
+  },
+  "8eed1aaf22da724a1929": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "This position needs confirmation. Open the screenshot in Chess Best Next Move on iPhone.",
+    "translation": "Această poziție necesită confirmare. Deschideți captura de ecran în Chess Best Next Move pe iPhone."
+  },
+  "8f95380e7baa068f365e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "No chessboard found in that image. This didn't use a free analysis.",
+    "translation": "Nu s-a găsit nicio tablă de șah în imaginea respectivă. Aceasta nu a folosit o analiză gratuită."
+  },
+  "8ff8022759c2586908b5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Close",
+    "translation": "Închide"
+  },
+  "903a4800c31fe1193ae8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Open Shortcuts",
+    "translation": "Deschideți Comenzi rapide"
+  },
+  "907fe985378fbd6c5fb6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Chess Best Next Move couldn't read that image. Pass a screenshot to the shortcut.",
+    "translation": "Chess Best Next Move nu a putut citi acea imagine. Trimiteți o captură de ecran comenzii rapide."
+  },
+  "909fae6f5b46b2f3ac41": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Check",
+    "translation": "Șah"
+  },
+  "912113e1b96740a5a48d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Standard Board",
+    "translation": "Tablă standard"
+  },
+  "91abea317998f7502dd8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "depth not reported yet",
+    "translation": "adâncimea nu a fost raportată încă"
+  },
+  "91d804d27d00db4c17e1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Assumes castling is still allowed.",
+    "translation": "Analiza presupune că rocada este încă permisă."
+  },
+  "928e1d60f399462a63b1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Run with Back Tap",
+    "translation": "Alergați cu Back Tap"
+  },
+  "92aa806b22330a936028": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Black queen",
+    "translation": "Damă neagră"
+  },
+  "92ba91841f0db6444af8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%.1f of %@",
+    "translation": "%1$.1f din %2$@"
+  },
+  "934c1900fec600cad798": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Tap a square to fix it. You can analyze once the problems below are fixed.",
+    "translation": "Atingeți un pătrat pentru a-l repara. Puteți analiza odată ce problemele de mai jos sunt rezolvate."
+  },
+  "939f6f75e17a4853b8fd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "If Siri offers ChatGPT instead, try saying “Siri, run the shortcut Analyze my chess screenshot”. If it still does not run your shortcut, use one of the controls above. If Siri asks for a screenshot, check that you are running your saved shortcut and that both image inputs use the Screenshot variable from Take Screenshot.",
+    "translation": "Dacă Siri oferă ChatGPT în schimb, încercați să spuneți „Siri, rulați comanda rapidă Analizați captura de ecran de șah”. Dacă tot nu rulează comanda rapidă, utilizați una dintre comenzile de mai sus. Dacă Siri solicită o captură de ecran, verificați dacă rulați comanda rapidă salvată și că ambele intrări de imagine utilizează variabila Captură de ecran din Captură de ecran."
+  },
+  "9421050e59edfc2bcb8b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Best value, about %@ a week",
+    "translation": "Cea mai bună valoare, aproximativ %1$@ pe săptămână"
+  },
+  "9459d472b0c5506eaad0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Unlimited Best Moves",
+    "translation": "Cele mai bune mutări nelimitate"
+  },
+  "947c52f09359a8f7cc17": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Could not reach the iPhone app. Check the connection and open Chess Best Next Move on iPhone once.",
+    "translation": "Nu s-a putut accesa aplicația pentru iPhone. Verificați conexiunea și deschideți Chess Best Next Move pe iPhone o dată."
+  },
+  "954a58172de86aba72f8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "The chess engine did not start.",
+    "translation": "Motorul de șah nu a pornit."
+  },
+  "95528a8cde698638c712": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "The board is small in your screenshot, about %lld pixels a square, which makes the pieces hard to read. A screenshot with the board larger reads better.",
+    "translation": "Placa este mică în captura de ecran, aproximativ %1$lld pixeli un pătrat, ceea ce face piesele greu de citit. O captură de ecran cu placa mai mare citește mai bine."
+  },
+  "95e9363ed7686175f07d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "The chess engine could not start.",
+    "translation": "Motorul de șah nu a putut porni."
+  },
+  "961c3ad0961e5ad2dc8a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Invalid position: ",
+    "translation": "Poziție nevalidă: "
+  },
+  "96f42601047b145aabba": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Double tap to see the purchase options.",
+    "translation": "Atingeți de două ori pentru a vedea opțiunile de cumpărare."
+  },
+  "9743cc7d960f588c0f7c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Your board",
+    "translation": "Tabla ta"
+  },
+  "978946309bfc24b9cfca": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Purchases restored.",
+    "translation": "Achiziții restaurate."
+  },
+  "97be1605c9ca6064e0ff": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Best reply",
+    "translation": "Cel mai bun răspuns"
+  },
+  "97ef46163e9a6bf4be42": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Open Settings",
+    "translation": "Deschide Setări"
+  },
+  "981598a7f7276138c432": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "After 7 days, your Apple Account is charged %@ per year unless you cancel at least 24 hours before the trial ends. Manage or cancel in Settings > Apple Account > Subscriptions.",
+    "translation": "După 7 zile, contul tău Apple este taxat cu %1$@ pe an, cu excepția cazului în care anulezi cu cel puțin 24 de ore înainte de încheierea perioadei de încercare. Gestionați sau anulați în Setări > Cont Apple > Abonamente."
+  },
+  "981b6537d90062639b33": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "More thinking found a better move. The quick result is still shown. Pro unlocks the improvement.",
+    "translation": "Mai multă gândire a găsit o mișcare mai bună. Rezultatul rapid este încă afișat. Pro deblochează îmbunătățirea."
+  },
+  "98b4e785361ece333132": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Create the shortcut",
+    "translation": "Creați comanda rapidă"
+  },
+  "98ccfd32dfc9ef54626b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Get the best move from ${applicationName}",
+    "translation": "Obțineți cea mai bună mișcare de la ${applicationName}"
+  },
+  "9a55ff7a921ff515efb7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Free Analyses",
+    "translation": "Analize gratuite"
+  },
+  "9b1a3c68e73fd4b17192": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "The analysis is still running in Chess Best Next Move.",
+    "translation": "Analiza încă rulează în Chess Best Next Move."
+  },
+  "9b362ab8b1ca3fc9f8f6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%1$@ from %2$@",
+    "translation": "%1$@ de la %2$@"
+  },
+  "9b3e6a5792164172a913": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "few": "Mai ai %1$lld analize gratuite din %2$lld",
+      "one": "Mai ai %1$lld analiză gratuită din %2$lld",
+      "other": "Mai ai %1$lld de analize gratuite din %2$lld"
+    },
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%1$lld of %2$lld free analyses left",
+    "translation": "Mai ai %1$lld de analize gratuite din %2$lld"
+  },
+  "9b416ce17873386e99b5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "About",
+    "translation": "Despre"
+  },
+  "9c2646b2ed7985ee9ab9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Continue: %@ once",
+    "translation": "Continuați: %1$@ o dată"
+  },
+  "9c3374e8eb4fa79c5ea4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Engine",
+    "translation": "Motor"
+  },
+  "9c55c0d8512760820bf3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Longer think times find deeper moves. Re-running a board with another think time is free.",
+    "translation": "Vremurile mai lungi de gândire găsesc mutări mai profunde. Redarea unui panou cu un alt timp de gândire este gratuit."
+  },
+  "9c5a8dbbc95fc9d576af": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Training Data and License",
+    "translation": "Date de instruire și licență"
+  },
+  "9c8d8f9368b064f05143": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Discard changes?",
+    "translation": "Renunțați la modificări?"
+  },
+  "9c96ee7b8891330a88ee": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Waiting for purchase approval. The analysis starts when it is approved.",
+    "translation": "Se așteaptă aprobarea achiziției. Analiza începe când este aprobată."
+  },
+  "9d70cda159108bfc4849": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Black pawn",
+    "translation": "Pion negru"
+  },
+  "9da24b77ca0b41632bf2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Their move is a guess from the engine's own line. This answer holds only if they play it.",
+    "translation": "Mișcarea lor este o presupunere din propria linie a motorului. Acest răspuns este valabil doar dacă îl joacă."
+  },
+  "9da44f04484df27ce333": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%@, none left",
+    "translation": "%1$@, nu a mai rămas niciunul"
+  },
+  "9dbc0788f34f50fa78a7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Something in your screenshot covers the marked squares, such as a banner, a card or a menu.",
+    "translation": "Ceva din captura de ecran acoperă pătratele marcate, cum ar fi un banner, un card sau un meniu."
+  },
+  "9e1ebd87b738808636de": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "The app reads the board and finds the best move.",
+    "translation": "Aplicația citește tabla și găsește cea mai bună mișcare."
+  },
+  "9e780715634c3939a922": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Think Longer: %@",
+    "translation": "Analizează mai mult: %1$@"
+  },
+  "9eeb44a68fb0da0bdb2a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Switch to yearly: %@/year",
+    "translation": "Treci la abonamentul anual: %1$@ pe an"
+  },
+  "9efe4741cc7a1bb0a6ba": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Troubleshooting",
+    "translation": "Depanare"
+  },
+  "9f3de5998533211e1319": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "15 analyses that never expire",
+    "translation": "15 analize care nu expiră niciodată"
+  },
+  "a094f3ba8e223226d6ed": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Their likely move",
+    "translation": "Mișcarea lor probabilă"
+  },
+  "a0c61be8e2b0c85387bc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Edit position",
+    "translation": "Editați poziția"
+  },
+  "a105ea1685297b8088e3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Analyze on Open",
+    "translation": "Analizează la deschidere"
+  },
+  "a15ecb28c2864404d4cf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "The chess engine stopped unexpectedly.",
+    "translation": "Motorul de șah s-a oprit pe neașteptate."
+  },
+  "a17dbcf65dc84988ad01": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Discard",
+    "translation": "Renunță la modificări"
+  },
+  "a1b515dfdaa69b9bb5cd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Your subscriptions opened in the App Store.",
+    "translation": "Abonamentele tale s-au deschis în App Store."
+  },
+  "a265db5838f08c669aa4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Opens the saved result without starting a new search.",
+    "translation": "Deschide rezultatul salvat fără a începe o nouă căutare."
+  },
+  "a2960b9ff94d3fe45185": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Free",
+    "translation": "Gratuit"
+  },
+  "a2c2ba0d198cc83e3a6e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": ", if they play ",
+    "translation": ", dacă se joacă "
+  },
+  "a2c3126b61c8afd29a5b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Choose from Photos",
+    "translation": "Alege din Poze"
+  },
+  "a39dbad0ea5e98a95cf9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Think longer: 10 s",
+    "translation": "Gândește-te mai mult: 10 s"
+  },
+  "a3eba77f151a7836f040": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Try Again",
+    "translation": "Încearcă din nou"
+  },
+  "a5b36aede10d2667dc0f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "King",
+    "translation": "Rege"
+  },
+  "a665846ee616ee6cfe46": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Two arrows. Their likely move first: %1$@. Then your best reply, which holds only if they play it: %2$@.",
+    "translation": "Două săgeți. Prima lor mișcare probabilă: %1$@. Apoi, cel mai bun răspuns al tău, care este valabil doar dacă îl joacă: %2$@."
+  },
+  "a66fdafdb4af4ecad163": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "When you open the Watch app, analyze your latest iPhone screenshot. New positions use one analysis or Pro access. Saved results are reused without another analysis.",
+    "translation": "Când deschideți aplicația Watch, analizați cea mai recentă captură de ecran pentru iPhone. Noile poziții folosesc o singură analiză sau acces Pro. Rezultatele salvate sunt reutilizate fără altă analiză."
+  },
+  "a72331674cc7698afc46": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Edited",
+    "translation": "Editat"
+  },
+  "a73e187a0f797cb5423b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Search moves or positions",
+    "translation": "Căutați mutări sau poziții"
+  },
+  "a745d75f624a87d78e2a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Longest Search",
+    "translation": "Cea mai lungă căutare"
+  },
+  "a7eaadbcd22646ad6ffd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Keychain %1$@ failed with status %2$d (%3$@)",
+    "translation": "Brelocul %1$@ a eșuat cu starea %2$d ( %3$@ )"
+  },
+  "a837f5e7924d9ca39ea4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "When you open the app, look for a new chess screenshot and analyze it automatically. Requires Full Access to Photos. Individual analyses are used only after you tap Analyze.",
+    "translation": "Când deschideți aplicația, căutați o nouă captură de ecran de șah și analizați-o automat. Necesită acces complet la fotografii. Analizele individuale sunt utilizate numai după ce atingeți Analizați."
+  },
+  "a8c250f71ea2c6a16434": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Nothing changed: the stored analyses could not be read.",
+    "translation": "Nu s-a schimbat nimic: analizele stocate nu au putut fi citite."
+  },
+  "a971baf40a9f840f561d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Shows fewer moves",
+    "translation": "Afișează mai puține mutări"
+  },
+  "a9e1e0f5322889310fe7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Open screenshot analysis on your Watch.",
+    "translation": "Deschideți analiza capturii de ecran pe ceasul dvs."
+  },
+  "aa8e4d22a630fafd9a7a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Checkmate",
+    "translation": "Șah mat"
+  },
+  "aaead9d7cd525402b68c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Classic Green",
+    "translation": "Verde clasic"
+  },
+  "ab3500ca75a622bd6216": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%1$lld%2$@days ago",
+    "translation": "%1$lld %2$@ zile în urmă"
+  },
+  "ab3a9011928e21529d82": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Pro, lifetime",
+    "translation": "Pro pe viață"
+  },
+  "ab3e0b7ab147a4fb75be": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "That was your last free analysis.",
+    "translation": "Asta a fost ultima ta analiză gratuită."
+  },
+  "ab78367e1fadefd53594": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%1$@, %2$@ per %3$@. %4$@",
+    "translation": "%1$@, %2$@ pentru %3$@. %4$@"
+  },
+  "ab9d92769c80eccdad01": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "How to Take a Screenshot",
+    "translation": "Cum se face o captură de ecran"
+  },
+  "ac188e469c563badc4b2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Not evaluated yet",
+    "translation": "Neevaluat încă"
+  },
+  "ac9f60d2888961121261": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Stockfish Neural Network",
+    "translation": "Rețeaua neuronală Stockfish"
+  },
+  "acc13c5ed87a9cbdc06b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Evaluation",
+    "translation": "Evaluare"
+  },
+  "acd23dcc21df7ecd69c7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Licenses",
+    "translation": "Licențe"
+  },
+  "ace1520e0d39b009e597": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Use the name reported by Get Current App, which may differ from the App Store title. To check it, temporarily add Show Result with the current app’s Name after Get Current App, then run it with the Action button while your board app is visible. Remove Show Result after checking. Test the finished shortcut with your board app visible and again in another app. Running it from the shortcut editor checks Shortcuts instead of your board app.",
+    "translation": "Utilizați numele raportat de Get Current App, care poate diferi de titlul App Store. Pentru a-l verifica, adăugați temporar Afișați rezultatul cu numele aplicației curente după Obțineți aplicația curentă, apoi rulați-l cu butonul Acțiune în timp ce aplicația dvs. de bord este vizibilă. Eliminați Afișare rezultat după verificare. Testați comanda rapidă finalizată cu aplicația de bord vizibilă și din nou într-o altă aplicație. Rularea acestuia din editorul de comenzi rapide verifică Comenzile rapide în loc de aplicația de bord."
+  },
+  "ad0dca3d3ce2fa7ddfe0": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "few": "acum %1$lld zile",
+      "one": "acum %1$lld zi",
+      "other": "acum %1$lld de zile"
+    },
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%lld days ago",
+    "translation": "acum %1$lld de zile"
+  },
+  "ad3c3e9b53e744260661": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Tap to start or stop the repeating move animation.",
+    "translation": "Atingeți pentru a porni sau opri animația de mișcare care se repetă."
+  },
+  "adc598f9e585613296c1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "year",
+    "translation": "an"
+  },
+  "adde2435cdd5eb6a0773": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Privacy Policy",
+    "translation": "Politica de confidențialitate"
+  },
+  "ae2b728f8e8445ab95ee": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Rook",
+    "translation": "Turn"
+  },
+  "ae500eff6c2e9a03b7ad": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Take Photo",
+    "translation": "Fă o fotografie"
+  },
+  "aec9c15441247fed8fd6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "The iPhone app is busy. Leave Chess Best Next Move on iPhone, then try again.",
+    "translation": "Aplicația de pe iPhone este ocupată. Ieși din Chess Best Next Move pe iPhone, apoi încearcă din nou."
+  },
+  "af0a2f11226d747cbacf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "This didn't use a free analysis.",
+    "translation": "Aceasta nu a folosit o analiză gratuită."
+  },
+  "af972a5193874f4370ab": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Without Pro the longer search still runs, stops at %@, and says when it finds a better move. What you choose here is saved for when you get Pro.",
+    "translation": "Fără Pro, căutarea mai lungă încă rulează, se oprește la %1$@ și spune când găsește o mișcare mai bună. Ceea ce alegeți aici este salvat pentru când obțineți Pro."
+  },
+  "afa06d6753ccb6cfea3c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Opens purchase options",
+    "translation": "Deschide opțiuni de cumpărare"
+  },
+  "b00af019473cdb95c123": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "The move repeats. Tap to return to the result.",
+    "translation": "Mișcarea se repetă. Atingeți pentru a reveni la rezultat."
+  },
+  "b0195811fc38ee9f929e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Changes in this app",
+    "translation": "Modificări în această aplicație"
+  },
+  "b0336f0645d90184847a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Castles kingside",
+    "translation": "Rocadă mică"
+  },
+  "b155a28ac6f029fb6e7c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "No Screenshot Found",
+    "translation": "Nu am găsit nicio captură"
+  },
+  "b166d382e19c6badd884": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Keep the chess position on screen, then quickly tap the back of your iPhone two or three times, matching your setting. You do not need to open Control Center or add a three-second wait.",
+    "translation": "Păstrați poziția de șah pe ecran, apoi atingeți rapid partea din spate a iPhone-ului dvs. de două sau trei ori, potrivit cu setarea dvs. Nu trebuie să deschideți Centrul de control sau să adăugați o așteptare de trei secunde."
+  },
+  "b1673e38ed8243d7ed5b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%1$@, plus %2$@",
+    "translation": "%1$@, plus %2$@"
+  },
+  "b1cabfbc0168a110e6bb": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "few": "%1$lld ani",
+      "one": "%1$lld an",
+      "other": "%1$lld de ani"
+    },
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%lld years",
+    "translation": "%1$lld de ani"
+  },
+  "b2882b47d84f37eb1630": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Set Up the Position by Hand",
+    "translation": "Configurați poziția manual"
+  },
+  "b2c6ef07f853d793100a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Arms it: then every square you tap gets it",
+    "translation": "Înarmați-l: apoi fiecare pătrat pe care îl atingeți îl primește"
+  },
+  "b32b286a1187f3b038dc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%1$@, %2$lld of %3$lld left",
+    "translation": "%1$@, %2$lld din %3$lld stânga"
+  },
+  "b3fc6b71331f9bb46562": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Undo",
+    "translation": "Anula"
+  },
+  "b471e33644a8abfc7a9f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "No legal moves: it's checkmate.",
+    "translation": "Nu există mutări legale. Șah mat."
+  },
+  "b4864aef5a4d974950ae": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "New screenshot",
+    "translation": "Captură de ecran nouă"
+  },
+  "b4ceb317eeb8d6bc3df5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Pro, yearly",
+    "translation": "Pro anual"
+  },
+  "b5f6556910a08b38ac41": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Stopped when the app went to the background. Run it again for the full think time.",
+    "translation": "S-a oprit când aplicația a trecut în fundal. Rulați-l din nou pentru tot timpul de gândire."
+  },
+  "b61106566308373f8ec3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "None yet",
+    "translation": "Nici unul încă"
+  },
+  "b62594f5b58d9b8afc6b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%1$lld of %2$lld free analyses left, plus %3$@.",
+    "translation": "%1$lld din %2$lld analize gratuite rămase, plus %3$@."
+  },
+  "b656924b03dc5f4fa78d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Back Tap lets you run a shortcut by quickly tapping the back of your iPhone with your finger two or three times. It is a gesture on the back of the phone, not a button on the screen.",
+    "translation": "Back Tap vă permite să rulați o comandă rapidă atingând rapid spatele iPhone-ului cu degetul de două sau trei ori. Este un gest pe spatele telefonului, nu un buton de pe ecran."
+  },
+  "b6723e8e7153f782f191": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%1$@ takes %2$@ on %3$@ and moves to %4$@, en passant",
+    "translation": "%1$@ capturează %2$@ la %3$@ și ajunge la %4$@, en passant"
+  },
+  "b6c66c4869cf001e6066": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Shows the whole line",
+    "translation": "Afișează întreaga linie"
+  },
+  "b7b5eb5f9e51152440f8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "You can still set up the position by hand and analyze it.",
+    "translation": "Poți în continuare să setezi poziția manual și să o analizezi."
+  },
+  "b7b93905479d667c7621": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "The analysis was canceled.",
+    "translation": "Analiza a fost anulată."
+  },
+  "b843d9ce8392dd9b65d0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Start Free Trial",
+    "translation": "Începeți proba gratuită"
+  },
+  "b8c7d4197ddc1b726a76": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "each %@",
+    "translation": "fiecare %1$@"
+  },
+  "b97bdedcb6d5fded120f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Show Better Move",
+    "translation": "Arată o mișcare mai bună"
+  },
+  "b994f52449076e53aedb": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "few": "acum %1$lld secunde",
+      "one": "acum %1$lld secundă",
+      "other": "acum %1$lld de secunde"
+    },
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%lld seconds ago",
+    "translation": "acum %1$lld de secunde"
+  },
+  "b9b3ebb2a6abcc2b3c03": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "bottom",
+    "translation": "fund"
+  },
+  "ba54df2eb5218e3a5d48": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "bishop",
+    "translation": "nebun"
+  },
+  "ba5f35e98c8af991665b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Couldn't open your latest screenshot. Try Photos instead.",
+    "translation": "Nu s-a putut deschide cea mai recentă captură de ecran. Încearcă în schimb Poze."
+  },
+  "ba9524a075f7823ae3e2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "New chess screenshot found. Tap Analyze to continue. Individual analyses are used only after you tap.",
+    "translation": "S-a găsit o nouă captură de ecran de șah. Atingeți Analizați pentru a continua. Analizele individuale sunt utilizate numai după ce atingeți."
+  },
+  "bc12bdfca63cb6bf4358": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Try Again",
+    "translation": "Încearcă din nou"
+  },
+  "bc33f7c195058e337012": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Yearly",
+    "translation": "Anual"
+  },
+  "bc74d52136e61330dc17": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "few": "acum %1$lld minute",
+      "one": "acum %1$lld minut",
+      "other": "acum %1$lld de minute"
+    },
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%lld minutes ago",
+    "translation": "acum %1$lld de minute"
+  },
+  "bc92a4b71fdf2bd27d58": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Tap squares to place %@",
+    "translation": "Atingeți pătrate pentru a plasa %1$@"
+  },
+  "bcb2b478013fbe0de671": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Flip board",
+    "translation": "Întoarce tabla"
+  },
+  "bd27d75311ebe85fa349": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "On an iPhone with a Home button, press the side button and the Home button at the same time.",
+    "translation": "Pe un iPhone cu un buton Acasă, apăsați butonul lateral și butonul Acasă în același timp."
+  },
+  "bd33623895d3718a6086": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Come back here.",
+    "translation": "Întoarce-te aici."
+  },
+  "bd399341b1ccd0cf5342": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "15 Analyses",
+    "translation": "15 analize"
+  },
+  "bddf56c6be7dbafbbacd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Add “Find Best Move” from Chess Best Next Move. Tap its Screenshot input, choose Select Variable, and select the output of Take Screenshot. It should read “Find the best move in Screenshot”, with Screenshot shown as a variable token with the screenshot icon, like the input in Save to Photo Album. A pale Screenshot placeholder is not a connected image. Do not type the word Screenshot or leave the input set to Ask Each Time. The app receives this image directly, without looking it up in Photos.",
+    "translation": "Adăugați „Găsiți cea mai bună mișcare” din Chess Best Next Move. Atingeți intrarea pentru Captură de ecran, alegeți Selectare variabilă și selectați rezultatul Capturii de ecran. Ar trebui să scrie „Găsiți cea mai bună mișcare în Captură de ecran”, cu Captura de ecran afișată ca simbol variabil cu pictograma capturii de ecran, cum ar fi introducerea în Salvare în Album foto. Un substituent de captură de ecran pal nu este o imagine conectată. Nu tastați cuvântul Captură de ecran și nu lăsați intrarea setată la Întrebare de fiecare dată. Aplicația primește această imagine direct, fără a o căuta în Poze."
+  },
+  "bdeb37d13704a9213f4b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "The pawn on %@ can't stand on the back rank.",
+    "translation": "Pionul de pe %1$@ nu poate sta pe rangul din spate."
+  },
+  "bed787f84e05bb36228a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Choose a screenshot from Photos.",
+    "translation": "Alegeți o captură de ecran din Poze."
+  },
+  "bf24a220f2beab4eca7a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Best move so far: ",
+    "translation": "Cea mai bună mișcare de până acum: "
+  },
+  "bf4cf391452ff391634f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Lifetime",
+    "translation": "Pe viață"
+  },
+  "bf57ac94f3c721537f33": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "The payment went through, but the analyses couldn't be added yet. They are added the next time you open the app.",
+    "translation": "Plata a trecut, dar analizele nu au putut fi adăugate încă. Acestea sunt adăugate data viitoare când deschideți aplicația."
+  },
+  "bf62c09c51d76ad963fd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Typefaces",
+    "translation": "Fonturi"
+  },
+  "bf73ec2ed0246c725147": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "The whole board must be visible.",
+    "translation": "Toata placa trebuie sa fie vizibila."
+  },
+  "c0b21a1b11bdff761d7c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Default Think Time",
+    "translation": "Timp de gândire implicit"
+  },
+  "c11bdc89be60d8487b51": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "No previous purchases found.",
+    "translation": "Nu s-au găsit achiziții anterioare."
+  },
+  "c15d40f71f35d8603532": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%1$@, %2$lld left",
+    "translation": "%1$@, %2$lld stânga"
+  },
+  "c1ae1274933d7443b024": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "These controls are in TestFlight builds and never in an App Store build. They grant analyses, never Pro: Pro comes from a purchase, which costs nothing in the TestFlight sandbox.",
+    "translation": "Aceste controale sunt în versiunile TestFlight și niciodată într-o versiune App Store. Ei acordă analize, niciodată Pro: Pro vine dintr-o achiziție, care nu costă nimic în sandbox-ul TestFlight."
+  },
+  "c1ce37fd19571d60c7ae": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Analyzing on iPhone…",
+    "translation": "Se analizează pe iPhone..."
+  },
+  "c35f12c4a2f33312cb50": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Your yearly subscription is still active",
+    "translation": "Abonamentul dvs. anual este încă activ"
+  },
+  "c387cfce614b01daab24": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Open Chess Best Next Move to see the best move.",
+    "translation": "Deschideți Chess Best Next Move pentru a vedea cea mai bună mișcare."
+  },
+  "c3f254b58f195e20f9cf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Reset to recognized",
+    "translation": "Resetați la recunoscut"
+  },
+  "c44dab0aea47b3f177f4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Fix the problems listed above first",
+    "translation": "Remediați mai întâi problemele enumerate mai sus"
+  },
+  "c4a56e0ea8b74af1ded0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Line",
+    "translation": "Linia"
+  },
+  "c4d55f91f28b25ac8503": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Knight to f6",
+    "translation": "Cal la f6"
+  },
+  "c54996e63716961c3bec": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%@, checkmate",
+    "translation": "%1$@, șah mat"
+  },
+  "c56cbd29da31e662ae11": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "pawn",
+    "translation": "pion"
+  },
+  "c5b2aa0e828e1a3a9b90": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Restoring...",
+    "translation": "Se restabilește..."
+  },
+  "c5f4a36f673c34fdd619": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Take a screenshot of the position: press the side button and the Home button together.",
+    "translation": "Faceți o captură de ecran a poziției: apăsați împreună butonul lateral și butonul Acasă."
+  },
+  "c629d3d12e6b7cfec1ca": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Check Position",
+    "translation": "Verifică poziția"
+  },
+  "c692561f04f48391ef19": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Run Again: %@",
+    "translation": "Rulați din nou: %1$@"
+  },
+  "c70520fbb95d0976c4d6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Couldn't open this screenshot. Try again, or use Choose from Photos on the start screen.",
+    "translation": "Nu s-a putut deschide această captură de ecran. Încercați din nou sau utilizați Alegeți din fotografii pe ecranul de pornire."
+  },
+  "c71a21cd5495c30c8238": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Turns the board around and analyzes again.",
+    "translation": "Întoarce tabla și analizează din nou."
+  },
+  "c74f209188178832127e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "1%@day ago",
+    "translation": "Acum 1 %1$@ zi"
+  },
+  "c7f01441a336513ef483": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "The chess engine's neural network is missing from the app.",
+    "translation": "Rețeaua neuronală a motorului de șah lipsește din aplicație."
+  },
+  "c9659dffbae58ec49868": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "One-Step Shortcut",
+    "translation": "Comandă rapidă într-un singur pas"
+  },
+  "c99df402a1f78bf033f0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Compare with Your Screenshot",
+    "translation": "Comparați cu captura de ecran"
+  },
+  "ca45c5be79c65d1ec084": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Chess Engine",
+    "translation": "Motor de șah"
+  },
+  "caf47f6242e3eab33378": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Stalemate",
+    "translation": "Pat"
+  },
+  "cb24b0c9a7102d9d8235": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Open Chess Best Next Move and analyze your latest saved screenshot.",
+    "translation": "Deschideți Chess Best Next Move și analizați cea mai recentă captură de ecran salvată."
+  },
+  "cb818ec90b391252d98c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Chess Best Next Move, Copyright (C) 2026 Motomatic LLC",
+    "translation": "Chess Best Next Move, Copyright (C) 2026 Motomatic LLC"
+  },
+  "cbf240dce89ba6223c75": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Switches the side to move",
+    "translation": "Schimbă partea de mișcare"
+  },
+  "cc62bddd9cda7794eec7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Plan",
+    "translation": "Plan"
+  },
+  "cc6f7fcffaef3f0767af": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%@ are kept, and you can spend them if Pro ends.",
+    "translation": "%1$@ sunt păstrate și le puteți cheltui dacă Pro se termină."
+  },
+  "ce0e23b6ec1c52d32846": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "No screenshot was found in your iPhone photo library. Take a screenshot, then tap Analyze again.",
+    "translation": "Nu a fost găsită nicio captură de ecran în biblioteca dvs. de fotografii iPhone. Faceți o captură de ecran, apoi atingeți din nou Analizați."
+  },
+  "ce9976b2455cdbbf1b4b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "One-time payment. No renewal.",
+    "translation": "Plată unică. Fără reînnoire."
+  },
+  "cf05f14d49f7c223d607": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Best move: ",
+    "translation": "Cea mai bună mișcare: "
+  },
+  "cf0998b5f5f4c68ffcbc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Take a new screenshot on iPhone first.",
+    "translation": "Mai întâi faceți o nouă captură de ecran pe iPhone."
+  },
+  "cf119788804288753a44": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": ", not sure",
+    "translation": ", nu sunt sigur"
+  },
+  "cf217128eb5b3fdf6b2b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Their move",
+    "translation": "Mișcarea lor"
+  },
+  "cf2ab26f35bbea370d30": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Allow Full Access in Settings",
+    "translation": "Permite accesul complet din Configurări"
+  },
+  "cf56d85cb6c1a8735408": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Black to move",
+    "translation": "Negrul la mutare"
+  },
+  "d025bf04c27d7b110648": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Start Position",
+    "translation": "Poziția inițială"
+  },
+  "d0527405a038825ab3d4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "History could not be read. The saved file has been kept. Clear History to start again.",
+    "translation": "Istoria nu a putut fi citită. Fișierul salvat a fost păstrat. Ștergeți istoricul pentru a începe din nou."
+  },
+  "d0d22f8f53d1d85313d4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Compare with Your Photo",
+    "translation": "Comparați cu fotografia dvs"
+  },
+  "d0df18c25448324ffe56": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Continue: %1$@ / %2$@",
+    "translation": "Continuați: %1$@ / %2$@"
+  },
+  "d0e62292494c3da51c8f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "1 minute ago",
+    "translation": "acum 1 minut"
+  },
+  "d0f811b988ccf3b52309": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Choose your screenshot",
+    "translation": "Alegeți captura de ecran"
+  },
+  "d1128ff2e1ec462d48b3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Take a screenshot, save it, and find the best move from Control Center, the Action button, or Back Tap.",
+    "translation": "Faceți o captură de ecran, salvați-o și găsiți cea mai bună mișcare din Centrul de control, butonul Acțiune sau Atingeți înapoi."
+  },
+  "d13aeb1fa75cf36814fa": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Add “Save to Photo Album”. Choose Recents as the album. For its input, select the Screenshot variable produced by Take Screenshot. This saves a copy to Photos; Take Screenshot alone does not save one.",
+    "translation": "Adăugați „Salvare în albumul foto”. Alegeți Recente ca album. Pentru introducerea acestuia, selectați variabila Captură de ecran produsă de Take Screenshot. Aceasta salvează o copie în Poze; Luați captură de ecran singură nu salvează una."
+  },
+  "d2455cac5dfb201414c6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%@ to move",
+    "translation": "%1$@ la mutare"
+  },
+  "d257928b89a64e912a3f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "New screenshot, taken %1$@. %2$@ is at the %3$@ of the screen.",
+    "translation": "Captură de ecran nouă, făcută %1$@. %2$@ se află la %3$@ a ecranului."
+  },
+  "d28afeceb111a6cc7991": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Two arrows so far. Their likely move first: %1$@. Then your best reply, which holds only if they play it: %2$@.",
+    "translation": "Două săgeți până acum. Prima lor mișcare probabilă: %1$@. Apoi, cel mai bun răspuns al tău, care este valabil doar dacă îl joacă: %2$@."
+  },
+  "d2e2694f422e616d2610": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "You've used your first %lld analyses.",
+    "translation": "Ați folosit primele analize %1$lld."
+  },
+  "d2f53d1981ac1460b08d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Think",
+    "translation": "Gândește-te"
+  },
+  "d30b0c23d181ee222997": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%lld Squares Need a Look",
+    "translation": "%1$lld Pătratele au nevoie de o privire"
+  },
+  "d34b6a5e25fa6c4b8960": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Unlimited analyses, billed weekly",
+    "translation": "Analize nelimitate, facturate săptămânal"
+  },
+  "d3707a2a2e1e511e4383": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Only in your board app",
+    "translation": "Doar în aplicația de bord"
+  },
+  "d391207f3e96047bbecb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Fix %@",
+    "translation": "Remediați %1$@"
+  },
+  "d3edc7c6b17e60085c36": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%@ has more queens, rooks, bishops or knights than its missing pawns could have promoted to.",
+    "translation": "%1$@ are mai multe dame, turne, episcopi sau cavaleri decât ar fi putut promova pionii săi lipsă."
+  },
+  "d4c951990a067fb4f21f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "1 minute",
+    "translation": "1 minut"
+  },
+  "d5b98d1dcbc95b2b0002": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%@ is checkmated.",
+    "translation": "%1$@: șah mat."
+  },
+  "d5d2bc1e507978500d7c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "One payment. Not a subscription.",
+    "translation": "O singură plată. Nu este un abonament."
+  },
+  "d5f6095a4985398a57ad": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Your last 500 positions and results are saved only on this device. Original screenshots are not saved. Deleting history does not restore spent analyses.",
+    "translation": "Ultimele tale 500 de poziții și rezultate sunt salvate numai pe acest dispozitiv. Capturile de ecran originale nu sunt salvate. Ștergerea istoricului nu restabilește analizele uzate."
+  },
+  "d6083f8052ed2dac745a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Set Up the One-Step Shortcut",
+    "translation": "Configurați comanda rapidă într-un singur pas"
+  },
+  "d63489f6889b742e26b7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "The Action button is a physical button on the left side of supported iPhones, above the volume buttons. It replaces the Ring/Silent switch and can run a shortcut when you press and hold it. If your iPhone has a Ring/Silent switch instead, use Back Tap or another option.",
+    "translation": "Butonul de acțiune este un buton fizic din partea stângă a iPhone-urilor acceptate, deasupra butoanelor de volum. Înlocuiește comutatorul Ring/Silent și poate rula o comandă rapidă atunci când îl apăsați și țineți apăsat. Dacă iPhone-ul tău are un comutator Ring/Silent, folosește Back Tap sau o altă opțiune."
+  },
+  "d6495a57c7ebe72c0c1a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Stop",
+    "translation": "Stop"
+  },
+  "d677602289a626246a1a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "By default, the board and pieces match each screenshot. Without a screenshot, they use the Classic Green style. Choose Classic Green or Standard Board to always use that style instead.",
+    "translation": "În mod implicit, tabla și piesele se potrivesc cu fiecare captură de ecran. Fără o captură de ecran, folosesc stilul Classic Green. Alegeți Classic Green sau Standard Board pentru a utiliza întotdeauna stilul respectiv."
+  },
+  "d67eeb70cb36cb44cda7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Latest screenshot",
+    "translation": "Cea mai recentă captură de ecran"
+  },
+  "d70ac59e47e56c1addd2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Tap a marked square to fix it, or analyze as recognized.",
+    "translation": "Atingeți un pătrat marcat pentru a-l remedia sau analizați așa cum este recunoscut."
+  },
+  "d79e3c4d75439386aede": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Screenshots",
+    "translation": "Capturi de ecran"
+  },
+  "d7e69d5fde2ffff73c27": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "This board has colored squares that do not add up to a move, so the last move could not be read. Check the side to move.",
+    "translation": "Această tablă are pătrate colorate care nu se adună la o mișcare, astfel încât ultima mișcare nu a putut fi citită. Verificați partea de mișcare."
+  },
+  "d811ee014378dcf0784b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Take a chess screenshot, then open this app. Analysis starts automatically with unlimited access; otherwise, tap Analyze when asked.",
+    "translation": "Faceți o captură de ecran de șah, apoi deschideți această aplicație. Analiza începe automat cu acces nelimitat; în caz contrar, atingeți Analizați când vi se cere."
+  },
+  "d85037b742734e1a64a0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Checkmate",
+    "translation": "Șah mat"
+  },
+  "d8922d6556481e6ec2fc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Couldn't load purchase options.",
+    "translation": "Opțiunile de achiziție nu au putut fi încărcate."
+  },
+  "d8e9380a825ed6c4f8cf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Home and Lock Screen widgets",
+    "translation": "Widgeturi Ecran de pornire și Ecran de blocare"
+  },
+  "d9a43d005864ec0190ce": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Stalemate",
+    "translation": "Pat"
+  },
+  "db1660a24ce7dafda93f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Analyze",
+    "translation": "Analizează"
+  },
+  "db4c999b99830a8e3a37": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%@ has more than 16 pieces.",
+    "translation": "%1$@ are mai mult de 16 piese."
+  },
+  "dba6a7d0fda4eb0f03bd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Black rook",
+    "translation": "Turn negru"
+  },
+  "dbd7ee39720af424a22e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Swipe up or down to change the piece. Double tap to select it for the palette.",
+    "translation": "Glisați în sus sau în jos pentru a schimba piesa. Atingeți de două ori pentru a o selecta pentru paletă."
+  },
+  "dd60aea6c2d9fafd5354": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Stockfish — ",
+    "translation": "Stockfish - "
+  },
+  "ddc680fb1fcd987d2970": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "The engine keeps searching the same board after the first move appears.",
+    "translation": "Motorul continuă să caute pe aceeași tablă după ce apare prima mișcare."
+  },
+  "dea0b9cf923466b9b590": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Ready to Analyze",
+    "translation": "Gata de analizat"
+  },
+  "ded9584866966b8e185a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "No Saved Analyses",
+    "translation": "Nicio analiză salvată"
+  },
+  "dee3ca0f80485f21bb12": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Pawn",
+    "translation": "Pion"
+  },
+  "df104219e21ad039f896": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Take a screenshot, save it to Photos, and analyze it with one shortcut.",
+    "translation": "Faceți o captură de ecran, salvați-o în Poze și analizați-o cu o singură comandă rapidă."
+  },
+  "df1eef77e201fa39c343": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "queen",
+    "translation": "damă"
+  },
+  "df90399987f65b2ee2af": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%@ of the three that come with the app",
+    "translation": "%1$@ dintre cele trei care vin cu aplicația"
+  },
+  "e06a6a0ce46571dfbea1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Unlimited analyses, billed yearly",
+    "translation": "Analize nelimitate, facturate anual"
+  },
+  "e0a41bca7bc6a1d87a52": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Most chess sites do not allow engine help in games you are playing.",
+    "translation": "Majoritatea site-urilor de șah nu permit ajutorul motorului în jocurile pe care le jucați."
+  },
+  "e0f3a238e95ab51001a3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Uses your latest iPhone screenshot.",
+    "translation": "Folosește ultima captură de pe iPhone."
+  },
+  "e1041f5bce845741990e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Move the board cursor left",
+    "translation": "Mutați cursorul panoului la stânga"
+  },
+  "e1490b8842819c4b962b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Continue",
+    "translation": "Continua"
+  },
+  "e15a96028995fc1bc8e9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Run with the Action button",
+    "translation": "Rulați cu butonul de acțiune"
+  },
+  "e17f1b855686714bc12b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Black knight",
+    "translation": "Cal negru"
+  },
+  "e1fc61d27ebe5899c153": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Screenshot a position, then tap Use latest screenshot.",
+    "translation": "Captură de ecran a unei poziții, apoi atinge Utilizați cea mai recentă captură de ecran."
+  },
+  "e287382e05cb4952e8af": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": " Other marked squares were hard to read.",
+    "translation": " Alte pătrate marcate erau greu de citit."
+  },
+  "e2b757ff330302322765": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Best Move from Screenshot",
+    "translation": "Cea mai bună mutare dintr-o captură"
+  },
+  "e2eb2f07795837bcbb54": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "pawn",
+    "translation": "pion"
+  },
+  "e2f731493d190c16b57a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%1$lld of %2$lld",
+    "translation": "%1$lld din %2$lld"
+  },
+  "e3455804cebe1a4f0891": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "few": "%1$lld table",
+      "one": "%1$lld tablă",
+      "other": "%1$lld de table"
+    },
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%lld boards",
+    "translation": "%1$lld de table"
+  },
+  "e445c6f18a49f84eab6d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Moving…",
+    "translation": "Se mută…"
+  },
+  "e4555aa78fc29ac842bd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Pro Weekly",
+    "translation": "Pro săptămânal"
+  },
+  "e4f33ab47b4141f1e610": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Chess Best Next Move uses the camera to capture a chessboard for analysis on your device.",
+    "translation": "Chess Best Next Move folosește camera pentru a captura o tablă de șah pentru analiză pe dispozitiv."
+  },
+  "e58646d13a80d165c919": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Run with Siri",
+    "translation": "Fugi cu Siri"
+  },
+  "e59cf4c987982efd0947": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "+2.35  −1.20  M3",
+    "translation": "+2,35 −1,20 M3"
+  },
+  "e5c21247165c39983b03": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "That isn't an image.",
+    "translation": "Asta nu este o imagine."
+  },
+  "e6664b42ad9101a0cdee": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "A longer search still prefers this move.",
+    "translation": "O căutare mai lungă încă preferă această mișcare."
+  },
+  "e716ab98fbe379faf996": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "A row a free user can read but not change.",
+    "translation": "Un rând pe care un utilizator gratuit îl poate citi, dar nu îl poate schimba."
+  },
+  "e795b200998876359e94": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%1$@ added. %2$lld purchased now.",
+    "translation": "%1$@ adăugat. %2$lld achiziționat acum."
+  },
+  "e7eeecc28dfdc97a452c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Choose Another Screenshot",
+    "translation": "Alege altă captură"
+  },
+  "e9883fc5680190638e5f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "After Move",
+    "translation": "După mutare"
+  },
+  "e99c4aa63377d0d59d54": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "The shortcut uses the same free analyses as the app. Board not found never uses one.",
+    "translation": "Comanda rapidă utilizează aceleași analize gratuite ca și aplicația. Board not found nu folosește niciodată unul."
+  },
+  "ead5b1a70bc71388f873": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "You're offline. Connect to the internet to see purchase options.",
+    "translation": "Ești offline. Conectați-vă la internet pentru a vedea opțiunile de cumpărare."
+  },
+  "eb416a033d2c639d2de1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "The purchase is waiting for approval. The analysis starts in Chess Best Next Move when it is approved.",
+    "translation": "Achizitia asteapta aprobarea. Analiza începe în Chess Best Next Move când este aprobată."
+  },
+  "eb96926e0610bc0638ae": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "After Move",
+    "translation": "După mutare"
+  },
+  "ec4eebe8803eed5f87bf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Black",
+    "translation": "Negru"
+  },
+  "ec745537d66627b545f2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Paste",
+    "translation": "Pastă"
+  },
+  "ecc65fca178a06bdde4a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Analysis failed. ",
+    "translation": "Analiza a eșuat. "
+  },
+  "edf1e96c2ca0f9e3c574": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": " The other marked squares were hard to read.",
+    "translation": " Celelalte pătrate marcate erau greu de citit."
+  },
+  "ee087cba71b09594f6bf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Opening Chess Best Next Move",
+    "translation": "Deschiderea șahului Cea mai bună mișcare următoare"
+  },
+  "ee319dc3b330501b374a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Stealth Mode",
+    "translation": "Mod de joc natural"
+  },
+  "eef8340673b1d4365cc5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Manage Subscription",
+    "translation": "Gestionați abonamentul"
+  },
+  "ef06085810beb2d35264": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Purchases",
+    "translation": "Achizitii"
+  },
+  "ef61ce3e8944ecb20edd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Unlock Unlimited",
+    "translation": "Deblocați nelimitat"
+  },
+  "f0826ec96d9e44a761a2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Drop to analyze",
+    "translation": "Aruncă pentru a analiza"
+  },
+  "f0f0e633bd15a07013db": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Expand chessboard",
+    "translation": "Extindeți tabla de șah"
+  },
+  "f1ef1715d942f72e1abe": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Source Code of the Version in This App",
+    "translation": "Codul sursă al versiunii din această aplicație"
+  },
+  "f2588b0ada339a1671b5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Step %1$lld: %2$@",
+    "translation": "Pasul %1$lld: %2$@"
+  },
+  "f27f1e6ed774791bc639": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Switch to the Player at the Bottom",
+    "translation": "Comutați la Playerul din partea de jos"
+  },
+  "f2d1a1e8e9c4f06348a0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Shows the board full screen. Tap again to return.",
+    "translation": "Afișează panoul pe tot ecranul. Atingeți din nou pentru a reveni."
+  },
+  "f2dd0e37c1d1211e5b1d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Their likely move so far: %@.",
+    "translation": "Mișcarea lor probabilă până acum: %1$@."
+  },
+  "f3162f6f42f27dedba34": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Keep the chess position on screen and press and hold the Action button. You do not need to open Control Center or add a three-second wait. The button now runs this shortcut instead of its previous action.",
+    "translation": "Păstrați poziția de șah pe ecran și apăsați și mențineți apăsat butonul de acțiune. Nu trebuie să deschideți Centrul de control sau să adăugați o așteptare de trei secunde. Butonul rulează acum această comandă rapidă în loc de acțiunea anterioară."
+  },
+  "f3885976e6de5a315666": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%1$@: read as %2$@",
+    "translation": "%1$@: citiți ca %2$@"
+  },
+  "f38d92940a9f54630697": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Board Style",
+    "translation": "Stilul tablei"
+  },
+  "f45dffd45c7cb6c39c54": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "See Options",
+    "translation": "Consultați Opțiuni"
+  },
+  "f4d54f15444739ad54a6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Reset free analyses?",
+    "translation": "Resetați analizele gratuite?"
+  },
+  "f4fd75173d8a7fc8311e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Evaluation bar",
+    "translation": "Bara de evaluare"
+  },
+  "f50ce373ac095a75824c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Castles queenside",
+    "translation": "Rocadă mare"
+  },
+  "f6923e9169ba2255d36f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Weekly",
+    "translation": "Săptămânal"
+  },
+  "f6ef16f1bbe248dead93": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Suggestions may be weaker. Turn off for Stockfish’s strongest choice. Stealth Mode does not guarantee avoiding detection.",
+    "translation": "Sugestiile pot fi mai slabe. Opriți pentru cea mai puternică alegere a lui Stockfish. Mod de joc natural nu garantează evitarea detectării."
+  },
+  "f776e7e8f0a46e46c3d2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "White queen",
+    "translation": "Damă albă"
+  },
+  "f780f517f4f720559ff4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Black castles queenside",
+    "translation": "Negrul face rocada mare"
+  },
+  "f8b99826b6ea8fdae70c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": " Something in your screenshot covers the other marked squares.",
+    "translation": " Ceva din captura de ecran acoperă celelalte pătrate marcate."
+  },
+  "f94df632c7953eb8b752": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Checkmate.",
+    "translation": "Șah mat."
+  },
+  "f9b4198941d36a32d73e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "king",
+    "translation": "rege"
+  },
+  "f9ce998d7ffca752a146": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "The person who approves purchases for your Apple Account needs to confirm it. Pro unlocks as soon as it's approved.",
+    "translation": "Persoana care aprobă achizițiile pentru contul tău Apple trebuie să confirme acest lucru. Pro se deblochează imediat ce este aprobat."
+  },
+  "fa42cc05fdb500ea4cb1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "The light and dark squares are the other way round on this board. Some board themes look like that; so does a mirrored screenshot, and then the pieces sit on mirrored squares.",
+    "translation": "Pătratele deschise și întunecate sunt invers pe această tablă. Unele teme de tablă arată așa; la fel și o captură de ecran în oglindă, iar apoi piesele stau pe pătrate în oglindă."
+  },
+  "fa45f0288e119657242d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "This text is missing from the app. It is available at %@.",
+    "translation": "Acest text lipsește din aplicație. Este disponibil la %1$@."
+  },
+  "fab1dcd2d1af3e7e9e56": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "a b c d e f g h",
+    "translation": "a b c d e f g h"
+  },
+  "fb4c0d1a1e65bb8821c2": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "few": "%1$lld analize",
+      "one": "%1$lld analiză",
+      "other": "%1$lld de analize"
+    },
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%lld analyses",
+    "translation": "%1$lld de analize"
+  },
+  "fb924016c86869523093": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Boards Already Paid For",
+    "translation": "Placi deja plătite"
+  },
+  "fbd268a25bdae97a2076": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "No legal moves: it's stalemate.",
+    "translation": "Nu există mutări legale. Pat."
+  },
+  "fc2642b22ec645a68b49": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Replaces the board on this screen.",
+    "translation": "Înlocuiește placa de pe acest ecran."
+  },
+  "fd0b77ff1a4781e67c30": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "%@ is ahead by 1 pawn",
+    "translation": "%1$@ este înainte cu 1 pion"
+  },
+  "fdceecdbf50d36eabb35": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "New positions use one analysis or Pro access.",
+    "translation": "Noile poziții folosesc o singură analiză sau acces Pro."
+  },
+  "fe5dec5d30fb5fe59c33": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Pieces",
+    "translation": "Piese"
+  },
+  "ff58679170268d0c0c5f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Ready to analyze",
+    "translation": "Gata de analizat"
+  },
+  "ffb44cbb1aee1f3ea122": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T14:01:37.684497+00:00",
+    "source": "Included",
+    "translation": "Inclus"
+  }
+}

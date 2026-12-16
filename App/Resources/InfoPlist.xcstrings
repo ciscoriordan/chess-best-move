@@ -58,6 +58,12 @@
             "value": "Chess Best Next Move utilise l’appareil photo pour photographier un échiquier et l’analyser sur votre appareil."
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chess Best Next Move משתמש במצלמה כדי ללכוד לוח שחמט לניתוח במכשיר שלך."
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -92,6 +98,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "O Chess Best Next Move usa a câmera para fotografar um tabuleiro de xadrez e analisá-lo no seu dispositivo."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chess Best Next Move folosește camera pentru a captura o tablă de șah pentru analiză pe dispozitiv."
           }
         },
         "sv": {
@@ -165,6 +177,12 @@
             "value": "Chess Best Next Move lit votre dernière capture pour y repérer l’échiquier. L’analyse s’effectue sur votre appareil. Si vous la demandez depuis votre Apple Watch, un résultat recadré est envoyé à votre Watch jumelée."
           }
         },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chess Best Next Move קורא את צילום המסך האחרון שלך כדי למצוא בו את לוח השחמט. ניתוח פועל במכשיר שלך. אם תבקש זאת מה-Apple Watch שלך, תוצאה חתוכה תישלח לשעון המותאם שלך."
+          }
+        },
         "hi": {
           "stringUnit": {
             "state": "translated",
@@ -199,6 +217,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Chess Best Next Move lê sua captura mais recente para encontrar o tabuleiro. A análise é feita no seu dispositivo. Se você a solicitar pelo Apple Watch, um resultado recortado será enviado ao Watch emparelhado."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chess Best Next Move citește cea mai recentă captură de ecran pentru a găsi tabla de șah în ea. Analiza rulează pe dispozitivul dvs. Dacă îl solicitați de la Apple Watch, un rezultat decupat este trimis către ceasul asociat."
           }
         },
         "sv": {
