@@ -4,7 +4,7 @@ import Foundation
 /// opening the public support and legal pages. Unsupported preferences fall back to English.
 enum AppLocalization {
     static let supportedLanguages = ["en", "es", "es-419", "pt-BR", "fr", "de", "it", "tr",
-                                     "hi", "fil", "pl", "nl", "sv", "el", "ar", "da", "id", "he", "ro", "nb", "fi", "sk"]
+                                     "hi", "fil", "pl", "nl", "sv", "el", "ar", "da", "id", "he", "ro", "nb", "fi", "sk", "uk", "cs", "vi"]
 
     static func websiteURL(_ page: String, language: String? = nil) -> URL {
         let selected = language ?? Bundle.main.preferredLocalizations.first ?? "en"

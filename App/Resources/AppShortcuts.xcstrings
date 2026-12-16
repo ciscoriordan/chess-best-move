@@ -15,6 +15,17 @@
             ]
           }
         },
+        "cs": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Najděte nejlepší pohyb s ${applicationName}",
+              "Najděte nejlepší pohyb v ${applicationName}",
+              "Získejte ten nejlepší pohyb od ${applicationName}",
+              "${applicationName} najít nejlepší tah"
+            ]
+          }
+        },
         "da": {
           "stringSet": {
             "state": "translated",
@@ -243,6 +254,28 @@
               "${applicationName} içinde en iyi hamleyi bul",
               "${applicationName} ile en iyi hamleyi öğren",
               "${applicationName} en iyi hamleyi bul"
+            ]
+          }
+        },
+        "uk": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Знайдіть найкращий хід із ${applicationName}",
+              "Знайдіть найкращий хід у ${applicationName}",
+              "Отримайте найкращий рух від ${applicationName}",
+              "${applicationName} знайдіть найкращий хід"
+            ]
+          }
+        },
+        "vi": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Tìm nước đi tốt nhất với ${applicationName}",
+              "Tìm nước đi tốt nhất trong ${applicationName}",
+              "Tận dụng nước đi tốt nhất từ ${applicationName}",
+              "${applicationName} tìm nước đi tốt nhất"
             ]
           }
         }

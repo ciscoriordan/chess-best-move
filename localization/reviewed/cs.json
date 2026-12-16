@@ -1,0 +1,4354 @@
+{
+  "007974afac170444eacf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No Board Found",
+    "translation": "Šachovnice se nenašla"
+  },
+  "007c61ca2efa377fe6e1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stalemate.",
+    "translation": "Pat."
+  },
+  "00986616ee2a1e0d5e55": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Match Screenshot",
+    "translation": "Podle snímku"
+  },
+  "009c6524a33736da0fda": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Opens purchase options.",
+    "translation": "Otevře možnosti nákupu."
+  },
+  "00e6391d64001dfe0cd5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Off",
+    "translation": "Vypnuto"
+  },
+  "0187a339e5ca6ddd774c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Tap Use latest screenshot.",
+    "translation": "Klepněte na Použít poslední snímek."
+  },
+  "027181fddd448e651a00": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "1 analysis left",
+    "translation": "Zbývá 1 analýza"
+  },
+  "02ae84b85ede5fa01a13": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stockfish is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.",
+    "translation": "Stockfish je distribuován v naději, že bude užitečný, ale BEZ JAKÉKOLI ZÁRUKY; dokonce bez předpokládané záruky PRODEJNOSTI nebo VHODNOSTI PRO KONKRÉTNÍ ÚČEL. Další podrobnosti najdete v GNU General Public License."
+  },
+  "02eb0cb6873c203b8652": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No analyses left.",
+    "translation": "Nezůstaly žádné analýzy."
+  },
+  "032e5a15d90e7646611b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Keep Editing",
+    "translation": "Pokračujte v úpravách"
+  },
+  "03b0f6bbda9b26e2d5ee": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Tap squares to clear them",
+    "translation": "Klepnutím na čtverce je vymažete"
+  },
+  "03ecf4f51a7ef23b8090": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Couldn't read that image",
+    "translation": "Ten obrázek se nepodařilo přečíst"
+  },
+  "0403b09f47d667370194": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Leela Chess Zero Training Data",
+    "translation": "Tréninková data Leela Chess Zero"
+  },
+  "0424f00c92c6850d0074": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "on %@",
+    "translation": "na %1$@"
+  },
+  "054616e04fd8e84ede0c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Add %lld analyses?",
+    "translation": "Přidat analýzy %1$lld?"
+  },
+  "0549a3a0adf16be325b6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "This app contains a modified version of Stockfish 19 (release tag sf_19). On September 13, 2026, src/shm.h was changed so that an app embedding Stockfish can turn off its cross-process shared-memory store for the neural network. That store creates files in /tmp, a socket server thread and an exit handler, which do not belong in an app. With the store turned off, the network is kept in ordinary app memory, which is Stockfish's existing fallback. Without the switch, the source behaves exactly like the release.",
+    "translation": "Tato aplikace obsahuje upravenou verzi Stockfish 19 (značka vydání sf_19). 13. září 2026 byl src/shm.h změněn tak, aby aplikace obsahující Stockfish mohla vypnout své úložiště sdílené paměti mezi procesy pro neuronovou síť. Toto úložiště vytváří soubory v /tmp, vlákno serveru soketu a obslužný program ukončení, které nepatří do aplikace. Když je obchod vypnutý, síť je udržována v běžné paměti aplikace, což je stávající záložní řešení Stockfish. Bez přepínače se zdroj chová úplně stejně jako release."
+  },
+  "058ef25c75bc92d1e49c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Take a screenshot of the position.",
+    "translation": "Udělejte snímek obrazovky pozice."
+  },
+  "0677621edf693ea299fb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "How it works",
+    "translation": "Jak to funguje"
+  },
+  "06a44a7a62b13832a255": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Start position",
+    "translation": "Výchozí pozice"
+  },
+  "06ece4c42faf8985aa64": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Keep the chess position you want to analyze on screen. Say “Siri, analyze my chess screenshot”, using the exact name of the shortcut you created.",
+    "translation": "Udržujte šachovou pozici, kterou chcete analyzovat, na obrazovce. Řekněte „Siri, analyzuj můj šachový snímek obrazovky“ a použijte přesný název zkratky, kterou jste vytvořili."
+  },
+  "074b3292bd81b2cefcbd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Take a screenshot of the position: press the top button and the Home button together.",
+    "translation": "Udělejte snímek obrazovky pozice: stiskněte současně horní tlačítko a tlačítko Domů."
+  },
+  "07cd9a7dacd8e221c7c0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "no pieces",
+    "translation": "bez figur"
+  },
+  "07f6b2aedf3ea8ea1626": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "rook",
+    "translation": "věž"
+  },
+  "08228bed0e2d0e56cb83": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No legal moves",
+    "translation": "Žádný platný tah"
+  },
+  "0892b10b8d3de4c7cd39": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Switch to a Better Move Automatically",
+    "translation": "Automaticky přepnout na lepší pohyb"
+  },
+  "09779c722155ed14295b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "the app transaction named an environment this build does not know",
+    "translation": "transakce aplikace s názvem prostředí, které toto sestavení nezná"
+  },
+  "0a04aae9ba0156694e01": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "More",
+    "translation": "Více"
+  },
+  "0a92bbd282da82546251": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Save a screenshot first. Touch and hold the Home Screen, then choose Edit > Add Widget > Chess Best Next Move. On the Lock Screen, touch and hold, choose Customize, then Add Widgets. Tap the widget to open the app and analyze your latest saved screenshot. With limited Photos access, choose the screenshot when prompted.",
+    "translation": "Nejprve uložte snímek obrazovky. Dotkněte se a podržte domovskou obrazovku a poté zvolte Úpravy > Přidat widget > Šachy – nejlepší další tah. Na obrazovce uzamčení klepněte a podržte, vyberte Přizpůsobit a poté Přidat widgety. Klepnutím na widget otevřete aplikaci a analyzujte svůj nejnovější uložený snímek obrazovky. S omezeným přístupem k Fotkám po zobrazení výzvy vyberte snímek obrazovky."
+  },
+  "0acc1ec9328d9d08b986": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "knight",
+    "translation": "jezdec"
+  },
+  "0ad4ed023ca426403778": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "For the best result",
+    "translation": "Pro nejlepší výsledek"
+  },
+  "0b6254ff69bc66a58cb3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stopped before the think time was up. Run it again for the full think time.",
+    "translation": "Zastavil se, než vypršel čas na rozmyšlenou. Spusťte to znovu na celou dobu přemýšlení."
+  },
+  "0b8016d4fa1ef6bb760b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Check the pieces, then tap Analyze when you’re ready.",
+    "translation": "Zkontrolujte kusy a až budete připraveni, klepněte na Analyzovat."
+  },
+  "0bae0bf9808958bcded1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Support",
+    "translation": "Podpora"
+  },
+  "0bfe023410db144139fc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Castling",
+    "translation": "Rošáda"
+  },
+  "0c53f61082949683b25e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stockfish is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.",
+    "translation": "Stockfish je svobodný software: můžete jej redistribuovat a/nebo upravovat podle podmínek GNU General Public License, jak byla zveřejněna Free Software Foundation, buď verze 3 licence, nebo (dle vašeho uvážení) jakékoli pozdější verze."
+  },
+  "0cdb35f6b90c84ee81ba": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "the player at the top",
+    "translation": "hráč na vrcholu"
+  },
+  "0dac740991ff133beb2b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Cancel",
+    "translation": "Zrušit"
+  },
+  "0dd968779af61a2e559a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Taken 59 min ago",
+    "translation": "Foceno před 59 minutami"
+  },
+  "0eb2df13db53236ced00": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Apple doesn't cancel it for you. Cancel it in your subscriptions to stop the renewals.",
+    "translation": "Apple to za vás nezruší. Chcete-li zastavit obnovování, zrušte jej ve svých odběrech."
+  },
+  "0ef34df19fe1d577969b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Your current plan.",
+    "translation": "Váš aktuální plán."
+  },
+  "0f01a1a8cc6f6a349c54": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black O-O-O",
+    "translation": "Černý O-O-O"
+  },
+  "0f12bc70d61b3ec39146": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Nxf7+",
+    "translation": "Nxf7+"
+  },
+  "0f504c4081aa0f2e6344": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Their likely move: %1$@. Best reply: %2$@.",
+    "translation": "Jejich pravděpodobný krok: %1$@. Nejlepší odpověď: %2$@."
+  },
+  "0fe851a09430612d485d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyze New Screenshot",
+    "translation": "Analyzovat nový snímek"
+  },
+  "0ffbb7b15649bbf3aa9a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Thinking.",
+    "translation": "Probíhá analýza."
+  },
+  "100c2557c667df48e598": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "1 day ago",
+    "translation": "před 1 dnem"
+  },
+  "10d1b6824baebe2ff02e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "1 board",
+    "translation": "1 deska"
+  },
+  "10deaa84b331ee980dd9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyze screenshot",
+    "translation": "Analyzovat snímek"
+  },
+  "11947776992fd53831f3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "2 minutes",
+    "translation": "2 minuty"
+  },
+  "12677ab516e8275a1897": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "the player at the bottom",
+    "translation": "přehrávač na dně"
+  },
+  "129d5b8591cda5a1d3fd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Apple Watch uses up to 3 seconds of think time.",
+    "translation": "Apple Watch využívají až 3 sekundy času na přemýšlení."
+  },
+  "129e71a42eae5c12fb18": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "bishop",
+    "translation": "střelec"
+  },
+  "12b23b0ffc1ba0ad7662": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "You've used your free analyses. Open Chess Best Next Move to continue.",
+    "translation": "Použili jste své bezplatné analýzy. Otevřete šachy Best Next Move a pokračujte."
+  },
+  "12d45490d397e45d5332": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The camera is unavailable on this device.",
+    "translation": "Kamera není na tomto zařízení dostupná."
+  },
+  "13645bf6138ae0040355": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "GNU General Public License v3 (Full Text)",
+    "translation": "GNU General Public License v3 (plný text)"
+  },
+  "13f64ede233d78bcaf52": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Expanded chessboard",
+    "translation": "Rozšířená šachovnice"
+  },
+  "14639c911d27a09a6459": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Reconnect",
+    "translation": "Znovu se připojte"
+  },
+  "146661ba8a518347b3df": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Couldn't open that image.",
+    "translation": "Ten obrázek se nepodařilo otevřít."
+  },
+  "1468beeaf6d0def04c93": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "the app transaction could not be read",
+    "translation": "transakci aplikace nelze přečíst"
+  },
+  "14b55054c36bcc34a181": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "queen",
+    "translation": "dáma"
+  },
+  "1580aaef1ca173a0b74b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Clear History",
+    "translation": "Vymazat historii"
+  },
+  "15b1e164872f801468d5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Swaps the side to move and analyzes again.",
+    "translation": "Vymění stranu za pohyb a znovu provede analýzu."
+  },
+  "15f2b82c40088322ef56": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$lld of %2$lld analyses left.",
+    "translation": "%1$lld z analýz %2$lld vlevo."
+  },
+  "1601660955debed8f960": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Move the board cursor down",
+    "translation": "Posuňte kurzor desky dolů"
+  },
+  "16fadb9bb33ccc894531": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The engine keeps searching the same board after the first move appears, and stops at this time at the latest. It stops earlier once the move has held for several depths, and right away when the device is saving power or has warmed up.",
+    "translation": "Když se objeví první tah, motor stále hledá stejnou desku a nejpozději v tuto chvíli se zastaví. Zastaví se dříve, jakmile pohyb podrží několik hloubek, a hned, když zařízení šetří energii nebo se zahřeje."
+  },
+  "1773a59b5cb9ef4ddfb2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@ promotes to %2$@",
+    "translation": "%1$@ se mění ve figuru %2$@"
+  },
+  "17781e0a5e7c8cdc64ef": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Think longer: 10 s",
+    "translation": "Přemýšlejte déle: 10 s"
+  },
+  "17dab9c4590cedb406e0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Check the pieces and whose turn it is, then tap Analyze.",
+    "translation": "Zkontrolujte figurky a kdo je na řadě, a potom klepněte na Analyzovat."
+  },
+  "18546381211cd8783844": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "depth 24    3.0 s    2.3 M n/s",
+    "translation": "hloubka 24 3,0 s 2,3 M n/s"
+  },
+  "19e6c99d9f8b6cdf12f6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$lld%2$@s ago",
+    "translation": "%1$lld %2$@ s ago"
+  },
+  "1a422bcdad2d0aaf7a6e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Take a new iPhone screenshot, then tap Analyze within 30 seconds.",
+    "translation": "Pořiďte nový snímek obrazovky iPhone a do 30 sekund klepněte na Analyzovat."
+  },
+  "1abdcf413b6aa956817b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "1. Nxf7+ Kxf7 2. Qh5+ g6 3. Qxe5",
+    "translation": "1. Nxf7+ Kxf7 2. Qh5+ g6 3. Qxe5"
+  },
+  "1b3dd144a38b1fe23be5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Best value",
+    "translation": "Nejlepší hodnota"
+  },
+  "1b96ad3e5c5f393a8572": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "More thinking found a better move: ",
+    "translation": "Více přemýšlení našlo lepší tah: "
+  },
+  "1be398e115ff7bfb69a2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "bishop",
+    "translation": "střelec"
+  },
+  "1c97a7a5bb4d26281b12": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The chess engine can't analyze this position. Use Edit to check the pieces.",
+    "translation": "Šachový motor nemůže tuto pozici analyzovat. Pro kontrolu kusů použijte Upravit."
+  },
+  "1cab76b1d361166d2bd4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "History could not be saved. Your current results are still available while the app is open.",
+    "translation": "Historii se nepodařilo uložit. Vaše aktuální výsledky jsou stále k dispozici, když je aplikace otevřená."
+  },
+  "1d9c01efb003924f425a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Connecting to iPhone…",
+    "translation": "Připojování k iPhone…"
+  },
+  "1dcb2a12854f0e750611": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "${applicationName} find best move",
+    "translation": "${applicationName} najít nejlepší tah"
+  },
+  "1dfb3aeac731011a1347": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Show the Recognized Board",
+    "translation": "Ukažte uznávanou tabuli"
+  },
+  "1e457ffc8d678b8b888f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Your screenshot shows %lld boards. If this is not the one you want, crop the screenshot to that board and import it again.",
+    "translation": "Váš snímek obrazovky ukazuje desky %1$lld. Pokud to není ten, který chcete, ořízněte snímek obrazovky na tuto desku a importujte jej znovu."
+  },
+  "1e5eec716b6e4aee5049": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@ takes %2$@",
+    "translation": "%1$@ bere na %2$@"
+  },
+  "1ee52f5482efacf123d6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Limited access can't see new screenshots. Pick it yourself, or use Photos or Paste.",
+    "translation": "Omezený přístup nevidí nové snímky obrazovky. Vyberte si to sami nebo použijte Fotky nebo Vložit."
+  },
+  "1f14d2fa33e4ebd48483": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ you bought",
+    "translation": "%1$@ jste si zakoupili"
+  },
+  "1f3283b3953812c24142": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black O-O",
+    "translation": "Černý O-O"
+  },
+  "1f982027eb8954fce4a0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No clear chessboard found. Take a screenshot showing the whole board.",
+    "translation": "Nebyla nalezena žádná jasná šachovnice. Udělejte snímek obrazovky zobrazující celou desku."
+  },
+  "1f99c6c4d889c2f64017": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Taken %@",
+    "translation": "Převzato %1$@"
+  },
+  "1fa77558440a6f2b2f6e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "A Pro subscription, which renews until you cancel it.",
+    "translation": "Předplatné Pro, které se obnovuje, dokud jej nezrušíte."
+  },
+  "1fc6cc648dcac64cdd3f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Edit",
+    "translation": "Upravit"
+  },
+  "2077cf00f9bc50a43c74": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Open Control Center, tap +, and choose Add a Control > Shortcut. Tap Choose and select the version of your shortcut with the wait. With a chess position on screen, open Control Center and tap your shortcut control. Immediately dismiss Control Center so the board is visible before the wait ends. Take Screenshot captures whatever is visible, including Control Center if it is still open. Increase the wait if you need more time.",
+    "translation": "Otevřete Ovládací centrum, klepněte na + a zvolte Přidat ovládací prvek > Zástupce. Klepněte na Vybrat a během čekání vyberte verzi své zkratky. S šachovou pozicí na obrazovce otevřete Ovládací centrum a klepněte na svou zkratku. Okamžitě zrušte Control Center, aby byla deska viditelná, než čekání skončí. Pořídit snímek obrazovky zachytí vše, co je viditelné, včetně ovládacího centra, pokud je stále otevřené. Pokud potřebujete více času, prodlužte čekání."
+  },
+  "209729a584d8ed19c09e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Just Need a Few?",
+    "translation": "Potřebujete jen pár?"
+  },
+  "20e87725ecd425978477": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "empty",
+    "translation": "prázdný"
+  },
+  "211995faf032a8d34134": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Checkmate. There are no legal moves.",
+    "translation": "Mat. Žádný platný tah."
+  },
+  "212a2552ea7bcab0a375": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Reset Free Analyses",
+    "translation": "Resetovat bezplatné analýzy"
+  },
+  "2159efbd15d68244e187": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Best move",
+    "translation": "Nejlepší tah"
+  },
+  "22aa50cb345272a4ec12": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Full Text",
+    "translation": "Plné znění"
+  },
+  "22cb803d6d8ef79c4aa6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Board, %@ at bottom",
+    "translation": "Deska, %1$@ dole"
+  },
+  "233b0a28a2eaaf6096fd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Widget layouts",
+    "translation": "Rozložení widgetů"
+  },
+  "233f8f0c4becc60ba5fe": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Source Code of This Version",
+    "translation": "Zdrojový kód této verze"
+  },
+  "241c4f144e363a91eaee": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "knight",
+    "translation": "jezdec"
+  },
+  "2482418fee77ecbc2dcf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Source code",
+    "translation": "Zdrojový kód"
+  },
+  "24992166253cec8f9001": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "ODbL Data",
+    "translation": "Data ODbL"
+  },
+  "24b02dbe58fef218ce5c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Take a screenshot of the position: press the side button and volume up together.",
+    "translation": "Udělejte snímek obrazovky pozice: stiskněte boční tlačítko a současně zvyšte hlasitost."
+  },
+  "25352df419001705be32": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Think time",
+    "translation": "Doba analýzy"
+  },
+  "256c8d374fc4c10397a6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Loading purchase options",
+    "translation": "Načítání možností nákupu"
+  },
+  "25864b10dfa3882bef09": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Queen",
+    "translation": "Dáma"
+  },
+  "25acdbba03e74422a3c3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess Best Next Move reads your most recent screenshot to find the chessboard in it. Analysis runs on your device. If you request it from your Apple Watch, a cropped result is sent to your paired Watch.",
+    "translation": "Chess Best Next Move přečte váš nejnovější snímek obrazovky a najde na něm šachovnici. Analýza běží na vašem zařízení. Pokud o to požádáte z Apple Watch, oříznutý výsledek se odešle do spárovaných hodinek."
+  },
+  "261a382bd2ca0ea10bfb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Previous result",
+    "translation": "Předchozí výsledek"
+  },
+  "26336eb38bf024047a48": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Couldn't restore purchases. Please try again.",
+    "translation": "Nákupy se nepodařilo obnovit. Zkuste to prosím znovu."
+  },
+  "2678f09a1d196035c32a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Testing",
+    "translation": "Testování"
+  },
+  "27341b226accc0e0e4bf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Start Position",
+    "translation": "Výchozí pozice"
+  },
+  "273a5d99c600ab4c0fa6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "depth %lld",
+    "translation": "hloubka %1$lld"
+  },
+  "27a630cfeab731824158": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess Best Next Move analyzes positions with Stockfish, a free and open-source chess engine by the Stockfish developers. It runs on your %@; screenshots and positions are never uploaded.",
+    "translation": "Chess Best Next Move analyzuje pozice pomocí Stockfish, bezplatného a open-source šachového enginu od vývojářů Stockfish. Běží na vašem %1$@; snímky obrazovky a pozice se nikdy nenahrávají."
+  },
+  "27da7b0048ff3dc508e3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess Best Next Move is free software: you can use it, study how it works, change it and share it, changed or unchanged, under the terms of version 3 of the GNU General Public License as published by the Free Software Foundation. The app includes Stockfish, which is under the same license, so the app as a whole is distributed under it.",
+    "translation": "Chess Best Next Move je svobodný software: můžete jej používat, studovat, jak funguje, měnit jej a sdílet, ať už změněný nebo nezměněný, za podmínek verze 3 GNU General Public License vydané Free Software Foundation. Aplikace obsahuje Stockfish, která je pod stejnou licencí, takže aplikace jako celek je distribuována pod ní."
+  },
+  "27fb6bdff5c34fc4de32": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "few": "Zbývají %1$lld analýzy zdarma",
+      "one": "Zbývá %1$lld analýza zdarma",
+      "other": "Zbývá %1$lld analýz zdarma"
+    },
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld free remaining",
+    "translation": "Zbývá %1$lld analýz zdarma"
+  },
+  "28710ad8ab38f2e871ba": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Adds the same %1$lld analyses the pack grants, without a purchase. \"%2$@\" takes them back.",
+    "translation": "Přidá stejné %1$lld analyzuje udělení balíčku, bez nákupu. \" %2$@ \" je vezme zpět."
+  },
+  "28d5401157ece996fff2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analysis failed.",
+    "translation": "Analýza se nezdařila."
+  },
+  "28f856758613e727b1d0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Pro Lifetime",
+    "translation": "Pro doživotně"
+  },
+  "2910133281bab79b32de": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analysis Timed Out",
+    "translation": "Vypršel čas analýzy"
+  },
+  "291cfbdc85c10d3c9545": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Clears %@",
+    "translation": "Vymaže %1$@"
+  },
+  "29efc36d1d312129bec1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "30 seconds",
+    "translation": "30 sekund"
+  },
+  "2a15c3f80976cb703227": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Keeps %@ as recognized",
+    "translation": "Zachová %1$@ jako rozpoznaný"
+  },
+  "2a4ec2b732f672fa9a87": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "That isn't an image",
+    "translation": "To není obrázek"
+  },
+  "2a82d963622cbe51143d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Free analyses go back to 3, the boards already paid for are forgotten, and analyses added here are taken back. Bought analyses and Pro are not touched.",
+    "translation": "Bezplatné analýzy se vrátí na 3, již zaplacené desky jsou zapomenuty a zde přidané analýzy se převezmou zpět. Zakoupené analýzy a Pro nejsou dotčeny."
+  },
+  "2b2055913ff4f2294155": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Only used to find your newest screenshot.",
+    "translation": "Používá se pouze k nalezení vašeho nejnovějšího snímku obrazovky."
+  },
+  "2b99aabc04b50c7d5355": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Suggested move: ",
+    "translation": "Doporučený pohyb: "
+  },
+  "2c078b492eb43806e746": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld hours ago",
+    "translation": "%1$lld před hodinami"
+  },
+  "2c376f854a6c83925135": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Add",
+    "translation": "Přidat"
+  },
+  "2c4071921346a6476f99": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Edit Position",
+    "translation": "Upravit pozici"
+  },
+  "2c44292c1b932a8f01e0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "1 second",
+    "translation": "1 sekunda"
+  },
+  "2c62caca8fddb27bab57": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Preview",
+    "translation": "Náhled"
+  },
+  "2ca92ea6fc826b79bd73": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Knight",
+    "translation": "Jezdec"
+  },
+  "2cc4c08985ce6edd7438": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Screenshots saved in Photos work best.",
+    "translation": "Nejlépe fungují snímky obrazovky uložené ve Fotkách."
+  },
+  "2cd5885585eede5e7b87": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Allow access to your screenshots",
+    "translation": "Povolit přístup ke snímkům"
+  },
+  "2d1300cd8d36a3daf3f9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$lld%2$@h ago",
+    "translation": "%1$lld %2$@ před h"
+  },
+  "2dcfdb8c6e9baa6ac6c0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Find the best move in ${screenshot}",
+    "translation": "Najděte nejlepší pohyb v ${screenshot}"
+  },
+  "2e30b66c15a10b7113cb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Share a screenshot that shows a chessboard.",
+    "translation": "Sdílejte snímek obrazovky, který zobrazuje šachovnici."
+  },
+  "2e39af28e8c942e9815f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No screenshots yet",
+    "translation": "Zatím žádné snímky obrazovky"
+  },
+  "2e3f4c9b95150ceff0f8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "pawn",
+    "translation": "pěšec"
+  },
+  "2e9c90b8cc8b518ba0de": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White O-O-O",
+    "translation": "Bílý O-O-O"
+  },
+  "2ed7924c9766abc3d727": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Plain English",
+    "translation": "Slovní popis"
+  },
+  "2f1ba14a0b52a16ce1a4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Pro Yearly",
+    "translation": "Roční Pro"
+  },
+  "2f369c1b8ae0c0d289be": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Pro Yearly, which renews every year until you cancel it.",
+    "translation": "Roční Pro, která se každý rok obnovuje, dokud ji nezrušíte."
+  },
+  "2f4ce54c19a6034b7297": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Empty",
+    "translation": "Prázdný"
+  },
+  "2f616b622eaaef1e545b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Every analysis is unlimited, at no cost. Restore purchases is here for anything you bought on another device.",
+    "translation": "Každá analýza je neomezená, bez nákladů. Obnovit nákupy je zde pro vše, co jste zakoupili na jiném zařízení."
+  },
+  "2fdba261a29a0419c058": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ has more than one king.",
+    "translation": "%1$@ má více než jednoho krále."
+  },
+  "2ffc8adfbeb26dc9ef3d": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "few": "%1$lld měsíce",
+      "one": "%1$lld měsíc",
+      "other": "%1$lld měsíců"
+    },
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld months",
+    "translation": "%1$lld měsíců"
+  },
+  "3049b08e5c73229eb355": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Pro Lifetime, bought once. It does not renew and it does not expire.",
+    "translation": "Pro doživotně, koupeno jednou. Neprodlužuje se a nevyprší."
+  },
+  "3091e21e96a9aa07dd8a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Places it on %@",
+    "translation": "Umístěte jej na %1$@"
+  },
+  "30d6c00b714cdc4e5bb9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Bishop",
+    "translation": "Střelec"
+  },
+  "315a5e30427b741ec2f2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Apple Watch",
+    "translation": "Apple Watch"
+  },
+  "316ba0c132f86044c59a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Use the square the board cursor is on",
+    "translation": "Použijte čtverec, na kterém je kurzor desky"
+  },
+  "31e13ba25287077eeea1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Could Not Analyze",
+    "translation": "Analýza se nezdařila"
+  },
+  "31fa484caf119329073e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White knight",
+    "translation": "Bílý jezdec"
+  },
+  "32e8183686cc90e55b3a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The iPhone did not finish in time. Open it once, then try again with a new screenshot.",
+    "translation": "iPhone nedokončil včas. Otevřete jej jednou a zkuste to znovu s novým snímkem obrazovky."
+  },
+  "33698b9ed1e411a48093": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Find Best Move",
+    "translation": "Najděte nejlepší pohyb"
+  },
+  "339039870fce22c89b05": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "For puzzles, study, and reviewing games.",
+    "translation": "Pro řešení úloh, studium a rozbor odehraných partií."
+  },
+  "3428bcc46141d84ee515": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White bishop",
+    "translation": "Bílý střelec"
+  },
+  "346b741e88e3f4d397a0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ is checkmated",
+    "translation": "%1$@ dostává mat"
+  },
+  "34a6dd2a4b64246452c4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Restoring…",
+    "translation": "Obnovování…"
+  },
+  "34e6bece1a4cda8858e4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Recognition wasn't sure it read the right board. Press and hold the board to compare it with your screenshot, then analyze.",
+    "translation": "Recognition si nebyl jistý, zda čte správnou tabuli. Stiskněte a podržte desku, porovnejte ji se snímkem obrazovky a poté analyzujte."
+  },
+  "3506dfd2c29dbb66a96d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Both",
+    "translation": "Obojí"
+  },
+  "354a9df0257659c20a7e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The move on screen switches to a better one by itself, if you ask it to.",
+    "translation": "Pohyb na obrazovce se sám přepne na lepší, pokud o to požádáte."
+  },
+  "372edd9bb965f3f5f81b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Open Chess Best Next Move. With automatic analysis and Full Access to Photos enabled, the app recognizes your new chess screenshot. Tap Analyze if asked. Otherwise, tap Use latest screenshot.",
+    "translation": "Otevřené šachy Nejlepší další tah. Díky automatické analýze a aktivovanému úplnému přístupu k fotografiím aplikace rozpozná váš nový šachový snímek obrazovky. Na výzvu klepněte na Analyzovat. Jinak klepněte na Použít nejnovější snímek obrazovky."
+  },
+  "3743137866cea1acab93": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "15 seconds",
+    "translation": "15 sekund"
+  },
+  "379903159723d70e240b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "With the position on screen, press the top button and either volume button at the same time.",
+    "translation": "V poloze na obrazovce stiskněte současně horní tlačítko a jedno z tlačítek hlasitosti."
+  },
+  "384eb19d6aaf9b0e9633": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Board themes with textures may not be recognized yet.",
+    "translation": "Motivy desky s texturami ještě nemusí být rozpoznány."
+  },
+  "38b52056774d59d7a63f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Allow access in Settings",
+    "translation": "Povolte přístup v Nastavení"
+  },
+  "38f3a0fe4819d9ddedab": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Optional: create a separate shortcut named Chess Action Button. Add Get Current App, then an If action that compares the current app’s Name with the name of your board app. Inside If, add Run Shortcut and choose Analyze my chess screenshot without the Wait action. Leave Otherwise empty. Assign Chess Action Button to the Action button. It will do nothing in other apps, rather than return to the button’s previous function.",
+    "translation": "Volitelné: vytvořte samostatnou zkratku s názvem Chess Action Button. Přidejte Získat aktuální aplikaci a poté akci If, která porovná název aktuální aplikace s názvem vaší nástěnky. Inside If, ​​přidejte Run Shortcut a vyberte Analyze my chess screenshot bez akce Wait. Ponechte Jinak prázdné. Přiřaďte akční tlačítko šachu k tlačítku Akce. V jiných aplikacích neudělá nic, místo aby se vrátil k předchozí funkci tlačítka."
+  },
+  "3ab788dc9efe79eaa771": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyze Sample Screenshot",
+    "translation": "Analyzovat ukázku"
+  },
+  "3b74d45b4ec6d3cea58e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Source Code of Stockfish",
+    "translation": "Zdrojový kód Stockfish"
+  },
+  "3b92b4d34b06f5de8bad": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White castling queenside",
+    "translation": "Dlouhá rošáda bílého"
+  },
+  "3bb2f08055958d6f4312": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "You're offline. Connect to the internet and try again.",
+    "translation": "Jste offline. Připojte se k internetu a zkuste to znovu."
+  },
+  "3c0ce43317d218badeb0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The side to move has no legal moves.",
+    "translation": "Strana, která se má pohybovat, nemá žádné legální pohyby."
+  },
+  "3c8fc96bf1a29921c609": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Add %lld Analyses",
+    "translation": "Přidejte analýzy %1$lld"
+  },
+  "3c95790657e7889c3dd3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@ to %2$@",
+    "translation": "%1$@ na %2$@"
+  },
+  "3cb7995d982cddcd11f5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White to move",
+    "translation": "Bílý na tahu"
+  },
+  "3d1d4bc28319adea88c9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Check the Position",
+    "translation": "Zkontrolovat pozici"
+  },
+  "3d2416eec10357fca8e4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "With the position on screen, press the side button and the volume up button at the same time.",
+    "translation": "V poloze na obrazovce stiskněte současně boční tlačítko a tlačítko pro zvýšení hlasitosti."
+  },
+  "3d3dabafab4bba34d619": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyze latest screenshot",
+    "translation": "Analyzovat poslední snímek"
+  },
+  "3d9b2632efac1ceb17cc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Photo access is off. Use Photos or Paste instead.",
+    "translation": "Přístup k fotkám je vypnutý. Místo toho použijte Fotky nebo Vložit."
+  },
+  "3df8ab587ee1c1996b05": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "rook",
+    "translation": "věž"
+  },
+  "3e17aeb07eccf536b940": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Couldn't Read This Image",
+    "translation": "Tento obrázek se nepodařilo přečíst"
+  },
+  "3e8dcd1ff986437b7336": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The purchase didn't go through. Please try again.",
+    "translation": "Nákup neproběhl. Zkuste to prosím znovu."
+  },
+  "3ec6e7763f9b75742706": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Best move: %@.",
+    "translation": "Nejlepší tah: %1$@."
+  },
+  "3ec8c7f6d164efab7e97": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Settings",
+    "translation": "Nastavení"
+  },
+  "3f38eeffa9f8c5978844": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "month",
+    "translation": "měsíc"
+  },
+  "3f4570ba899e77893c59": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Finding the board...",
+    "translation": "Hledání desky..."
+  },
+  "3f5bd7395e779be85720": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyzes %@ to move instead. Re-running is free.",
+    "translation": "Analyzuje %1$@, aby se místo toho přesunul. Opětovné spuštění je zdarma."
+  },
+  "3fa20c3bb030ed094bad": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Keep Searching After the Answer",
+    "translation": "Pokračujte v hledání odpovědi"
+  },
+  "3ff6f7858a0bb538090e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@ mates in %2$lld",
+    "translation": "%1$@ dává mat za %2$lld"
+  },
+  "400b9cc6fbc041c9f3f5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Copyright (C) 2004-2026 The Stockfish developers (see the list of authors).",
+    "translation": "Copyright (C) 2004-2026 Vývojáři Stockfish (viz seznam autorů)."
+  },
+  "404e8804634f813b2079": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Buy %1$lld analyses: %2$@",
+    "translation": "Kupte si analýzy %1$lld: %2$@"
+  },
+  "4057ebf26e77bd54e825": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Saved analysis",
+    "translation": "Uložená analýza"
+  },
+  "40c1ba017a653b81f275": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ has no king.",
+    "translation": "%1$@ nemá krále."
+  },
+  "41ceac55b63ca4436488": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": ", now shown.",
+    "translation": ", nyní zobrazeno."
+  },
+  "41dff48ce8c94d9b3fb4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Half a second",
+    "translation": "Půl vteřiny"
+  },
+  "41ffb8c66795d8e3abc0": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "few": "%1$lld dny",
+      "one": "%1$lld den",
+      "other": "%1$lld dní"
+    },
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld days",
+    "translation": "%1$lld dní"
+  },
+  "420561b9014f1a323b88": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White castles kingside",
+    "translation": "Bílý provádí krátkou rošádu"
+  },
+  "4225e39d48c0f9555aed": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Screenshot",
+    "translation": "Snímek obrazovky"
+  },
+  "423b8ea192c86cc81134": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Terms of Use",
+    "translation": "Podmínky použití"
+  },
+  "428d3af832ea3e7cdb6a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Comes with Pro",
+    "translation": "Dodává se s Pro"
+  },
+  "4293f639c8634ec0be30": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No legal moves: checkmate or stalemate.",
+    "translation": "Žádný platný tah. Mat nebo pat."
+  },
+  "42d647f647364baa0089": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Find the best move in your latest saved screenshot",
+    "translation": "Najděte nejlepší pohyb na svém nejnovějším uloženém snímku obrazovky"
+  },
+  "4445be496451ba32af00": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Run from Control Center",
+    "translation": "Spusťte z Ovládacího centra"
+  },
+  "45926917dce5c1a0638c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Recognition is not sure which way the board faces. Check that the right color is at the bottom, and flip it if it is not.",
+    "translation": "Rozpoznání není jisté, kam deska směřuje. Zkontrolujte, zda je dole správná barva, a pokud ne, otočte ji."
+  },
+  "460ea97ea8d1083e044a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Pay as You Go",
+    "translation": "Plaťte, jak jdete"
+  },
+  "463819cac0fd4e019ef6": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "few": "Zbývají %1$lld analýzy",
+      "one": "Zbývá %1$lld analýza",
+      "other": "Zbývá %1$lld analýz"
+    },
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld analyses left",
+    "translation": "Zbývá %1$lld analýz"
+  },
+  "46b806594b00fdf970d1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$lld analyses for %2$@. One-time purchase, not a subscription. They never expire.",
+    "translation": "Analýzy %1$lld pro %2$@. Jednorázový nákup, nikoli předplatné. Jejich platnost nikdy nevyprší."
+  },
+  "46d04966f6850a78668b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Choose Another Image",
+    "translation": "Vyberte jiný obrázek"
+  },
+  "46ea13be918e93565ceb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No Analyses Remaining",
+    "translation": "Nezbývají žádné analýzy"
+  },
+  "470e089415ad7667c4b0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Moving…",
+    "translation": "Přesouvá se…"
+  },
+  "4751a140c214370167ed": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Remove Piece",
+    "translation": "Odebrat figuru"
+  },
+  "48162f937f1117d89bdc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "7 days free, then %@/year",
+    "translation": "7 dní zdarma, poté %1$@ za rok"
+  },
+  "48472222ea39617f8bb3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Use Latest Screenshot",
+    "translation": "Použít poslední snímek"
+  },
+  "4865cf2cfedfe285c1bd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyze any position from a screenshot: a game you are reviewing, a puzzle or a study.",
+    "translation": "Analyzujte jakoukoli pozici ze snímku obrazovky: hru, kterou recenzujete, hádanku nebo studii."
+  },
+  "49c1fc898a3e0c6e6dcf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "rook",
+    "translation": "věž"
+  },
+  "4a010dbebf56e69553ad": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Needs a look: ",
+    "translation": "Potřebuje pohled: "
+  },
+  "4aba6710fac685f9b5ad": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Photo access is restricted on this %@. Use Photos or Paste instead.",
+    "translation": "Přístup k fotografiím je u tohoto %1$@ omezen. Místo toho použijte Fotky nebo Vložit."
+  },
+  "4b114f98a06dcfff6ed6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black castling kingside",
+    "translation": "Krátká rošáda černého"
+  },
+  "4b19fe9ee7488f769f31": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Unlimited analyses, one payment",
+    "translation": "Neomezené analýzy, jedna platba"
+  },
+  "4b237c36a369bb8fa1c7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Engine error",
+    "translation": "Chyba motoru"
+  },
+  "4c395ddb1182a0fdf9e0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Unlimited",
+    "translation": "Neomezený"
+  },
+  "4c81f1da0d4cc238c00c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Importing",
+    "translation": "Import"
+  },
+  "4c8f627469be3980db94": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Camera access is restricted on this device.",
+    "translation": "Přístup k fotoaparátu je na tomto zařízení omezen."
+  },
+  "4c9336b5f557f3856642": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Finding the board",
+    "translation": "Hledání desky"
+  },
+  "4d78df0bd643416845a7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "queen",
+    "translation": "dáma"
+  },
+  "4dda5e24d3764d8baec6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Opens the position editor",
+    "translation": "Otevře editor pozic"
+  },
+  "4e1660e8c6f5ede2fcf3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "For a photo, face the screen straight on and avoid glare. A screenshot also works.",
+    "translation": "Chcete-li pořídit fotografii, otočte obrazovku rovně a vyhněte se odleskům. Funguje i screenshot."
+  },
+  "4e172ca1303d88490e5b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ positions a second",
+    "translation": "Pozice %1$@ na sekundu"
+  },
+  "4ecb6995c000437cba1a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Renews every %@. Cancel anytime.",
+    "translation": "Obnovuje každé %1$@. Kdykoli zrušit."
+  },
+  "4ee240c5831f2084d505": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Pro Weekly, which renews every week until you cancel it.",
+    "translation": "Týdenní Pro, který se obnovuje každý týden, dokud jej nezrušíte."
+  },
+  "4f2bad8512fe942d4add": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "With Pro",
+    "translation": "S Pro"
+  },
+  "4f56f1ce8bd4efe2ef5a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess Notation",
+    "translation": "Šachová notace"
+  },
+  "4f6f8d95ddfee8b27edd": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "few": "%1$lld sekundy",
+      "one": "%1$lld sekunda",
+      "other": "%1$lld sekund"
+    },
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld seconds",
+    "translation": "%1$lld sekund"
+  },
+  "4f80b4c12caef78cd90c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ pieces",
+    "translation": "Kusy %1$@"
+  },
+  "4fce6c3916cd644d1250": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Can’t Castle That Way",
+    "translation": "Tato rošáda není možná"
+  },
+  "4feb854ed01ae2bb98ca": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ added here taken back.",
+    "translation": "Zde přidáno %1$@ převzato zpět."
+  },
+  "502b7eca89962c0207bb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Play Move Animation",
+    "translation": "Přehrajte si animaci pohybu"
+  },
+  "5047829ca0c669a496fa": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": ", edited",
+    "translation": ", upraveno"
+  },
+  "505d97e045fce6daef1c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Purchased Analyses",
+    "translation": "Zakoupené analýzy"
+  },
+  "505fef72a1d85e5da5ae": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No free analyses left",
+    "translation": "Nezůstaly žádné volné analýzy"
+  },
+  "50b88b7d24cd26ff36b2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Could Not Reach iPhone",
+    "translation": "Spojení s iPhonem se nezdařilo"
+  },
+  "50cb2104f5e6ab9a119b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stopped",
+    "translation": "Zastaveno"
+  },
+  "510a9b8e04417f86183d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Updated after more thinking: ",
+    "translation": "Aktualizováno po delším přemýšlení: "
+  },
+  "52a8cad2e968eab8877f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Side to move",
+    "translation": "Strana na tahu"
+  },
+  "52ab2dd9749c1a504fde": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Runs on your %@: works offline, screenshots are never uploaded",
+    "translation": "Běží na vašem %1$@: funguje offline, snímky obrazovky se nikdy nenahrávají"
+  },
+  "52cf195b4cfbd0ddd891": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Best Move",
+    "translation": "Nejlepší tah"
+  },
+  "534e6486895ac02d1ea8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Clear History?",
+    "translation": "Vymazat historii?"
+  },
+  "549342cc819bac01d613": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyze every new screenshot and position, with no limit",
+    "translation": "Analyzujte každý nový snímek obrazovky a pozici bez omezení"
+  },
+  "54d6025515e5c164d8f9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The king or rook is not on its starting square",
+    "translation": "Král nebo věž není na svém počátečním poli"
+  },
+  "54e3721c08f302df291e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Payment is charged to your Apple Account when you confirm. The subscription renews automatically at the same price %@ unless you cancel at least 24 hours before the current period ends. Manage or cancel in Settings > Apple Account > Subscriptions.",
+    "translation": "Po potvrzení bude platba naúčtována na váš účet Apple. Předplatné se automaticky obnoví za stejnou cenu %1$@, pokud jej nezrušíte alespoň 24 hodin před koncem aktuálního období. Spravujte nebo zrušte v Nastavení > Účet Apple > Předplatné."
+  },
+  "5500cc5a7d89d26c4065": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "History",
+    "translation": "Historie"
+  },
+  "554a70b65bb954910299": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "This board style is unfamiliar, so pieces on it are easier to misread. Check the pieces against your screenshot.",
+    "translation": "Tento styl desky je neznámý, takže kousky na ní lze snáze špatně číst. Zkontrolujte kousky podle snímku obrazovky."
+  },
+  "559f04965e6bef90840c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black bishop",
+    "translation": "Černý střelec"
+  },
+  "55d9ec5fec759f5a9368": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Your weekly subscription is still active",
+    "translation": "Vaše týdenní předplatné je stále aktivní"
+  },
+  "562b8b71ca2436b81f58": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White castles queenside",
+    "translation": "Bílý provádí dlouhou rošádu"
+  },
+  "565a2f0bd4c04f44d895": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "assumed: you are at the bottom",
+    "translation": "předpokládá se: jste na dně"
+  },
+  "5682dfc843181d3f26e7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Originally: %@",
+    "translation": "Původně: %1$@"
+  },
+  "56d8a4ea9b81b17b3bac": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Allow camera access in Settings to take a photo of a chessboard.",
+    "translation": "Chcete-li pořídit fotku šachovnice, povolte v Nastavení přístup k fotoaparátu."
+  },
+  "57a7324faf715c561929": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Some squares need a look. Check the position in Chess Best Next Move.",
+    "translation": "Některé čtverce potřebují pohled. Zkontrolujte pozici v Chess Best Next Move."
+  },
+  "57b1a1b6aad0a13ead0f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black castling queenside",
+    "translation": "Dlouhá rošáda černého"
+  },
+  "586abfc611fa3491df9a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White rook",
+    "translation": "Bílá věž"
+  },
+  "58988684c09444e71889": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Find the best move with ${applicationName}",
+    "translation": "Najděte nejlepší pohyb s ${applicationName}"
+  },
+  "5a0c146da5f59124de16": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Find the best move in ${applicationName}",
+    "translation": "Najděte nejlepší pohyb v ${applicationName}"
+  },
+  "5a4c52ac958c621c955a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "every %@",
+    "translation": "každé %1$@"
+  },
+  "5a5d27a76be0e32a14a6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Pro, weekly",
+    "translation": "Týdenní Pro"
+  },
+  "5ad93a37f8f83d6f82b4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Turns the board around.",
+    "translation": "Otočí desku."
+  },
+  "5ad9754cdbae5479abf0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Fix the Position",
+    "translation": "Opravit pozici"
+  },
+  "5b4d0c120adf8cbd2262": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The Change in the Published Source",
+    "translation": "Změna ve zveřejněném zdroji"
+  },
+  "5ba4fbbe84be617cc251": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "iPhone Setup Needed",
+    "translation": "Je potřeba nastavení na iPhonu"
+  },
+  "5bacd811417f205a5ef3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Authors",
+    "translation": "Autoři"
+  },
+  "5c17d3346a2d1b8f6a4f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black castles kingside",
+    "translation": "Černý provádí krátkou rošádu"
+  },
+  "5c22ba1cd41609c671e7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Recognition is not sure who is to move. Check the side to move.",
+    "translation": "Rozpoznávání není jisté, kdo se má pohnout. Zkontrolujte stranu, kterou chcete přesunout."
+  },
+  "5c25a56fd8ec010216eb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Swaps which side is at the bottom",
+    "translation": "Vymění, která strana je dole"
+  },
+  "5c5275547801b67b8388": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Showing the Better Move",
+    "translation": "Ukazuje lepší pohyb"
+  },
+  "5c5fc224db6811288bcc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "week",
+    "translation": "týden"
+  },
+  "5d483a2a98693c68626a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "exd8=Q#",
+    "translation": "exd8=Q#"
+  },
+  "5d95c8891f389e1e9b9d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "a b c d e f g h  1.0 (1)",
+    "translation": "a b c d e f g h  1.0 (1)"
+  },
+  "5dac7363d8fb6f3b41c8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Puts that move in the badge. Nothing is spent.",
+    "translation": "Vloží tento pohyb do odznaku. Nic se neutrácí."
+  },
+  "5db0039e2699c1162539": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Works on every device signed in to your Apple Account",
+    "translation": "Funguje na každém zařízení přihlášeném k vašemu účtu Apple"
+  },
+  "5de73f04e367b67a3d2a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Thinking",
+    "translation": "Probíhá analýza"
+  },
+  "5e07f1f30c77cc99d02d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Move Format",
+    "translation": "Zobrazení tahu"
+  },
+  "5f61dfeb93aed5c52cdc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyze Latest",
+    "translation": "Rozebrat snímek"
+  },
+  "5fea4386604ca48e0509": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White",
+    "translation": "Bílý"
+  },
+  "600a3470ba1043cc7509": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Equal",
+    "translation": "rovná se"
+  },
+  "603910b7d36bd24f1184": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "1 second ago",
+    "translation": "před 1 sekundou"
+  },
+  "61221d47069dfa1d32d2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Recognition Isn't Available",
+    "translation": "Rozpoznávání není k dispozici"
+  },
+  "614fe6a4430ad2779c22": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White pawn",
+    "translation": "Bílý pěšec"
+  },
+  "617e648e76d276ab4ee5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Move the board cursor up",
+    "translation": "Posuňte kurzor desky nahoru"
+  },
+  "619c93441f7bdaa8ffc1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The iPhone did not finish in time. Open Chess Best Next Move on iPhone once, then try again.",
+    "translation": "iPhone nedokončil včas. Otevřete Chess Best Next Move na iPhone jednou a zkuste to znovu."
+  },
+  "6264d5b9f1930a60a77a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The complete source code of this version is published, as the license requires, with a tag for each App Store version.",
+    "translation": "Kompletní zdrojový kód této verze je zveřejněn, jak licence vyžaduje, s tagem pro každou verzi App Store."
+  },
+  "62fb472abbc1909f12b4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Take a screenshot of the position: press the top button and a volume button together.",
+    "translation": "Udělejte snímek obrazovky pozice: stiskněte současně horní tlačítko a tlačítko hlasitosti."
+  },
+  "635a9c9198b90d714703": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "This copy of the app is missing its piece recognition model, so boards can't be read from images.",
+    "translation": "V této kopii aplikace chybí model rozpoznávání kusů, takže desky nelze číst z obrázků."
+  },
+  "639a29e00d919a30bee6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Confirming...",
+    "translation": "Potvrzuje se..."
+  },
+  "639b396d22536ae16edd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Camera Access Needed",
+    "translation": "Je vyžadován přístup k fotoaparátu"
+  },
+  "63a6ac2b728cf771a5d2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "1 Square Needs a Look",
+    "translation": "1 čtverec potřebuje pohled"
+  },
+  "63d75508d071e117828f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "king",
+    "translation": "král"
+  },
+  "63e2d541f4386c18b94e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Delete",
+    "translation": "Smazat"
+  },
+  "640e656d6c901c2a0a28": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stockfish Authors",
+    "translation": "Stockfish Autoři"
+  },
+  "6411e8805c708baa1173": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No Chessboard Found",
+    "translation": "Šachovnice se nenašla"
+  },
+  "64e585029e8501952659": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Taken 12 seconds ago",
+    "translation": "Foceno před 12 sekundami"
+  },
+  "64fae4bca4b889b23fa0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black king",
+    "translation": "Černý král"
+  },
+  "652801d62697912e4623": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analysis not run.",
+    "translation": "Analýza neproběhla."
+  },
+  "6583067c2a2a4c9e23f9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Engine line",
+    "translation": "Varianta enginu"
+  },
+  "65cf1e2cba02164e695a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Your iPhone could not finish the analysis. Try again.",
+    "translation": "Váš iPhone nemohl dokončit analýzu. Zkuste to znovu."
+  },
+  "65cfb7d46f6e0bd0a6e5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "In the Shortcuts app, create a shortcut named “Analyze my chess screenshot”. Add “Take Screenshot” as its first action.",
+    "translation": "V aplikaci Zkratky vytvořte zkratku s názvem „Analyzovat snímek obrazovky mého šachu“. Jako první akci přidejte „Pořídit snímek obrazovky“."
+  },
+  "663db260526dac9b16f8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Check the Position on iPhone",
+    "translation": "Zkontrolujte pozici na iPhonu"
+  },
+  "6733e7cb1f741b9c0bf5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "On",
+    "translation": "Na"
+  },
+  "6741733797aebfeadf42": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "a %@",
+    "translation": "a %1$@"
+  },
+  "67a58bcd5a7fc2ad3fce": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Quick answer",
+    "translation": "Rychlá odpověď"
+  },
+  "67b5dc887ad7225fd214": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": ", low confidence",
+    "translation": ", nízká důvěra"
+  },
+  "67d23f0c63ef05b20d50": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Your board is ready.",
+    "translation": "Vaše deska je připravena."
+  },
+  "69355cb5e586d4168a6e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Opens the start screen to choose a screenshot.",
+    "translation": "Otevře úvodní obrazovku pro výběr snímku obrazovky."
+  },
+  "6960c25d76fb1facea60": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "New chess screenshots are recognized automatically. Tap Analyze if asked.",
+    "translation": "Nové snímky šachové obrazovky jsou rozpoznány automaticky. Na výzvu klepněte na Analyzovat."
+  },
+  "696d240e9b497feee049": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "iPhone Is Busy",
+    "translation": "iPhone je zaneprázdněný"
+  },
+  "69c15e9d2e3542c71551": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Turn off %@",
+    "translation": "Vypněte %1$@"
+  },
+  "6a420a97ee8fd68325b5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Unlimited analyses, at every think time.",
+    "translation": "Neomezené analýzy v každém okamžiku."
+  },
+  "6a72c6479458520c732f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Neural network",
+    "translation": "Neuronová síť"
+  },
+  "6a982379d19f4d2434a8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The think time is not valid.",
+    "translation": "Doba přemýšlení neplatí."
+  },
+  "6ad65af4d4cbbcb58e13": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Tap a square to check or correct the piece read there.",
+    "translation": "Klepnutím na čtverec zkontrolujte nebo opravte přečtený kus."
+  },
+  "6afb6c18b32902446c59": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Loading the engine.",
+    "translation": "Načítání motoru."
+  },
+  "6b09c080f2efb0998c85": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Taken ",
+    "translation": "Převzato "
+  },
+  "6b2121a9ddff472f7193": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Completed analyses appear here. Reopen a saved result without using another analysis.",
+    "translation": "Zde se zobrazí dokončené analýzy. Znovu otevřete uložený výsledek bez použití další analýzy."
+  },
+  "6b38e2d9c0ac9816c3a6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Apple's subscription settings didn't open. Manage your subscription in the Settings app, under your Apple Account.",
+    "translation": "Nastavení předplatného Apple se neotevřelo. Spravujte své předplatné v aplikaci Nastavení pod svým účtem Apple."
+  },
+  "6b8d405809f08a4d0804": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "About %@ a week. The change starts at your next renewal.",
+    "translation": "Přibližně %1$@ týdně. Změna začne při příštím obnovení."
+  },
+  "6b9bb782c7a8ee36dbc7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Marked squares were hard to read. Something may cover them in your screenshot, such as a banner, an arrow or a menu.",
+    "translation": "Označené čtverečky byly špatně čitelné. Na snímku obrazovky je může něco zakrývat, například banner, šipka nebo nabídka."
+  },
+  "6c4a73a8a4a0f439163d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The file may be damaged, too small, or in a format this app can't open.",
+    "translation": "Soubor může být poškozený, příliš malý nebo ve formátu, který tato aplikace nedokáže otevřít."
+  },
+  "6c4efb32ce0c9f51af9a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Switch Side to Move",
+    "translation": "Změnit stranu na tahu"
+  },
+  "6cb943ee731f603b7374": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analysis",
+    "translation": "Analýza"
+  },
+  "6cd9a061e2169392df33": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@ takes %2$@ on %3$@",
+    "translation": "%1$@ bere figuru %2$@ na %3$@"
+  },
+  "6e2d8e266a94c5aae8ed": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Tap a square, then a piece. Or tap a piece, then squares.",
+    "translation": "Klepněte na čtverec a poté na kus. Nebo klepněte na kus a poté na čtverce."
+  },
+  "6f831fc7738454a4966d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White king",
+    "translation": "Bílý král"
+  },
+  "70038ea50f35c80af88c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "See Pro",
+    "translation": "Viz Pro"
+  },
+  "7026d5c8337f4a14f308": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "top",
+    "translation": "nahoře"
+  },
+  "7073440d12be404f77e1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White castling kingside",
+    "translation": "Krátká rošáda bílého"
+  },
+  "70ac200f3e7ab4da02eb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "A longer search that keeps running after the answer, up to 2 minutes.",
+    "translation": "Delší vyhledávání, které pokračuje po odpovědi, až 2 minuty."
+  },
+  "70fc9c034ee26e003b77": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Mark as Correct",
+    "translation": "Označit jako správné"
+  },
+  "7126cbfe690ae7fcd3bc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Automatically Analyze New Screenshots",
+    "translation": "Automaticky analyzovat nové snímky"
+  },
+  "7162071d3eaa15c0019c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@, check",
+    "translation": "%1$@, šach"
+  },
+  "7213480c268ebe0bbbb5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Shows the board full screen and plays the move. Tap again to return.",
+    "translation": "Zobrazuje desku na celé obrazovce a přehraje tah. Dalším klepnutím se vrátíte."
+  },
+  "727e45b78149119cd649": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Tap Find Best Move in Siri Suggestions to open Photos, then select a screenshot to analyze. This opens a saved image; it does not take a new screenshot. To capture the board on screen, create the shortcut below.",
+    "translation": "Klepnutím na Najít nejlepší pohyb v Návrhech Siri otevřete Fotky a poté vyberte snímek obrazovky, který chcete analyzovat. Tím se otevře uložený obrázek; nepořídí nový snímek obrazovky. Chcete-li zachytit tabuli na obrazovce, vytvořte zástupce níže."
+  },
+  "728262d94deea2888725": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess engine",
+    "translation": "Šachový motor"
+  },
+  "737a2cbd406241db1b05": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Flip",
+    "translation": "Otočit"
+  },
+  "73ad9327a36656ffcf9d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No analyses remaining. Open Chess Best Next Move on iPhone for Pro or more analyses.",
+    "translation": "Nezbývají žádné analýzy. Otevřete Chess Best Next Move na iPhone pro Pro nebo další analýzy."
+  },
+  "73b1e853726b33712d03": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No best move.",
+    "translation": "Žádný nejlepší tah."
+  },
+  "73d4318d453d91b4f39c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "With the position on screen, take a screenshot.",
+    "translation": "S pozicí na obrazovce pořiďte snímek obrazovky."
+  },
+  "74607185f921c4306728": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "depth —",
+    "translation": "hloubka —"
+  },
+  "752ad3721c9ca8121ac3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ has no legal moves. The game is drawn.",
+    "translation": "%1$@ nemá platný tah. Partie končí remízou."
+  },
+  "75a96793c8e3929b3f6b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Version",
+    "translation": "Verze"
+  },
+  "75d8d2a5dfa765faf1bc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess Best Next Move is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.",
+    "translation": "Chess Best Next Move je distribuován v naději, že bude užitečný, ale BEZ JAKÉKOLI ZÁRUKY; dokonce bez předpokládané záruky PRODEJNOSTI nebo VHODNOSTI PRO KONKRÉTNÍ ÚČEL. Další podrobnosti najdete v GNU General Public License."
+  },
+  "760c54035e53d1958f63": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The person who approves purchases for your Apple Account needs to confirm it. Your board is analyzed as soon as it's approved.",
+    "translation": "Osoba, která schvaluje nákupy pro váš účet Apple, to musí potvrdit. Vaše deska je analyzována, jakmile bude schválena."
+  },
+  "7673853074fe3a3b7be0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No free analyses left, and %@.",
+    "translation": "Nezůstaly žádné volné analýzy a %1$@."
+  },
+  "767c675b007435223c55": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "billing period",
+    "translation": "zúčtovací období"
+  },
+  "77120fc6b5f4f2db783b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyze latest screenshot",
+    "translation": "Analyzovat poslední snímek"
+  },
+  "7767a063ae62bb4146f2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Move the board cursor right",
+    "translation": "Posuňte kurzor desky doprava"
+  },
+  "77cdda461ea3e09357a8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Open Chess Best Next Move on iPhone and allow full Photos access to read new screenshots.",
+    "translation": "Otevřete Chess Best Next Move na iPhone a povolte úplný přístup k Fotkám pro čtení nových snímků obrazovky."
+  },
+  "78356393817438eac772": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Free analyses back to %1$lld of %2$lld.",
+    "translation": "Volné analýzy zpět na %1$lld z %2$lld."
+  },
+  "792280911fffbd80f19b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "1 hour ago",
+    "translation": "před 1 hodinou"
+  },
+  "793d04740f95955874b6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Tap to return to the result.",
+    "translation": "Klepnutím se vrátíte k výsledku."
+  },
+  "798e5b9d329da41834be": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Only for the Control Center path: add Wait (3 seconds) before Take Screenshot. Do not add this delay for Siri, the Action button, or Back Tap. If you use both paths, duplicate the shortcut, name the copy Chess Screenshot Control, and add Wait only to that copy. A Wait action runs every time its shortcut runs.",
+    "translation": "Pouze pro cestu Control Center: před Pořízení snímku obrazovky přidejte Počkejte (3 sekundy). Toto zpoždění nepřidávejte pro Siri, tlačítko Akce nebo klepnutí na Zpět. Pokud použijete obě cesty, zkopírujte zástupce, pojmenujte kopii Chess Screenshot Control a do této kopie přidejte pouze Čekat. Akce Čekat se spustí pokaždé, když se spustí její zástupce."
+  },
+  "7ad510ef25a7364907bc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess Notation",
+    "translation": "Šachová notace"
+  },
+  "7bae0c65e93e04699b70": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Dismiss",
+    "translation": "Propustit"
+  },
+  "7bb2fec23dc9d1f62cdf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "With this off, a notice offers the move instead, so the move on screen does not change while you are reading it.",
+    "translation": "Je-li toto vypnuto, místo toho nabízí pohyb upozornění, takže pohyb na obrazovce se během čtení nemění."
+  },
+  "7bcf08061753c2eb3eb1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Board appearance",
+    "translation": "Vzhled šachovnice"
+  },
+  "7bf1ebd7a8ee3c118454": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Their likely move: %@.",
+    "translation": "Jejich pravděpodobný krok: %1$@."
+  },
+  "7c7ad931cc4fa0d3c303": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "An analysis is spent on a position you have not analyzed before. Re-running the same board, at any think time, is free.",
+    "translation": "Analýza je vynaložena na pozici, kterou jste dosud neanalyzovali. Opětovné spuštění stejné desky, kdykoli si to rozmyslíte, je zdarma."
+  },
+  "7c877a90aa52826e9497": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Open Chess Best Next Move and import the screenshot from Photos.",
+    "translation": "Otevřete Chess Best Next Move a importujte snímek obrazovky z Fotek."
+  },
+  "7c8bceb6d0d55aad7cfc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@ is ahead by %2$@ pawns",
+    "translation": "%1$@ vede o pěšce %2$@"
+  },
+  "7cbf387c84cfcbdfe369": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess Best Next Move isn't ready. Open the app, then run the shortcut again.",
+    "translation": "Chess Best Next Move není připraven. Otevřete aplikaci a znovu spusťte zástupce."
+  },
+  "7d67ddb8ae65f954b980": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "1 analysis",
+    "translation": "1 analýza"
+  },
+  "7e4d22971b5986575357": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Waiting for approval",
+    "translation": "Čekání na schválení"
+  },
+  "7e78fe1b484430d6c26d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Uses one analysis or Pro access. Reanalysis may be free.",
+    "translation": "Používá jednu analýzu nebo přístup Pro. Reanalýza může být zdarma."
+  },
+  "7eb6f52a9496dc0e0366": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Check the pieces, then analyze.",
+    "translation": "Zkontrolujte kusy a poté analyzujte."
+  },
+  "7faa7019894d7b773f99": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White O-O",
+    "translation": "Bílý O-O"
+  },
+  "8043a6e43f92709522c0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Saved analysis. No analysis used.",
+    "translation": "Uložená analýza. Nebyla použita žádná analýza."
+  },
+  "80b9afb974b45fe0a9eb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "This removes saved positions and results from this device. It does not restore spent analyses.",
+    "translation": "Tím se z tohoto zařízení odstraní uložené pozice a výsledky. Neobnovuje vyčerpané analýzy."
+  },
+  "81298ba6b748cae97c27": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@ is in check but it's %2$@'s move.",
+    "translation": "%1$@ je v šachu, ale na tahu je %2$@."
+  },
+  "8153c63fc00b1a27b9ba": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Both",
+    "translation": "Obojí"
+  },
+  "8194473d181df1f094b1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Nothing in your screenshot says who is to move: no highlighted last move and no clock. Check the side to move.",
+    "translation": "Na snímku obrazovky není uvedeno, kdo se má pohybovat: žádný zvýrazněný poslední tah a žádné hodiny. Zkontrolujte stranu, kterou chcete přesunout."
+  },
+  "81f73575043a79927118": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stop Move Animation",
+    "translation": "Zastavit animaci pohybu"
+  },
+  "820c3bc2222a7d0281d3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Clear board",
+    "translation": "Vyprázdnit šachovnici"
+  },
+  "8232b373b9abe3c061d7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Opens Chess Best Next Move to analyze it",
+    "translation": "Otevře Chess Best Next Move k analýze"
+  },
+  "82bae0ce69dffb1e093b": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "few": "%1$lld týdny",
+      "one": "%1$lld týden",
+      "other": "%1$lld týdnů"
+    },
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld weeks",
+    "translation": "%1$lld týdnů"
+  },
+  "82cc3d6d984025195684": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No free analyses",
+    "translation": "Žádné bezplatné analýzy"
+  },
+  "83145e8acb57c967964b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Finds the best move in a screenshot of a chess position. Pass a screenshot, or choose one from Photos when Chess Best Next Move opens.",
+    "translation": "Najde nejlepší tah na snímku obrazovky šachové pozice. Když se otevře Chess Best Next Move, předejte snímek obrazovky nebo si jej vyberte z Fotek."
+  },
+  "831ac2523dd1535cb351": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Looks Right",
+    "translation": "Vypadá správně"
+  },
+  "832bd01668310a53e09a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Screenshot",
+    "translation": "Snímek obrazovky"
+  },
+  "83c681f5761337efd935": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Choose a saved screenshot",
+    "translation": "Vyberte uložený snímek obrazovky"
+  },
+  "83ff7f715e5a2efd38ed": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@; and so on",
+    "translation": "%1$@; a tak dále"
+  },
+  "8447d13b35a04b52c36b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "day",
+    "translation": "den"
+  },
+  "849bf0c228477a5d7a2d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stockfish's neural network (nn-1a298aa575a0.nnue) is trained on data provided by the Leela Chess Zero project, which is made available under the Open Database License (ODbL).",
+    "translation": "Neuronová síť Stockfish (nn-1a298aa575a0.nnue) je trénována na datech poskytnutých projektem Leela Chess Zero, který je dostupný pod licencí Open Database License (ODbL)."
+  },
+  "85345deb4e1e542d4adf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ has more than 8 pawns.",
+    "translation": "%1$@ má více než 8 pěšců."
+  },
+  "856d2112cbf0b108cbfc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Opens in Safari.",
+    "translation": "Otevře se v Safari."
+  },
+  "857137f093e0e14ab880": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Lifetime Is Unlocked",
+    "translation": "Doživotní přístup je aktivní"
+  },
+  "859059436ba9e962f747": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Better Move Found",
+    "translation": "Nalezen lepší pohyb"
+  },
+  "85a656cee46268df0615": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "On an iPad with a Home button, press the top button and the Home button at the same time.",
+    "translation": "Na iPadu s tlačítkem Domů stiskněte současně horní tlačítko a tlačítko Domů."
+  },
+  "866adb7843d564c0c460": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$lld%2$@min ago",
+    "translation": "%1$lld %2$@ před min"
+  },
+  "86a5c013902bd91b7872": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "A screenshot of a chess position. Leave empty to choose from Photos.",
+    "translation": "Snímek obrazovky šachové pozice. Chcete-li vybrat z fotek, ponechte prázdné."
+  },
+  "86ac161fa2e72255a7a1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No best move yet.",
+    "translation": "Zatím žádný nejlepší tah."
+  },
+  "8717b07025278440cf7a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Put the board cursor away",
+    "translation": "Dejte kurzor desky pryč"
+  },
+  "875163eff219232bd981": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Reset",
+    "translation": "Resetovat"
+  },
+  "87572165e9fa7107f0e0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Steps",
+    "translation": "Kroky"
+  },
+  "87cbb7f2c7804a8fe49d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Part of the board is outside your screenshot, so pieces on the marked edge squares may be missing.",
+    "translation": "Část hrací desky je mimo snímek obrazovky, takže figurky na označených okrajových polích mohou chybět."
+  },
+  "886987f7f3ec81942e11": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Open Settings > Accessibility > Touch > Back Tap. Choose Double Tap or Triple Tap, scroll to Shortcuts, and select Analyze my chess screenshot without the Wait action.",
+    "translation": "Otevřete Nastavení > Usnadnění > Dotyk > Zpět Klepnutím. Vyberte Dvojité klepnutí nebo Trojité klepnutí, přejděte na Zkratky a vyberte Analyzovat snímek obrazovky mého šachu bez akce Čekat."
+  },
+  "88f3d6668540f57e4b24": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "king",
+    "translation": "král"
+  },
+  "89940af61c6f09a6b6e1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Knight takes f7, check",
+    "translation": "Jezdec bere na f7, šach"
+  },
+  "89b6c21f76fb8bbca1ab": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stalemate. There are no legal moves.",
+    "translation": "Pat. Žádný platný tah."
+  },
+  "89c41428fcdb4ebdce7a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stealth Mode",
+    "translation": "Přirozené tahy"
+  },
+  "8a6d71a3398988ca9a87": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ is in check from more than two pieces.",
+    "translation": "%1$@ je v šachu z více než dvou kusů."
+  },
+  "8adab263a1ae1c73e880": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess Best Next Move couldn't analyze this position.",
+    "translation": "Chess Best Next Move nemohl analyzovat tuto pozici."
+  },
+  "8b6207c3be40244768b9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyzes again without it. Re-running is free.",
+    "translation": "Analýzy opět bez něj. Opětovné spuštění je zdarma."
+  },
+  "8c0e600246bb7d2aab96": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Help",
+    "translation": "Pomoc"
+  },
+  "8c19d5b9fa1fb7b28925": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Neural Network",
+    "translation": "Neuronová síť"
+  },
+  "8ca1cab617c915346c6a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Plain English",
+    "translation": "Slovní popis"
+  },
+  "8d9709a97c374dc375f8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "knight",
+    "translation": "jezdec"
+  },
+  "8e0abfe5ed0c8fd09e95": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Restore Purchases",
+    "translation": "Obnovit nákupy"
+  },
+  "8e2798d03ff659459b2c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ forgotten.",
+    "translation": "%1$@ zapomenuto."
+  },
+  "8e8981c6ef9af745a2f9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Open Settings > Action Button. Swipe to Shortcut, tap Choose a Shortcut, and select Analyze my chess screenshot without the Wait action.",
+    "translation": "Otevřete Nastavení > Akční tlačítko. Přejeďte na zástupce, klepněte na Vybrat zástupce a vyberte Analyzovat snímek obrazovky mých šachů bez akce Čekat."
+  },
+  "8ed29140af7c8240ec11": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Unlock your device and allow any requested permissions. When Siri runs the shortcut, it takes the screenshot, saves it to Recents, and opens Chess Best Next Move to analyze it.",
+    "translation": "Odemkněte své zařízení a povolte všechna požadovaná oprávnění. Když Siri spustí zkratku, pořídí snímek obrazovky, uloží jej do Nedávných a otevře Chess Best Next Move, aby jej analyzoval."
+  },
+  "8eed1aaf22da724a1929": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "This position needs confirmation. Open the screenshot in Chess Best Next Move on iPhone.",
+    "translation": "Tato pozice vyžaduje potvrzení. Otevřete snímek obrazovky v Chess Best Next Move na iPhone."
+  },
+  "8f95380e7baa068f365e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No chessboard found in that image. This didn't use a free analysis.",
+    "translation": "Na obrázku nebyla nalezena žádná šachovnice. Toto nepoužilo bezplatnou analýzu."
+  },
+  "8ff8022759c2586908b5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Close",
+    "translation": "Zavřít"
+  },
+  "903a4800c31fe1193ae8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Open Shortcuts",
+    "translation": "Otevřete Zkratky"
+  },
+  "907fe985378fbd6c5fb6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess Best Next Move couldn't read that image. Pass a screenshot to the shortcut.",
+    "translation": "Chess Best Next Move tento obrázek nedokázal přečíst. Předejte zkratce snímek obrazovky."
+  },
+  "909fae6f5b46b2f3ac41": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Check",
+    "translation": "Šach"
+  },
+  "912113e1b96740a5a48d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Standard Board",
+    "translation": "Standardní šachovnice"
+  },
+  "91abea317998f7502dd8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "depth not reported yet",
+    "translation": "hloubka zatím nebyla hlášena"
+  },
+  "91d804d27d00db4c17e1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Assumes castling is still allowed.",
+    "translation": "Předpokládáme, že je rošáda stále možná."
+  },
+  "928e1d60f399462a63b1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Run with Back Tap",
+    "translation": "Běh se zpětným klepnutím"
+  },
+  "92aa806b22330a936028": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black queen",
+    "translation": "Černá dáma"
+  },
+  "92ba91841f0db6444af8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%.1f of %@",
+    "translation": "%1$.1f z %2$@"
+  },
+  "934c1900fec600cad798": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Tap a square to fix it. You can analyze once the problems below are fixed.",
+    "translation": "Klepnutím na čtverec opravíte. Po vyřešení níže uvedených problémů můžete provést analýzu."
+  },
+  "939f6f75e17a4853b8fd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "If Siri offers ChatGPT instead, try saying “Siri, run the shortcut Analyze my chess screenshot”. If it still does not run your shortcut, use one of the controls above. If Siri asks for a screenshot, check that you are running your saved shortcut and that both image inputs use the Screenshot variable from Take Screenshot.",
+    "translation": "Pokud Siri místo toho nabízí ChatGPT, zkuste říct „Siri, spusťte zkratku Analyze my chess screenshot“. Pokud stále nelze spustit vaši zkratku, použijte jeden z výše uvedených ovládacích prvků. Pokud Siri požádá o snímek obrazovky, zkontrolujte, zda používáte uloženou zkratku a zda oba vstupy pro obrázky používají proměnnou Screenshot z Pořídit snímek obrazovky."
+  },
+  "9421050e59edfc2bcb8b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Best value, about %@ a week",
+    "translation": "Nejlepší hodnota, asi %1$@ za týden"
+  },
+  "9459d472b0c5506eaad0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Unlimited Best Moves",
+    "translation": "Neomezené nejlepší pohyby"
+  },
+  "947c52f09359a8f7cc17": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Could not reach the iPhone app. Check the connection and open Chess Best Next Move on iPhone once.",
+    "translation": "Nelze se dostat k aplikaci pro iPhone. Zkontrolujte připojení a jednou otevřete Chess Best Next Move na iPhone."
+  },
+  "954a58172de86aba72f8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The chess engine did not start.",
+    "translation": "Šachový motor se nespustil."
+  },
+  "95528a8cde698638c712": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The board is small in your screenshot, about %lld pixels a square, which makes the pieces hard to read. A screenshot with the board larger reads better.",
+    "translation": "Hrací deska je na snímku obrazovky malá, přibližně %1$lld pixelů na čtverec, což ztěžuje čtení dílků. Snímek obrazovky s větší deskou se čte lépe."
+  },
+  "95e9363ed7686175f07d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The chess engine could not start.",
+    "translation": "Šachový motor nemohl nastartovat."
+  },
+  "961c3ad0961e5ad2dc8a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Invalid position: ",
+    "translation": "Neplatná pozice: "
+  },
+  "96f42601047b145aabba": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Double tap to see the purchase options.",
+    "translation": "Dvojitým klepnutím zobrazíte možnosti nákupu."
+  },
+  "9743cc7d960f588c0f7c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Your board",
+    "translation": "Vaše deska"
+  },
+  "978946309bfc24b9cfca": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Purchases restored.",
+    "translation": "Nákupy obnoveny."
+  },
+  "97be1605c9ca6064e0ff": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Best reply",
+    "translation": "Nejlepší odpověď"
+  },
+  "97ef46163e9a6bf4be42": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Open Settings",
+    "translation": "Otevřete Nastavení"
+  },
+  "981598a7f7276138c432": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "After 7 days, your Apple Account is charged %@ per year unless you cancel at least 24 hours before the trial ends. Manage or cancel in Settings > Apple Account > Subscriptions.",
+    "translation": "Po 7 dnech bude z vašeho účtu Apple účtována částka %1$@ ročně, pokud zkušební období nezrušíte alespoň 24 hodin před koncem zkušebního období. Spravujte nebo zrušte v Nastavení > Účet Apple > Předplatné."
+  },
+  "981b6537d90062639b33": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "More thinking found a better move. The quick result is still shown. Pro unlocks the improvement.",
+    "translation": "Více přemýšlení našlo lepší tah. Rychlý výsledek je stále zobrazen. Pro odemyká vylepšení."
+  },
+  "98b4e785361ece333132": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Create the shortcut",
+    "translation": "Vytvořte zástupce"
+  },
+  "98ccfd32dfc9ef54626b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Get the best move from ${applicationName}",
+    "translation": "Získejte ten nejlepší pohyb od ${applicationName}"
+  },
+  "9a55ff7a921ff515efb7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Free Analyses",
+    "translation": "Zdarma analýzy"
+  },
+  "9b1a3c68e73fd4b17192": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The analysis is still running in Chess Best Next Move.",
+    "translation": "Analýza stále běží v Chess Best Next Move."
+  },
+  "9b362ab8b1ca3fc9f8f6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@ from %2$@",
+    "translation": "%1$@ od %2$@"
+  },
+  "9b3e6a5792164172a913": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "few": "Zbývají %1$lld analýzy zdarma z %2$lld",
+      "one": "Zbývá %1$lld analýza zdarma z %2$lld",
+      "other": "Zbývá %1$lld analýz zdarma z %2$lld"
+    },
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$lld of %2$lld free analyses left",
+    "translation": "Zbývá %1$lld analýz zdarma z %2$lld"
+  },
+  "9b416ce17873386e99b5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "About",
+    "translation": "O"
+  },
+  "9c2646b2ed7985ee9ab9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Continue: %@ once",
+    "translation": "Pokračovat: %1$@ jednou"
+  },
+  "9c3374e8eb4fa79c5ea4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Engine",
+    "translation": "Motor"
+  },
+  "9c55c0d8512760820bf3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Longer think times find deeper moves. Re-running a board with another think time is free.",
+    "translation": "Časy na delší přemýšlení najdou hlubší tahy. Opětovné spuštění desky s jiným think time je zdarma."
+  },
+  "9c5a8dbbc95fc9d576af": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Training Data and License",
+    "translation": "Školicí údaje a licence"
+  },
+  "9c8d8f9368b064f05143": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Discard changes?",
+    "translation": "Zahodit změny?"
+  },
+  "9c96ee7b8891330a88ee": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Waiting for purchase approval. The analysis starts when it is approved.",
+    "translation": "Čekání na schválení nákupu. Analýza začíná, když je schválena."
+  },
+  "9d70cda159108bfc4849": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black pawn",
+    "translation": "Černý pěšec"
+  },
+  "9da24b77ca0b41632bf2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Their move is a guess from the engine's own line. This answer holds only if they play it.",
+    "translation": "Jejich krok je odhadem z vlastní linky motoru. Tato odpověď platí, pouze pokud ji hrají."
+  },
+  "9da44f04484df27ce333": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@, none left",
+    "translation": "%1$@, nezůstal žádný"
+  },
+  "9dbc0788f34f50fa78a7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Something in your screenshot covers the marked squares, such as a banner, a card or a menu.",
+    "translation": "Něco na snímku obrazovky zakrývá označené čtverce, například banner, karta nebo nabídka."
+  },
+  "9e1ebd87b738808636de": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The app reads the board and finds the best move.",
+    "translation": "Aplikace čte tabuli a najde nejlepší tah."
+  },
+  "9e780715634c3939a922": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Think Longer: %@",
+    "translation": "Delší analýza: %1$@"
+  },
+  "9eeb44a68fb0da0bdb2a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Switch to yearly: %@/year",
+    "translation": "Přepnout na roční: %1$@ /rok"
+  },
+  "9efe4741cc7a1bb0a6ba": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Troubleshooting",
+    "translation": "Odstraňování problémů"
+  },
+  "9f3de5998533211e1319": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "15 analyses that never expire",
+    "translation": "15 analýz, které nikdy nevyprší"
+  },
+  "a094f3ba8e223226d6ed": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Their likely move",
+    "translation": "Jejich pravděpodobný krok"
+  },
+  "a0c61be8e2b0c85387bc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Edit position",
+    "translation": "Upravit pozici"
+  },
+  "a105ea1685297b8088e3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyze on Open",
+    "translation": "Analyzovat při otevření"
+  },
+  "a15ecb28c2864404d4cf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The chess engine stopped unexpectedly.",
+    "translation": "Šachový motor se nečekaně zastavil."
+  },
+  "a17dbcf65dc84988ad01": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Discard",
+    "translation": "Vyřadit"
+  },
+  "a1b515dfdaa69b9bb5cd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Your subscriptions opened in the App Store.",
+    "translation": "Vaše předplatné se otevřelo v App Store."
+  },
+  "a265db5838f08c669aa4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Opens the saved result without starting a new search.",
+    "translation": "Otevře uložený výsledek bez zahájení nového hledání."
+  },
+  "a2960b9ff94d3fe45185": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Free",
+    "translation": "Zdarma"
+  },
+  "a2c2ba0d198cc83e3a6e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": ", if they play ",
+    "translation": ", pokud hrají "
+  },
+  "a2c3126b61c8afd29a5b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Choose from Photos",
+    "translation": "Vybrat z Fotek"
+  },
+  "a39dbad0ea5e98a95cf9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Think longer: 10 s",
+    "translation": "Přemýšlejte déle: 10 s"
+  },
+  "a3eba77f151a7836f040": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Try Again",
+    "translation": "Zkusit znovu"
+  },
+  "a5b36aede10d2667dc0f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "King",
+    "translation": "Král"
+  },
+  "a665846ee616ee6cfe46": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Two arrows. Their likely move first: %1$@. Then your best reply, which holds only if they play it: %2$@.",
+    "translation": "Dvě šipky. Jejich pravděpodobný krok jako první: %1$@. Pak vaše nejlepší odpověď, která platí, pouze pokud ji hrají: %2$@."
+  },
+  "a66fdafdb4af4ecad163": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "When you open the Watch app, analyze your latest iPhone screenshot. New positions use one analysis or Pro access. Saved results are reused without another analysis.",
+    "translation": "Když otevřete aplikaci Watch, analyzujte svůj nejnovější snímek obrazovky iPhone. Nové pozice využívají jednu analýzu nebo Pro přístup. Uložené výsledky jsou znovu použity bez další analýzy."
+  },
+  "a72331674cc7698afc46": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Edited",
+    "translation": "Upraveno"
+  },
+  "a73e187a0f797cb5423b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Search moves or positions",
+    "translation": "Vyhledejte pohyby nebo pozice"
+  },
+  "a745d75f624a87d78e2a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Longest Search",
+    "translation": "Nejdelší hledání"
+  },
+  "a7eaadbcd22646ad6ffd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Keychain %1$@ failed with status %2$d (%3$@)",
+    "translation": "Klíčenka %1$@ selhala se stavem %2$d ( %3$@ )"
+  },
+  "a837f5e7924d9ca39ea4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "When you open the app, look for a new chess screenshot and analyze it automatically. Requires Full Access to Photos. Individual analyses are used only after you tap Analyze.",
+    "translation": "Když otevřete aplikaci, vyhledejte nový snímek šachové obrazovky a automaticky jej analyzujte. Vyžaduje úplný přístup k fotografiím. Jednotlivé analýzy se použijí až po klepnutí na Analyzovat."
+  },
+  "a8c250f71ea2c6a16434": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Nothing changed: the stored analyses could not be read.",
+    "translation": "Nic se nezměnilo: uložené analýzy nebylo možné přečíst."
+  },
+  "a971baf40a9f840f561d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Shows fewer moves",
+    "translation": "Ukazuje méně pohybů"
+  },
+  "a9e1e0f5322889310fe7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Open screenshot analysis on your Watch.",
+    "translation": "Otevřete analýzu snímku obrazovky na hodinkách."
+  },
+  "aa8e4d22a630fafd9a7a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Checkmate",
+    "translation": "Mat"
+  },
+  "aaead9d7cd525402b68c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Classic Green",
+    "translation": "Klasická zelená"
+  },
+  "ab3500ca75a622bd6216": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$lld%2$@days ago",
+    "translation": "%1$lld %2$@ před dny"
+  },
+  "ab3a9011928e21529d82": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Pro, lifetime",
+    "translation": "Pro doživotně"
+  },
+  "ab3e0b7ab147a4fb75be": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "That was your last free analysis.",
+    "translation": "To byla vaše poslední bezplatná analýza."
+  },
+  "ab78367e1fadefd53594": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@, %2$@ per %3$@. %4$@",
+    "translation": "%1$@, %2$@ za %3$@. %4$@"
+  },
+  "ab9d92769c80eccdad01": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "How to Take a Screenshot",
+    "translation": "Jak pořídit snímek obrazovky"
+  },
+  "ac188e469c563badc4b2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Not evaluated yet",
+    "translation": "Zatím nevyhodnoceno"
+  },
+  "ac9f60d2888961121261": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stockfish Neural Network",
+    "translation": "Stockfish neuronová síť"
+  },
+  "acc13c5ed87a9cbdc06b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Evaluation",
+    "translation": "Hodnocení pozice"
+  },
+  "acd23dcc21df7ecd69c7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Licenses",
+    "translation": "licence"
+  },
+  "ace1520e0d39b009e597": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Use the name reported by Get Current App, which may differ from the App Store title. To check it, temporarily add Show Result with the current app’s Name after Get Current App, then run it with the Action button while your board app is visible. Remove Show Result after checking. Test the finished shortcut with your board app visible and again in another app. Running it from the shortcut editor checks Shortcuts instead of your board app.",
+    "translation": "Použijte název nahlášený Get Current App, který se může lišit od názvu App Store. Chcete-li to zkontrolovat, dočasně přidejte Zobrazit výsledek s názvem aktuální aplikace za položku Získat aktuální aplikaci a poté ji spusťte pomocí tlačítka Akce, když je viditelná aplikace nástěnky. Po kontrole odeberte Zobrazit výsledek. Otestujte hotovou zkratku s viditelnou aplikací pro nástěnku a znovu v jiné aplikaci. Spuštěním z editoru zkratek zaškrtnete místo aplikace nástěnky Zkratky."
+  },
+  "ad0dca3d3ce2fa7ddfe0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld days ago",
+    "translation": "Před %1$lld dny"
+  },
+  "ad3c3e9b53e744260661": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Tap to start or stop the repeating move animation.",
+    "translation": "Klepnutím spustíte nebo zastavíte animaci opakovaného pohybu."
+  },
+  "adc598f9e585613296c1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "year",
+    "translation": "rok"
+  },
+  "adde2435cdd5eb6a0773": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Privacy Policy",
+    "translation": "Zásady ochrany osobních údajů"
+  },
+  "ae2b728f8e8445ab95ee": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Rook",
+    "translation": "Věž"
+  },
+  "ae500eff6c2e9a03b7ad": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Take Photo",
+    "translation": "Vyfotit"
+  },
+  "aec9c15441247fed8fd6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The iPhone app is busy. Leave Chess Best Next Move on iPhone, then try again.",
+    "translation": "Aplikace pro iPhone je zaneprázdněná. Nechte Chess Best Next Move na iPhone a zkuste to znovu."
+  },
+  "af0a2f11226d747cbacf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "This didn't use a free analysis.",
+    "translation": "Toto nepoužilo bezplatnou analýzu."
+  },
+  "af972a5193874f4370ab": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Without Pro the longer search still runs, stops at %@, and says when it finds a better move. What you choose here is saved for when you get Pro.",
+    "translation": "Bez Pro delší vyhledávání stále běží, zastaví se na %1$@ a řekne, když najde lepší tah. To, co zde vyberete, se uloží, když získáte Pro."
+  },
+  "afa06d6753ccb6cfea3c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Opens purchase options",
+    "translation": "Otevře možnosti nákupu"
+  },
+  "b00af019473cdb95c123": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The move repeats. Tap to return to the result.",
+    "translation": "Pohyb se opakuje. Klepnutím se vrátíte k výsledku."
+  },
+  "b0195811fc38ee9f929e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Changes in this app",
+    "translation": "Změny v této aplikaci"
+  },
+  "b0336f0645d90184847a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Castles kingside",
+    "translation": "Krátká rošáda"
+  },
+  "b155a28ac6f029fb6e7c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No Screenshot Found",
+    "translation": "Snímek se nenašel"
+  },
+  "b166d382e19c6badd884": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Keep the chess position on screen, then quickly tap the back of your iPhone two or three times, matching your setting. You do not need to open Control Center or add a three-second wait.",
+    "translation": "Udržujte šachovou pozici na obrazovce a poté dvakrát nebo třikrát rychle klepněte na zadní stranu iPhonu, podle vašeho nastavení. Nemusíte otevírat Ovládací centrum ani přidávat třísekundové čekání."
+  },
+  "b1673e38ed8243d7ed5b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@, plus %2$@",
+    "translation": "%1$@ plus %2$@"
+  },
+  "b1cabfbc0168a110e6bb": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "few": "%1$lld roky",
+      "one": "%1$lld rok",
+      "other": "%1$lld let"
+    },
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld years",
+    "translation": "%1$lld let"
+  },
+  "b2882b47d84f37eb1630": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Set Up the Position by Hand",
+    "translation": "Nastavte polohu ručně"
+  },
+  "b2c6ef07f853d793100a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Arms it: then every square you tap gets it",
+    "translation": "Arms it: pak to dostane každý čtverec, na který klepnete"
+  },
+  "b32b286a1187f3b038dc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@, %2$lld of %3$lld left",
+    "translation": "%1$@, %2$lld z %3$lld vlevo"
+  },
+  "b3fc6b71331f9bb46562": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Undo",
+    "translation": "Zpět"
+  },
+  "b471e33644a8abfc7a9f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No legal moves: it's checkmate.",
+    "translation": "Žádný platný tah. Mat."
+  },
+  "b4864aef5a4d974950ae": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "New screenshot",
+    "translation": "Nový snímek obrazovky"
+  },
+  "b4ceb317eeb8d6bc3df5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Pro, yearly",
+    "translation": "Roční Pro"
+  },
+  "b5f6556910a08b38ac41": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stopped when the app went to the background. Run it again for the full think time.",
+    "translation": "Zastaveno, když aplikace přešla na pozadí. Spusťte to znovu na celou dobu přemýšlení."
+  },
+  "b61106566308373f8ec3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "None yet",
+    "translation": "Zatím žádné"
+  },
+  "b62594f5b58d9b8afc6b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$lld of %2$lld free analyses left, plus %3$@.",
+    "translation": "%1$lld volných analýz %2$lld zbývá plus %3$@."
+  },
+  "b656924b03dc5f4fa78d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Back Tap lets you run a shortcut by quickly tapping the back of your iPhone with your finger two or three times. It is a gesture on the back of the phone, not a button on the screen.",
+    "translation": "Back Tap vám umožňuje spustit zkratku rychlým klepnutím dvakrát nebo třikrát prstem na zadní stranu vašeho iPhone. Jedná se o gesto na zadní straně telefonu, nikoli o tlačítko na obrazovce."
+  },
+  "b6723e8e7153f782f191": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@ takes %2$@ on %3$@ and moves to %4$@, en passant",
+    "translation": "%1$@ bere figuru %2$@ na %3$@ a táhne na %4$@, braní mimochodem"
+  },
+  "b6c66c4869cf001e6066": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Shows the whole line",
+    "translation": "Zobrazuje celý řádek"
+  },
+  "b7b5eb5f9e51152440f8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "You can still set up the position by hand and analyze it.",
+    "translation": "Stále můžete nastavit polohu ručně a analyzovat ji."
+  },
+  "b7b93905479d667c7621": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The analysis was canceled.",
+    "translation": "Analýza byla zrušena."
+  },
+  "b843d9ce8392dd9b65d0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Start Free Trial",
+    "translation": "Spusťte bezplatnou zkušební verzi"
+  },
+  "b8c7d4197ddc1b726a76": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "each %@",
+    "translation": "každý %1$@"
+  },
+  "b97bdedcb6d5fded120f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Show Better Move",
+    "translation": "Zobrazit lepší pohyb"
+  },
+  "b994f52449076e53aedb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld seconds ago",
+    "translation": "Před %1$lld sekundami"
+  },
+  "b9b3ebb2a6abcc2b3c03": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "bottom",
+    "translation": "dno"
+  },
+  "ba54df2eb5218e3a5d48": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "bishop",
+    "translation": "střelec"
+  },
+  "ba5f35e98c8af991665b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Couldn't open your latest screenshot. Try Photos instead.",
+    "translation": "Nejnovější snímek obrazovky nelze otevřít. Zkuste místo toho Fotky."
+  },
+  "ba9524a075f7823ae3e2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "New chess screenshot found. Tap Analyze to continue. Individual analyses are used only after you tap.",
+    "translation": "Byl nalezen nový snímek šachové obrazovky. Pokračujte klepnutím na Analyzovat. Jednotlivé analýzy se použijí až po klepnutí."
+  },
+  "bc12bdfca63cb6bf4358": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Try Again",
+    "translation": "Zkusit znovu"
+  },
+  "bc33f7c195058e337012": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Yearly",
+    "translation": "Roční"
+  },
+  "bc74d52136e61330dc17": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld minutes ago",
+    "translation": "%1$lld před minutami"
+  },
+  "bc92a4b71fdf2bd27d58": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Tap squares to place %@",
+    "translation": "Klepnutím na čtverce umístěte %1$@"
+  },
+  "bcb2b478013fbe0de671": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Flip board",
+    "translation": "Otočit šachovnici"
+  },
+  "bd27d75311ebe85fa349": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "On an iPhone with a Home button, press the side button and the Home button at the same time.",
+    "translation": "Na iPhonu s tlačítkem Domů stiskněte současně boční tlačítko a tlačítko Domů."
+  },
+  "bd33623895d3718a6086": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Come back here.",
+    "translation": "Vraťte se sem."
+  },
+  "bd399341b1ccd0cf5342": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "15 Analyses",
+    "translation": "15 Analýzy"
+  },
+  "bddf56c6be7dbafbbacd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Add “Find Best Move” from Chess Best Next Move. Tap its Screenshot input, choose Select Variable, and select the output of Take Screenshot. It should read “Find the best move in Screenshot”, with Screenshot shown as a variable token with the screenshot icon, like the input in Save to Photo Album. A pale Screenshot placeholder is not a connected image. Do not type the word Screenshot or leave the input set to Ask Each Time. The app receives this image directly, without looking it up in Photos.",
+    "translation": "Přidejte „Najít nejlepší tah“ z Chess Best Next Move. Klepněte na jeho vstup pro snímek obrazovky, vyberte možnost Vybrat proměnnou a vyberte výstup Pořídit snímek obrazovky. Mělo by znít „Najděte nejlepší pohyb na snímku obrazovky“, přičemž snímek obrazovky je zobrazen jako proměnný token s ikonou snímku obrazovky, jako je vstup v Uložit do fotoalba. Světlý zástupný symbol snímku obrazovky není připojený obrázek. Nepište slovo Snímek obrazovky ani neponechávejte vstup nastavený na Pokaždé se zeptat. Aplikace obdrží tento obrázek přímo, aniž by jej vyhledávala ve Fotkách."
+  },
+  "bdeb37d13704a9213f4b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The pawn on %@ can't stand on the back rank.",
+    "translation": "Pěšec na %1$@ nemůže stát na zadní pozici."
+  },
+  "bed787f84e05bb36228a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Choose a screenshot from Photos.",
+    "translation": "Vyberte snímek obrazovky z aplikace Fotky."
+  },
+  "bf24a220f2beab4eca7a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Best move so far: ",
+    "translation": "Zatím nejlepší tah: "
+  },
+  "bf4cf391452ff391634f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Lifetime",
+    "translation": "Celý život"
+  },
+  "bf57ac94f3c721537f33": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The payment went through, but the analyses couldn't be added yet. They are added the next time you open the app.",
+    "translation": "Platba proběhla, ale analýzy zatím nebylo možné přidat. Přidají se při příštím otevření aplikace."
+  },
+  "bf62c09c51d76ad963fd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Typefaces",
+    "translation": "Typy písma"
+  },
+  "bf73ec2ed0246c725147": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The whole board must be visible.",
+    "translation": "Celá deska musí být viditelná."
+  },
+  "c0b21a1b11bdff761d7c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Default Think Time",
+    "translation": "Výchozí doba analýzy"
+  },
+  "c11bdc89be60d8487b51": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No previous purchases found.",
+    "translation": "Nebyly nalezeny žádné předchozí nákupy."
+  },
+  "c15d40f71f35d8603532": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@, %2$lld left",
+    "translation": "%1$@, %2$lld vlevo"
+  },
+  "c1ae1274933d7443b024": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "These controls are in TestFlight builds and never in an App Store build. They grant analyses, never Pro: Pro comes from a purchase, which costs nothing in the TestFlight sandbox.",
+    "translation": "Tyto ovládací prvky jsou v sestavení TestFlight a nikdy v sestavení App Store. Poskytují analýzy, nikdy Pro: Pro nepochází z nákupu, který v testovacím prostoru TestFlight nic nestojí."
+  },
+  "c1ce37fd19571d60c7ae": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyzing on iPhone…",
+    "translation": "Analýza na iPhone…"
+  },
+  "c35f12c4a2f33312cb50": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Your yearly subscription is still active",
+    "translation": "Vaše roční předplatné je stále aktivní"
+  },
+  "c387cfce614b01daab24": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Open Chess Best Next Move to see the best move.",
+    "translation": "Otevřete Chess Best Next Move a uvidíte nejlepší tah."
+  },
+  "c3f254b58f195e20f9cf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Reset to recognized",
+    "translation": "Resetovat na rozpoznáno"
+  },
+  "c44dab0aea47b3f177f4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Fix the problems listed above first",
+    "translation": "Nejprve opravte výše uvedené problémy"
+  },
+  "c4a56e0ea8b74af1ded0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Line",
+    "translation": "Varianta"
+  },
+  "c4d55f91f28b25ac8503": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Knight to f6",
+    "translation": "Jezdec na f6"
+  },
+  "c54996e63716961c3bec": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@, checkmate",
+    "translation": "%1$@, mat"
+  },
+  "c56cbd29da31e662ae11": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "pawn",
+    "translation": "pěšec"
+  },
+  "c5b2aa0e828e1a3a9b90": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Restoring...",
+    "translation": "Obnovování..."
+  },
+  "c5f4a36f673c34fdd619": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Take a screenshot of the position: press the side button and the Home button together.",
+    "translation": "Udělejte snímek obrazovky pozice: stiskněte současně boční tlačítko a tlačítko Domů."
+  },
+  "c629d3d12e6b7cfec1ca": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Check Position",
+    "translation": "Zkontrolovat pozici"
+  },
+  "c692561f04f48391ef19": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Run Again: %@",
+    "translation": "Spustit znovu: %1$@"
+  },
+  "c70520fbb95d0976c4d6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Couldn't open this screenshot. Try again, or use Choose from Photos on the start screen.",
+    "translation": "Tento snímek obrazovky nelze otevřít. Zkuste to znovu nebo použijte volbu Vybrat z fotografií na úvodní obrazovce."
+  },
+  "c71a21cd5495c30c8238": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Turns the board around and analyzes again.",
+    "translation": "Otočí desku a znovu analyzuje."
+  },
+  "c74f209188178832127e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "1%@day ago",
+    "translation": "Před 1 dnem %1$@"
+  },
+  "c7f01441a336513ef483": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The chess engine's neural network is missing from the app.",
+    "translation": "V aplikaci chybí neuronová síť šachového motoru."
+  },
+  "c9659dffbae58ec49868": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "One-Step Shortcut",
+    "translation": "Jednokroková zkratka"
+  },
+  "c99df402a1f78bf033f0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Compare with Your Screenshot",
+    "translation": "Porovnejte se svým snímkem obrazovky"
+  },
+  "ca45c5be79c65d1ec084": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess Engine",
+    "translation": "Šachový motor"
+  },
+  "caf47f6242e3eab33378": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stalemate",
+    "translation": "Pat"
+  },
+  "cb24b0c9a7102d9d8235": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Open Chess Best Next Move and analyze your latest saved screenshot.",
+    "translation": "Otevřete Chess Best Next Move a analyzujte svůj nejnovější uložený snímek obrazovky."
+  },
+  "cb818ec90b391252d98c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess Best Next Move, Copyright (C) 2026 Motomatic LLC",
+    "translation": "Šachy Best Next Move, Copyright (C) 2026 Motomatic LLC"
+  },
+  "cbf240dce89ba6223c75": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Switches the side to move",
+    "translation": "Přepne stranu k pohybu"
+  },
+  "cc62bddd9cda7794eec7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Plan",
+    "translation": "Plán"
+  },
+  "cc6f7fcffaef3f0767af": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ are kept, and you can spend them if Pro ends.",
+    "translation": "%1$@ jsou zachovány a můžete je utratit, pokud Pro skončí."
+  },
+  "ce0e23b6ec1c52d32846": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No screenshot was found in your iPhone photo library. Take a screenshot, then tap Analyze again.",
+    "translation": "Ve vaší knihovně fotografií iPhone nebyl nalezen žádný snímek obrazovky. Pořiďte snímek obrazovky a poté znovu klepněte na Analyzovat."
+  },
+  "ce9976b2455cdbbf1b4b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "One-time payment. No renewal.",
+    "translation": "Jednorázová platba. Žádná obnova."
+  },
+  "cf05f14d49f7c223d607": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Best move: ",
+    "translation": "Nejlepší tah: "
+  },
+  "cf0998b5f5f4c68ffcbc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Take a new screenshot on iPhone first.",
+    "translation": "Nejprve pořiďte nový snímek obrazovky na iPhone."
+  },
+  "cf119788804288753a44": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": ", not sure",
+    "translation": ", nejsem si jistý"
+  },
+  "cf217128eb5b3fdf6b2b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Their move",
+    "translation": "Jejich pohyb"
+  },
+  "cf2ab26f35bbea370d30": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Allow Full Access in Settings",
+    "translation": "Povolit úplný přístup v Nastavení"
+  },
+  "cf56d85cb6c1a8735408": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black to move",
+    "translation": "Černý na tahu"
+  },
+  "d025bf04c27d7b110648": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Start Position",
+    "translation": "Výchozí pozice"
+  },
+  "d0527405a038825ab3d4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "History could not be read. The saved file has been kept. Clear History to start again.",
+    "translation": "Historie se nedala číst. Uložený soubor byl zachován. Chcete-li začít znovu, vymažte historii."
+  },
+  "d0d22f8f53d1d85313d4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Compare with Your Photo",
+    "translation": "Porovnejte se svou fotografií"
+  },
+  "d0df18c25448324ffe56": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Continue: %1$@ / %2$@",
+    "translation": "Pokračovat: %1$@ / %2$@"
+  },
+  "d0e62292494c3da51c8f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "1 minute ago",
+    "translation": "před 1 minutou"
+  },
+  "d0f811b988ccf3b52309": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Choose your screenshot",
+    "translation": "Vyberte snímek obrazovky"
+  },
+  "d1128ff2e1ec462d48b3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Take a screenshot, save it, and find the best move from Control Center, the Action button, or Back Tap.",
+    "translation": "Udělejte snímek obrazovky, uložte jej a najděte nejlepší pohyb v Ovládacím centru, tlačítku Akce nebo klepnutí na Zpět."
+  },
+  "d13aeb1fa75cf36814fa": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Add “Save to Photo Album”. Choose Recents as the album. For its input, select the Screenshot variable produced by Take Screenshot. This saves a copy to Photos; Take Screenshot alone does not save one.",
+    "translation": "Přidejte „Uložit do fotoalba“. Jako album vyberte Poslední. Pro jeho vstup vyberte proměnnou Screenshot vytvořenou funkcí Take Screenshot. Tím se kopie uloží do aplikace Fotky; Samotné pořízení snímku obrazovky žádný nezachrání."
+  },
+  "d2455cac5dfb201414c6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ to move",
+    "translation": "%1$@ na tahu"
+  },
+  "d257928b89a64e912a3f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "New screenshot, taken %1$@. %2$@ is at the %3$@ of the screen.",
+    "translation": "Nový snímek obrazovky, pořízený %1$@. %2$@ je na %3$@ obrazovky."
+  },
+  "d28afeceb111a6cc7991": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Two arrows so far. Their likely move first: %1$@. Then your best reply, which holds only if they play it: %2$@.",
+    "translation": "Zatím dvě šipky. Jejich pravděpodobný krok jako první: %1$@. Pak vaše nejlepší odpověď, která platí, pouze pokud ji hrají: %2$@."
+  },
+  "d2e2694f422e616d2610": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "You've used your first %lld analyses.",
+    "translation": "Použili jste své první analýzy %1$lld."
+  },
+  "d2f53d1981ac1460b08d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Think",
+    "translation": "Čas"
+  },
+  "d30b0c23d181ee222997": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld Squares Need a Look",
+    "translation": "%1$lld Čtverce potřebují pohled"
+  },
+  "d34b6a5e25fa6c4b8960": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Unlimited analyses, billed weekly",
+    "translation": "Neomezené analýzy, účtované týdně"
+  },
+  "d3707a2a2e1e511e4383": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Only in your board app",
+    "translation": "Pouze ve vaší nástěnné aplikaci"
+  },
+  "d391207f3e96047bbecb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Fix %@",
+    "translation": "Opravit %1$@"
+  },
+  "d3edc7c6b17e60085c36": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ has more queens, rooks, bishops or knights than its missing pawns could have promoted to.",
+    "translation": "%1$@ má více dam, věží, střelců nebo jezdců, než na které by jeho chybějící pěšci mohli povýšit."
+  },
+  "d4c951990a067fb4f21f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "1 minute",
+    "translation": "1 minuta"
+  },
+  "d5b98d1dcbc95b2b0002": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ is checkmated.",
+    "translation": "%1$@ dostává mat."
+  },
+  "d5d2bc1e507978500d7c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "One payment. Not a subscription.",
+    "translation": "Jedna platba. Ne předplatné."
+  },
+  "d5f6095a4985398a57ad": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Your last 500 positions and results are saved only on this device. Original screenshots are not saved. Deleting history does not restore spent analyses.",
+    "translation": "Posledních 500 pozic a výsledky jsou uloženy pouze v tomto zařízení. Původní snímky obrazovky se neukládají. Smazání historie neobnoví vyčerpané analýzy."
+  },
+  "d6083f8052ed2dac745a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Set Up the One-Step Shortcut",
+    "translation": "Nastavte zkratku v jednom kroku"
+  },
+  "d63489f6889b742e26b7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The Action button is a physical button on the left side of supported iPhones, above the volume buttons. It replaces the Ring/Silent switch and can run a shortcut when you press and hold it. If your iPhone has a Ring/Silent switch instead, use Back Tap or another option.",
+    "translation": "Tlačítko Akce je fyzické tlačítko na levé straně podporovaných iPhonů nad tlačítky hlasitosti. Nahrazuje přepínač Ring/Silent a může spustit zkratku, když jej stisknete a podržíte. Pokud má váš iPhone místo toho přepínač Ring/Silent, použijte Back Tap nebo jinou možnost."
+  },
+  "d6495a57c7ebe72c0c1a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stop",
+    "translation": "Zastávka"
+  },
+  "d677602289a626246a1a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "By default, the board and pieces match each screenshot. Without a screenshot, they use the Classic Green style. Choose Classic Green or Standard Board to always use that style instead.",
+    "translation": "Ve výchozím nastavení deska a figurky odpovídají každému snímku obrazovky. Bez snímku obrazovky používají klasický zelený styl. Vyberte Classic Green nebo Standard Board, abyste místo toho vždy používali tento styl."
+  },
+  "d67eeb70cb36cb44cda7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Latest screenshot",
+    "translation": "Nejnovější snímek obrazovky"
+  },
+  "d70ac59e47e56c1addd2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Tap a marked square to fix it, or analyze as recognized.",
+    "translation": "Klepnutím na označený čtverec jej opravte nebo analyzujte jako rozpoznaný."
+  },
+  "d79e3c4d75439386aede": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Screenshots",
+    "translation": "Snímky obrazovky"
+  },
+  "d7e69d5fde2ffff73c27": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "This board has colored squares that do not add up to a move, so the last move could not be read. Check the side to move.",
+    "translation": "Tato deska má barevná políčka, která se k tahu nesčítají, takže poslední tah nelze přečíst. Zkontrolujte stranu, kterou chcete přesunout."
+  },
+  "d811ee014378dcf0784b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Take a chess screenshot, then open this app. Analysis starts automatically with unlimited access; otherwise, tap Analyze when asked.",
+    "translation": "Pořiďte snímek šachové obrazovky a otevřete tuto aplikaci. Analýza se spustí automaticky s neomezeným přístupem; v opačném případě klepněte na možnost Analyzovat."
+  },
+  "d85037b742734e1a64a0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Checkmate",
+    "translation": "Mat"
+  },
+  "d8922d6556481e6ec2fc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Couldn't load purchase options.",
+    "translation": "Možnosti nákupu se nepodařilo načíst."
+  },
+  "d8e9380a825ed6c4f8cf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Home and Lock Screen widgets",
+    "translation": "Widgety plochy a uzamčené obrazovky"
+  },
+  "d9a43d005864ec0190ce": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stalemate",
+    "translation": "Pat"
+  },
+  "db1660a24ce7dafda93f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyze",
+    "translation": "Analyzovat"
+  },
+  "db4c999b99830a8e3a37": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ has more than 16 pieces.",
+    "translation": "%1$@ má více než 16 kusů."
+  },
+  "dba6a7d0fda4eb0f03bd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black rook",
+    "translation": "Černá věž"
+  },
+  "dbd7ee39720af424a22e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Swipe up or down to change the piece. Double tap to select it for the palette.",
+    "translation": "Přejetím nahoru nebo dolů změníte kus. Dvojitým klepnutím jej vyberete pro paletu."
+  },
+  "dd60aea6c2d9fafd5354": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stockfish — ",
+    "translation": "Stockfish — "
+  },
+  "ddc680fb1fcd987d2970": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The engine keeps searching the same board after the first move appears.",
+    "translation": "Jakmile se objeví první tah, engine stále hledá stejnou desku."
+  },
+  "dea0b9cf923466b9b590": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Ready to Analyze",
+    "translation": "Připraveno k analýze"
+  },
+  "ded9584866966b8e185a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No Saved Analyses",
+    "translation": "Žádné uložené analýzy"
+  },
+  "dee3ca0f80485f21bb12": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Pawn",
+    "translation": "Pěšec"
+  },
+  "df104219e21ad039f896": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Take a screenshot, save it to Photos, and analyze it with one shortcut.",
+    "translation": "Pořiďte snímek obrazovky, uložte jej do Fotek a analyzujte jej pomocí jedné zkratky."
+  },
+  "df1eef77e201fa39c343": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "queen",
+    "translation": "dáma"
+  },
+  "df90399987f65b2ee2af": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ of the three that come with the app",
+    "translation": "%1$@ ze tří, které jsou součástí aplikace"
+  },
+  "e06a6a0ce46571dfbea1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Unlimited analyses, billed yearly",
+    "translation": "Neomezené analýzy, účtované ročně"
+  },
+  "e0a41bca7bc6a1d87a52": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Most chess sites do not allow engine help in games you are playing.",
+    "translation": "Většina šachových webů nepovoluje pomoc motoru ve hrách, které hrajete."
+  },
+  "e0f3a238e95ab51001a3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Uses your latest iPhone screenshot.",
+    "translation": "Použije poslední snímek obrazovky z iPhonu."
+  },
+  "e1041f5bce845741990e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Move the board cursor left",
+    "translation": "Posuňte kurzor desky doleva"
+  },
+  "e1490b8842819c4b962b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Continue",
+    "translation": "Pokračovat"
+  },
+  "e15a96028995fc1bc8e9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Run with the Action button",
+    "translation": "Spusťte pomocí tlačítka Akce"
+  },
+  "e17f1b855686714bc12b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black knight",
+    "translation": "Černý jezdec"
+  },
+  "e1fc61d27ebe5899c153": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Screenshot a position, then tap Use latest screenshot.",
+    "translation": "Udělejte snímek obrazovky a poté klepněte na Použít nejnovější snímek obrazovky."
+  },
+  "e287382e05cb4952e8af": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": " Other marked squares were hard to read.",
+    "translation": " Ostatní označené čtverečky byly špatně čitelné."
+  },
+  "e2b757ff330302322765": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Best Move from Screenshot",
+    "translation": "Nejlepší tah ze snímku"
+  },
+  "e2eb2f07795837bcbb54": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "pawn",
+    "translation": "pěšec"
+  },
+  "e2f731493d190c16b57a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$lld of %2$lld",
+    "translation": "%1$lld z %2$lld"
+  },
+  "e3455804cebe1a4f0891": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "few": "%1$lld šachovnice",
+      "one": "%1$lld šachovnice",
+      "other": "%1$lld šachovnic"
+    },
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld boards",
+    "translation": "%1$lld šachovnic"
+  },
+  "e445c6f18a49f84eab6d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Moving…",
+    "translation": "Přesouvá se…"
+  },
+  "e4555aa78fc29ac842bd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Pro Weekly",
+    "translation": "Týdenní Pro"
+  },
+  "e4f33ab47b4141f1e610": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess Best Next Move uses the camera to capture a chessboard for analysis on your device.",
+    "translation": "Chess Best Next Move využívá fotoaparát k zachycení šachovnice pro analýzu na vašem zařízení."
+  },
+  "e58646d13a80d165c919": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Run with Siri",
+    "translation": "Běh se Siri"
+  },
+  "e59cf4c987982efd0947": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "+2.35  −1.20  M3",
+    "translation": "+2,35 −1,20 M3"
+  },
+  "e5c21247165c39983b03": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "That isn't an image.",
+    "translation": "To není obrázek."
+  },
+  "e6664b42ad9101a0cdee": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "A longer search still prefers this move.",
+    "translation": "Delší hledání stále preferuje tento pohyb."
+  },
+  "e716ab98fbe379faf996": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "A row a free user can read but not change.",
+    "translation": "Řádek, který si může uživatel zdarma přečíst, ale nemůže ho změnit."
+  },
+  "e795b200998876359e94": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@ added. %2$lld purchased now.",
+    "translation": "Přidáno %1$@. %2$lld nyní zakoupeno."
+  },
+  "e7eeecc28dfdc97a452c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Choose Another Screenshot",
+    "translation": "Vybrat jiný snímek"
+  },
+  "e9883fc5680190638e5f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "After Move",
+    "translation": "Po tahu"
+  },
+  "e99c4aa63377d0d59d54": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The shortcut uses the same free analyses as the app. Board not found never uses one.",
+    "translation": "Zástupce používá stejné bezplatné analýzy jako aplikace. Deska nenalezena nikdy žádnou nepoužívá."
+  },
+  "ead5b1a70bc71388f873": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "You're offline. Connect to the internet to see purchase options.",
+    "translation": "Jste offline. Chcete-li zobrazit možnosti nákupu, připojte se k internetu."
+  },
+  "eb416a033d2c639d2de1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The purchase is waiting for approval. The analysis starts in Chess Best Next Move when it is approved.",
+    "translation": "Nákup čeká na schválení. Analýza začíná v Chess Best Next Move, když je schválena."
+  },
+  "eb96926e0610bc0638ae": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "After Move",
+    "translation": "Po tahu"
+  },
+  "ec4eebe8803eed5f87bf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black",
+    "translation": "Černý"
+  },
+  "ec745537d66627b545f2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Paste",
+    "translation": "Pasta"
+  },
+  "ecc65fca178a06bdde4a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analysis failed. ",
+    "translation": "Analýza se nezdařila. "
+  },
+  "edf1e96c2ca0f9e3c574": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": " The other marked squares were hard to read.",
+    "translation": " Ostatní označené čtverečky byly špatně čitelné."
+  },
+  "ee087cba71b09594f6bf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Opening Chess Best Next Move",
+    "translation": "Úvodní šachy Nejlepší další tah"
+  },
+  "ee319dc3b330501b374a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stealth Mode",
+    "translation": "Přirozené tahy"
+  },
+  "eef8340673b1d4365cc5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Manage Subscription",
+    "translation": "Spravovat předplatné"
+  },
+  "ef06085810beb2d35264": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Purchases",
+    "translation": "Nákupy"
+  },
+  "ef61ce3e8944ecb20edd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Unlock Unlimited",
+    "translation": "Odemkněte neomezeně"
+  },
+  "f0826ec96d9e44a761a2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Drop to analyze",
+    "translation": "Pusťte a analyzujte"
+  },
+  "f0f0e633bd15a07013db": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Expand chessboard",
+    "translation": "Rozbalte šachovnici"
+  },
+  "f1ef1715d942f72e1abe": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Source Code of the Version in This App",
+    "translation": "Zdrojový kód verze v této aplikaci"
+  },
+  "f2588b0ada339a1671b5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Step %1$lld: %2$@",
+    "translation": "Krok %1$lld: %2$@"
+  },
+  "f27f1e6ed774791bc639": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Switch to the Player at the Bottom",
+    "translation": "Přepněte na Přehrávač dole"
+  },
+  "f2d1a1e8e9c4f06348a0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Shows the board full screen. Tap again to return.",
+    "translation": "Zobrazuje tabuli na celé obrazovce. Dalším klepnutím se vrátíte."
+  },
+  "f2dd0e37c1d1211e5b1d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Their likely move so far: %@.",
+    "translation": "Jejich pravděpodobný dosavadní krok: %1$@."
+  },
+  "f3162f6f42f27dedba34": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Keep the chess position on screen and press and hold the Action button. You do not need to open Control Center or add a three-second wait. The button now runs this shortcut instead of its previous action.",
+    "translation": "Udržujte šachovou pozici na obrazovce a stiskněte a podržte tlačítko Akce. Nemusíte otevírat Ovládací centrum ani přidávat třísekundové čekání. Tlačítko nyní spustí tuto zkratku namísto předchozí akce."
+  },
+  "f3885976e6de5a315666": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@: read as %2$@",
+    "translation": "%1$@: číst jako %2$@"
+  },
+  "f38d92940a9f54630697": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Board Style",
+    "translation": "Styl šachovnice"
+  },
+  "f45dffd45c7cb6c39c54": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "See Options",
+    "translation": "Viz Možnosti"
+  },
+  "f4d54f15444739ad54a6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Reset free analyses?",
+    "translation": "Resetovat bezplatné analýzy?"
+  },
+  "f4fd75173d8a7fc8311e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Evaluation bar",
+    "translation": "Hodnotící lišta"
+  },
+  "f50ce373ac095a75824c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Castles queenside",
+    "translation": "Dlouhá rošáda"
+  },
+  "f6923e9169ba2255d36f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Weekly",
+    "translation": "Týdně"
+  },
+  "f6ef16f1bbe248dead93": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Suggestions may be weaker. Turn off for Stockfish’s strongest choice. Stealth Mode does not guarantee avoiding detection.",
+    "translation": "Návrhy mohou být slabší. Vypněte pro Stockfish nejsilnější volbu. Přirozené tahy nezaručuje, že se vyhnete detekci."
+  },
+  "f776e7e8f0a46e46c3d2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White queen",
+    "translation": "Bílá dáma"
+  },
+  "f780f517f4f720559ff4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black castles queenside",
+    "translation": "Černý provádí dlouhou rošádu"
+  },
+  "f8b99826b6ea8fdae70c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": " Something in your screenshot covers the other marked squares.",
+    "translation": " Něco na snímku obrazovky překrývá ostatní označené čtverce."
+  },
+  "f94df632c7953eb8b752": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Checkmate.",
+    "translation": "Mat."
+  },
+  "f9b4198941d36a32d73e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "king",
+    "translation": "král"
+  },
+  "f9ce998d7ffca752a146": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The person who approves purchases for your Apple Account needs to confirm it. Pro unlocks as soon as it's approved.",
+    "translation": "Osoba, která schvaluje nákupy pro váš účet Apple, to musí potvrdit. Pro se odemkne, jakmile bude schválen."
+  },
+  "fa42cc05fdb500ea4cb1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The light and dark squares are the other way round on this board. Some board themes look like that; so does a mirrored screenshot, and then the pieces sit on mirrored squares.",
+    "translation": "Světlá a tmavá políčka jsou na této desce naopak. Některá témata desky vypadají takto; stejně tak i zrcadlený snímek obrazovky a dílky pak sedí na zrcadlených čtvercích."
+  },
+  "fa45f0288e119657242d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "This text is missing from the app. It is available at %@.",
+    "translation": "Tento text v aplikaci chybí. Je k dispozici na %1$@."
+  },
+  "fab1dcd2d1af3e7e9e56": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "a b c d e f g h",
+    "translation": "a b c d e f g h"
+  },
+  "fb4c0d1a1e65bb8821c2": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "few": "%1$lld analýzy",
+      "one": "%1$lld analýza",
+      "other": "%1$lld analýz"
+    },
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld analyses",
+    "translation": "%1$lld analýz"
+  },
+  "fb924016c86869523093": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Boards Already Paid For",
+    "translation": "Již zaplacené desky"
+  },
+  "fbd268a25bdae97a2076": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No legal moves: it's stalemate.",
+    "translation": "Žádný platný tah. Pat."
+  },
+  "fc2642b22ec645a68b49": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Replaces the board on this screen.",
+    "translation": "Nahradí desku na této obrazovce."
+  },
+  "fd0b77ff1a4781e67c30": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ is ahead by 1 pawn",
+    "translation": "%1$@ vede o 1 pěšce"
+  },
+  "fdceecdbf50d36eabb35": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "New positions use one analysis or Pro access.",
+    "translation": "Nové pozice využívají jednu analýzu nebo Pro přístup."
+  },
+  "fe5dec5d30fb5fe59c33": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Pieces",
+    "translation": "Figury"
+  },
+  "ff58679170268d0c0c5f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Ready to analyze",
+    "translation": "Připraveno k analýze"
+  },
+  "ffb44cbb1aee1f3ea122": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Included",
+    "translation": "V ceně"
+  }
+}

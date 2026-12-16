@@ -1,0 +1,4304 @@
+{
+  "007974afac170444eacf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No Board Found",
+    "translation": "Không tìm thấy bàn cờ"
+  },
+  "007c61ca2efa377fe6e1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stalemate.",
+    "translation": "Hòa do hết nước đi."
+  },
+  "00986616ee2a1e0d5e55": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Match Screenshot",
+    "translation": "Theo ảnh chụp"
+  },
+  "009c6524a33736da0fda": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Opens purchase options.",
+    "translation": "Mở tùy chọn mua hàng."
+  },
+  "00e6391d64001dfe0cd5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Off",
+    "translation": "Tắt"
+  },
+  "0187a339e5ca6ddd774c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Tap Use latest screenshot.",
+    "translation": "Chạm vào Dùng ảnh chụp mới nhất."
+  },
+  "027181fddd448e651a00": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "1 analysis left",
+    "translation": "còn lại 1 phân tích"
+  },
+  "02ae84b85ede5fa01a13": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stockfish is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.",
+    "translation": "Stockfish được phân phối với hy vọng rằng nó sẽ hữu ích, nhưng KHÔNG CÓ BẤT KỲ ĐẢM BẢO NÀO; thậm chí không có sự bảo đảm ngụ ý về KHẢ NĂNG BÁN hoặc SỰ PHÙ HỢP CHO MỘT MỤC ĐÍCH CỤ THỂ. Xem Giấy phép Công cộng GNU để biết thêm chi tiết."
+  },
+  "02eb0cb6873c203b8652": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No analyses left.",
+    "translation": "Không còn phân tích nào nữa."
+  },
+  "032e5a15d90e7646611b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Keep Editing",
+    "translation": "Tiếp tục chỉnh sửa"
+  },
+  "03b0f6bbda9b26e2d5ee": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Tap squares to clear them",
+    "translation": "Nhấn vào các ô vuông để xóa chúng"
+  },
+  "03ecf4f51a7ef23b8090": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Couldn't read that image",
+    "translation": "Không thể đọc được hình ảnh đó"
+  },
+  "0403b09f47d667370194": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Leela Chess Zero Training Data",
+    "translation": "Dữ liệu huấn luyện Leela Chess Zero"
+  },
+  "0424f00c92c6850d0074": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "on %@",
+    "translation": "trên %1$@"
+  },
+  "054616e04fd8e84ede0c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Add %lld analyses?",
+    "translation": "Thêm phân tích %1$lld?"
+  },
+  "0549a3a0adf16be325b6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "This app contains a modified version of Stockfish 19 (release tag sf_19). On September 13, 2026, src/shm.h was changed so that an app embedding Stockfish can turn off its cross-process shared-memory store for the neural network. That store creates files in /tmp, a socket server thread and an exit handler, which do not belong in an app. With the store turned off, the network is kept in ordinary app memory, which is Stockfish's existing fallback. Without the switch, the source behaves exactly like the release.",
+    "translation": "Ứng dụng này chứa phiên bản sửa đổi của Stockfish 19 (thẻ phát hành sf_19). Vào ngày 13 tháng 9 năm 2026, src/shm.h đã được thay đổi để ứng dụng nhúng Stockfish có thể tắt kho lưu trữ bộ nhớ chia sẻ xuyên tiến trình cho mạng thần kinh. Cửa hàng đó tạo các tệp trong /tmp, một luồng máy chủ socket và một trình xử lý thoát, không thuộc về một ứng dụng. Khi cửa hàng bị tắt, mạng sẽ được lưu trong bộ nhớ ứng dụng thông thường, đây là bộ nhớ dự phòng hiện có của Stockfish. Nếu không có công tắc, nguồn sẽ hoạt động giống hệt như bản phát hành."
+  },
+  "058ef25c75bc92d1e49c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Take a screenshot of the position.",
+    "translation": "Chụp ảnh màn hình của vị trí."
+  },
+  "0677621edf693ea299fb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "How it works",
+    "translation": "Nó hoạt động như thế nào"
+  },
+  "06a44a7a62b13832a255": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Start position",
+    "translation": "Thế cờ ban đầu"
+  },
+  "06ece4c42faf8985aa64": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Keep the chess position you want to analyze on screen. Say “Siri, analyze my chess screenshot”, using the exact name of the shortcut you created.",
+    "translation": "Giữ thế cờ bạn muốn phân tích trên màn hình. Nói “Siri, phân tích ảnh chụp màn hình cờ vua của tôi”, sử dụng tên chính xác của phím tắt bạn đã tạo."
+  },
+  "074b3292bd81b2cefcbd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Take a screenshot of the position: press the top button and the Home button together.",
+    "translation": "Chụp ảnh màn hình vị trí: nhấn nút trên cùng và nút Home cùng nhau."
+  },
+  "07cd9a7dacd8e221c7c0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "no pieces",
+    "translation": "không có quân cờ"
+  },
+  "07f6b2aedf3ea8ea1626": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "rook",
+    "translation": "xe"
+  },
+  "08228bed0e2d0e56cb83": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No legal moves",
+    "translation": "Không có nước đi hợp lệ"
+  },
+  "0892b10b8d3de4c7cd39": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Switch to a Better Move Automatically",
+    "translation": "Tự động chuyển sang bước đi tốt hơn"
+  },
+  "09779c722155ed14295b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "the app transaction named an environment this build does not know",
+    "translation": "giao dịch ứng dụng được đặt tên là môi trường mà bản dựng này không biết"
+  },
+  "0a04aae9ba0156694e01": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "More",
+    "translation": "Hơn"
+  },
+  "0a92bbd282da82546251": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Save a screenshot first. Touch and hold the Home Screen, then choose Edit > Add Widget > Chess Best Next Move. On the Lock Screen, touch and hold, choose Customize, then Add Widgets. Tap the widget to open the app and analyze your latest saved screenshot. With limited Photos access, choose the screenshot when prompted.",
+    "translation": "Lưu ảnh chụp màn hình trước. Chạm và giữ Màn hình chính, sau đó chọn Chỉnh sửa > Thêm tiện ích > Nước đi tiếp theo tốt nhất của Cờ vua. Trên Màn hình khóa, chạm và giữ, chọn Tùy chỉnh, sau đó Thêm tiện ích. Nhấn vào tiện ích để mở ứng dụng và phân tích ảnh chụp màn hình đã lưu mới nhất của bạn. Với quyền truy cập Ảnh hạn chế, hãy chọn ảnh chụp màn hình khi được nhắc."
+  },
+  "0acc1ec9328d9d08b986": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "knight",
+    "translation": "mã"
+  },
+  "0ad4ed023ca426403778": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "For the best result",
+    "translation": "Để có kết quả tốt nhất"
+  },
+  "0b6254ff69bc66a58cb3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stopped before the think time was up. Run it again for the full think time.",
+    "translation": "Dừng lại trước khi hết thời gian suy nghĩ. Chạy lại nó trong thời gian suy nghĩ đầy đủ."
+  },
+  "0b8016d4fa1ef6bb760b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Check the pieces, then tap Analyze when you’re ready.",
+    "translation": "Kiểm tra các phần rồi chạm vào Phân tích khi bạn đã sẵn sàng."
+  },
+  "0bae0bf9808958bcded1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Support",
+    "translation": "Ủng hộ"
+  },
+  "0bfe023410db144139fc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Castling",
+    "translation": "Nhập thành"
+  },
+  "0c53f61082949683b25e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stockfish is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.",
+    "translation": "Stockfish là phần mềm miễn phí: bạn có thể phân phối lại và/hoặc sửa đổi nó theo các điều khoản của Giấy phép Công cộng GNU do Tổ chức Phần mềm Tự do xuất bản, phiên bản 3 của Giấy phép hoặc (tùy bạn) bất kỳ phiên bản nào mới hơn."
+  },
+  "0cdb35f6b90c84ee81ba": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "the player at the top",
+    "translation": "người chơi ở trên cùng"
+  },
+  "0dac740991ff133beb2b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Cancel",
+    "translation": "Hủy"
+  },
+  "0dd968779af61a2e559a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Taken 59 min ago",
+    "translation": "Chụp 59 phút trước"
+  },
+  "0eb2df13db53236ced00": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Apple doesn't cancel it for you. Cancel it in your subscriptions to stop the renewals.",
+    "translation": "Apple không hủy nó cho bạn. Hãy hủy nó trong đăng ký của bạn để ngừng gia hạn."
+  },
+  "0ef34df19fe1d577969b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Your current plan.",
+    "translation": "Kế hoạch hiện tại của bạn."
+  },
+  "0f01a1a8cc6f6a349c54": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black O-O-O",
+    "translation": "Đen O-O-O"
+  },
+  "0f12bc70d61b3ec39146": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Nxf7+",
+    "translation": "Nxf7+"
+  },
+  "0f504c4081aa0f2e6344": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Their likely move: %1$@. Best reply: %2$@.",
+    "translation": "Động thái có thể xảy ra của họ: %1$@. Câu trả lời hay nhất: %2$@."
+  },
+  "0fe851a09430612d485d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyze New Screenshot",
+    "translation": "Phân tích ảnh mới"
+  },
+  "0ffbb7b15649bbf3aa9a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Thinking.",
+    "translation": "Đang phân tích."
+  },
+  "100c2557c667df48e598": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "1 day ago",
+    "translation": "1 ngày trước"
+  },
+  "10d1b6824baebe2ff02e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "1 board",
+    "translation": "1 bảng"
+  },
+  "10deaa84b331ee980dd9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyze screenshot",
+    "translation": "Phân tích ảnh chụp"
+  },
+  "11947776992fd53831f3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "2 minutes",
+    "translation": "2 phút"
+  },
+  "12677ab516e8275a1897": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "the player at the bottom",
+    "translation": "người chơi ở phía dưới"
+  },
+  "129d5b8591cda5a1d3fd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Apple Watch uses up to 3 seconds of think time.",
+    "translation": "Apple Watch sử dụng tối đa 3 giây thời gian suy nghĩ."
+  },
+  "129e71a42eae5c12fb18": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "bishop",
+    "translation": "tượng"
+  },
+  "12b23b0ffc1ba0ad7662": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "You've used your free analyses. Open Chess Best Next Move to continue.",
+    "translation": "Bạn đã sử dụng các phân tích miễn phí của mình. Mở Cờ vua Best Next Move để tiếp tục."
+  },
+  "12d45490d397e45d5332": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The camera is unavailable on this device.",
+    "translation": "Máy ảnh không khả dụng trên thiết bị này."
+  },
+  "13645bf6138ae0040355": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "GNU General Public License v3 (Full Text)",
+    "translation": "Giấy phép Công cộng GNU v3 (Toàn văn)"
+  },
+  "13f64ede233d78bcaf52": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Expanded chessboard",
+    "translation": "Bàn cờ mở rộng"
+  },
+  "14639c911d27a09a6459": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Reconnect",
+    "translation": "Kết nối lại"
+  },
+  "146661ba8a518347b3df": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Couldn't open that image.",
+    "translation": "Không thể mở hình ảnh đó."
+  },
+  "1468beeaf6d0def04c93": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "the app transaction could not be read",
+    "translation": "không thể đọc được giao dịch ứng dụng"
+  },
+  "14b55054c36bcc34a181": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "queen",
+    "translation": "hậu"
+  },
+  "1580aaef1ca173a0b74b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Clear History",
+    "translation": "Xóa lịch sử"
+  },
+  "15b1e164872f801468d5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Swaps the side to move and analyzes again.",
+    "translation": "Hoán đổi bên để di chuyển và phân tích lại."
+  },
+  "15f2b82c40088322ef56": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$lld of %2$lld analyses left.",
+    "translation": "%1$lld của các phân tích %2$lld còn lại."
+  },
+  "1601660955debed8f960": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Move the board cursor down",
+    "translation": "Di chuyển con trỏ bảng xuống"
+  },
+  "16fadb9bb33ccc894531": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The engine keeps searching the same board after the first move appears, and stops at this time at the latest. It stops earlier once the move has held for several depths, and right away when the device is saving power or has warmed up.",
+    "translation": "Công cụ tiếp tục tìm kiếm trên cùng một bảng sau khi nước đi đầu tiên xuất hiện và dừng muộn nhất vào thời điểm này. Nó dừng sớm hơn khi quá trình di chuyển đã được giữ ở một số độ sâu và ngay lập tức khi thiết bị đang tiết kiệm điện hoặc đã nóng lên."
+  },
+  "1773a59b5cb9ef4ddfb2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@ promotes to %2$@",
+    "translation": "%1$@ phong cấp thành %2$@"
+  },
+  "17781e0a5e7c8cdc64ef": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Think longer: 10 s",
+    "translation": "Suy nghĩ lâu hơn: 10 giây"
+  },
+  "17dab9c4590cedb406e0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Check the pieces and whose turn it is, then tap Analyze.",
+    "translation": "Kiểm tra các quân cờ và đến lượt của ai, sau đó nhấn vào Phân tích."
+  },
+  "18546381211cd8783844": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "depth 24    3.0 s    2.3 M n/s",
+    "translation": "độ sâu 24 3,0 giây 2,3 Mn/s"
+  },
+  "19e6c99d9f8b6cdf12f6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$lld%2$@s ago",
+    "translation": "%1$lld %2$@ s trước"
+  },
+  "1a422bcdad2d0aaf7a6e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Take a new iPhone screenshot, then tap Analyze within 30 seconds.",
+    "translation": "Chụp ảnh màn hình iPhone mới, sau đó nhấn Phân tích trong vòng 30 giây."
+  },
+  "1abdcf413b6aa956817b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "1. Nxf7+ Kxf7 2. Qh5+ g6 3. Qxe5",
+    "translation": "1. Nxf7+ Kxf7 2. Qh5+ g6 3. Qxe5"
+  },
+  "1b3dd144a38b1fe23be5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Best value",
+    "translation": "Giá trị tốt nhất"
+  },
+  "1b96ad3e5c5f393a8572": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "More thinking found a better move: ",
+    "translation": "Suy nghĩ nhiều hơn đã tìm thấy một động thái tốt hơn: "
+  },
+  "1be398e115ff7bfb69a2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "bishop",
+    "translation": "tượng"
+  },
+  "1c97a7a5bb4d26281b12": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The chess engine can't analyze this position. Use Edit to check the pieces.",
+    "translation": "Động cơ cờ vua không thể phân tích vị trí này. Sử dụng Chỉnh sửa để kiểm tra các phần."
+  },
+  "1cab76b1d361166d2bd4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "History could not be saved. Your current results are still available while the app is open.",
+    "translation": "Lịch sử không thể được lưu lại. Kết quả hiện tại của bạn vẫn có sẵn khi ứng dụng đang mở."
+  },
+  "1d9c01efb003924f425a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Connecting to iPhone…",
+    "translation": "Đang kết nối với iPhone…"
+  },
+  "1dcb2a12854f0e750611": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "${applicationName} find best move",
+    "translation": "${applicationName} tìm nước đi tốt nhất"
+  },
+  "1dfb3aeac731011a1347": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Show the Recognized Board",
+    "translation": "Hiển thị bảng được công nhận"
+  },
+  "1e457ffc8d678b8b888f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Your screenshot shows %lld boards. If this is not the one you want, crop the screenshot to that board and import it again.",
+    "translation": "Ảnh chụp màn hình của bạn hiển thị các bảng %1$lld. Nếu đây không phải là thứ bạn muốn, hãy cắt ảnh chụp màn hình vào bảng đó và nhập lại."
+  },
+  "1e5eec716b6e4aee5049": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@ takes %2$@",
+    "translation": "%1$@ bắt quân ở %2$@"
+  },
+  "1ee52f5482efacf123d6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Limited access can't see new screenshots. Pick it yourself, or use Photos or Paste.",
+    "translation": "Quyền truy cập hạn chế không thể xem ảnh chụp màn hình mới. Hãy tự chọn hoặc sử dụng Ảnh hoặc Dán."
+  },
+  "1f14d2fa33e4ebd48483": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ you bought",
+    "translation": "%1$@ bạn đã mua"
+  },
+  "1f3283b3953812c24142": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black O-O",
+    "translation": "Đen O-O"
+  },
+  "1f982027eb8954fce4a0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No clear chessboard found. Take a screenshot showing the whole board.",
+    "translation": "Không tìm thấy bàn cờ rõ ràng. Chụp ảnh màn hình hiển thị toàn bộ bảng."
+  },
+  "1f99c6c4d889c2f64017": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Taken %@",
+    "translation": "Đã lấy %1$@"
+  },
+  "1fa77558440a6f2b2f6e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "A Pro subscription, which renews until you cancel it.",
+    "translation": "Đăng ký Pro sẽ gia hạn cho đến khi bạn hủy."
+  },
+  "1fc6cc648dcac64cdd3f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Edit",
+    "translation": "Sửa"
+  },
+  "2077cf00f9bc50a43c74": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Open Control Center, tap +, and choose Add a Control > Shortcut. Tap Choose and select the version of your shortcut with the wait. With a chess position on screen, open Control Center and tap your shortcut control. Immediately dismiss Control Center so the board is visible before the wait ends. Take Screenshot captures whatever is visible, including Control Center if it is still open. Increase the wait if you need more time.",
+    "translation": "Mở Trung tâm điều khiển, nhấn + và chọn Thêm điều khiển > Phím tắt. Nhấn vào Chọn và chọn phiên bản phím tắt của bạn trong thời gian chờ. Với thế cờ trên màn hình, hãy mở Trung tâm điều khiển và nhấn vào điều khiển phím tắt của bạn. Ngay lập tức loại bỏ Trung tâm điều khiển để bảng hiển thị trước khi thời gian chờ kết thúc. Chụp ảnh màn hình sẽ chụp mọi thứ hiển thị, bao gồm cả Trung tâm điều khiển nếu nó vẫn mở. Tăng thời gian chờ đợi nếu bạn cần thêm thời gian."
+  },
+  "209729a584d8ed19c09e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Just Need a Few?",
+    "translation": "Chỉ cần một ít?"
+  },
+  "20e87725ecd425978477": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "empty",
+    "translation": "trống"
+  },
+  "211995faf032a8d34134": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Checkmate. There are no legal moves.",
+    "translation": "Chiếu hết. Không có nước đi hợp lệ."
+  },
+  "212a2552ea7bcab0a375": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Reset Free Analyses",
+    "translation": "Đặt lại phân tích miễn phí"
+  },
+  "2159efbd15d68244e187": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Best move",
+    "translation": "nước đi tốt nhất"
+  },
+  "22aa50cb345272a4ec12": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Full Text",
+    "translation": "Toàn văn"
+  },
+  "22cb803d6d8ef79c4aa6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Board, %@ at bottom",
+    "translation": "Bảng, %1$@ ở phía dưới"
+  },
+  "233b0a28a2eaaf6096fd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Widget layouts",
+    "translation": "Bố cục tiện ích"
+  },
+  "233f8f0c4becc60ba5fe": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Source Code of This Version",
+    "translation": "Mã nguồn của phiên bản này"
+  },
+  "241c4f144e363a91eaee": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "knight",
+    "translation": "mã"
+  },
+  "2482418fee77ecbc2dcf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Source code",
+    "translation": "Mã nguồn"
+  },
+  "24992166253cec8f9001": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "ODbL Data",
+    "translation": "Dữ liệu ODbL"
+  },
+  "24b02dbe58fef218ce5c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Take a screenshot of the position: press the side button and volume up together.",
+    "translation": "Chụp ảnh màn hình vị trí: nhấn nút bên cạnh và tăng âm lượng cùng nhau."
+  },
+  "25352df419001705be32": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Think time",
+    "translation": "Thời gian phân tích"
+  },
+  "256c8d374fc4c10397a6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Loading purchase options",
+    "translation": "Đang tải tùy chọn mua hàng"
+  },
+  "25864b10dfa3882bef09": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Queen",
+    "translation": "Hậu"
+  },
+  "25acdbba03e74422a3c3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess Best Next Move reads your most recent screenshot to find the chessboard in it. Analysis runs on your device. If you request it from your Apple Watch, a cropped result is sent to your paired Watch.",
+    "translation": "Cờ vua Best Next Move đọc ảnh chụp màn hình gần đây nhất của bạn để tìm bàn cờ trong đó. Phân tích chạy trên thiết bị của bạn. Nếu bạn yêu cầu điều đó từ Apple Watch, kết quả đã cắt sẽ được gửi đến Đồng hồ đã ghép nối của bạn."
+  },
+  "261a382bd2ca0ea10bfb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Previous result",
+    "translation": "Kết quả trước đó"
+  },
+  "26336eb38bf024047a48": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Couldn't restore purchases. Please try again.",
+    "translation": "Không thể khôi phục giao dịch mua. Vui lòng thử lại."
+  },
+  "2678f09a1d196035c32a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Testing",
+    "translation": "Kiểm tra"
+  },
+  "27341b226accc0e0e4bf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Start Position",
+    "translation": "Thế cờ ban đầu"
+  },
+  "273a5d99c600ab4c0fa6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "depth %lld",
+    "translation": "độ sâu %1$lld"
+  },
+  "27a630cfeab731824158": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess Best Next Move analyzes positions with Stockfish, a free and open-source chess engine by the Stockfish developers. It runs on your %@; screenshots and positions are never uploaded.",
+    "translation": "Chess Best Next Move phân tích các vị trí bằng Stockfish, một công cụ cờ vua mã nguồn mở và miễn phí của các nhà phát triển Stockfish. Nó chạy trên %1$@ của bạn; ảnh chụp màn hình và vị trí không bao giờ được tải lên."
+  },
+  "27da7b0048ff3dc508e3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess Best Next Move is free software: you can use it, study how it works, change it and share it, changed or unchanged, under the terms of version 3 of the GNU General Public License as published by the Free Software Foundation. The app includes Stockfish, which is under the same license, so the app as a whole is distributed under it.",
+    "translation": "Chess Best Next Move là phần mềm miễn phí: bạn có thể sử dụng nó, nghiên cứu cách nó hoạt động, thay đổi và chia sẻ nó, dù đã thay đổi hay không thay đổi, theo các điều khoản của phiên bản 3 của Giấy phép Công cộng GNU do Tổ chức Phần mềm Tự do xuất bản. Ứng dụng này bao gồm Stockfish, có cùng giấy phép, do đó toàn bộ ứng dụng được phân phối theo nó."
+  },
+  "27fb6bdff5c34fc4de32": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld free remaining",
+    "translation": "Còn %1$lld lượt phân tích miễn phí"
+  },
+  "28710ad8ab38f2e871ba": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Adds the same %1$lld analyses the pack grants, without a purchase. \"%2$@\" takes them back.",
+    "translation": "Thêm %1$lld tương tự để phân tích các khoản trợ cấp gói mà không cần mua. \" %2$@ \" đưa họ trở lại."
+  },
+  "28d5401157ece996fff2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analysis failed.",
+    "translation": "Phân tích không thành công."
+  },
+  "28f856758613e727b1d0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Pro Lifetime",
+    "translation": "Pro trọn đời"
+  },
+  "2910133281bab79b32de": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analysis Timed Out",
+    "translation": "Đã hết thời gian phân tích"
+  },
+  "291cfbdc85c10d3c9545": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Clears %@",
+    "translation": "Xóa %1$@"
+  },
+  "29efc36d1d312129bec1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "30 seconds",
+    "translation": "30 giây"
+  },
+  "2a15c3f80976cb703227": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Keeps %@ as recognized",
+    "translation": "Giữ %1$@ được công nhận"
+  },
+  "2a4ec2b732f672fa9a87": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "That isn't an image",
+    "translation": "Đó không phải là một hình ảnh"
+  },
+  "2a82d963622cbe51143d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Free analyses go back to 3, the boards already paid for are forgotten, and analyses added here are taken back. Bought analyses and Pro are not touched.",
+    "translation": "Các phân tích miễn phí quay trở lại phần 3, các bảng đã được thanh toán sẽ bị lãng quên và các phân tích được thêm vào đây sẽ được lấy lại. Phân tích đã mua và Pro không được chạm vào."
+  },
+  "2b2055913ff4f2294155": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Only used to find your newest screenshot.",
+    "translation": "Chỉ được sử dụng để tìm ảnh chụp màn hình mới nhất của bạn."
+  },
+  "2b99aabc04b50c7d5355": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Suggested move: ",
+    "translation": "Di chuyển được đề xuất: "
+  },
+  "2c078b492eb43806e746": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld hours ago",
+    "translation": "%1$lld giờ trước"
+  },
+  "2c376f854a6c83925135": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Add",
+    "translation": "Thêm vào"
+  },
+  "2c4071921346a6476f99": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Edit Position",
+    "translation": "Chỉnh sửa vị trí"
+  },
+  "2c44292c1b932a8f01e0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "1 second",
+    "translation": "1 giây"
+  },
+  "2c62caca8fddb27bab57": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Preview",
+    "translation": "Xem trước"
+  },
+  "2ca92ea6fc826b79bd73": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Knight",
+    "translation": "Mã"
+  },
+  "2cc4c08985ce6edd7438": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Screenshots saved in Photos work best.",
+    "translation": "Ảnh chụp màn hình được lưu trong Ảnh hoạt động tốt nhất."
+  },
+  "2cd5885585eede5e7b87": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Allow access to your screenshots",
+    "translation": "Cho phép truy cập ảnh chụp màn hình"
+  },
+  "2d1300cd8d36a3daf3f9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$lld%2$@h ago",
+    "translation": "%1$lld %2$@ giờ trước"
+  },
+  "2dcfdb8c6e9baa6ac6c0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Find the best move in ${screenshot}",
+    "translation": "Tìm nước đi tốt nhất trong ${screenshot}"
+  },
+  "2e30b66c15a10b7113cb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Share a screenshot that shows a chessboard.",
+    "translation": "Chia sẻ ảnh chụp màn hình hiển thị bàn cờ."
+  },
+  "2e39af28e8c942e9815f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No screenshots yet",
+    "translation": "Chưa có ảnh chụp màn hình"
+  },
+  "2e3f4c9b95150ceff0f8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "pawn",
+    "translation": "tốt"
+  },
+  "2e9c90b8cc8b518ba0de": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White O-O-O",
+    "translation": "Trắng O-O-O"
+  },
+  "2ed7924c9766abc3d727": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Plain English",
+    "translation": "Mô tả bằng lời"
+  },
+  "2f1ba14a0b52a16ce1a4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Pro Yearly",
+    "translation": "Pro hằng năm"
+  },
+  "2f369c1b8ae0c0d289be": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Pro Yearly, which renews every year until you cancel it.",
+    "translation": "Pro hằng năm, được gia hạn hàng năm cho đến khi bạn hủy."
+  },
+  "2f4ce54c19a6034b7297": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Empty",
+    "translation": "Trống"
+  },
+  "2f616b622eaaef1e545b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Every analysis is unlimited, at no cost. Restore purchases is here for anything you bought on another device.",
+    "translation": "Mỗi phân tích là không giới hạn, miễn phí. Khôi phục giao dịch mua ở đây dành cho mọi thứ bạn đã mua trên thiết bị khác."
+  },
+  "2fdba261a29a0419c058": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ has more than one king.",
+    "translation": "%1$@ có nhiều hơn một vua."
+  },
+  "2ffc8adfbeb26dc9ef3d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld months",
+    "translation": "%1$lld tháng"
+  },
+  "3049b08e5c73229eb355": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Pro Lifetime, bought once. It does not renew and it does not expire.",
+    "translation": "Pro trọn đời, đã mua một lần. Nó không gia hạn và không hết hạn."
+  },
+  "3091e21e96a9aa07dd8a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Places it on %@",
+    "translation": "Đặt nó trên %1$@"
+  },
+  "30d6c00b714cdc4e5bb9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Bishop",
+    "translation": "Tượng"
+  },
+  "315a5e30427b741ec2f2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Apple Watch",
+    "translation": "Đồng hồ Apple"
+  },
+  "316ba0c132f86044c59a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Use the square the board cursor is on",
+    "translation": "Sử dụng hình vuông con trỏ bảng đang bật"
+  },
+  "31e13ba25287077eeea1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Could Not Analyze",
+    "translation": "Không thể phân tích"
+  },
+  "31fa484caf119329073e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White knight",
+    "translation": "Mã trắng"
+  },
+  "32e8183686cc90e55b3a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The iPhone did not finish in time. Open it once, then try again with a new screenshot.",
+    "translation": "IPhone đã không hoàn thành kịp thời. Hãy mở nó một lần rồi thử lại với ảnh chụp màn hình mới."
+  },
+  "33698b9ed1e411a48093": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Find Best Move",
+    "translation": "Tìm nước đi tốt nhất"
+  },
+  "339039870fce22c89b05": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "For puzzles, study, and reviewing games.",
+    "translation": "Dùng để giải thế cờ, luyện tập và xem lại ván đã chơi."
+  },
+  "3428bcc46141d84ee515": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White bishop",
+    "translation": "Tượng trắng"
+  },
+  "346b741e88e3f4d397a0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ is checkmated",
+    "translation": "%1$@ bị chiếu hết"
+  },
+  "34a6dd2a4b64246452c4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Restoring…",
+    "translation": "Đang khôi phục…"
+  },
+  "34e6bece1a4cda8858e4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Recognition wasn't sure it read the right board. Press and hold the board to compare it with your screenshot, then analyze.",
+    "translation": "Công nhận không chắc nó đọc đúng bảng. Nhấn và giữ bảng để so sánh với ảnh chụp màn hình của bạn, sau đó phân tích."
+  },
+  "3506dfd2c29dbb66a96d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Both",
+    "translation": "Cả hai"
+  },
+  "354a9df0257659c20a7e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The move on screen switches to a better one by itself, if you ask it to.",
+    "translation": "Thao tác di chuyển trên màn hình sẽ tự chuyển sang chế độ tốt hơn nếu bạn yêu cầu."
+  },
+  "372edd9bb965f3f5f81b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Open Chess Best Next Move. With automatic analysis and Full Access to Photos enabled, the app recognizes your new chess screenshot. Tap Analyze if asked. Otherwise, tap Use latest screenshot.",
+    "translation": "Mở Cờ vua Nước đi tiếp theo tốt nhất. Với tính năng phân tích tự động và bật Quyền truy cập đầy đủ vào Ảnh, ứng dụng sẽ nhận dạng ảnh chụp màn hình cờ vua mới của bạn. Nhấn vào Phân tích nếu được hỏi. Nếu không, hãy nhấn Sử dụng ảnh chụp màn hình mới nhất."
+  },
+  "3743137866cea1acab93": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "15 seconds",
+    "translation": "15 giây"
+  },
+  "379903159723d70e240b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "With the position on screen, press the top button and either volume button at the same time.",
+    "translation": "Với vị trí trên màn hình, nhấn nút trên cùng và nút âm lượng cùng lúc."
+  },
+  "384eb19d6aaf9b0e9633": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Board themes with textures may not be recognized yet.",
+    "translation": "Các chủ đề bảng có họa tiết có thể chưa được nhận dạng."
+  },
+  "38b52056774d59d7a63f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Allow access in Settings",
+    "translation": "Cho phép truy cập trong Cài đặt"
+  },
+  "38f3a0fe4819d9ddedab": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Optional: create a separate shortcut named Chess Action Button. Add Get Current App, then an If action that compares the current app’s Name with the name of your board app. Inside If, add Run Shortcut and choose Analyze my chess screenshot without the Wait action. Leave Otherwise empty. Assign Chess Action Button to the Action button. It will do nothing in other apps, rather than return to the button’s previous function.",
+    "translation": "Tùy chọn: tạo một lối tắt riêng có tên Nút Hành động Cờ vua. Thêm Tải ứng dụng hiện tại, sau đó là hành động If so sánh Tên của ứng dụng hiện tại với tên ứng dụng bảng của bạn. Bên trong Nếu, thêm Phím tắt Chạy và chọn Phân tích ảnh chụp màn hình cờ vua của tôi mà không có hành động Chờ. Để trống nếu không. Gán Nút Hành động Cờ vua cho nút Hành động. Nút này sẽ không làm gì trong các ứng dụng khác mà quay lại chức năng trước đó của nút."
+  },
+  "3ab788dc9efe79eaa771": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyze Sample Screenshot",
+    "translation": "Phân tích ảnh mẫu"
+  },
+  "3b74d45b4ec6d3cea58e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Source Code of Stockfish",
+    "translation": "Mã nguồn của Stockfish"
+  },
+  "3b92b4d34b06f5de8bad": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White castling queenside",
+    "translation": "Trắng nhập thành cánh hậu"
+  },
+  "3bb2f08055958d6f4312": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "You're offline. Connect to the internet and try again.",
+    "translation": "Bạn đang ngoại tuyến. Hãy kết nối với Internet và thử lại."
+  },
+  "3c0ce43317d218badeb0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The side to move has no legal moves.",
+    "translation": "Bên được di chuyển không có nước đi hợp pháp."
+  },
+  "3c8fc96bf1a29921c609": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Add %lld Analyses",
+    "translation": "Thêm phân tích %1$lld"
+  },
+  "3c95790657e7889c3dd3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@ to %2$@",
+    "translation": "%1$@ đến %2$@"
+  },
+  "3cb7995d982cddcd11f5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White to move",
+    "translation": "Trắng đi"
+  },
+  "3d1d4bc28319adea88c9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Check the Position",
+    "translation": "Kiểm tra thế cờ"
+  },
+  "3d2416eec10357fca8e4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "With the position on screen, press the side button and the volume up button at the same time.",
+    "translation": "Với vị trí trên màn hình, nhấn nút bên cạnh và nút tăng âm lượng cùng lúc."
+  },
+  "3d3dabafab4bba34d619": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyze latest screenshot",
+    "translation": "Phân tích ảnh chụp mới nhất"
+  },
+  "3d9b2632efac1ceb17cc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Photo access is off. Use Photos or Paste instead.",
+    "translation": "Quyền truy cập ảnh bị tắt. Thay vào đó hãy sử dụng Ảnh hoặc Dán."
+  },
+  "3df8ab587ee1c1996b05": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "rook",
+    "translation": "xe"
+  },
+  "3e17aeb07eccf536b940": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Couldn't Read This Image",
+    "translation": "Không thể đọc được hình ảnh này"
+  },
+  "3e8dcd1ff986437b7336": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The purchase didn't go through. Please try again.",
+    "translation": "Việc mua không thành công. Vui lòng thử lại."
+  },
+  "3ec6e7763f9b75742706": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Best move: %@.",
+    "translation": "Nước đi tốt nhất: %1$@."
+  },
+  "3ec8c7f6d164efab7e97": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Settings",
+    "translation": "Cài đặt"
+  },
+  "3f38eeffa9f8c5978844": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "month",
+    "translation": "tháng"
+  },
+  "3f4570ba899e77893c59": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Finding the board...",
+    "translation": "Tìm bảng..."
+  },
+  "3f5bd7395e779be85720": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyzes %@ to move instead. Re-running is free.",
+    "translation": "Phân tích %1$@ để di chuyển thay thế. Chạy lại là miễn phí."
+  },
+  "3fa20c3bb030ed094bad": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Keep Searching After the Answer",
+    "translation": "Tiếp tục tìm kiếm sau câu trả lời"
+  },
+  "3ff6f7858a0bb538090e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@ mates in %2$lld",
+    "translation": "%1$@ chiếu hết sau %2$lld nước"
+  },
+  "400b9cc6fbc041c9f3f5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Copyright (C) 2004-2026 The Stockfish developers (see the list of authors).",
+    "translation": "Bản quyền (C) 2004-2026 Các nhà phát triển Stockfish (xem danh sách tác giả)."
+  },
+  "404e8804634f813b2079": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Buy %1$lld analyses: %2$@",
+    "translation": "Mua phân tích %1$lld: %2$@"
+  },
+  "4057ebf26e77bd54e825": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Saved analysis",
+    "translation": "Phân tích đã lưu"
+  },
+  "40c1ba017a653b81f275": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ has no king.",
+    "translation": "%1$@ không có vua."
+  },
+  "41ceac55b63ca4436488": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": ", now shown.",
+    "translation": ", hiện được hiển thị."
+  },
+  "41dff48ce8c94d9b3fb4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Half a second",
+    "translation": "Nửa giây"
+  },
+  "41ffb8c66795d8e3abc0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld days",
+    "translation": "%1$lld ngày"
+  },
+  "420561b9014f1a323b88": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White castles kingside",
+    "translation": "Trắng nhập thành cánh vua"
+  },
+  "4225e39d48c0f9555aed": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Screenshot",
+    "translation": "Ảnh chụp màn hình"
+  },
+  "423b8ea192c86cc81134": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Terms of Use",
+    "translation": "Điều khoản sử dụng"
+  },
+  "428d3af832ea3e7cdb6a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Comes with Pro",
+    "translation": "Đi kèm với chuyên nghiệp"
+  },
+  "4293f639c8634ec0be30": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No legal moves: checkmate or stalemate.",
+    "translation": "Không có nước đi hợp lệ. Chiếu hết hoặc hòa do hết nước đi."
+  },
+  "42d647f647364baa0089": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Find the best move in your latest saved screenshot",
+    "translation": "Tìm nước đi tốt nhất trong ảnh chụp màn hình được lưu mới nhất của bạn"
+  },
+  "4445be496451ba32af00": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Run from Control Center",
+    "translation": "Chạy từ Trung tâm điều khiển"
+  },
+  "45926917dce5c1a0638c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Recognition is not sure which way the board faces. Check that the right color is at the bottom, and flip it if it is not.",
+    "translation": "Công nhận không biết mặt bảng hướng nào. Kiểm tra xem phía dưới có đúng màu không và lật nó nếu không."
+  },
+  "460ea97ea8d1083e044a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Pay as You Go",
+    "translation": "Trả tiền khi bạn di chuyển"
+  },
+  "463819cac0fd4e019ef6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld analyses left",
+    "translation": "Còn %1$lld lượt phân tích"
+  },
+  "46b806594b00fdf970d1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$lld analyses for %2$@. One-time purchase, not a subscription. They never expire.",
+    "translation": "%1$lld phân tích %2$@. Mua một lần, không phải đăng ký. Chúng không bao giờ hết hạn."
+  },
+  "46d04966f6850a78668b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Choose Another Image",
+    "translation": "Chọn hình ảnh khác"
+  },
+  "46ea13be918e93565ceb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No Analyses Remaining",
+    "translation": "Đã hết lượt phân tích"
+  },
+  "470e089415ad7667c4b0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Moving…",
+    "translation": "Di chuyển…"
+  },
+  "4751a140c214370167ed": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Remove Piece",
+    "translation": "Bỏ quân cờ"
+  },
+  "48162f937f1117d89bdc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "7 days free, then %@/year",
+    "translation": "Miễn phí 7 ngày, sau đó %1$@ mỗi năm"
+  },
+  "48472222ea39617f8bb3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Use Latest Screenshot",
+    "translation": "Dùng ảnh chụp mới nhất"
+  },
+  "4865cf2cfedfe285c1bd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyze any position from a screenshot: a game you are reviewing, a puzzle or a study.",
+    "translation": "Phân tích bất kỳ vị trí nào từ ảnh chụp màn hình: trò chơi bạn đang xem, câu đố hoặc nghiên cứu."
+  },
+  "49c1fc898a3e0c6e6dcf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "rook",
+    "translation": "xe"
+  },
+  "4a010dbebf56e69553ad": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Needs a look: ",
+    "translation": "Cần một cái nhìn: "
+  },
+  "4aba6710fac685f9b5ad": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Photo access is restricted on this %@. Use Photos or Paste instead.",
+    "translation": "Quyền truy cập ảnh bị hạn chế trên %1$@ này. Thay vào đó hãy sử dụng Ảnh hoặc Dán."
+  },
+  "4b114f98a06dcfff6ed6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black castling kingside",
+    "translation": "Đen nhập thành cánh vua"
+  },
+  "4b19fe9ee7488f769f31": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Unlimited analyses, one payment",
+    "translation": "Phân tích không giới hạn, thanh toán một lần"
+  },
+  "4b237c36a369bb8fa1c7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Engine error",
+    "translation": "Lỗi động cơ"
+  },
+  "4c395ddb1182a0fdf9e0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Unlimited",
+    "translation": "Không giới hạn"
+  },
+  "4c81f1da0d4cc238c00c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Importing",
+    "translation": "Nhập khẩu"
+  },
+  "4c8f627469be3980db94": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Camera access is restricted on this device.",
+    "translation": "Quyền truy cập vào máy ảnh bị hạn chế trên thiết bị này."
+  },
+  "4c9336b5f557f3856642": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Finding the board",
+    "translation": "Tìm bảng"
+  },
+  "4d78df0bd643416845a7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "queen",
+    "translation": "hậu"
+  },
+  "4dda5e24d3764d8baec6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Opens the position editor",
+    "translation": "Mở trình chỉnh sửa vị trí"
+  },
+  "4e1660e8c6f5ede2fcf3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "For a photo, face the screen straight on and avoid glare. A screenshot also works.",
+    "translation": "Để chụp ảnh, hãy nhìn thẳng vào màn hình và tránh ánh sáng chói. Một ảnh chụp màn hình cũng hoạt động."
+  },
+  "4e172ca1303d88490e5b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ positions a second",
+    "translation": "%1$@ định vị giây"
+  },
+  "4ecb6995c000437cba1a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Renews every %@. Cancel anytime.",
+    "translation": "Gia hạn mọi %1$@. Hủy bỏ bất cứ lúc nào."
+  },
+  "4ee240c5831f2084d505": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Pro Weekly, which renews every week until you cancel it.",
+    "translation": "Pro hằng tuần, được gia hạn hàng tuần cho đến khi bạn hủy."
+  },
+  "4f2bad8512fe942d4add": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "With Pro",
+    "translation": "Với chuyên nghiệp"
+  },
+  "4f56f1ce8bd4efe2ef5a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess Notation",
+    "translation": "Ký hiệu cờ vua"
+  },
+  "4f6f8d95ddfee8b27edd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld seconds",
+    "translation": "%1$lld giây"
+  },
+  "4f80b4c12caef78cd90c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ pieces",
+    "translation": "Các mảnh %1$@"
+  },
+  "4fce6c3916cd644d1250": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Can’t Castle That Way",
+    "translation": "Không thể nhập thành bên này"
+  },
+  "4feb854ed01ae2bb98ca": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ added here taken back.",
+    "translation": "%1$@ được thêm vào đây đã được lấy lại."
+  },
+  "502b7eca89962c0207bb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Play Move Animation",
+    "translation": "Chơi hoạt hình di chuyển"
+  },
+  "5047829ca0c669a496fa": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": ", edited",
+    "translation": ", đã chỉnh sửa"
+  },
+  "505d97e045fce6daef1c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Purchased Analyses",
+    "translation": "Phân tích đã mua"
+  },
+  "505fef72a1d85e5da5ae": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No free analyses left",
+    "translation": "Không còn phân tích miễn phí nào"
+  },
+  "50b88b7d24cd26ff36b2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Could Not Reach iPhone",
+    "translation": "Không kết nối được với iPhone"
+  },
+  "50cb2104f5e6ab9a119b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stopped",
+    "translation": "Đã dừng"
+  },
+  "510a9b8e04417f86183d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Updated after more thinking: ",
+    "translation": "Cập nhật sau khi suy nghĩ thêm: "
+  },
+  "52a8cad2e968eab8877f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Side to move",
+    "translation": "Bên đến lượt"
+  },
+  "52ab2dd9749c1a504fde": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Runs on your %@: works offline, screenshots are never uploaded",
+    "translation": "Chạy trên %1$@ của bạn: hoạt động ngoại tuyến, ảnh chụp màn hình không bao giờ được tải lên"
+  },
+  "52cf195b4cfbd0ddd891": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Best Move",
+    "translation": "Nước đi tốt nhất"
+  },
+  "534e6486895ac02d1ea8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Clear History?",
+    "translation": "Xóa lịch sử?"
+  },
+  "549342cc819bac01d613": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyze every new screenshot and position, with no limit",
+    "translation": "Phân tích mọi ảnh chụp màn hình và vị trí mới, không giới hạn"
+  },
+  "54d6025515e5c164d8f9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The king or rook is not on its starting square",
+    "translation": "Vua hoặc xe không ở ô xuất phát"
+  },
+  "54e3721c08f302df291e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Payment is charged to your Apple Account when you confirm. The subscription renews automatically at the same price %@ unless you cancel at least 24 hours before the current period ends. Manage or cancel in Settings > Apple Account > Subscriptions.",
+    "translation": "Khoản thanh toán sẽ được tính vào Tài khoản Apple của bạn khi bạn xác nhận. Đăng ký tự động gia hạn với cùng mức giá %1$@ trừ khi bạn hủy ít nhất 24 giờ trước khi giai đoạn hiện tại kết thúc. Quản lý hoặc hủy trong Cài đặt > Tài khoản Apple > Đăng ký."
+  },
+  "5500cc5a7d89d26c4065": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "History",
+    "translation": "Lịch sử"
+  },
+  "554a70b65bb954910299": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "This board style is unfamiliar, so pieces on it are easier to misread. Check the pieces against your screenshot.",
+    "translation": "Kiểu bảng này không quen thuộc nên các phần trên đó dễ đọc sai hơn. Kiểm tra các phần đối với ảnh chụp màn hình của bạn."
+  },
+  "559f04965e6bef90840c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black bishop",
+    "translation": "Tượng đen"
+  },
+  "55d9ec5fec759f5a9368": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Your weekly subscription is still active",
+    "translation": "Đăng ký hàng tuần của bạn vẫn hoạt động"
+  },
+  "562b8b71ca2436b81f58": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White castles queenside",
+    "translation": "Trắng nhập thành cánh hậu"
+  },
+  "565a2f0bd4c04f44d895": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "assumed: you are at the bottom",
+    "translation": "giả định: bạn đang ở phía dưới"
+  },
+  "5682dfc843181d3f26e7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Originally: %@",
+    "translation": "Ban đầu: %1$@"
+  },
+  "56d8a4ea9b81b17b3bac": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Allow camera access in Settings to take a photo of a chessboard.",
+    "translation": "Cho phép truy cập vào máy ảnh trong Cài đặt để chụp ảnh bàn cờ."
+  },
+  "57a7324faf715c561929": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Some squares need a look. Check the position in Chess Best Next Move.",
+    "translation": "Một số hình vuông cần xem xét. Kiểm tra vị trí trong Cờ vua Nước đi tiếp theo tốt nhất."
+  },
+  "57b1a1b6aad0a13ead0f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black castling queenside",
+    "translation": "Đen nhập thành cánh hậu"
+  },
+  "586abfc611fa3491df9a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White rook",
+    "translation": "Xe trắng"
+  },
+  "58988684c09444e71889": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Find the best move with ${applicationName}",
+    "translation": "Tìm nước đi tốt nhất với ${applicationName}"
+  },
+  "5a0c146da5f59124de16": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Find the best move in ${applicationName}",
+    "translation": "Tìm nước đi tốt nhất trong ${applicationName}"
+  },
+  "5a4c52ac958c621c955a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "every %@",
+    "translation": "mọi %1$@"
+  },
+  "5a5d27a76be0e32a14a6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Pro, weekly",
+    "translation": "Pro hằng tuần"
+  },
+  "5ad93a37f8f83d6f82b4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Turns the board around.",
+    "translation": "Xoay bảng xung quanh."
+  },
+  "5ad9754cdbae5479abf0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Fix the Position",
+    "translation": "Sửa thế cờ"
+  },
+  "5b4d0c120adf8cbd2262": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The Change in the Published Source",
+    "translation": "Sự thay đổi trong nguồn xuất bản"
+  },
+  "5ba4fbbe84be617cc251": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "iPhone Setup Needed",
+    "translation": "Cần thiết lập trên iPhone"
+  },
+  "5bacd811417f205a5ef3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Authors",
+    "translation": "tác giả"
+  },
+  "5c17d3346a2d1b8f6a4f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black castles kingside",
+    "translation": "Đen nhập thành cánh vua"
+  },
+  "5c22ba1cd41609c671e7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Recognition is not sure who is to move. Check the side to move.",
+    "translation": "Công nhận chưa chắc ai sẽ chuyển. Kiểm tra bên để di chuyển."
+  },
+  "5c25a56fd8ec010216eb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Swaps which side is at the bottom",
+    "translation": "Hoán đổi bên nào ở dưới cùng"
+  },
+  "5c5275547801b67b8388": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Showing the Better Move",
+    "translation": "Hiển thị bước đi tốt hơn"
+  },
+  "5c5fc224db6811288bcc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "week",
+    "translation": "tuần"
+  },
+  "5d483a2a98693c68626a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "exd8=Q#",
+    "translation": "exd8=Q#"
+  },
+  "5d95c8891f389e1e9b9d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "a b c d e f g h  1.0 (1)",
+    "translation": "a b c d e f g h  1.0 (1)"
+  },
+  "5dac7363d8fb6f3b41c8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Puts that move in the badge. Nothing is spent.",
+    "translation": "Đặt nước đi đó vào huy hiệu. Không có gì được chi tiêu."
+  },
+  "5db0039e2699c1162539": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Works on every device signed in to your Apple Account",
+    "translation": "Hoạt động trên mọi thiết bị đã đăng nhập vào Tài khoản Apple của bạn"
+  },
+  "5de73f04e367b67a3d2a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Thinking",
+    "translation": "Đang phân tích"
+  },
+  "5e07f1f30c77cc99d02d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Move Format",
+    "translation": "Cách hiển thị nước đi"
+  },
+  "5f61dfeb93aed5c52cdc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyze Latest",
+    "translation": "Phân tích ảnh"
+  },
+  "5fea4386604ca48e0509": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White",
+    "translation": "Trắng"
+  },
+  "600a3470ba1043cc7509": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Equal",
+    "translation": "Bình đẳng"
+  },
+  "603910b7d36bd24f1184": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "1 second ago",
+    "translation": "1 giây trước"
+  },
+  "61221d47069dfa1d32d2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Recognition Isn't Available",
+    "translation": "Sự công nhận không có sẵn"
+  },
+  "614fe6a4430ad2779c22": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White pawn",
+    "translation": "Tốt trắng"
+  },
+  "617e648e76d276ab4ee5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Move the board cursor up",
+    "translation": "Di chuyển con trỏ bảng lên"
+  },
+  "619c93441f7bdaa8ffc1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The iPhone did not finish in time. Open Chess Best Next Move on iPhone once, then try again.",
+    "translation": "IPhone đã không hoàn thành kịp thời. Mở Chess Best Next Move trên iPhone một lần rồi thử lại."
+  },
+  "6264d5b9f1930a60a77a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The complete source code of this version is published, as the license requires, with a tag for each App Store version.",
+    "translation": "Mã nguồn hoàn chỉnh của phiên bản này được xuất bản, theo yêu cầu của giấy phép, kèm theo thẻ cho mỗi phiên bản App Store."
+  },
+  "62fb472abbc1909f12b4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Take a screenshot of the position: press the top button and a volume button together.",
+    "translation": "Chụp ảnh màn hình vị trí: nhấn nút trên cùng và nút âm lượng cùng nhau."
+  },
+  "635a9c9198b90d714703": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "This copy of the app is missing its piece recognition model, so boards can't be read from images.",
+    "translation": "Bản sao của ứng dụng này thiếu mô hình nhận dạng mảnh nên không thể đọc bảng từ hình ảnh."
+  },
+  "639a29e00d919a30bee6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Confirming...",
+    "translation": "Đang xác nhận..."
+  },
+  "639b396d22536ae16edd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Camera Access Needed",
+    "translation": "Cần có quyền truy cập vào máy ảnh"
+  },
+  "63a6ac2b728cf771a5d2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "1 Square Needs a Look",
+    "translation": "1 hình vuông cần nhìn"
+  },
+  "63d75508d071e117828f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "king",
+    "translation": "vua"
+  },
+  "63e2d541f4386c18b94e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Delete",
+    "translation": "Xóa"
+  },
+  "640e656d6c901c2a0a28": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stockfish Authors",
+    "translation": "Tác giả Stockfish"
+  },
+  "6411e8805c708baa1173": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No Chessboard Found",
+    "translation": "Không tìm thấy bàn cờ"
+  },
+  "64e585029e8501952659": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Taken 12 seconds ago",
+    "translation": "Chụp 12 giây trước"
+  },
+  "64fae4bca4b889b23fa0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black king",
+    "translation": "Vua đen"
+  },
+  "652801d62697912e4623": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analysis not run.",
+    "translation": "Phân tích không chạy."
+  },
+  "6583067c2a2a4c9e23f9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Engine line",
+    "translation": "Biến của bộ máy"
+  },
+  "65cf1e2cba02164e695a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Your iPhone could not finish the analysis. Try again.",
+    "translation": "IPhone của bạn không thể hoàn thành quá trình phân tích. Hãy thử lại."
+  },
+  "65cfb7d46f6e0bd0a6e5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "In the Shortcuts app, create a shortcut named “Analyze my chess screenshot”. Add “Take Screenshot” as its first action.",
+    "translation": "Trong ứng dụng Phím tắt, hãy tạo một phím tắt có tên “Phân tích ảnh chụp màn hình cờ vua của tôi”. Thêm “Chụp ảnh màn hình” làm hành động đầu tiên."
+  },
+  "663db260526dac9b16f8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Check the Position on iPhone",
+    "translation": "Kiểm tra thế cờ trên iPhone"
+  },
+  "6733e7cb1f741b9c0bf5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "On",
+    "translation": "TRÊN"
+  },
+  "6741733797aebfeadf42": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "a %@",
+    "translation": "một %1$@"
+  },
+  "67a58bcd5a7fc2ad3fce": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Quick answer",
+    "translation": "Trả lời nhanh"
+  },
+  "67b5dc887ad7225fd214": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": ", low confidence",
+    "translation": ", độ tin cậy thấp"
+  },
+  "67d23f0c63ef05b20d50": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Your board is ready.",
+    "translation": "Bảng của bạn đã sẵn sàng."
+  },
+  "69355cb5e586d4168a6e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Opens the start screen to choose a screenshot.",
+    "translation": "Mở màn hình bắt đầu để chọn ảnh chụp màn hình."
+  },
+  "6960c25d76fb1facea60": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "New chess screenshots are recognized automatically. Tap Analyze if asked.",
+    "translation": "Ảnh chụp màn hình cờ vua mới được nhận dạng tự động. Nhấn vào Phân tích nếu được hỏi."
+  },
+  "696d240e9b497feee049": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "iPhone Is Busy",
+    "translation": "iPhone đang bận"
+  },
+  "69c15e9d2e3542c71551": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Turn off %@",
+    "translation": "Tắt %1$@"
+  },
+  "6a420a97ee8fd68325b5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Unlimited analyses, at every think time.",
+    "translation": "Phân tích không giới hạn, vào mọi thời điểm suy nghĩ."
+  },
+  "6a72c6479458520c732f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Neural network",
+    "translation": "Mạng lưới thần kinh"
+  },
+  "6a982379d19f4d2434a8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The think time is not valid.",
+    "translation": "Thời gian suy nghĩ không hợp lệ."
+  },
+  "6ad65af4d4cbbcb58e13": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Tap a square to check or correct the piece read there.",
+    "translation": "Nhấn vào một hình vuông để kiểm tra hoặc sửa đoạn được đọc ở đó."
+  },
+  "6afb6c18b32902446c59": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Loading the engine.",
+    "translation": "Đang tải động cơ."
+  },
+  "6b09c080f2efb0998c85": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Taken ",
+    "translation": "Lấy "
+  },
+  "6b2121a9ddff472f7193": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Completed analyses appear here. Reopen a saved result without using another analysis.",
+    "translation": "Các phân tích đã hoàn thành sẽ xuất hiện ở đây. Mở lại kết quả đã lưu mà không sử dụng phân tích khác."
+  },
+  "6b38e2d9c0ac9816c3a6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Apple's subscription settings didn't open. Manage your subscription in the Settings app, under your Apple Account.",
+    "translation": "Cài đặt đăng ký của Apple không mở. Quản lý đăng ký của bạn trong ứng dụng Cài đặt, trong Tài khoản Apple của bạn."
+  },
+  "6b8d405809f08a4d0804": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "About %@ a week. The change starts at your next renewal.",
+    "translation": "Khoảng %1$@ một tuần. Sự thay đổi bắt đầu vào lần gia hạn tiếp theo của bạn."
+  },
+  "6b9bb782c7a8ee36dbc7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Marked squares were hard to read. Something may cover them in your screenshot, such as a banner, an arrow or a menu.",
+    "translation": "Các ô vuông được đánh dấu rất khó đọc. Nội dung nào đó có thể che chúng trong ảnh chụp màn hình của bạn, chẳng hạn như biểu ngữ, mũi tên hoặc menu."
+  },
+  "6c4a73a8a4a0f439163d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The file may be damaged, too small, or in a format this app can't open.",
+    "translation": "Tệp có thể bị hỏng, quá nhỏ hoặc ở định dạng mà ứng dụng này không thể mở được."
+  },
+  "6c4efb32ce0c9f51af9a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Switch Side to Move",
+    "translation": "Đổi bên đến lượt"
+  },
+  "6cb943ee731f603b7374": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analysis",
+    "translation": "Phân tích"
+  },
+  "6cd9a061e2169392df33": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@ takes %2$@ on %3$@",
+    "translation": "%1$@ bắt %2$@ ở %3$@"
+  },
+  "6e2d8e266a94c5aae8ed": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Tap a square, then a piece. Or tap a piece, then squares.",
+    "translation": "Nhấn vào một hình vuông, sau đó nhấn vào một mảnh. Hoặc chạm vào một mảnh, sau đó hình vuông."
+  },
+  "6f831fc7738454a4966d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White king",
+    "translation": "Vua trắng"
+  },
+  "70038ea50f35c80af88c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "See Pro",
+    "translation": "Xem chuyên nghiệp"
+  },
+  "7026d5c8337f4a14f308": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "top",
+    "translation": "đứng đầu"
+  },
+  "7073440d12be404f77e1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White castling kingside",
+    "translation": "Trắng nhập thành cánh vua"
+  },
+  "70ac200f3e7ab4da02eb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "A longer search that keeps running after the answer, up to 2 minutes.",
+    "translation": "Một tìm kiếm dài hơn tiếp tục chạy sau câu trả lời, tối đa 2 phút."
+  },
+  "70fc9c034ee26e003b77": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Mark as Correct",
+    "translation": "Đánh dấu là đúng"
+  },
+  "7126cbfe690ae7fcd3bc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Automatically Analyze New Screenshots",
+    "translation": "Tự phân tích ảnh chụp mới"
+  },
+  "7162071d3eaa15c0019c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@, check",
+    "translation": "%1$@, chiếu"
+  },
+  "7213480c268ebe0bbbb5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Shows the board full screen and plays the move. Tap again to return.",
+    "translation": "Hiển thị toàn màn hình bảng và chơi nước đi. Nhấn lại để quay lại."
+  },
+  "727e45b78149119cd649": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Tap Find Best Move in Siri Suggestions to open Photos, then select a screenshot to analyze. This opens a saved image; it does not take a new screenshot. To capture the board on screen, create the shortcut below.",
+    "translation": "Nhấn vào Tìm hành động tốt nhất trong Đề xuất của Siri để mở Ảnh, sau đó chọn ảnh chụp màn hình để phân tích. Thao tác này sẽ mở hình ảnh đã lưu; nó không chụp ảnh màn hình mới. Để chụp bảng trên màn hình, hãy tạo phím tắt bên dưới."
+  },
+  "728262d94deea2888725": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess engine",
+    "translation": "Động cơ cờ vua"
+  },
+  "737a2cbd406241db1b05": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Flip",
+    "translation": "Xoay"
+  },
+  "73ad9327a36656ffcf9d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No analyses remaining. Open Chess Best Next Move on iPhone for Pro or more analyses.",
+    "translation": "Không có phân tích còn lại. Mở Chess Best Next Move trên iPhone để có bản phân tích Pro hoặc nhiều hơn."
+  },
+  "73b1e853726b33712d03": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No best move.",
+    "translation": "Không có động thái tốt nhất."
+  },
+  "73d4318d453d91b4f39c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "With the position on screen, take a screenshot.",
+    "translation": "Với vị trí trên màn hình, hãy chụp ảnh màn hình."
+  },
+  "74607185f921c4306728": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "depth —",
+    "translation": "độ sâu -"
+  },
+  "752ad3721c9ca8121ac3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ has no legal moves. The game is drawn.",
+    "translation": "%1$@ không có nước đi hợp lệ. Ván cờ hòa."
+  },
+  "75a96793c8e3929b3f6b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Version",
+    "translation": "Phiên bản"
+  },
+  "75d8d2a5dfa765faf1bc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess Best Next Move is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.",
+    "translation": "Cờ vua Best Next Move được phân phối với hy vọng rằng nó sẽ hữu ích, nhưng KHÔNG CÓ BẤT KỲ ĐẢM BẢO NÀO; thậm chí không có sự bảo đảm ngụ ý về KHẢ NĂNG BÁN hoặc SỰ PHÙ HỢP CHO MỘT MỤC ĐÍCH CỤ THỂ. Xem Giấy phép Công cộng GNU để biết thêm chi tiết."
+  },
+  "760c54035e53d1958f63": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The person who approves purchases for your Apple Account needs to confirm it. Your board is analyzed as soon as it's approved.",
+    "translation": "Người phê duyệt giao dịch mua hàng cho Tài khoản Apple của bạn cần xác nhận việc mua hàng đó. Bảng của bạn được phân tích ngay sau khi được phê duyệt."
+  },
+  "7673853074fe3a3b7be0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No free analyses left, and %@.",
+    "translation": "Không còn phân tích miễn phí nào và %1$@."
+  },
+  "767c675b007435223c55": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "billing period",
+    "translation": "kỳ thanh toán"
+  },
+  "77120fc6b5f4f2db783b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyze latest screenshot",
+    "translation": "Phân tích ảnh chụp mới nhất"
+  },
+  "7767a063ae62bb4146f2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Move the board cursor right",
+    "translation": "Di chuyển con trỏ bảng sang phải"
+  },
+  "77cdda461ea3e09357a8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Open Chess Best Next Move on iPhone and allow full Photos access to read new screenshots.",
+    "translation": "Mở Chess Best Next Move trên iPhone và cho phép truy cập toàn bộ Ảnh để đọc ảnh chụp màn hình mới."
+  },
+  "78356393817438eac772": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Free analyses back to %1$lld of %2$lld.",
+    "translation": "Phân tích miễn phí về %1$lld của %2$lld."
+  },
+  "792280911fffbd80f19b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "1 hour ago",
+    "translation": "1 giờ trước"
+  },
+  "793d04740f95955874b6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Tap to return to the result.",
+    "translation": "Nhấn để quay lại kết quả."
+  },
+  "798e5b9d329da41834be": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Only for the Control Center path: add Wait (3 seconds) before Take Screenshot. Do not add this delay for Siri, the Action button, or Back Tap. If you use both paths, duplicate the shortcut, name the copy Chess Screenshot Control, and add Wait only to that copy. A Wait action runs every time its shortcut runs.",
+    "translation": "Riêng với đường dẫn Control Center: thêm Chờ (3 giây) trước khi Chụp ảnh màn hình. Không thêm độ trễ này cho Siri, nút Hành động hoặc Chạm lại. Nếu bạn sử dụng cả hai đường dẫn, hãy sao chép phím tắt, đặt tên cho bản sao Kiểm soát ảnh chụp màn hình Cờ vua và thêm Chỉ chờ vào bản sao đó. Hành động Chờ sẽ chạy mỗi khi phím tắt của nó chạy."
+  },
+  "7ad510ef25a7364907bc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess Notation",
+    "translation": "Ký hiệu cờ vua"
+  },
+  "7bae0c65e93e04699b70": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Dismiss",
+    "translation": "Miễn nhiệm"
+  },
+  "7bb2fec23dc9d1f62cdf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "With this off, a notice offers the move instead, so the move on screen does not change while you are reading it.",
+    "translation": "Khi tắt tính năng này, thay vào đó, một thông báo sẽ đưa ra nước đi, do đó nước đi trên màn hình không thay đổi khi bạn đang đọc nó."
+  },
+  "7bcf08061753c2eb3eb1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Board appearance",
+    "translation": "Giao diện bàn cờ"
+  },
+  "7bf1ebd7a8ee3c118454": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Their likely move: %@.",
+    "translation": "Động thái có thể xảy ra của họ: %1$@."
+  },
+  "7c7ad931cc4fa0d3c303": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "An analysis is spent on a position you have not analyzed before. Re-running the same board, at any think time, is free.",
+    "translation": "Một phân tích được dành cho một vị trí mà bạn chưa từng phân tích trước đây. Việc chạy lại cùng một bảng vào bất kỳ lúc nào đều miễn phí."
+  },
+  "7c877a90aa52826e9497": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Open Chess Best Next Move and import the screenshot from Photos.",
+    "translation": "Mở Cờ vua hay nhất Tiếp theo và nhập ảnh chụp màn hình từ Ảnh."
+  },
+  "7c8bceb6d0d55aad7cfc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@ is ahead by %2$@ pawns",
+    "translation": "%1$@ dẫn trước bởi những con tốt %2$@"
+  },
+  "7cbf387c84cfcbdfe369": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess Best Next Move isn't ready. Open the app, then run the shortcut again.",
+    "translation": "Cờ vua Best Next Move chưa sẵn sàng. Mở ứng dụng, sau đó chạy lại phím tắt."
+  },
+  "7d67ddb8ae65f954b980": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "1 analysis",
+    "translation": "1 phân tích"
+  },
+  "7e4d22971b5986575357": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Waiting for approval",
+    "translation": "Đang chờ phê duyệt"
+  },
+  "7e78fe1b484430d6c26d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Uses one analysis or Pro access. Reanalysis may be free.",
+    "translation": "Sử dụng một phân tích hoặc quyền truy cập Pro. Phân tích lại có thể miễn phí."
+  },
+  "7eb6f52a9496dc0e0366": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Check the pieces, then analyze.",
+    "translation": "Kiểm tra các mảnh, sau đó phân tích."
+  },
+  "7faa7019894d7b773f99": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White O-O",
+    "translation": "Trắng O-O"
+  },
+  "8043a6e43f92709522c0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Saved analysis. No analysis used.",
+    "translation": "Đã lưu phân tích. Không có phân tích được sử dụng."
+  },
+  "80b9afb974b45fe0a9eb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "This removes saved positions and results from this device. It does not restore spent analyses.",
+    "translation": "Thao tác này sẽ xóa các vị trí và kết quả đã lưu khỏi thiết bị này. Nó không khôi phục các phân tích đã sử dụng."
+  },
+  "81298ba6b748cae97c27": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@ is in check but it's %2$@'s move.",
+    "translation": "%1$@ bị chiếu nhưng đến lượt %2$@."
+  },
+  "8153c63fc00b1a27b9ba": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Both",
+    "translation": "Cả hai"
+  },
+  "8194473d181df1f094b1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Nothing in your screenshot says who is to move: no highlighted last move and no clock. Check the side to move.",
+    "translation": "Không có gì trong ảnh chụp màn hình của bạn cho biết ai sẽ di chuyển: không có nước đi cuối cùng được đánh dấu và không có đồng hồ. Kiểm tra bên để di chuyển."
+  },
+  "81f73575043a79927118": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stop Move Animation",
+    "translation": "Dừng di chuyển hoạt hình"
+  },
+  "820c3bc2222a7d0281d3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Clear board",
+    "translation": "Dọn bàn cờ"
+  },
+  "8232b373b9abe3c061d7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Opens Chess Best Next Move to analyze it",
+    "translation": "Mở nước cờ tiếp theo tốt nhất để phân tích nó"
+  },
+  "82bae0ce69dffb1e093b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld weeks",
+    "translation": "%1$lld tuần"
+  },
+  "82cc3d6d984025195684": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No free analyses",
+    "translation": "Không có phân tích miễn phí"
+  },
+  "83145e8acb57c967964b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Finds the best move in a screenshot of a chess position. Pass a screenshot, or choose one from Photos when Chess Best Next Move opens.",
+    "translation": "Tìm nước đi tốt nhất trong ảnh chụp màn hình của một thế cờ. Chuyển ảnh chụp màn hình hoặc chọn ảnh chụp màn hình từ Ảnh khi Nước đi tiếp theo tốt nhất của Cờ vua mở ra."
+  },
+  "831ac2523dd1535cb351": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Looks Right",
+    "translation": "Có vẻ đúng"
+  },
+  "832bd01668310a53e09a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Screenshot",
+    "translation": "Ảnh chụp màn hình"
+  },
+  "83c681f5761337efd935": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Choose a saved screenshot",
+    "translation": "Chọn ảnh chụp màn hình đã lưu"
+  },
+  "83ff7f715e5a2efd38ed": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@; and so on",
+    "translation": "%1$@; vân vân"
+  },
+  "8447d13b35a04b52c36b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "day",
+    "translation": "ngày"
+  },
+  "849bf0c228477a5d7a2d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stockfish's neural network (nn-1a298aa575a0.nnue) is trained on data provided by the Leela Chess Zero project, which is made available under the Open Database License (ODbL).",
+    "translation": "Mạng thần kinh của Stockfish (nn-1a298aa575a0.nnue) được đào tạo dựa trên dữ liệu do dự án Leela Chess Zero cung cấp, được cung cấp theo Giấy phép Cơ sở dữ liệu Mở (ODbL)."
+  },
+  "85345deb4e1e542d4adf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ has more than 8 pawns.",
+    "translation": "%1$@ có hơn 8 con tốt."
+  },
+  "856d2112cbf0b108cbfc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Opens in Safari.",
+    "translation": "Mở trong Safari."
+  },
+  "857137f093e0e14ab880": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Lifetime Is Unlocked",
+    "translation": "Đã mở khóa trọn đời"
+  },
+  "859059436ba9e962f747": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Better Move Found",
+    "translation": "Đã tìm thấy chuyển động tốt hơn"
+  },
+  "85a656cee46268df0615": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "On an iPad with a Home button, press the top button and the Home button at the same time.",
+    "translation": "Trên iPad có nút Home, nhấn nút trên cùng và nút Home cùng lúc."
+  },
+  "866adb7843d564c0c460": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$lld%2$@min ago",
+    "translation": "%1$lld %2$@ phút trước"
+  },
+  "86a5c013902bd91b7872": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "A screenshot of a chess position. Leave empty to choose from Photos.",
+    "translation": "Ảnh chụp màn hình của một thế cờ. Để trống để chọn từ Ảnh."
+  },
+  "86ac161fa2e72255a7a1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No best move yet.",
+    "translation": "Chưa có động thái tốt nhất nào."
+  },
+  "8717b07025278440cf7a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Put the board cursor away",
+    "translation": "Đặt con trỏ bảng đi"
+  },
+  "875163eff219232bd981": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Reset",
+    "translation": "Cài lại"
+  },
+  "87572165e9fa7107f0e0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Steps",
+    "translation": "bước"
+  },
+  "87cbb7f2c7804a8fe49d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Part of the board is outside your screenshot, so pieces on the marked edge squares may be missing.",
+    "translation": "Một phần của bảng nằm ngoài ảnh chụp màn hình của bạn, vì vậy các phần trên các ô vuông cạnh được đánh dấu có thể bị thiếu."
+  },
+  "886987f7f3ec81942e11": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Open Settings > Accessibility > Touch > Back Tap. Choose Double Tap or Triple Tap, scroll to Shortcuts, and select Analyze my chess screenshot without the Wait action.",
+    "translation": "Mở Cài đặt > Trợ năng > Chạm > Nhấn Quay lại. Chọn Nhấn đúp hoặc Nhấn ba lần, cuộn đến Phím tắt và chọn Phân tích ảnh chụp màn hình cờ vua của tôi mà không có hành động Chờ."
+  },
+  "88f3d6668540f57e4b24": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "king",
+    "translation": "vua"
+  },
+  "89940af61c6f09a6b6e1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Knight takes f7, check",
+    "translation": "Mã bắt quân ở f7, chiếu"
+  },
+  "89b6c21f76fb8bbca1ab": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stalemate. There are no legal moves.",
+    "translation": "Hòa do hết nước đi. Không có nước đi hợp lệ."
+  },
+  "89c41428fcdb4ebdce7a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stealth Mode",
+    "translation": "Nước đi tự nhiên"
+  },
+  "8a6d71a3398988ca9a87": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ is in check from more than two pieces.",
+    "translation": "%1$@ được kiểm tra từ hơn hai phần."
+  },
+  "8adab263a1ae1c73e880": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess Best Next Move couldn't analyze this position.",
+    "translation": "Cờ vua Best Next Move không thể phân tích được vị trí này."
+  },
+  "8b6207c3be40244768b9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyzes again without it. Re-running is free.",
+    "translation": "Phân tích lại mà không có nó. Chạy lại là miễn phí."
+  },
+  "8c0e600246bb7d2aab96": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Help",
+    "translation": "Giúp đỡ"
+  },
+  "8c19d5b9fa1fb7b28925": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Neural Network",
+    "translation": "Mạng lưới thần kinh"
+  },
+  "8ca1cab617c915346c6a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Plain English",
+    "translation": "Mô tả bằng lời"
+  },
+  "8d9709a97c374dc375f8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "knight",
+    "translation": "mã"
+  },
+  "8e0abfe5ed0c8fd09e95": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Restore Purchases",
+    "translation": "Khôi phục giao dịch"
+  },
+  "8e2798d03ff659459b2c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ forgotten.",
+    "translation": "%1$@ bị lãng quên."
+  },
+  "8e8981c6ef9af745a2f9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Open Settings > Action Button. Swipe to Shortcut, tap Choose a Shortcut, and select Analyze my chess screenshot without the Wait action.",
+    "translation": "Mở Cài đặt > Nút hành động. Vuốt đến Phím tắt, chạm vào Chọn phím tắt và chọn Phân tích ảnh chụp màn hình cờ vua của tôi mà không có hành động Chờ."
+  },
+  "8ed29140af7c8240ec11": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Unlock your device and allow any requested permissions. When Siri runs the shortcut, it takes the screenshot, saves it to Recents, and opens Chess Best Next Move to analyze it.",
+    "translation": "Mở khóa thiết bị của bạn và cho phép mọi quyền được yêu cầu. Khi Siri chạy phím tắt, nó sẽ chụp ảnh màn hình, lưu vào Gần đây và mở Chess Best Next Move để phân tích."
+  },
+  "8eed1aaf22da724a1929": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "This position needs confirmation. Open the screenshot in Chess Best Next Move on iPhone.",
+    "translation": "Vị trí này cần được xác nhận. Mở ảnh chụp màn hình trong Chess Best Next Move trên iPhone."
+  },
+  "8f95380e7baa068f365e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No chessboard found in that image. This didn't use a free analysis.",
+    "translation": "Không tìm thấy bàn cờ trong hình ảnh đó. Điều này không sử dụng phân tích miễn phí."
+  },
+  "8ff8022759c2586908b5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Close",
+    "translation": "Đóng"
+  },
+  "903a4800c31fe1193ae8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Open Shortcuts",
+    "translation": "Mở phím tắt"
+  },
+  "907fe985378fbd6c5fb6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess Best Next Move couldn't read that image. Pass a screenshot to the shortcut.",
+    "translation": "Cờ vua Best Next Move không thể đọc được hình ảnh đó. Chuyển ảnh chụp màn hình tới phím tắt."
+  },
+  "909fae6f5b46b2f3ac41": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Check",
+    "translation": "Chiếu"
+  },
+  "912113e1b96740a5a48d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Standard Board",
+    "translation": "Bàn cờ tiêu chuẩn"
+  },
+  "91abea317998f7502dd8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "depth not reported yet",
+    "translation": "độ sâu chưa được báo cáo"
+  },
+  "91d804d27d00db4c17e1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Assumes castling is still allowed.",
+    "translation": "Giả định vẫn còn quyền nhập thành."
+  },
+  "928e1d60f399462a63b1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Run with Back Tap",
+    "translation": "Chạy bằng cách nhấn quay lại"
+  },
+  "92aa806b22330a936028": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black queen",
+    "translation": "Hậu đen"
+  },
+  "92ba91841f0db6444af8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%.1f of %@",
+    "translation": "%1$.1f của %2$@"
+  },
+  "934c1900fec600cad798": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Tap a square to fix it. You can analyze once the problems below are fixed.",
+    "translation": "Nhấn vào một hình vuông để sửa nó. Bạn có thể phân tích khi các vấn đề dưới đây được khắc phục."
+  },
+  "939f6f75e17a4853b8fd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "If Siri offers ChatGPT instead, try saying “Siri, run the shortcut Analyze my chess screenshot”. If it still does not run your shortcut, use one of the controls above. If Siri asks for a screenshot, check that you are running your saved shortcut and that both image inputs use the Screenshot variable from Take Screenshot.",
+    "translation": "Thay vào đó, nếu Siri cung cấp ChatGPT, hãy thử nói “Siri, chạy phím tắt Phân tích ảnh chụp màn hình cờ vua của tôi”. Nếu nó vẫn không chạy phím tắt của bạn, hãy sử dụng một trong các điều khiển ở trên. Nếu Siri yêu cầu chụp ảnh màn hình, hãy kiểm tra xem bạn có đang chạy phím tắt đã lưu không và cả hai đầu vào hình ảnh đều sử dụng biến Ảnh chụp màn hình từ Chụp ảnh màn hình."
+  },
+  "9421050e59edfc2bcb8b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Best value, about %@ a week",
+    "translation": "Giá trị tốt nhất, khoảng %1$@ một tuần"
+  },
+  "9459d472b0c5506eaad0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Unlimited Best Moves",
+    "translation": "Di chuyển tốt nhất không giới hạn"
+  },
+  "947c52f09359a8f7cc17": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Could not reach the iPhone app. Check the connection and open Chess Best Next Move on iPhone once.",
+    "translation": "Không thể truy cập ứng dụng iPhone. Kiểm tra kết nối và mở Chess Best Next Move trên iPhone một lần."
+  },
+  "954a58172de86aba72f8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The chess engine did not start.",
+    "translation": "Động cơ cờ vua không khởi động."
+  },
+  "95528a8cde698638c712": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The board is small in your screenshot, about %lld pixels a square, which makes the pieces hard to read. A screenshot with the board larger reads better.",
+    "translation": "Bảng này nhỏ trong ảnh chụp màn hình của bạn, khoảng %1$lld pixel một hình vuông, khiến các phần khó đọc. Ảnh chụp màn hình với bảng lớn hơn sẽ đọc tốt hơn."
+  },
+  "95e9363ed7686175f07d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The chess engine could not start.",
+    "translation": "Động cơ cờ vua không thể khởi động."
+  },
+  "961c3ad0961e5ad2dc8a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Invalid position: ",
+    "translation": "Vị trí không hợp lệ: "
+  },
+  "96f42601047b145aabba": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Double tap to see the purchase options.",
+    "translation": "Nhấn đúp để xem các tùy chọn mua hàng."
+  },
+  "9743cc7d960f588c0f7c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Your board",
+    "translation": "Bảng của bạn"
+  },
+  "978946309bfc24b9cfca": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Purchases restored.",
+    "translation": "Các giao dịch mua đã được khôi phục."
+  },
+  "97be1605c9ca6064e0ff": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Best reply",
+    "translation": "Câu trả lời hay nhất"
+  },
+  "97ef46163e9a6bf4be42": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Open Settings",
+    "translation": "Mở cài đặt"
+  },
+  "981598a7f7276138c432": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "After 7 days, your Apple Account is charged %@ per year unless you cancel at least 24 hours before the trial ends. Manage or cancel in Settings > Apple Account > Subscriptions.",
+    "translation": "Sau 7 ngày, Tài khoản Apple của bạn sẽ bị tính phí %1$@ mỗi năm trừ khi bạn hủy ít nhất 24 giờ trước khi thời gian dùng thử kết thúc. Quản lý hoặc hủy trong Cài đặt > Tài khoản Apple > Đăng ký."
+  },
+  "981b6537d90062639b33": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "More thinking found a better move. The quick result is still shown. Pro unlocks the improvement.",
+    "translation": "Suy nghĩ nhiều hơn tìm thấy một động thái tốt hơn. Kết quả nhanh chóng vẫn được hiển thị. Pro mở khóa sự cải tiến."
+  },
+  "98b4e785361ece333132": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Create the shortcut",
+    "translation": "Tạo lối tắt"
+  },
+  "98ccfd32dfc9ef54626b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Get the best move from ${applicationName}",
+    "translation": "Tận dụng nước đi tốt nhất từ ${applicationName}"
+  },
+  "9a55ff7a921ff515efb7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Free Analyses",
+    "translation": "Phân tích miễn phí"
+  },
+  "9b1a3c68e73fd4b17192": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The analysis is still running in Chess Best Next Move.",
+    "translation": "Phân tích vẫn đang chạy trong Nước đi tiếp theo tốt nhất của Cờ vua."
+  },
+  "9b362ab8b1ca3fc9f8f6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@ from %2$@",
+    "translation": "%1$@ từ %2$@"
+  },
+  "9b3e6a5792164172a913": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$lld of %2$lld free analyses left",
+    "translation": "Còn %1$lld lượt phân tích miễn phí trên %2$lld"
+  },
+  "9b416ce17873386e99b5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "About",
+    "translation": "Về"
+  },
+  "9c2646b2ed7985ee9ab9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Continue: %@ once",
+    "translation": "Tiếp tục: %1$@ một lần"
+  },
+  "9c3374e8eb4fa79c5ea4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Engine",
+    "translation": "Động cơ"
+  },
+  "9c55c0d8512760820bf3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Longer think times find deeper moves. Re-running a board with another think time is free.",
+    "translation": "Thời gian suy nghĩ lâu hơn sẽ tìm thấy những động thái sâu sắc hơn. Chạy lại một bảng với thời gian suy nghĩ khác là miễn phí."
+  },
+  "9c5a8dbbc95fc9d576af": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Training Data and License",
+    "translation": "Dữ liệu và giấy phép đào tạo"
+  },
+  "9c8d8f9368b064f05143": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Discard changes?",
+    "translation": "Hủy thay đổi?"
+  },
+  "9c96ee7b8891330a88ee": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Waiting for purchase approval. The analysis starts when it is approved.",
+    "translation": "Đang chờ phê duyệt mua hàng. Việc phân tích bắt đầu khi nó được phê duyệt."
+  },
+  "9d70cda159108bfc4849": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black pawn",
+    "translation": "Tốt đen"
+  },
+  "9da24b77ca0b41632bf2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Their move is a guess from the engine's own line. This answer holds only if they play it.",
+    "translation": "Động thái của họ là sự phỏng đoán từ chính dòng động cơ. Câu trả lời này chỉ đúng nếu họ chơi nó."
+  },
+  "9da44f04484df27ce333": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@, none left",
+    "translation": "%1$@, không còn gì"
+  },
+  "9dbc0788f34f50fa78a7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Something in your screenshot covers the marked squares, such as a banner, a card or a menu.",
+    "translation": "Nội dung nào đó trong ảnh chụp màn hình của bạn che phủ các ô vuông được đánh dấu, chẳng hạn như biểu ngữ, thẻ hoặc menu."
+  },
+  "9e1ebd87b738808636de": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The app reads the board and finds the best move.",
+    "translation": "Ứng dụng đọc bảng và tìm ra nước đi tốt nhất."
+  },
+  "9e780715634c3939a922": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Think Longer: %@",
+    "translation": "Phân tích lâu hơn: %1$@"
+  },
+  "9eeb44a68fb0da0bdb2a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Switch to yearly: %@/year",
+    "translation": "Chuyển sang hàng năm: %1$@ /năm"
+  },
+  "9efe4741cc7a1bb0a6ba": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Troubleshooting",
+    "translation": "Khắc phục sự cố"
+  },
+  "9f3de5998533211e1319": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "15 analyses that never expire",
+    "translation": "15 phân tích không bao giờ hết hạn"
+  },
+  "a094f3ba8e223226d6ed": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Their likely move",
+    "translation": "Khả năng họ di chuyển"
+  },
+  "a0c61be8e2b0c85387bc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Edit position",
+    "translation": "Chỉnh sửa vị trí"
+  },
+  "a105ea1685297b8088e3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyze on Open",
+    "translation": "Phân tích khi mở"
+  },
+  "a15ecb28c2864404d4cf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The chess engine stopped unexpectedly.",
+    "translation": "Động cơ cờ vua dừng lại đột ngột."
+  },
+  "a17dbcf65dc84988ad01": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Discard",
+    "translation": "Loại bỏ"
+  },
+  "a1b515dfdaa69b9bb5cd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Your subscriptions opened in the App Store.",
+    "translation": "Đăng ký của bạn đã mở trong App Store."
+  },
+  "a265db5838f08c669aa4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Opens the saved result without starting a new search.",
+    "translation": "Mở kết quả đã lưu mà không bắt đầu tìm kiếm mới."
+  },
+  "a2960b9ff94d3fe45185": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Free",
+    "translation": "Miễn phí"
+  },
+  "a2c2ba0d198cc83e3a6e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": ", if they play ",
+    "translation": ", nếu họ chơi "
+  },
+  "a2c3126b61c8afd29a5b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Choose from Photos",
+    "translation": "Chọn từ Ảnh"
+  },
+  "a39dbad0ea5e98a95cf9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Think longer: 10 s",
+    "translation": "Suy nghĩ lâu hơn: 10 giây"
+  },
+  "a3eba77f151a7836f040": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Try Again",
+    "translation": "Thử lại"
+  },
+  "a5b36aede10d2667dc0f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "King",
+    "translation": "Vua"
+  },
+  "a665846ee616ee6cfe46": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Two arrows. Their likely move first: %1$@. Then your best reply, which holds only if they play it: %2$@.",
+    "translation": "Hai mũi tên. Có khả năng họ sẽ di chuyển đầu tiên: %1$@. Sau đó, câu trả lời hay nhất của bạn chỉ có giá trị nếu họ chơi nó: %2$@."
+  },
+  "a66fdafdb4af4ecad163": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "When you open the Watch app, analyze your latest iPhone screenshot. New positions use one analysis or Pro access. Saved results are reused without another analysis.",
+    "translation": "Khi bạn mở ứng dụng Đồng hồ, hãy phân tích ảnh chụp màn hình iPhone mới nhất của bạn. Các vị trí mới sử dụng một phân tích hoặc quyền truy cập Pro. Kết quả đã lưu được sử dụng lại mà không cần phân tích khác."
+  },
+  "a72331674cc7698afc46": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Edited",
+    "translation": "Đã chỉnh sửa"
+  },
+  "a73e187a0f797cb5423b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Search moves or positions",
+    "translation": "Tìm kiếm di chuyển hoặc vị trí"
+  },
+  "a745d75f624a87d78e2a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Longest Search",
+    "translation": "Tìm kiếm dài nhất"
+  },
+  "a7eaadbcd22646ad6ffd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Keychain %1$@ failed with status %2$d (%3$@)",
+    "translation": "Chuỗi khóa %1$@ không thành công với trạng thái %2$d ( %3$@ )"
+  },
+  "a837f5e7924d9ca39ea4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "When you open the app, look for a new chess screenshot and analyze it automatically. Requires Full Access to Photos. Individual analyses are used only after you tap Analyze.",
+    "translation": "Khi bạn mở ứng dụng, hãy tìm ảnh chụp màn hình cờ vua mới và tự động phân tích nó. Yêu cầu quyền truy cập đầy đủ vào ảnh. Các phân tích riêng lẻ chỉ được sử dụng sau khi bạn nhấn vào Phân tích."
+  },
+  "a8c250f71ea2c6a16434": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Nothing changed: the stored analyses could not be read.",
+    "translation": "Không có gì thay đổi: không thể đọc được các phân tích được lưu trữ."
+  },
+  "a971baf40a9f840f561d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Shows fewer moves",
+    "translation": "Hiển thị ít bước di chuyển hơn"
+  },
+  "a9e1e0f5322889310fe7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Open screenshot analysis on your Watch.",
+    "translation": "Mở phân tích ảnh chụp màn hình trên Đồng hồ của bạn."
+  },
+  "aa8e4d22a630fafd9a7a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Checkmate",
+    "translation": "Chiếu hết"
+  },
+  "aaead9d7cd525402b68c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Classic Green",
+    "translation": "Màu xanh cổ điển"
+  },
+  "ab3500ca75a622bd6216": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$lld%2$@days ago",
+    "translation": "%1$lld %2$@ ngày trước"
+  },
+  "ab3a9011928e21529d82": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Pro, lifetime",
+    "translation": "Pro trọn đời"
+  },
+  "ab3e0b7ab147a4fb75be": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "That was your last free analysis.",
+    "translation": "Đó là phân tích miễn phí cuối cùng của bạn."
+  },
+  "ab78367e1fadefd53594": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@, %2$@ per %3$@. %4$@",
+    "translation": "%1$@, %2$@ trên mỗi %3$@. %4$@"
+  },
+  "ab9d92769c80eccdad01": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "How to Take a Screenshot",
+    "translation": "Cách chụp ảnh màn hình"
+  },
+  "ac188e469c563badc4b2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Not evaluated yet",
+    "translation": "Chưa được đánh giá"
+  },
+  "ac9f60d2888961121261": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stockfish Neural Network",
+    "translation": "Mạng lưới thần kinh Stockfish"
+  },
+  "acc13c5ed87a9cbdc06b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Evaluation",
+    "translation": "Đánh giá thế cờ"
+  },
+  "acd23dcc21df7ecd69c7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Licenses",
+    "translation": "Giấy phép"
+  },
+  "ace1520e0d39b009e597": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Use the name reported by Get Current App, which may differ from the App Store title. To check it, temporarily add Show Result with the current app’s Name after Get Current App, then run it with the Action button while your board app is visible. Remove Show Result after checking. Test the finished shortcut with your board app visible and again in another app. Running it from the shortcut editor checks Shortcuts instead of your board app.",
+    "translation": "Sử dụng tên do Get Current App báo cáo, tên này có thể khác với tên App Store. Để kiểm tra, hãy tạm thời thêm Hiển thị kết quả với Tên của ứng dụng hiện tại sau Tải ứng dụng hiện tại, sau đó chạy nó bằng nút Hành động trong khi ứng dụng bảng của bạn hiển thị. Xóa Hiển thị kết quả sau khi kiểm tra. Kiểm tra phím tắt đã hoàn thành với ứng dụng bảng của bạn hiển thị và lặp lại trong một ứng dụng khác. Chạy nó từ trình chỉnh sửa phím tắt sẽ kiểm tra Phím tắt thay vì ứng dụng bảng của bạn."
+  },
+  "ad0dca3d3ce2fa7ddfe0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld days ago",
+    "translation": "%1$lld ngày trước"
+  },
+  "ad3c3e9b53e744260661": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Tap to start or stop the repeating move animation.",
+    "translation": "Nhấn để bắt đầu hoặc dừng hoạt ảnh di chuyển lặp lại."
+  },
+  "adc598f9e585613296c1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "year",
+    "translation": "năm"
+  },
+  "adde2435cdd5eb6a0773": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Privacy Policy",
+    "translation": "Chính sách bảo mật"
+  },
+  "ae2b728f8e8445ab95ee": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Rook",
+    "translation": "Xe"
+  },
+  "ae500eff6c2e9a03b7ad": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Take Photo",
+    "translation": "Chụp ảnh"
+  },
+  "aec9c15441247fed8fd6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The iPhone app is busy. Leave Chess Best Next Move on iPhone, then try again.",
+    "translation": "Ứng dụng iPhone đang bận. Để Chess Best Next Move trên iPhone rồi thử lại."
+  },
+  "af0a2f11226d747cbacf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "This didn't use a free analysis.",
+    "translation": "Điều này không sử dụng phân tích miễn phí."
+  },
+  "af972a5193874f4370ab": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Without Pro the longer search still runs, stops at %@, and says when it finds a better move. What you choose here is saved for when you get Pro.",
+    "translation": "Nếu không có Pro, tìm kiếm dài hơn vẫn chạy, dừng ở %1$@ và cho biết khi tìm thấy nước đi tốt hơn. Những gì bạn chọn ở đây sẽ được lưu khi bạn lên bản Pro."
+  },
+  "afa06d6753ccb6cfea3c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Opens purchase options",
+    "translation": "Mở tùy chọn mua hàng"
+  },
+  "b00af019473cdb95c123": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The move repeats. Tap to return to the result.",
+    "translation": "Động tác lặp lại. Nhấn để quay lại kết quả."
+  },
+  "b0195811fc38ee9f929e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Changes in this app",
+    "translation": "Những thay đổi trong ứng dụng này"
+  },
+  "b0336f0645d90184847a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Castles kingside",
+    "translation": "Nhập thành cánh vua"
+  },
+  "b155a28ac6f029fb6e7c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No Screenshot Found",
+    "translation": "Không tìm thấy ảnh chụp"
+  },
+  "b166d382e19c6badd884": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Keep the chess position on screen, then quickly tap the back of your iPhone two or three times, matching your setting. You do not need to open Control Center or add a three-second wait.",
+    "translation": "Giữ vị trí cờ vua trên màn hình, sau đó chạm nhanh vào mặt sau iPhone của bạn hai hoặc ba lần, phù hợp với cài đặt của bạn. Bạn không cần phải mở Trung tâm điều khiển hoặc chờ thêm ba giây."
+  },
+  "b1673e38ed8243d7ed5b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@, plus %2$@",
+    "translation": "%1$@, cộng với %2$@"
+  },
+  "b1cabfbc0168a110e6bb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld years",
+    "translation": "%1$lld năm"
+  },
+  "b2882b47d84f37eb1630": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Set Up the Position by Hand",
+    "translation": "Thiết lập vị trí bằng tay"
+  },
+  "b2c6ef07f853d793100a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Arms it: then every square you tap gets it",
+    "translation": "Trang bị nó: sau đó mỗi ô vuông bạn chạm vào sẽ nhận được nó"
+  },
+  "b32b286a1187f3b038dc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@, %2$lld of %3$lld left",
+    "translation": "%1$@, %2$lld của %3$lld còn lại"
+  },
+  "b3fc6b71331f9bb46562": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Undo",
+    "translation": "Hoàn tác"
+  },
+  "b471e33644a8abfc7a9f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No legal moves: it's checkmate.",
+    "translation": "Không có nước đi hợp lệ. Chiếu hết."
+  },
+  "b4864aef5a4d974950ae": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "New screenshot",
+    "translation": "Ảnh chụp màn hình mới"
+  },
+  "b4ceb317eeb8d6bc3df5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Pro, yearly",
+    "translation": "Pro hằng năm"
+  },
+  "b5f6556910a08b38ac41": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stopped when the app went to the background. Run it again for the full think time.",
+    "translation": "Đã dừng khi ứng dụng chuyển sang chạy nền. Chạy lại nó trong thời gian suy nghĩ đầy đủ."
+  },
+  "b61106566308373f8ec3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "None yet",
+    "translation": "Chưa có"
+  },
+  "b62594f5b58d9b8afc6b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$lld of %2$lld free analyses left, plus %3$@.",
+    "translation": "Còn lại %1$lld trong số các phân tích miễn phí %2$lld, cộng với %3$@."
+  },
+  "b656924b03dc5f4fa78d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Back Tap lets you run a shortcut by quickly tapping the back of your iPhone with your finger two or three times. It is a gesture on the back of the phone, not a button on the screen.",
+    "translation": "Back Tap cho phép bạn chạy phím tắt bằng cách dùng ngón tay chạm nhanh vào mặt sau iPhone hai hoặc ba lần. Đó là một cử chỉ ở mặt sau của điện thoại, không phải một nút bấm trên màn hình."
+  },
+  "b6723e8e7153f782f191": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@ takes %2$@ on %3$@ and moves to %4$@, en passant",
+    "translation": "%1$@ bắt %2$@ ở %3$@ và đến %4$@, bắt tốt qua đường"
+  },
+  "b6c66c4869cf001e6066": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Shows the whole line",
+    "translation": "Hiển thị toàn bộ dòng"
+  },
+  "b7b5eb5f9e51152440f8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "You can still set up the position by hand and analyze it.",
+    "translation": "Bạn vẫn có thể thiết lập vị trí bằng tay và phân tích nó."
+  },
+  "b7b93905479d667c7621": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The analysis was canceled.",
+    "translation": "Việc phân tích đã bị hủy bỏ."
+  },
+  "b843d9ce8392dd9b65d0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Start Free Trial",
+    "translation": "Bắt đầu dùng thử miễn phí"
+  },
+  "b8c7d4197ddc1b726a76": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "each %@",
+    "translation": "mỗi %1$@"
+  },
+  "b97bdedcb6d5fded120f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Show Better Move",
+    "translation": "Hiển thị chuyển động tốt hơn"
+  },
+  "b994f52449076e53aedb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld seconds ago",
+    "translation": "%1$lld giây trước"
+  },
+  "b9b3ebb2a6abcc2b3c03": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "bottom",
+    "translation": "đáy"
+  },
+  "ba54df2eb5218e3a5d48": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "bishop",
+    "translation": "tượng"
+  },
+  "ba5f35e98c8af991665b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Couldn't open your latest screenshot. Try Photos instead.",
+    "translation": "Không thể mở ảnh chụp màn hình mới nhất của bạn. Thay vào đó hãy thử Ảnh."
+  },
+  "ba9524a075f7823ae3e2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "New chess screenshot found. Tap Analyze to continue. Individual analyses are used only after you tap.",
+    "translation": "Đã tìm thấy ảnh chụp màn hình cờ vua mới. Nhấn vào Phân tích để tiếp tục. Các phân tích riêng lẻ chỉ được sử dụng sau khi bạn nhấn."
+  },
+  "bc12bdfca63cb6bf4358": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Try Again",
+    "translation": "Thử lại"
+  },
+  "bc33f7c195058e337012": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Yearly",
+    "translation": "Hàng năm"
+  },
+  "bc74d52136e61330dc17": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld minutes ago",
+    "translation": "%1$lld phút trước"
+  },
+  "bc92a4b71fdf2bd27d58": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Tap squares to place %@",
+    "translation": "Nhấn vào các ô vuông để đặt %1$@"
+  },
+  "bcb2b478013fbe0de671": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Flip board",
+    "translation": "Xoay bàn cờ"
+  },
+  "bd27d75311ebe85fa349": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "On an iPhone with a Home button, press the side button and the Home button at the same time.",
+    "translation": "Trên iPhone có nút Home, nhấn nút sườn và nút Home cùng lúc."
+  },
+  "bd33623895d3718a6086": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Come back here.",
+    "translation": "Hãy quay lại đây."
+  },
+  "bd399341b1ccd0cf5342": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "15 Analyses",
+    "translation": "15 phân tích"
+  },
+  "bddf56c6be7dbafbbacd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Add “Find Best Move” from Chess Best Next Move. Tap its Screenshot input, choose Select Variable, and select the output of Take Screenshot. It should read “Find the best move in Screenshot”, with Screenshot shown as a variable token with the screenshot icon, like the input in Save to Photo Album. A pale Screenshot placeholder is not a connected image. Do not type the word Screenshot or leave the input set to Ask Each Time. The app receives this image directly, without looking it up in Photos.",
+    "translation": "Thêm “Tìm nước đi tốt nhất” từ Nước đi tiếp theo tốt nhất của cờ vua. Nhấn vào đầu vào Ảnh chụp màn hình của nó, chọn Chọn Biến và chọn đầu ra của Chụp ảnh màn hình. Nó sẽ có nội dung “Tìm nước đi tốt nhất trong Ảnh chụp màn hình”, với Ảnh chụp màn hình được hiển thị dưới dạng mã thông báo có thể thay đổi với biểu tượng ảnh chụp màn hình, giống như đầu vào trong Lưu vào Album ảnh. Phần giữ chỗ Ảnh chụp màn hình nhạt không phải là hình ảnh được kết nối. Không gõ từ Ảnh chụp màn hình hoặc để nguyên đầu vào là Hỏi mỗi lần. Ứng dụng sẽ nhận được hình ảnh này trực tiếp mà không cần tra cứu trong Ảnh."
+  },
+  "bdeb37d13704a9213f4b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The pawn on %@ can't stand on the back rank.",
+    "translation": "Con tốt trên %1$@ không thể đứng ở hàng sau."
+  },
+  "bed787f84e05bb36228a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Choose a screenshot from Photos.",
+    "translation": "Chọn ảnh chụp màn hình từ Ảnh."
+  },
+  "bf24a220f2beab4eca7a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Best move so far: ",
+    "translation": "Động thái tốt nhất cho đến nay: "
+  },
+  "bf4cf391452ff391634f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Lifetime",
+    "translation": "Trọn đời"
+  },
+  "bf57ac94f3c721537f33": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The payment went through, but the analyses couldn't be added yet. They are added the next time you open the app.",
+    "translation": "Khoản thanh toán đã được thực hiện nhưng chưa thể thêm phân tích. Chúng sẽ được thêm vào lần tiếp theo bạn mở ứng dụng."
+  },
+  "bf62c09c51d76ad963fd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Typefaces",
+    "translation": "Kiểu chữ"
+  },
+  "bf73ec2ed0246c725147": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The whole board must be visible.",
+    "translation": "Toàn bộ bảng phải được nhìn thấy."
+  },
+  "c0b21a1b11bdff761d7c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Default Think Time",
+    "translation": "Thời gian phân tích mặc định"
+  },
+  "c11bdc89be60d8487b51": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No previous purchases found.",
+    "translation": "Không tìm thấy giao dịch mua trước đó."
+  },
+  "c15d40f71f35d8603532": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@, %2$lld left",
+    "translation": "%1$@, %2$lld còn lại"
+  },
+  "c1ae1274933d7443b024": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "These controls are in TestFlight builds and never in an App Store build. They grant analyses, never Pro: Pro comes from a purchase, which costs nothing in the TestFlight sandbox.",
+    "translation": "Các điều khiển này có trong bản dựng TestFlight và không bao giờ có trong bản dựng App Store. Họ đưa ra các phân tích, không bao giờ Pro: Pro đến từ việc mua hàng, không mất phí gì trong hộp cát TestFlight."
+  },
+  "c1ce37fd19571d60c7ae": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyzing on iPhone…",
+    "translation": "Phân tích trên iPhone…"
+  },
+  "c35f12c4a2f33312cb50": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Your yearly subscription is still active",
+    "translation": "Đăng ký hàng năm của bạn vẫn hoạt động"
+  },
+  "c387cfce614b01daab24": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Open Chess Best Next Move to see the best move.",
+    "translation": "Mở Cờ vua Tốt nhất Tiếp theo để xem nước đi tốt nhất."
+  },
+  "c3f254b58f195e20f9cf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Reset to recognized",
+    "translation": "Đặt lại để được công nhận"
+  },
+  "c44dab0aea47b3f177f4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Fix the problems listed above first",
+    "translation": "Trước tiên hãy khắc phục các sự cố được liệt kê ở trên"
+  },
+  "c4a56e0ea8b74af1ded0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Line",
+    "translation": "Biến"
+  },
+  "c4d55f91f28b25ac8503": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Knight to f6",
+    "translation": "Mã đến f6"
+  },
+  "c54996e63716961c3bec": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@, checkmate",
+    "translation": "%1$@, chiếu hết"
+  },
+  "c56cbd29da31e662ae11": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "pawn",
+    "translation": "tốt"
+  },
+  "c5b2aa0e828e1a3a9b90": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Restoring...",
+    "translation": "Đang khôi phục..."
+  },
+  "c5f4a36f673c34fdd619": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Take a screenshot of the position: press the side button and the Home button together.",
+    "translation": "Chụp ảnh màn hình vị trí: nhấn nút bên cạnh và nút Home cùng nhau."
+  },
+  "c629d3d12e6b7cfec1ca": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Check Position",
+    "translation": "Kiểm tra thế cờ"
+  },
+  "c692561f04f48391ef19": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Run Again: %@",
+    "translation": "Chạy lại: %1$@"
+  },
+  "c70520fbb95d0976c4d6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Couldn't open this screenshot. Try again, or use Choose from Photos on the start screen.",
+    "translation": "Không thể mở ảnh chụp màn hình này. Hãy thử lại hoặc sử dụng Chọn từ Ảnh trên màn hình bắt đầu."
+  },
+  "c71a21cd5495c30c8238": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Turns the board around and analyzes again.",
+    "translation": "Xoay bảng lại và phân tích lại."
+  },
+  "c74f209188178832127e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "1%@day ago",
+    "translation": "1 %1$@ ngày trước"
+  },
+  "c7f01441a336513ef483": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The chess engine's neural network is missing from the app.",
+    "translation": "Mạng lưới thần kinh của động cơ cờ vua bị thiếu trong ứng dụng."
+  },
+  "c9659dffbae58ec49868": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "One-Step Shortcut",
+    "translation": "Phím tắt một bước"
+  },
+  "c99df402a1f78bf033f0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Compare with Your Screenshot",
+    "translation": "So sánh với ảnh chụp màn hình của bạn"
+  },
+  "ca45c5be79c65d1ec084": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess Engine",
+    "translation": "Động cơ cờ vua"
+  },
+  "caf47f6242e3eab33378": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stalemate",
+    "translation": "Hòa do hết nước đi"
+  },
+  "cb24b0c9a7102d9d8235": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Open Chess Best Next Move and analyze your latest saved screenshot.",
+    "translation": "Mở Cờ vua Best Next Move và phân tích ảnh chụp màn hình đã lưu mới nhất của bạn."
+  },
+  "cb818ec90b391252d98c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess Best Next Move, Copyright (C) 2026 Motomatic LLC",
+    "translation": "Cờ vua Nước đi tiếp theo hay nhất, Bản quyền (C) 2026 Motomatic LLC"
+  },
+  "cbf240dce89ba6223c75": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Switches the side to move",
+    "translation": "Đổi bên để di chuyển"
+  },
+  "cc62bddd9cda7794eec7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Plan",
+    "translation": "Kế hoạch"
+  },
+  "cc6f7fcffaef3f0767af": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ are kept, and you can spend them if Pro ends.",
+    "translation": "%1$@ được giữ lại và bạn có thể sử dụng chúng nếu Pro kết thúc."
+  },
+  "ce0e23b6ec1c52d32846": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No screenshot was found in your iPhone photo library. Take a screenshot, then tap Analyze again.",
+    "translation": "Không tìm thấy ảnh chụp màn hình nào trong thư viện ảnh iPhone của bạn. Chụp ảnh màn hình, sau đó nhấn lại vào Phân tích."
+  },
+  "ce9976b2455cdbbf1b4b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "One-time payment. No renewal.",
+    "translation": "Thanh toán một lần. Không đổi mới."
+  },
+  "cf05f14d49f7c223d607": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Best move: ",
+    "translation": "Di chuyển tốt nhất: "
+  },
+  "cf0998b5f5f4c68ffcbc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Take a new screenshot on iPhone first.",
+    "translation": "Trước tiên hãy chụp ảnh màn hình mới trên iPhone."
+  },
+  "cf119788804288753a44": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": ", not sure",
+    "translation": ", không chắc chắn"
+  },
+  "cf217128eb5b3fdf6b2b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Their move",
+    "translation": "Động thái của họ"
+  },
+  "cf2ab26f35bbea370d30": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Allow Full Access in Settings",
+    "translation": "Cho phép truy cập đầy đủ trong Cài đặt"
+  },
+  "cf56d85cb6c1a8735408": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black to move",
+    "translation": "Đen đi"
+  },
+  "d025bf04c27d7b110648": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Start Position",
+    "translation": "Thế cờ ban đầu"
+  },
+  "d0527405a038825ab3d4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "History could not be read. The saved file has been kept. Clear History to start again.",
+    "translation": "Lịch sử không thể đọc được. Tệp đã lưu đã được lưu giữ. Xóa lịch sử để bắt đầu lại."
+  },
+  "d0d22f8f53d1d85313d4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Compare with Your Photo",
+    "translation": "So sánh với ảnh của bạn"
+  },
+  "d0df18c25448324ffe56": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Continue: %1$@ / %2$@",
+    "translation": "Tiếp tục: %1$@ / %2$@"
+  },
+  "d0e62292494c3da51c8f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "1 minute ago",
+    "translation": "1 phút trước"
+  },
+  "d0f811b988ccf3b52309": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Choose your screenshot",
+    "translation": "Chọn ảnh chụp màn hình của bạn"
+  },
+  "d1128ff2e1ec462d48b3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Take a screenshot, save it, and find the best move from Control Center, the Action button, or Back Tap.",
+    "translation": "Chụp ảnh màn hình, lưu ảnh và tìm cách di chuyển tốt nhất từ ​​Trung tâm điều khiển, nút Hành động hoặc Chạm lại."
+  },
+  "d13aeb1fa75cf36814fa": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Add “Save to Photo Album”. Choose Recents as the album. For its input, select the Screenshot variable produced by Take Screenshot. This saves a copy to Photos; Take Screenshot alone does not save one.",
+    "translation": "Thêm “Lưu vào Album Ảnh”. Chọn Gần đây làm album. Đối với đầu vào của nó, hãy chọn biến Ảnh chụp màn hình do Chụp ảnh màn hình tạo ra. Thao tác này sẽ lưu một bản sao vào Ảnh; Chỉ chụp ảnh màn hình không lưu được ảnh nào."
+  },
+  "d2455cac5dfb201414c6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ to move",
+    "translation": "%1$@ đi"
+  },
+  "d257928b89a64e912a3f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "New screenshot, taken %1$@. %2$@ is at the %3$@ of the screen.",
+    "translation": "Ảnh chụp màn hình mới, chụp %1$@. %2$@ nằm ở %3$@ của màn hình."
+  },
+  "d28afeceb111a6cc7991": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Two arrows so far. Their likely move first: %1$@. Then your best reply, which holds only if they play it: %2$@.",
+    "translation": "Hai mũi tên cho đến nay. Có khả năng họ sẽ di chuyển đầu tiên: %1$@. Sau đó, câu trả lời hay nhất của bạn chỉ có giá trị nếu họ chơi nó: %2$@."
+  },
+  "d2e2694f422e616d2610": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "You've used your first %lld analyses.",
+    "translation": "Bạn đã sử dụng phân tích %1$lld đầu tiên của mình."
+  },
+  "d2f53d1981ac1460b08d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Think",
+    "translation": "Thời gian"
+  },
+  "d30b0c23d181ee222997": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld Squares Need a Look",
+    "translation": "Hình vuông %1$lld cần xem xét"
+  },
+  "d34b6a5e25fa6c4b8960": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Unlimited analyses, billed weekly",
+    "translation": "Phân tích không giới hạn, thanh toán hàng tuần"
+  },
+  "d3707a2a2e1e511e4383": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Only in your board app",
+    "translation": "Chỉ trong ứng dụng bảng của bạn"
+  },
+  "d391207f3e96047bbecb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Fix %@",
+    "translation": "Sửa %1$@"
+  },
+  "d3edc7c6b17e60085c36": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ has more queens, rooks, bishops or knights than its missing pawns could have promoted to.",
+    "translation": "%1$@ có nhiều quân hậu, quân xe, quân tượng hoặc quân mã hơn những con tốt bị thiếu của nó có thể thăng cấp."
+  },
+  "d4c951990a067fb4f21f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "1 minute",
+    "translation": "1 phút"
+  },
+  "d5b98d1dcbc95b2b0002": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ is checkmated.",
+    "translation": "%1$@ bị chiếu hết."
+  },
+  "d5d2bc1e507978500d7c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "One payment. Not a subscription.",
+    "translation": "Một khoản thanh toán. Không phải là đăng ký."
+  },
+  "d5f6095a4985398a57ad": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Your last 500 positions and results are saved only on this device. Original screenshots are not saved. Deleting history does not restore spent analyses.",
+    "translation": "500 vị trí và kết quả cuối cùng của bạn chỉ được lưu trên thiết bị này. Ảnh chụp màn hình gốc không được lưu. Xóa lịch sử không khôi phục các phân tích đã sử dụng."
+  },
+  "d6083f8052ed2dac745a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Set Up the One-Step Shortcut",
+    "translation": "Thiết lập phím tắt một bước"
+  },
+  "d63489f6889b742e26b7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The Action button is a physical button on the left side of supported iPhones, above the volume buttons. It replaces the Ring/Silent switch and can run a shortcut when you press and hold it. If your iPhone has a Ring/Silent switch instead, use Back Tap or another option.",
+    "translation": "Nút Hành động là nút vật lý ở bên trái của iPhone được hỗ trợ, phía trên nút âm lượng. Nó thay thế công tắc Chuông/Im lặng và có thể chạy phím tắt khi bạn nhấn và giữ nó. Thay vào đó, nếu iPhone của bạn có nút chuyển Chuông/Im lặng, hãy sử dụng Chạm lại hoặc tùy chọn khác."
+  },
+  "d6495a57c7ebe72c0c1a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stop",
+    "translation": "Dừng lại"
+  },
+  "d677602289a626246a1a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "By default, the board and pieces match each screenshot. Without a screenshot, they use the Classic Green style. Choose Classic Green or Standard Board to always use that style instead.",
+    "translation": "Theo mặc định, bảng và quân cờ khớp với từng ảnh chụp màn hình. Không có ảnh chụp màn hình, họ sử dụng phong cách Xanh cổ điển. Chọn Classic Green hoặc Standard Board để luôn sử dụng kiểu đó thay thế."
+  },
+  "d67eeb70cb36cb44cda7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Latest screenshot",
+    "translation": "Ảnh chụp màn hình mới nhất"
+  },
+  "d70ac59e47e56c1addd2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Tap a marked square to fix it, or analyze as recognized.",
+    "translation": "Nhấn vào một hình vuông được đánh dấu để sửa nó hoặc phân tích khi được nhận dạng."
+  },
+  "d79e3c4d75439386aede": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Screenshots",
+    "translation": "Ảnh chụp màn hình"
+  },
+  "d7e69d5fde2ffff73c27": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "This board has colored squares that do not add up to a move, so the last move could not be read. Check the side to move.",
+    "translation": "Bảng này có các ô vuông màu không cộng lại với một nước đi, vì vậy nước đi cuối cùng không thể đọc được. Kiểm tra bên để di chuyển."
+  },
+  "d811ee014378dcf0784b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Take a chess screenshot, then open this app. Analysis starts automatically with unlimited access; otherwise, tap Analyze when asked.",
+    "translation": "Chụp ảnh màn hình cờ vua, sau đó mở ứng dụng này. Phân tích bắt đầu tự động với quyền truy cập không giới hạn; nếu không, hãy nhấn Phân tích khi được hỏi."
+  },
+  "d85037b742734e1a64a0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Checkmate",
+    "translation": "Chiếu hết"
+  },
+  "d8922d6556481e6ec2fc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Couldn't load purchase options.",
+    "translation": "Không thể tải các tùy chọn mua hàng."
+  },
+  "d8e9380a825ed6c4f8cf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Home and Lock Screen widgets",
+    "translation": "Tiện ích Màn hình chính và Màn hình khóa"
+  },
+  "d9a43d005864ec0190ce": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stalemate",
+    "translation": "Hòa do hết nước đi"
+  },
+  "db1660a24ce7dafda93f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyze",
+    "translation": "Phân tích"
+  },
+  "db4c999b99830a8e3a37": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ has more than 16 pieces.",
+    "translation": "%1$@ có hơn 16 mảnh."
+  },
+  "dba6a7d0fda4eb0f03bd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black rook",
+    "translation": "Xe đen"
+  },
+  "dbd7ee39720af424a22e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Swipe up or down to change the piece. Double tap to select it for the palette.",
+    "translation": "Vuốt lên hoặc xuống để thay đổi phần. Nhấn đúp để chọn nó cho bảng màu."
+  },
+  "dd60aea6c2d9fafd5354": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stockfish — ",
+    "translation": "Cá kho — "
+  },
+  "ddc680fb1fcd987d2970": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The engine keeps searching the same board after the first move appears.",
+    "translation": "Công cụ tiếp tục tìm kiếm trên cùng một bảng sau khi nước đi đầu tiên xuất hiện."
+  },
+  "dea0b9cf923466b9b590": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Ready to Analyze",
+    "translation": "Sẵn sàng để phân tích"
+  },
+  "ded9584866966b8e185a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No Saved Analyses",
+    "translation": "Không có phân tích đã lưu"
+  },
+  "dee3ca0f80485f21bb12": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Pawn",
+    "translation": "Tốt"
+  },
+  "df104219e21ad039f896": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Take a screenshot, save it to Photos, and analyze it with one shortcut.",
+    "translation": "Chụp ảnh màn hình, lưu vào Ảnh và phân tích bằng một phím tắt."
+  },
+  "df1eef77e201fa39c343": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "queen",
+    "translation": "hậu"
+  },
+  "df90399987f65b2ee2af": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ of the three that come with the app",
+    "translation": "%1$@ trong số ba ứng dụng đi kèm với ứng dụng"
+  },
+  "e06a6a0ce46571dfbea1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Unlimited analyses, billed yearly",
+    "translation": "Phân tích không giới hạn, thanh toán hàng năm"
+  },
+  "e0a41bca7bc6a1d87a52": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Most chess sites do not allow engine help in games you are playing.",
+    "translation": "Hầu hết các trang web cờ vua không cho phép hỗ trợ động cơ trong các trò chơi bạn đang chơi."
+  },
+  "e0f3a238e95ab51001a3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Uses your latest iPhone screenshot.",
+    "translation": "Dùng ảnh chụp màn hình mới nhất trên iPhone."
+  },
+  "e1041f5bce845741990e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Move the board cursor left",
+    "translation": "Di chuyển con trỏ bảng sang trái"
+  },
+  "e1490b8842819c4b962b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Continue",
+    "translation": "Tiếp tục"
+  },
+  "e15a96028995fc1bc8e9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Run with the Action button",
+    "translation": "Chạy bằng nút Hành động"
+  },
+  "e17f1b855686714bc12b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black knight",
+    "translation": "Mã đen"
+  },
+  "e1fc61d27ebe5899c153": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Screenshot a position, then tap Use latest screenshot.",
+    "translation": "Chụp ảnh màn hình một vị trí, sau đó nhấn Sử dụng ảnh chụp màn hình mới nhất."
+  },
+  "e287382e05cb4952e8af": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": " Other marked squares were hard to read.",
+    "translation": " Các ô vuông được đánh dấu khác rất khó đọc."
+  },
+  "e2b757ff330302322765": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Best Move from Screenshot",
+    "translation": "Nước đi tốt nhất từ ảnh chụp"
+  },
+  "e2eb2f07795837bcbb54": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "pawn",
+    "translation": "tốt"
+  },
+  "e2f731493d190c16b57a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$lld of %2$lld",
+    "translation": "%1$lld của %2$lld"
+  },
+  "e3455804cebe1a4f0891": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld boards",
+    "translation": "%1$lld bàn cờ"
+  },
+  "e445c6f18a49f84eab6d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Moving…",
+    "translation": "Di chuyển…"
+  },
+  "e4555aa78fc29ac842bd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Pro Weekly",
+    "translation": "Pro hằng tuần"
+  },
+  "e4f33ab47b4141f1e610": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess Best Next Move uses the camera to capture a chessboard for analysis on your device.",
+    "translation": "Cờ vua Best Next Move sử dụng camera để chụp bàn cờ để phân tích trên thiết bị của bạn."
+  },
+  "e58646d13a80d165c919": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Run with Siri",
+    "translation": "Chạy với Siri"
+  },
+  "e59cf4c987982efd0947": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "+2.35  −1.20  M3",
+    "translation": "+2,35 −1,20 M3"
+  },
+  "e5c21247165c39983b03": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "That isn't an image.",
+    "translation": "Đó không phải là một hình ảnh."
+  },
+  "e6664b42ad9101a0cdee": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "A longer search still prefers this move.",
+    "translation": "Một tìm kiếm dài hơn vẫn thích động thái này."
+  },
+  "e716ab98fbe379faf996": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "A row a free user can read but not change.",
+    "translation": "Một hàng mà người dùng miễn phí có thể đọc nhưng không thể thay đổi."
+  },
+  "e795b200998876359e94": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@ added. %2$lld purchased now.",
+    "translation": "Đã thêm %1$@. %2$lld đã mua ngay bây giờ."
+  },
+  "e7eeecc28dfdc97a452c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Choose Another Screenshot",
+    "translation": "Chọn ảnh chụp khác"
+  },
+  "e9883fc5680190638e5f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "After Move",
+    "translation": "Sau nước đi"
+  },
+  "e99c4aa63377d0d59d54": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The shortcut uses the same free analyses as the app. Board not found never uses one.",
+    "translation": "Phím tắt sử dụng các phân tích miễn phí giống như ứng dụng. Không tìm thấy bảng không bao giờ sử dụng một bảng."
+  },
+  "ead5b1a70bc71388f873": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "You're offline. Connect to the internet to see purchase options.",
+    "translation": "Bạn đang ngoại tuyến. Kết nối Internet để xem các tùy chọn mua hàng."
+  },
+  "eb416a033d2c639d2de1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The purchase is waiting for approval. The analysis starts in Chess Best Next Move when it is approved.",
+    "translation": "Việc mua đang chờ phê duyệt. Quá trình phân tích bắt đầu trong Nước đi tiếp theo tốt nhất của Cờ vua khi nó được phê duyệt."
+  },
+  "eb96926e0610bc0638ae": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "After Move",
+    "translation": "Sau nước đi"
+  },
+  "ec4eebe8803eed5f87bf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black",
+    "translation": "Đen"
+  },
+  "ec745537d66627b545f2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Paste",
+    "translation": "Dán"
+  },
+  "ecc65fca178a06bdde4a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analysis failed. ",
+    "translation": "Phân tích không thành công. "
+  },
+  "edf1e96c2ca0f9e3c574": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": " The other marked squares were hard to read.",
+    "translation": " Các ô vuông được đánh dấu khác rất khó đọc."
+  },
+  "ee087cba71b09594f6bf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Opening Chess Best Next Move",
+    "translation": "Khai cuộc Nước đi tiếp theo hay nhất"
+  },
+  "ee319dc3b330501b374a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stealth Mode",
+    "translation": "Nước đi tự nhiên"
+  },
+  "eef8340673b1d4365cc5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Manage Subscription",
+    "translation": "Quản lý đăng ký"
+  },
+  "ef06085810beb2d35264": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Purchases",
+    "translation": "Mua hàng"
+  },
+  "ef61ce3e8944ecb20edd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Unlock Unlimited",
+    "translation": "Mở khóa không giới hạn"
+  },
+  "f0826ec96d9e44a761a2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Drop to analyze",
+    "translation": "Thả để phân tích"
+  },
+  "f0f0e633bd15a07013db": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Expand chessboard",
+    "translation": "Mở rộng bàn cờ"
+  },
+  "f1ef1715d942f72e1abe": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Source Code of the Version in This App",
+    "translation": "Mã nguồn của phiên bản trong ứng dụng này"
+  },
+  "f2588b0ada339a1671b5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Step %1$lld: %2$@",
+    "translation": "Bước %1$lld: %2$@"
+  },
+  "f27f1e6ed774791bc639": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Switch to the Player at the Bottom",
+    "translation": "Chuyển sang Trình phát ở phía dưới"
+  },
+  "f2d1a1e8e9c4f06348a0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Shows the board full screen. Tap again to return.",
+    "translation": "Hiển thị toàn màn hình bảng. Nhấn lại để quay lại."
+  },
+  "f2dd0e37c1d1211e5b1d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Their likely move so far: %@.",
+    "translation": "Có khả năng họ sẽ di chuyển cho đến nay: %1$@."
+  },
+  "f3162f6f42f27dedba34": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Keep the chess position on screen and press and hold the Action button. You do not need to open Control Center or add a three-second wait. The button now runs this shortcut instead of its previous action.",
+    "translation": "Giữ thế cờ trên màn hình rồi nhấn và giữ nút Hành động. Bạn không cần phải mở Trung tâm điều khiển hoặc chờ thêm ba giây. Nút hiện chạy phím tắt này thay vì hành động trước đó."
+  },
+  "f3885976e6de5a315666": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@: read as %2$@",
+    "translation": "%1$@: đọc là %2$@"
+  },
+  "f38d92940a9f54630697": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Board Style",
+    "translation": "Kiểu bàn cờ"
+  },
+  "f45dffd45c7cb6c39c54": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "See Options",
+    "translation": "Xem Tùy chọn"
+  },
+  "f4d54f15444739ad54a6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Reset free analyses?",
+    "translation": "Đặt lại phân tích miễn phí?"
+  },
+  "f4fd75173d8a7fc8311e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Evaluation bar",
+    "translation": "Thanh đánh giá"
+  },
+  "f50ce373ac095a75824c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Castles queenside",
+    "translation": "Nhập thành cánh hậu"
+  },
+  "f6923e9169ba2255d36f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Weekly",
+    "translation": "hàng tuần"
+  },
+  "f6ef16f1bbe248dead93": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Suggestions may be weaker. Turn off for Stockfish’s strongest choice. Stealth Mode does not guarantee avoiding detection.",
+    "translation": "Đề xuất có thể yếu hơn. Tắt cho sự lựa chọn mạnh mẽ nhất của Stockfish. Chế độ ẩn không đảm bảo tránh bị phát hiện."
+  },
+  "f776e7e8f0a46e46c3d2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White queen",
+    "translation": "Hậu trắng"
+  },
+  "f780f517f4f720559ff4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black castles queenside",
+    "translation": "Đen nhập thành cánh hậu"
+  },
+  "f8b99826b6ea8fdae70c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": " Something in your screenshot covers the other marked squares.",
+    "translation": " Nội dung nào đó trong ảnh chụp màn hình của bạn che phủ các ô vuông được đánh dấu khác."
+  },
+  "f94df632c7953eb8b752": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Checkmate.",
+    "translation": "Chiếu hết."
+  },
+  "f9b4198941d36a32d73e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "king",
+    "translation": "vua"
+  },
+  "f9ce998d7ffca752a146": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The person who approves purchases for your Apple Account needs to confirm it. Pro unlocks as soon as it's approved.",
+    "translation": "Người phê duyệt giao dịch mua hàng cho Tài khoản Apple của bạn cần xác nhận việc mua hàng đó. Pro sẽ mở khóa ngay khi được phê duyệt."
+  },
+  "fa42cc05fdb500ea4cb1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The light and dark squares are the other way round on this board. Some board themes look like that; so does a mirrored screenshot, and then the pieces sit on mirrored squares.",
+    "translation": "Các ô sáng và tối nằm ở hướng ngược lại trên bảng này. Một số chủ đề bảng trông như thế; ảnh chụp màn hình được phản chiếu cũng vậy, và sau đó các mảnh nằm trên các ô vuông được phản chiếu."
+  },
+  "fa45f0288e119657242d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "This text is missing from the app. It is available at %@.",
+    "translation": "Văn bản này bị thiếu trong ứng dụng. Nó có sẵn tại %1$@."
+  },
+  "fab1dcd2d1af3e7e9e56": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "a b c d e f g h",
+    "translation": "a b c d e f g h"
+  },
+  "fb4c0d1a1e65bb8821c2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld analyses",
+    "translation": "%1$lld lượt phân tích"
+  },
+  "fb924016c86869523093": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Boards Already Paid For",
+    "translation": "Bảng đã được thanh toán"
+  },
+  "fbd268a25bdae97a2076": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No legal moves: it's stalemate.",
+    "translation": "Không có nước đi hợp lệ. Hòa do hết nước đi."
+  },
+  "fc2642b22ec645a68b49": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Replaces the board on this screen.",
+    "translation": "Thay thế bảng trên màn hình này."
+  },
+  "fd0b77ff1a4781e67c30": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ is ahead by 1 pawn",
+    "translation": "%1$@ dẫn trước 1 quân tốt"
+  },
+  "fdceecdbf50d36eabb35": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "New positions use one analysis or Pro access.",
+    "translation": "Các vị trí mới sử dụng một phân tích hoặc quyền truy cập Pro."
+  },
+  "fe5dec5d30fb5fe59c33": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Pieces",
+    "translation": "Quân cờ"
+  },
+  "ff58679170268d0c0c5f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Ready to analyze",
+    "translation": "Sẵn sàng phân tích"
+  },
+  "ffb44cbb1aee1f3ea122": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Included",
+    "translation": "Bao gồm"
+  }
+}

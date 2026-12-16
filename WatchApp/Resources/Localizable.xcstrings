@@ -12,6 +12,12 @@
             "value": "بعد النقلة"
           }
         },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Po tahu"
+          }
+        },
         "da": {
           "stringUnit": {
             "state": "translated",
@@ -137,6 +143,18 @@
             "state": "translated",
             "value": "Hamle sonrası"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Після ходу"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sau nước đi"
+          }
         }
       }
     },
@@ -193,6 +211,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "انتهت مهلة التحليل"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vypršel čas analýzy"
           }
         },
         "da": {
@@ -320,6 +344,18 @@
             "state": "translated",
             "value": "Analiz zaman aşımına uğradı"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Час аналізу вичерпано"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã hết thời gian phân tích"
+          }
         }
       }
     },
@@ -330,6 +366,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "تحليل الأخيرة"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rozebrat snímek"
           }
         },
         "da": {
@@ -457,6 +499,18 @@
             "state": "translated",
             "value": "Sonuncuyu Analiz Et"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Аналіз знімка"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phân tích ảnh"
+          }
         }
       }
     },
@@ -467,6 +521,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "تحليل آخر لقطة شاشة"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyzovat poslední snímek"
           }
         },
         "da": {
@@ -594,6 +654,18 @@
             "state": "translated",
             "value": "Son ekran görüntüsünü analiz et"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Аналізувати останній знімок"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phân tích ảnh chụp mới nhất"
+          }
         }
       }
     },
@@ -604,6 +676,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "تحليل لقطة الشاشة"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyzovat snímek"
           }
         },
         "da": {
@@ -731,6 +809,18 @@
             "state": "translated",
             "value": "Ekran görüntüsünü analiz et"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Аналізувати знімок"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phân tích ảnh chụp"
+          }
         }
       }
     },
@@ -741,6 +831,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "جارٍ التحليل على iPhone..."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analýza na iPhone…"
           }
         },
         "da": {
@@ -868,6 +964,18 @@
             "state": "translated",
             "value": "iPhone’da analiz ediliyor…"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Аналіз на iPhone…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phân tích trên iPhone…"
+          }
         }
       }
     },
@@ -878,6 +986,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "أفضل نقلة"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nejlepší tah"
           }
         },
         "da": {
@@ -1005,6 +1119,18 @@
             "state": "translated",
             "value": "En iyi hamle"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Найкращий хід"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nước đi tốt nhất"
+          }
         }
       }
     },
@@ -1015,6 +1141,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "الدور للأسود"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Černý na tahu"
           }
         },
         "da": {
@@ -1142,6 +1274,18 @@
             "state": "translated",
             "value": "Sıra siyahta"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Хід чорних"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đen đi"
+          }
         }
       }
     },
@@ -1152,6 +1296,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "الكلمات والترميز"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obojí"
           }
         },
         "da": {
@@ -1279,6 +1429,18 @@
             "state": "translated",
             "value": "İkisi de"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Обидва"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cả hai"
+          }
         }
       }
     },
@@ -1288,6 +1450,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "راجع الوضعية على iPhone"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zkontrolujte pozici na iPhonu"
           }
         },
         "da": {
@@ -1415,6 +1583,18 @@
             "state": "translated",
             "value": "Konumu iPhone’da kontrol edin"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Перевірте позицію на iPhone"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kiểm tra thế cờ trên iPhone"
+          }
         }
       }
     },
@@ -1425,6 +1605,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "كش مات"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mat"
           }
         },
         "da": {
@@ -1552,6 +1738,18 @@
             "state": "translated",
             "value": "Mat"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Мат"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chiếu hết"
+          }
         }
       }
     },
@@ -1561,6 +1759,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "الترميز الشطرنجي"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Šachová notace"
           }
         },
         "da": {
@@ -1688,6 +1892,18 @@
             "state": "translated",
             "value": "Satranç Notasyonu"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Шахова нотація"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ký hiệu cờ vua"
+          }
         }
       }
     },
@@ -1697,6 +1913,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "إغلاق"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zavřít"
           }
         },
         "da": {
@@ -1824,6 +2046,18 @@
             "state": "translated",
             "value": "Kapat"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Закрити"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đóng"
+          }
         }
       }
     },
@@ -1834,6 +2068,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "جارٍ الاتصال بجهاز iPhone…"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Připojování k iPhone…"
           }
         },
         "da": {
@@ -1961,6 +2201,18 @@
             "state": "translated",
             "value": "iPhone’a bağlanılıyor…"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Підключення до iPhone…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang kết nối với iPhone…"
+          }
         }
       }
     },
@@ -1970,6 +2222,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "لا يمكن تحليل"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analýza se nezdařila"
           }
         },
         "da": {
@@ -2097,6 +2355,18 @@
             "state": "translated",
             "value": "Analiz yapılamadı"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не вдалося проаналізувати"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không thể phân tích"
+          }
         }
       }
     },
@@ -2106,6 +2376,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "لا يمكن الوصول إلى iPhone"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spojení s iPhonem se nezdařilo"
           }
         },
         "da": {
@@ -2233,6 +2509,18 @@
             "state": "translated",
             "value": "iPhone’a ulaşılamadı"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не вдалося з’єднатися з iPhone"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không kết nối được với iPhone"
+          }
         }
       }
     },
@@ -2243,6 +2531,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "لا يمكن الوصول إلى تطبيق iPhone. تحقق من الاتصال وافتح Chess Best Next Move على iPhone مرة واحدة."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nelze se dostat k aplikaci pro iPhone. Zkontrolujte připojení a jednou otevřete Chess Best Next Move na iPhone."
           }
         },
         "da": {
@@ -2370,6 +2664,18 @@
             "state": "translated",
             "value": "iPhone uygulamasına ulaşılamadı. Bağlantıyı kontrol edin ve iPhone’da Chess Best Next Move’u bir kez açın."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не вдалося отримати доступ до програми iPhone. Перевірте з’єднання та відкрийте Chess Best Next Move на iPhone один раз."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không thể truy cập ứng dụng iPhone. Kiểm tra kết nối và mở Chess Best Next Move trên iPhone một lần."
+          }
         }
       }
     },
@@ -2379,6 +2685,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "توسيع رقعة الشطرنج"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rozbalte šachovnici"
           }
         },
         "da": {
@@ -2506,6 +2818,18 @@
             "state": "translated",
             "value": "Satranç tahtasını büyüt"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Розгорнути шахівницю"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mở rộng bàn cờ"
+          }
         }
       }
     },
@@ -2515,6 +2839,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "رقعة الشطرنج بملء الشاشة"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rozšířená šachovnice"
           }
         },
         "da": {
@@ -2642,6 +2972,18 @@
             "state": "translated",
             "value": "Büyütülmüş satranç tahtası"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Розгорнута шахівниця"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bàn cờ mở rộng"
+          }
         }
       }
     },
@@ -2652,6 +2994,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "للألغاز والدراسة ومراجعة الألعاب."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro řešení úloh, studium a rozbor odehraných partií."
           }
         },
         "da": {
@@ -2779,6 +3127,18 @@
             "state": "translated",
             "value": "Bulmacalar, çalışma ve oyun incelemeleri için."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Для шахових задач, навчання й розбору зіграних партій."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dùng để giải thế cờ, luyện tập và xem lại ván đã chơi."
+          }
         }
       }
     },
@@ -2788,6 +3148,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "جارٍ عرض النقلة…"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Přesouvá se…"
           }
         },
         "da": {
@@ -2915,6 +3281,18 @@
             "state": "translated",
             "value": "Hamle yapılıyor…"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Переміщення…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Di chuyển…"
+          }
         }
       }
     },
@@ -2924,6 +3302,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "تستخدم المناصب الجديدة تحليلاً واحدًا أو وصولاً احترافيًا."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nové pozice využívají jednu analýzu nebo Pro přístup."
           }
         },
         "da": {
@@ -3051,6 +3435,18 @@
             "state": "translated",
             "value": "Yeni konumlar bir analiz hakkı veya Pro erişimi kullanır."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Для нових позицій використовується один аналіз або доступ Pro."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Các vị trí mới sử dụng một phân tích hoặc quyền truy cập Pro."
+          }
         }
       }
     },
@@ -3060,6 +3456,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "لا توجد تحليلات المتبقية"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nezbývají žádné analýzy"
           }
         },
         "da": {
@@ -3187,6 +3589,18 @@
             "state": "translated",
             "value": "Analiz hakkı kalmadı"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Аналізів більше немає"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã hết lượt phân tích"
+          }
         }
       }
     },
@@ -3196,6 +3610,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "لم يُعثر على رقعة شطرنج"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Šachovnice se nenašla"
           }
         },
         "da": {
@@ -3323,6 +3743,18 @@
             "state": "translated",
             "value": "Satranç tahtası bulunamadı"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Шахівницю не знайдено"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không tìm thấy bàn cờ"
+          }
         }
       }
     },
@@ -3379,6 +3811,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "لم يتم العثور على لقطة شاشة"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snímek se nenašel"
           }
         },
         "da": {
@@ -3506,6 +3944,18 @@
             "state": "translated",
             "value": "Ekran Görüntüsü Bulunamadı"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Знімок не знайдено"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không tìm thấy ảnh chụp"
+          }
         }
       }
     },
@@ -3516,6 +3966,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "لا توجد تحليلات متبقية. افتح تطبيق Chess Best Next Move على iPhone لـ Pro أو المزيد من التحليلات."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nezbývají žádné analýzy. Otevřete Chess Best Next Move na iPhone pro Pro nebo další analýzy."
           }
         },
         "da": {
@@ -3643,6 +4099,18 @@
             "state": "translated",
             "value": "Analiz kalmadı. Pro veya daha fazla analiz için iPhone’da Chess Best Next Move’u açın."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Аналізів не залишилося. Відкрийте Chess Best Next Move на iPhone для Pro або інших аналізів."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không có phân tích còn lại. Mở Chess Best Next Move trên iPhone để có bản phân tích Pro hoặc nhiều hơn."
+          }
         }
       }
     },
@@ -3653,6 +4121,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "لم يتم العثور على رقعة شطرنج واضحة. التقط لقطة شاشة تظهر الرقعة بأكملها."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nebyla nalezena žádná jasná šachovnice. Udělejte snímek obrazovky zobrazující celou desku."
           }
         },
         "da": {
@@ -3780,6 +4254,18 @@
             "state": "translated",
             "value": "Net bir satranç tahtası bulunamadı. Tahtanın tamamını gösteren ekran görüntüsü alın."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не знайдено чіткої шахівниці. Зробіть знімок екрана, на якому показано всю дошку."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không tìm thấy bàn cờ rõ ràng. Chụp ảnh màn hình hiển thị toàn bộ bảng."
+          }
         }
       }
     },
@@ -3789,6 +4275,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "لم يتم العثور على لقطة شاشة في مكتبة صور iPhone الخاصة بك. التقط لقطة شاشة، ثم اضغط على \"تحليل\" مرة أخرى."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ve vaší knihovně fotografií iPhone nebyl nalezen žádný snímek obrazovky. Pořiďte snímek obrazovky a poté znovu klepněte na Analyzovat."
           }
         },
         "da": {
@@ -3916,6 +4408,18 @@
             "state": "translated",
             "value": "iPhone fotoğraf arşivinde ekran görüntüsü bulunamadı. Bir ekran görüntüsü alıp Analiz Et’e yeniden dokun."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "У вашій бібліотеці фотографій iPhone не знайдено жодного знімка екрана. Зробіть знімок екрана, а потім знову натисніть «Аналізувати»."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không tìm thấy ảnh chụp màn hình nào trong thư viện ảnh iPhone của bạn. Chụp ảnh màn hình, sau đó nhấn lại vào Phân tích."
+          }
         }
       }
     },
@@ -3926,6 +4430,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "افتح Chess Best Next Move على iPhone واسمح بالوصول الكامل للصور لقراءة لقطات الشاشة الجديدة."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otevřete Chess Best Next Move na iPhone a povolte úplný přístup k Fotkám pro čtení nových snímků obrazovky."
           }
         },
         "da": {
@@ -4053,6 +4563,18 @@
             "state": "translated",
             "value": "iPhone’da Chess Best Next Move’u açın ve yeni ekran görüntülerini okumak için Fotoğraflar’a tam erişim verin."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відкрийте Chess Best Next Move на iPhone та надайте повний доступ до фотографій, щоб читати нові знімки екрана."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mở Chess Best Next Move trên iPhone và cho phép truy cập toàn bộ Ảnh để đọc ảnh chụp màn hình mới."
+          }
         }
       }
     },
@@ -4063,6 +4585,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "افتح تحليل لقطة الشاشة على ساعتك."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otevřete analýzu snímku obrazovky na hodinkách."
           }
         },
         "da": {
@@ -4190,6 +4718,18 @@
             "state": "translated",
             "value": "Watch’unuzda ekran görüntüsü analizini açın."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відкрийте аналіз скріншотів на годиннику."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mở phân tích ảnh chụp màn hình trên Đồng hồ của bạn."
+          }
         }
       }
     },
@@ -4200,6 +4740,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "وصف بالكلمات"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slovní popis"
           }
         },
         "da": {
@@ -4327,6 +4873,18 @@
             "state": "translated",
             "value": "Sade dil"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Словами"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mô tả bằng lời"
+          }
         }
       }
     },
@@ -4337,6 +4895,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "معاينة"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Náhled"
           }
         },
         "da": {
@@ -4464,6 +5028,18 @@
             "state": "translated",
             "value": "Önizleme"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Попередній перегляд"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xem trước"
+          }
         }
       }
     },
@@ -4474,6 +5050,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "النتيجة السابقة"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Předchozí výsledek"
           }
         },
         "da": {
@@ -4601,6 +5183,18 @@
             "state": "translated",
             "value": "Önceki sonuç"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Попередній результат"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kết quả trước đó"
+          }
         }
       }
     },
@@ -4611,6 +5205,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "أعد الاتصال"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Znovu se připojte"
           }
         },
         "da": {
@@ -4738,6 +5338,18 @@
             "state": "translated",
             "value": "Yeniden bağlan"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Повторне підключення"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kết nối lại"
+          }
         }
       }
     },
@@ -4748,6 +5360,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "لقطة الشاشة"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snímek obrazovky"
           }
         },
         "da": {
@@ -4875,6 +5493,18 @@
             "state": "translated",
             "value": "Ekran görüntüsü"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "знімок екрана"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ảnh chụp màn hình"
+          }
         }
       }
     },
@@ -4884,6 +5514,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "يظهر الرقعة بملء الشاشة ويلعب هذه الخطوة. اضغط مرة أخرى للعودة."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zobrazuje desku na celé obrazovce a přehraje tah. Dalším klepnutím se vrátíte."
           }
         },
         "da": {
@@ -5011,6 +5647,18 @@
             "state": "translated",
             "value": "Tahtayı tam ekran gösterir ve hamleyi canlandırır. Geri dönmek için tekrar dokunun."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Показує дошку на весь екран і виконує хід. Натисніть знову, щоб повернутися."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hiển thị toàn màn hình bảng và chơi nước đi. Nhấn lại để quay lại."
+          }
         }
       }
     },
@@ -5020,6 +5668,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "يظهر الرقعة كاملة الشاشة. اضغط مرة أخرى للعودة."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zobrazuje tabuli na celé obrazovce. Dalším klepnutím se vrátíte."
           }
         },
         "da": {
@@ -5147,6 +5801,18 @@
             "state": "translated",
             "value": "Tahtayı tam ekran gösterir. Geri dönmek için tekrar dokunun."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Показує дошку на весь екран. Натисніть знову, щоб повернутися."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hiển thị toàn màn hình bảng. Nhấn lại để quay lại."
+          }
         }
       }
     },
@@ -5157,6 +5823,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "تعادل بالجمود"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pat"
           }
         },
         "da": {
@@ -5284,6 +5956,18 @@
             "state": "translated",
             "value": "Pat"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пат"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hòa do hết nước đi"
+          }
         }
       }
     },
@@ -5293,6 +5977,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "وضعية البداية"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Výchozí pozice"
           }
         },
         "da": {
@@ -5420,6 +6110,18 @@
             "state": "translated",
             "value": "Başlangıç konumu"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Початкова позиція"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thế cờ ban đầu"
+          }
         }
       }
     },
@@ -5477,6 +6179,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "الوضع البشري"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Přirozené tahy"
           }
         },
         "da": {
@@ -5604,6 +6312,18 @@
             "state": "translated",
             "value": "Gizli Mod"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Природні ходи"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nước đi tự nhiên"
+          }
         }
       }
     },
@@ -5614,6 +6334,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "التقط لقطة شاشة جديدة لجهاز iPhone، ثم اضغط على \"تحليل\" في غضون 30 ثانية."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pořiďte nový snímek obrazovky iPhone a do 30 sekund klepněte na Analyzovat."
           }
         },
         "da": {
@@ -5741,6 +6467,18 @@
             "state": "translated",
             "value": "iPhone’da yeni ekran görüntüsü alın ve 30 saniye içinde Analiz et’e dokunun."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Зробіть новий знімок екрана iPhone, а потім торкніться «Аналізувати» протягом 30 секунд."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chụp ảnh màn hình iPhone mới, sau đó nhấn Phân tích trong vòng 30 giây."
+          }
         }
       }
     },
@@ -5751,6 +6489,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "التقط لقطة شاشة جديدة على iPhone أولاً."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nejprve pořiďte nový snímek obrazovky na iPhone."
           }
         },
         "da": {
@@ -5878,6 +6622,18 @@
             "state": "translated",
             "value": "Önce iPhone’da yeni ekran görüntüsü alın."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Спочатку зробіть новий знімок екрана на iPhone."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trước tiên hãy chụp ảnh màn hình mới trên iPhone."
+          }
         }
       }
     },
@@ -5887,6 +6643,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "انقر للعودة إلى النتيجة."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klepnutím se vrátíte k výsledku."
           }
         },
         "da": {
@@ -6014,6 +6776,18 @@
             "state": "translated",
             "value": "Sonuca dönmek için dokunun."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Натисніть, щоб повернутися до результату."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhấn để quay lại kết quả."
+          }
         }
       }
     },
@@ -6024,6 +6798,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "تطبيق iPhone مشغول. اترك أفضل نقلة تالية في لعبة الشطرنج على iPhone، ثم حاول مرة أخرى."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikace pro iPhone je zaneprázdněná. Nechte Chess Best Next Move na iPhone a zkuste to znovu."
           }
         },
         "da": {
@@ -6151,6 +6931,18 @@
             "state": "translated",
             "value": "iPhone uygulaması meşgul. iPhone’da Chess Best Next Move’dan çıkıp tekrar deneyin."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Програма для iPhone зайнята. Залиште Chess Best Next Move на iPhone, а потім повторіть спробу."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ứng dụng iPhone đang bận. Để Chess Best Next Move trên iPhone rồi thử lại."
+          }
         }
       }
     },
@@ -6160,6 +6952,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "لم ينته iPhone في الوقت المناسب. افتح تطبيق Chess Best Next Move على iPhone مرة واحدة، ثم حاول مرة أخرى."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone nedokončil včas. Otevřete Chess Best Next Move na iPhone jednou a zkuste to znovu."
           }
         },
         "da": {
@@ -6287,6 +7085,18 @@
             "state": "translated",
             "value": "iPhone zamanında bitiremedi. iPhone’da Chess Best Next Move’u bir kez açıp yeniden dene."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IPhone не закінчив вчасно. Відкрийте Chess Best Next Move на iPhone один раз, а потім повторіть спробу."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IPhone đã không hoàn thành kịp thời. Mở Chess Best Next Move trên iPhone một lần rồi thử lại."
+          }
         }
       }
     },
@@ -6297,6 +7107,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "لم ينته iPhone في الوقت المناسب. افتحه مرة واحدة، ثم حاول مرة أخرى باستخدام لقطة شاشة جديدة."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone nedokončil včas. Otevřete jej jednou a zkuste to znovu s novým snímkem obrazovky."
           }
         },
         "da": {
@@ -6424,6 +7240,18 @@
             "state": "translated",
             "value": "iPhone zamanında tamamlayamadı. Uygulamayı bir kez açın, sonra yeni ekran görüntüsüyle tekrar deneyin."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IPhone не закінчив вчасно. Відкрийте його один раз, а потім повторіть спробу з новим знімком екрана."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IPhone đã không hoàn thành kịp thời. Hãy mở nó một lần rồi thử lại với ảnh chụp màn hình mới."
+          }
         }
       }
     },
@@ -6433,6 +7261,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "تتكرر هذه الخطوة. انقر للعودة إلى النتيجة."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pohyb se opakuje. Klepnutím se vrátíte k výsledku."
           }
         },
         "da": {
@@ -6560,6 +7394,18 @@
             "state": "translated",
             "value": "Hamle tekrarlanır. Sonuca dönmek için dokunun."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Рух повторюється. Натисніть, щоб повернутися до результату."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Động tác lặp lại. Nhấn để quay lại kết quả."
+          }
         }
       }
     },
@@ -6570,6 +7416,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "هذا الوضعية يحتاج إلى تأكيد. افتح لقطة الشاشة في تطبيق Chess Best Next Move على iPhone."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tato pozice vyžaduje potvrzení. Otevřete snímek obrazovky v Chess Best Next Move na iPhone."
           }
         },
         "da": {
@@ -6697,6 +7549,18 @@
             "state": "translated",
             "value": "Bu konumun doğrulanması gerekiyor. Ekran görüntüsünü iPhone’da Chess Best Next Move’da açın."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ця позиція потребує підтвердження. Відкрийте знімок екрана в Chess Best Next Move на iPhone."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vị trí này cần được xác nhận. Mở ảnh chụp màn hình trong Chess Best Next Move trên iPhone."
+          }
         }
       }
     },
@@ -6706,6 +7570,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "إعادة المحاولة"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zkusit znovu"
           }
         },
         "da": {
@@ -6833,6 +7703,18 @@
             "state": "translated",
             "value": "Tekrar dene"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Спробувати ще раз"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thử lại"
+          }
         }
       }
     },
@@ -6843,6 +7725,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "يستخدم تحليلًا واحدًا أو وصولاً احترافيًا. قد تكون إعادة التحليل مجانية."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Používá jednu analýzu nebo přístup Pro. Reanalýza může být zdarma."
           }
         },
         "da": {
@@ -6970,6 +7858,18 @@
             "state": "translated",
             "value": "Bir analiz veya Pro erişimi kullanır. Yeniden analiz ücretsiz olabilir."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Використовує один аналіз або доступ Pro. Повторний аналіз може бути безкоштовним."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sử dụng một phân tích hoặc quyền truy cập Pro. Phân tích lại có thể miễn phí."
+          }
         }
       }
     },
@@ -6980,6 +7880,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "يستخدم أحدث لقطة شاشة لجهاز iPhone الخاص بك."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Použije poslední snímek obrazovky z iPhonu."
           }
         },
         "da": {
@@ -7107,6 +8013,18 @@
             "state": "translated",
             "value": "iPhone’daki son ekran görüntüsünü kullanır."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Використовує останній знімок екрана iPhone."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dùng ảnh chụp màn hình mới nhất trên iPhone."
+          }
         }
       }
     },
@@ -7117,6 +8035,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "الدور للأبيض"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bílý na tahu"
           }
         },
         "da": {
@@ -7244,6 +8168,18 @@
             "state": "translated",
             "value": "Sıra beyazda"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Хід білих"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trắng đi"
+          }
         }
       }
     },
@@ -7318,6 +8254,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "لم يتمكن جهاز iPhone الخاص بك من إنهاء التحليل. حاول ثانية."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Váš iPhone nemohl dokončit analýzu. Zkuste to znovu."
           }
         },
         "da": {
@@ -7445,6 +8387,18 @@
             "state": "translated",
             "value": "iPhone’unuz analizi tamamlayamadı. Tekrar deneyin."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ваш iPhone не зміг завершити аналіз. Спробуйте знову."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IPhone của bạn không thể hoàn thành quá trình phân tích. Hãy thử lại."
+          }
         }
       }
     },
@@ -7454,6 +8408,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ايفون مشغول"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone je zaneprázdněný"
           }
         },
         "da": {
@@ -7581,6 +8541,18 @@
             "state": "translated",
             "value": "iPhone meşgul"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone зайнятий"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone đang bận"
+          }
         }
       }
     },
@@ -7590,6 +8562,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "يلزم إعداد iPhone"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Je potřeba nastavení na iPhonu"
           }
         },
         "da": {
@@ -7716,6 +8694,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "iPhone ayarı gerekiyor"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Потрібне налаштування на iPhone"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cần thiết lập trên iPhone"
           }
         }
       }

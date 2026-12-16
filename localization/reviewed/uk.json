@@ -1,0 +1,4364 @@
+{
+  "007974afac170444eacf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No Board Found",
+    "translation": "Шахівницю не знайдено"
+  },
+  "007c61ca2efa377fe6e1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stalemate.",
+    "translation": "Пат."
+  },
+  "00986616ee2a1e0d5e55": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Match Screenshot",
+    "translation": "Як на знімку"
+  },
+  "009c6524a33736da0fda": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Opens purchase options.",
+    "translation": "Відкриває варіанти покупки."
+  },
+  "00e6391d64001dfe0cd5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Off",
+    "translation": "Вимкнено"
+  },
+  "0187a339e5ca6ddd774c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Tap Use latest screenshot.",
+    "translation": "Торкніться «Відкрити останній знімок»."
+  },
+  "027181fddd448e651a00": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "1 analysis left",
+    "translation": "Залишився 1 аналіз"
+  },
+  "02ae84b85ede5fa01a13": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stockfish is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.",
+    "translation": "Stockfish розповсюджується в надії, що він буде корисним, але БЕЗ ЖОДНИХ ГАРАНТІЙ; навіть без неявної гарантії ПРИДАТНОСТІ ДЛЯ ПРОДАЖУ чи ВІДПОВІДНОСТІ ДЛЯ КОНКРЕТНОЇ МЕТИ. Додаткову інформацію див. у Загальній публічній ліцензії GNU."
+  },
+  "02eb0cb6873c203b8652": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No analyses left.",
+    "translation": "Аналізів не залишилося."
+  },
+  "032e5a15d90e7646611b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Keep Editing",
+    "translation": "Продовжуйте редагувати"
+  },
+  "03b0f6bbda9b26e2d5ee": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Tap squares to clear them",
+    "translation": "Торкайтеся квадратів, щоб очистити їх"
+  },
+  "03ecf4f51a7ef23b8090": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Couldn't read that image",
+    "translation": "Не вдалося прочитати це зображення"
+  },
+  "0403b09f47d667370194": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Leela Chess Zero Training Data",
+    "translation": "Дані про нульове навчання Leela Chess"
+  },
+  "0424f00c92c6850d0074": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "on %@",
+    "translation": "на %1$@"
+  },
+  "054616e04fd8e84ede0c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Add %lld analyses?",
+    "translation": "Додати аналізи %1$lld?"
+  },
+  "0549a3a0adf16be325b6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "This app contains a modified version of Stockfish 19 (release tag sf_19). On September 13, 2026, src/shm.h was changed so that an app embedding Stockfish can turn off its cross-process shared-memory store for the neural network. That store creates files in /tmp, a socket server thread and an exit handler, which do not belong in an app. With the store turned off, the network is kept in ordinary app memory, which is Stockfish's existing fallback. Without the switch, the source behaves exactly like the release.",
+    "translation": "Ця програма містить модифіковану версію Stockfish 19 (тег випуску sf_19). 13 вересня 2026 року src/shm.h було змінено, щоб програма, у яку вбудовано Stockfish, могла вимкнути міжпроцесне сховище спільної пам’яті для нейронної мережі. Це сховище створює файли в /tmp, потік сервера сокетів і обробник виходу, які не належать програмі. Коли магазин вимкнено, мережа зберігається у звичайній пам’яті програми, яка є існуючим резервним варіантом Stockfish. Без перемикача джерело поводиться точно так само, як реліз."
+  },
+  "058ef25c75bc92d1e49c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Take a screenshot of the position.",
+    "translation": "Зробіть знімок екрана позиції."
+  },
+  "0677621edf693ea299fb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "How it works",
+    "translation": "Як це працює"
+  },
+  "06a44a7a62b13832a255": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Start position",
+    "translation": "Початкова позиція"
+  },
+  "06ece4c42faf8985aa64": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Keep the chess position you want to analyze on screen. Say “Siri, analyze my chess screenshot”, using the exact name of the shortcut you created.",
+    "translation": "Зберігайте шахову позицію, яку ви хочете проаналізувати, на екрані. Скажіть «Siri, проаналізуй мій знімок екрана з шахами», використовуючи точну назву створеного вами ярлика."
+  },
+  "074b3292bd81b2cefcbd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Take a screenshot of the position: press the top button and the Home button together.",
+    "translation": "Зробіть знімок екрана позиції: одночасно натисніть верхню кнопку та кнопку «Додому»."
+  },
+  "07cd9a7dacd8e221c7c0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "no pieces",
+    "translation": "немає фігур"
+  },
+  "07f6b2aedf3ea8ea1626": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "rook",
+    "translation": "тура"
+  },
+  "08228bed0e2d0e56cb83": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No legal moves",
+    "translation": "Немає дозволених ходів"
+  },
+  "0892b10b8d3de4c7cd39": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Switch to a Better Move Automatically",
+    "translation": "Перемикайтеся на Better Move автоматично"
+  },
+  "09779c722155ed14295b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "the app transaction named an environment this build does not know",
+    "translation": "транзакція програми назвала середовище, якого ця збірка не знає"
+  },
+  "0a04aae9ba0156694e01": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "More",
+    "translation": "більше"
+  },
+  "0a92bbd282da82546251": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Save a screenshot first. Touch and hold the Home Screen, then choose Edit > Add Widget > Chess Best Next Move. On the Lock Screen, touch and hold, choose Customize, then Add Widgets. Tap the widget to open the app and analyze your latest saved screenshot. With limited Photos access, choose the screenshot when prompted.",
+    "translation": "Спочатку збережіть знімок екрана. Натисніть і утримуйте головний екран, а потім виберіть «Редагувати» > «Додати віджет» > «Шаховий найкращий наступний хід». На екрані блокування натисніть і утримуйте, виберіть Налаштувати, а потім Додайте віджети. Торкніться віджета, щоб відкрити програму та проаналізувати останній збережений знімок екрана. З обмеженим доступом до фотографій виберіть знімок екрана, коли буде запропоновано."
+  },
+  "0acc1ec9328d9d08b986": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "knight",
+    "translation": "кінь"
+  },
+  "0ad4ed023ca426403778": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "For the best result",
+    "translation": "Для найкращого результату"
+  },
+  "0b6254ff69bc66a58cb3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stopped before the think time was up. Run it again for the full think time.",
+    "translation": "Зупинився до того, як закінчився визначений час. Запустіть його ще раз на повний час обдумування."
+  },
+  "0b8016d4fa1ef6bb760b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Check the pieces, then tap Analyze when you’re ready.",
+    "translation": "Перевірте частини, а потім торкніться «Аналізувати», коли будете готові."
+  },
+  "0bae0bf9808958bcded1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Support",
+    "translation": "Підтримка"
+  },
+  "0bfe023410db144139fc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Castling",
+    "translation": "Рокірування"
+  },
+  "0c53f61082949683b25e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stockfish is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.",
+    "translation": "Stockfish — це вільне програмне забезпечення: ви можете поширювати його та/або змінювати згідно з умовами GNU General Public License, опублікованої Free Software Foundation, версії 3 Ліцензії або (на ваш вибір) будь-якої пізнішої версії."
+  },
+  "0cdb35f6b90c84ee81ba": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "the player at the top",
+    "translation": "гравець у верхній частині"
+  },
+  "0dac740991ff133beb2b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Cancel",
+    "translation": "Скасувати"
+  },
+  "0dd968779af61a2e559a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Taken 59 min ago",
+    "translation": "Знято 59 хвилин тому"
+  },
+  "0eb2df13db53236ced00": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Apple doesn't cancel it for you. Cancel it in your subscriptions to stop the renewals.",
+    "translation": "Apple не скасовує це за вас. Скасуйте його у своїх підписках, щоб припинити оновлення."
+  },
+  "0ef34df19fe1d577969b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Your current plan.",
+    "translation": "Ваш поточний план."
+  },
+  "0f01a1a8cc6f6a349c54": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black O-O-O",
+    "translation": "Чорні O-O-O"
+  },
+  "0f12bc70d61b3ec39146": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Nxf7+",
+    "translation": "Кxf7+"
+  },
+  "0f504c4081aa0f2e6344": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Their likely move: %1$@. Best reply: %2$@.",
+    "translation": "Їхній ймовірний хід: %1$@. Найкраща відповідь: %2$@."
+  },
+  "0fe851a09430612d485d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyze New Screenshot",
+    "translation": "Аналізувати новий знімок"
+  },
+  "0ffbb7b15649bbf3aa9a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Thinking.",
+    "translation": "Аналізуємо."
+  },
+  "100c2557c667df48e598": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "1 day ago",
+    "translation": "1 день тому"
+  },
+  "10d1b6824baebe2ff02e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "1 board",
+    "translation": "1 дошка"
+  },
+  "10deaa84b331ee980dd9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyze screenshot",
+    "translation": "Аналізувати знімок"
+  },
+  "11947776992fd53831f3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "2 minutes",
+    "translation": "2 хвилини"
+  },
+  "12677ab516e8275a1897": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "the player at the bottom",
+    "translation": "гравець внизу"
+  },
+  "129d5b8591cda5a1d3fd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Apple Watch uses up to 3 seconds of think time.",
+    "translation": "Apple Watch витрачає до 3 секунд часу на роздуми."
+  },
+  "129e71a42eae5c12fb18": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "bishop",
+    "translation": "слон"
+  },
+  "12b23b0ffc1ba0ad7662": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "You've used your free analyses. Open Chess Best Next Move to continue.",
+    "translation": "Ви використали свої безкоштовні аналізи. Щоб продовжити, відкрийте шаховий найкращий наступний хід."
+  },
+  "12d45490d397e45d5332": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The camera is unavailable on this device.",
+    "translation": "Камера недоступна на цьому пристрої."
+  },
+  "13645bf6138ae0040355": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "GNU General Public License v3 (Full Text)",
+    "translation": "GNU General Public License v3 (Повний текст)"
+  },
+  "13f64ede233d78bcaf52": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Expanded chessboard",
+    "translation": "Розгорнута шахівниця"
+  },
+  "14639c911d27a09a6459": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Reconnect",
+    "translation": "Повторне підключення"
+  },
+  "146661ba8a518347b3df": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Couldn't open that image.",
+    "translation": "Не вдалося відкрити це зображення."
+  },
+  "1468beeaf6d0def04c93": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "the app transaction could not be read",
+    "translation": "транзакцію програми не вдалося прочитати"
+  },
+  "14b55054c36bcc34a181": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "queen",
+    "translation": "ферзь"
+  },
+  "1580aaef1ca173a0b74b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Clear History",
+    "translation": "Очистити історію"
+  },
+  "15b1e164872f801468d5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Swaps the side to move and analyzes again.",
+    "translation": "Змінює сторону для руху та аналізує знову."
+  },
+  "15f2b82c40088322ef56": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$lld of %2$lld analyses left.",
+    "translation": "%1$lld з %2$lld аналізи ліворуч."
+  },
+  "1601660955debed8f960": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Move the board cursor down",
+    "translation": "Перемістіть курсор дошки вниз"
+  },
+  "16fadb9bb33ccc894531": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The engine keeps searching the same board after the first move appears, and stops at this time at the latest. It stops earlier once the move has held for several depths, and right away when the device is saving power or has warmed up.",
+    "translation": "Двигун продовжує шукати ту саму дошку після появи першого ходу і зупиняється не пізніше, ніж у цей час. Він припиняється раніше, коли рух тримається на кілька глибин, і відразу, коли пристрій економить енергію або розігріється."
+  },
+  "1773a59b5cb9ef4ddfb2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@ promotes to %2$@",
+    "translation": "%1$@ перетворюється на фігуру %2$@"
+  },
+  "17781e0a5e7c8cdc64ef": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Think longer: 10 s",
+    "translation": "Думайте довше: 10 с"
+  },
+  "17dab9c4590cedb406e0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Check the pieces and whose turn it is, then tap Analyze.",
+    "translation": "Перевірте фігури та чия черга, а потім натисніть «Аналізувати»."
+  },
+  "18546381211cd8783844": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "depth 24    3.0 s    2.3 M n/s",
+    "translation": "глибина 24 3,0 с 2,3 М н/с"
+  },
+  "19e6c99d9f8b6cdf12f6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$lld%2$@s ago",
+    "translation": "%1$lld %2$@ s тому"
+  },
+  "1a422bcdad2d0aaf7a6e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Take a new iPhone screenshot, then tap Analyze within 30 seconds.",
+    "translation": "Зробіть новий знімок екрана iPhone, а потім торкніться «Аналізувати» протягом 30 секунд."
+  },
+  "1abdcf413b6aa956817b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "1. Nxf7+ Kxf7 2. Qh5+ g6 3. Qxe5",
+    "translation": "1. Nxf7+ Kxf7 2. Qh5+ g6 3. Qxe5"
+  },
+  "1b3dd144a38b1fe23be5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Best value",
+    "translation": "Найкраще значення"
+  },
+  "1b96ad3e5c5f393a8572": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "More thinking found a better move: ",
+    "translation": "Більше мислення знайшло кращий хід: "
+  },
+  "1be398e115ff7bfb69a2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "bishop",
+    "translation": "слон"
+  },
+  "1c97a7a5bb4d26281b12": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The chess engine can't analyze this position. Use Edit to check the pieces.",
+    "translation": "Шаховий механізм не може проаналізувати цю позицію. Використовуйте Edit, щоб перевірити частини."
+  },
+  "1cab76b1d361166d2bd4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "History could not be saved. Your current results are still available while the app is open.",
+    "translation": "Не вдалося зберегти історію. Ваші поточні результати все ще доступні, поки додаток відкрито."
+  },
+  "1d9c01efb003924f425a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Connecting to iPhone…",
+    "translation": "Підключення до iPhone…"
+  },
+  "1dcb2a12854f0e750611": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "${applicationName} find best move",
+    "translation": "${applicationName} знайдіть найкращий хід"
+  },
+  "1dfb3aeac731011a1347": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Show the Recognized Board",
+    "translation": "Покажіть визнану дошку"
+  },
+  "1e457ffc8d678b8b888f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Your screenshot shows %lld boards. If this is not the one you want, crop the screenshot to that board and import it again.",
+    "translation": "На знімку екрана показано плати %1$lld. Якщо це не той, який вам потрібен, обріжте знімок екрана до цієї дошки та імпортуйте його знову."
+  },
+  "1e5eec716b6e4aee5049": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@ takes %2$@",
+    "translation": "%1$@ бере на %2$@"
+  },
+  "1ee52f5482efacf123d6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Limited access can't see new screenshots. Pick it yourself, or use Photos or Paste.",
+    "translation": "З обмеженим доступом не можна переглядати нові знімки екрана. Виберіть це самостійно або скористайтеся фотографіями чи вставкою."
+  },
+  "1f14d2fa33e4ebd48483": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ you bought",
+    "translation": "%1$@ ви купили"
+  },
+  "1f3283b3953812c24142": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black O-O",
+    "translation": "Чорні O-O"
+  },
+  "1f982027eb8954fce4a0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No clear chessboard found. Take a screenshot showing the whole board.",
+    "translation": "Не знайдено чіткої шахівниці. Зробіть знімок екрана, на якому показано всю дошку."
+  },
+  "1f99c6c4d889c2f64017": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Taken %@",
+    "translation": "Взято %1$@"
+  },
+  "1fa77558440a6f2b2f6e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "A Pro subscription, which renews until you cancel it.",
+    "translation": "Підписка Pro, яка продовжується, доки ви її не скасуєте."
+  },
+  "1fc6cc648dcac64cdd3f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Edit",
+    "translation": "Змінити"
+  },
+  "2077cf00f9bc50a43c74": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Open Control Center, tap +, and choose Add a Control > Shortcut. Tap Choose and select the version of your shortcut with the wait. With a chess position on screen, open Control Center and tap your shortcut control. Immediately dismiss Control Center so the board is visible before the wait ends. Take Screenshot captures whatever is visible, including Control Center if it is still open. Increase the wait if you need more time.",
+    "translation": "Відкрийте Центр керування, торкніться + і виберіть «Додати елемент керування» > «Ярлик». Торкніться «Вибрати» та виберіть версію свого ярлика з очікуванням. З шаховою позицією на екрані відкрийте Центр керування та торкніться ярлика керування. Негайно закрийте Центр керування, щоб дошку було видно до закінчення очікування. Зробити знімок екрана знімає все, що видно, включно з Центром керування, якщо він досі відкритий. Збільште очікування, якщо вам потрібно більше часу."
+  },
+  "209729a584d8ed19c09e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Just Need a Few?",
+    "translation": "Потрібно лише кілька?"
+  },
+  "20e87725ecd425978477": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "empty",
+    "translation": "порожній"
+  },
+  "211995faf032a8d34134": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Checkmate. There are no legal moves.",
+    "translation": "Мат. Немає дозволених ходів."
+  },
+  "212a2552ea7bcab0a375": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Reset Free Analyses",
+    "translation": "Скинути безкоштовні аналізи"
+  },
+  "2159efbd15d68244e187": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Best move",
+    "translation": "Найкращий хід"
+  },
+  "22aa50cb345272a4ec12": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Full Text",
+    "translation": "Повний текст"
+  },
+  "22cb803d6d8ef79c4aa6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Board, %@ at bottom",
+    "translation": "Плата, %1$@ внизу"
+  },
+  "233b0a28a2eaaf6096fd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Widget layouts",
+    "translation": "Макети віджетів"
+  },
+  "233f8f0c4becc60ba5fe": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Source Code of This Version",
+    "translation": "Вихідний код цієї версії"
+  },
+  "241c4f144e363a91eaee": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "knight",
+    "translation": "кінь"
+  },
+  "2482418fee77ecbc2dcf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Source code",
+    "translation": "Вихідний код"
+  },
+  "24992166253cec8f9001": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "ODbL Data",
+    "translation": "Дані ODbL"
+  },
+  "24b02dbe58fef218ce5c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Take a screenshot of the position: press the side button and volume up together.",
+    "translation": "Зробіть знімок екрана позиції: одночасно натисніть бічну кнопку та збільшення гучності."
+  },
+  "25352df419001705be32": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Think time",
+    "translation": "Час аналізу"
+  },
+  "256c8d374fc4c10397a6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Loading purchase options",
+    "translation": "Завантаження варіантів покупки"
+  },
+  "25864b10dfa3882bef09": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Queen",
+    "translation": "Ферзь"
+  },
+  "25acdbba03e74422a3c3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess Best Next Move reads your most recent screenshot to find the chessboard in it. Analysis runs on your device. If you request it from your Apple Watch, a cropped result is sent to your paired Watch.",
+    "translation": "Chess Best Next Move читає ваш останній знімок екрана, щоб знайти на ньому шахівницю. Аналіз виконується на вашому пристрої. Якщо ви запитуєте це з Apple Watch, обрізаний результат надсилається на ваш спарений годинник."
+  },
+  "261a382bd2ca0ea10bfb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Previous result",
+    "translation": "Попередній результат"
+  },
+  "26336eb38bf024047a48": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Couldn't restore purchases. Please try again.",
+    "translation": "Не вдалося відновити покупки. Спробуйте ще раз."
+  },
+  "2678f09a1d196035c32a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Testing",
+    "translation": "Тестування"
+  },
+  "27341b226accc0e0e4bf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Start Position",
+    "translation": "Початкова позиція"
+  },
+  "273a5d99c600ab4c0fa6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "depth %lld",
+    "translation": "глибина %1$lld"
+  },
+  "27a630cfeab731824158": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess Best Next Move analyzes positions with Stockfish, a free and open-source chess engine by the Stockfish developers. It runs on your %@; screenshots and positions are never uploaded.",
+    "translation": "Chess Best Next Move аналізує позиції за допомогою Stockfish, безкоштовного шахового механізму з відкритим кодом від розробників Stockfish. Він працює на вашому %1$@; скріншоти та позиції ніколи не завантажуються."
+  },
+  "27da7b0048ff3dc508e3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess Best Next Move is free software: you can use it, study how it works, change it and share it, changed or unchanged, under the terms of version 3 of the GNU General Public License as published by the Free Software Foundation. The app includes Stockfish, which is under the same license, so the app as a whole is distributed under it.",
+    "translation": "Chess Best Next Move — це безкоштовне програмне забезпечення: ви можете використовувати його, вивчати, як воно працює, змінювати та ділитися ним, зміненим чи незмінним, згідно з умовами версії 3 GNU General Public License, опублікованої Free Software Foundation. Програма містить Stockfish, яка діє під тією ж ліцензією, тому програма в цілому поширюється під нею."
+  },
+  "27fb6bdff5c34fc4de32": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "few": "Залишилося %1$lld безплатні аналізи",
+      "many": "Залишилося %1$lld безплатних аналізів",
+      "one": "Залишився %1$lld безплатний аналіз",
+      "other": "Залишилося %1$lld безплатних аналізів"
+    },
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld free remaining",
+    "translation": "Залишилося %1$lld безплатних аналізів"
+  },
+  "28710ad8ab38f2e871ba": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Adds the same %1$lld analyses the pack grants, without a purchase. \"%2$@\" takes them back.",
+    "translation": "Додає той самий %1$lld аналізує пакет грантів, без покупки. \" %2$@ \" повертає їх назад."
+  },
+  "28d5401157ece996fff2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analysis failed.",
+    "translation": "Аналіз не вдалося."
+  },
+  "28f856758613e727b1d0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Pro Lifetime",
+    "translation": "Pro назавжди"
+  },
+  "2910133281bab79b32de": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analysis Timed Out",
+    "translation": "Час аналізу вичерпано"
+  },
+  "291cfbdc85c10d3c9545": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Clears %@",
+    "translation": "Очищає %1$@"
+  },
+  "29efc36d1d312129bec1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "30 seconds",
+    "translation": "30 секунд"
+  },
+  "2a15c3f80976cb703227": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Keeps %@ as recognized",
+    "translation": "Зберігає розпізнаний %1$@"
+  },
+  "2a4ec2b732f672fa9a87": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "That isn't an image",
+    "translation": "Це не образ"
+  },
+  "2a82d963622cbe51143d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Free analyses go back to 3, the boards already paid for are forgotten, and analyses added here are taken back. Bought analyses and Pro are not touched.",
+    "translation": "Безкоштовні аналізи повертаються до 3, уже оплачені дошки забуваються, а аналізи, додані тут, повертаються. Куплені аналізи і Про не чіпають."
+  },
+  "2b2055913ff4f2294155": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Only used to find your newest screenshot.",
+    "translation": "Використовується лише для пошуку останнього знімка екрана."
+  },
+  "2b99aabc04b50c7d5355": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Suggested move: ",
+    "translation": "Пропонований хід: "
+  },
+  "2c078b492eb43806e746": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld hours ago",
+    "translation": "%1$lld годин тому"
+  },
+  "2c376f854a6c83925135": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Add",
+    "translation": "додати"
+  },
+  "2c4071921346a6476f99": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Edit Position",
+    "translation": "Редагувати позицію"
+  },
+  "2c44292c1b932a8f01e0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "1 second",
+    "translation": "1 секунда"
+  },
+  "2c62caca8fddb27bab57": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Preview",
+    "translation": "Попередній перегляд"
+  },
+  "2ca92ea6fc826b79bd73": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Knight",
+    "translation": "Кінь"
+  },
+  "2cc4c08985ce6edd7438": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Screenshots saved in Photos work best.",
+    "translation": "Найкраще працюють знімки екрана, збережені у Фото."
+  },
+  "2cd5885585eede5e7b87": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Allow access to your screenshots",
+    "translation": "Дозволити доступ до знімків"
+  },
+  "2d1300cd8d36a3daf3f9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$lld%2$@h ago",
+    "translation": "%1$lld %2$@ год тому"
+  },
+  "2dcfdb8c6e9baa6ac6c0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Find the best move in ${screenshot}",
+    "translation": "Знайдіть найкращий хід у ${screenshot}"
+  },
+  "2e30b66c15a10b7113cb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Share a screenshot that shows a chessboard.",
+    "translation": "Поділіться знімком екрана, на якому зображено шахівницю."
+  },
+  "2e39af28e8c942e9815f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No screenshots yet",
+    "translation": "Скріншотів ще немає"
+  },
+  "2e3f4c9b95150ceff0f8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "pawn",
+    "translation": "пішак"
+  },
+  "2e9c90b8cc8b518ba0de": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White O-O-O",
+    "translation": "Білі O-O-O"
+  },
+  "2ed7924c9766abc3d727": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Plain English",
+    "translation": "Словами"
+  },
+  "2f1ba14a0b52a16ce1a4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Pro Yearly",
+    "translation": "Pro на рік"
+  },
+  "2f369c1b8ae0c0d289be": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Pro Yearly, which renews every year until you cancel it.",
+    "translation": "Pro на рік, яка поновлюється щороку, доки ви не скасуєте її."
+  },
+  "2f4ce54c19a6034b7297": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Empty",
+    "translation": "Порожній"
+  },
+  "2f616b622eaaef1e545b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Every analysis is unlimited, at no cost. Restore purchases is here for anything you bought on another device.",
+    "translation": "Кожен аналіз необмежений, безкоштовний. Тут можна відновити покупки для всього, що ви купили на іншому пристрої."
+  },
+  "2fdba261a29a0419c058": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ has more than one king.",
+    "translation": "%1$@ має більше одного короля."
+  },
+  "2ffc8adfbeb26dc9ef3d": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "few": "%1$lld місяці",
+      "many": "%1$lld місяців",
+      "one": "%1$lld місяць",
+      "other": "%1$lld місяців"
+    },
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld months",
+    "translation": "%1$lld місяців"
+  },
+  "3049b08e5c73229eb355": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Pro Lifetime, bought once. It does not renew and it does not expire.",
+    "translation": "Pro назавжди, куплений один раз. Він не поновлюється і не закінчується."
+  },
+  "3091e21e96a9aa07dd8a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Places it on %@",
+    "translation": "Розміщує його на %1$@"
+  },
+  "30d6c00b714cdc4e5bb9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Bishop",
+    "translation": "Слон"
+  },
+  "315a5e30427b741ec2f2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Apple Watch",
+    "translation": "Apple Watch"
+  },
+  "316ba0c132f86044c59a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Use the square the board cursor is on",
+    "translation": "Використовуйте квадрат, на якому знаходиться курсор"
+  },
+  "31e13ba25287077eeea1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Could Not Analyze",
+    "translation": "Не вдалося проаналізувати"
+  },
+  "31fa484caf119329073e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White knight",
+    "translation": "Білий кінь"
+  },
+  "32e8183686cc90e55b3a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The iPhone did not finish in time. Open it once, then try again with a new screenshot.",
+    "translation": "IPhone не закінчив вчасно. Відкрийте його один раз, а потім повторіть спробу з новим знімком екрана."
+  },
+  "33698b9ed1e411a48093": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Find Best Move",
+    "translation": "Знайдіть найкращий хід"
+  },
+  "339039870fce22c89b05": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "For puzzles, study, and reviewing games.",
+    "translation": "Для шахових задач, навчання й розбору зіграних партій."
+  },
+  "3428bcc46141d84ee515": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White bishop",
+    "translation": "Білий слон"
+  },
+  "346b741e88e3f4d397a0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ is checkmated",
+    "translation": "%1$@ отримують мат"
+  },
+  "34a6dd2a4b64246452c4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Restoring…",
+    "translation": "Відновлення…"
+  },
+  "34e6bece1a4cda8858e4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Recognition wasn't sure it read the right board. Press and hold the board to compare it with your screenshot, then analyze.",
+    "translation": "Розпізнавання не було впевнене, що читає правильну дошку. Натисніть і утримуйте дошку, щоб порівняти її зі знімком екрана, а потім проаналізуйте."
+  },
+  "3506dfd2c29dbb66a96d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Both",
+    "translation": "Обидва"
+  },
+  "354a9df0257659c20a7e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The move on screen switches to a better one by itself, if you ask it to.",
+    "translation": "Рух на екрані перемикається на кращий сам по собі, якщо ви його про це попросите."
+  },
+  "372edd9bb965f3f5f81b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Open Chess Best Next Move. With automatic analysis and Full Access to Photos enabled, the app recognizes your new chess screenshot. Tap Analyze if asked. Otherwise, tap Use latest screenshot.",
+    "translation": "Відкриті шахи. Найкращий наступний хід. Завдяки автоматичному аналізу та повному доступу до фотографій програма розпізнає ваш новий знімок екрана з шахами. Торкніться «Аналізувати», якщо буде запропоновано. В іншому випадку торкніться «Використати останній знімок екрана»."
+  },
+  "3743137866cea1acab93": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "15 seconds",
+    "translation": "15 секунд"
+  },
+  "379903159723d70e240b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "With the position on screen, press the top button and either volume button at the same time.",
+    "translation": "Перебуваючи на екрані, одночасно натисніть верхню кнопку та будь-яку кнопку гучності."
+  },
+  "384eb19d6aaf9b0e9633": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Board themes with textures may not be recognized yet.",
+    "translation": "Теми дошки з текстурами можуть ще не розпізнаватися."
+  },
+  "38b52056774d59d7a63f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Allow access in Settings",
+    "translation": "Дозвольте доступ у налаштуваннях"
+  },
+  "38f3a0fe4819d9ddedab": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Optional: create a separate shortcut named Chess Action Button. Add Get Current App, then an If action that compares the current app’s Name with the name of your board app. Inside If, add Run Shortcut and choose Analyze my chess screenshot without the Wait action. Leave Otherwise empty. Assign Chess Action Button to the Action button. It will do nothing in other apps, rather than return to the button’s previous function.",
+    "translation": "Необов’язково: створіть окремий ярлик під назвою Chess Action Button. Додайте «Отримати поточну програму», а потім дію «Якщо», яка порівнює назву поточної програми з назвою вашої програми на дошці. Усередині If додайте ярлик «Виконати» та виберіть «Аналізувати знімок екрана моїх шахів без дії «Зачекати». Leave Otherwise empty. Призначте кнопку дії Chess до кнопки дії. Вона нічого не робитиме в інших програмах, а не повернеться до попередньої функції кнопки."
+  },
+  "3ab788dc9efe79eaa771": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyze Sample Screenshot",
+    "translation": "Аналізувати приклад"
+  },
+  "3b74d45b4ec6d3cea58e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Source Code of Stockfish",
+    "translation": "Вихідний код Stockfish"
+  },
+  "3b92b4d34b06f5de8bad": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White castling queenside",
+    "translation": "Довге рокірування білих"
+  },
+  "3bb2f08055958d6f4312": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "You're offline. Connect to the internet and try again.",
+    "translation": "Ви офлайн. Підключіться до Інтернету та повторіть спробу."
+  },
+  "3c0ce43317d218badeb0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The side to move has no legal moves.",
+    "translation": "Сторона руху не має дозволених ходів."
+  },
+  "3c8fc96bf1a29921c609": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Add %lld Analyses",
+    "translation": "Додайте аналізи %1$lld"
+  },
+  "3c95790657e7889c3dd3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@ to %2$@",
+    "translation": "%1$@ на %2$@"
+  },
+  "3cb7995d982cddcd11f5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White to move",
+    "translation": "Хід білих"
+  },
+  "3d1d4bc28319adea88c9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Check the Position",
+    "translation": "Перевірити позицію"
+  },
+  "3d2416eec10357fca8e4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "With the position on screen, press the side button and the volume up button at the same time.",
+    "translation": "Перебуваючи на екрані, одночасно натисніть бічну кнопку та кнопку збільшення гучності."
+  },
+  "3d3dabafab4bba34d619": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyze latest screenshot",
+    "translation": "Аналізувати останній знімок"
+  },
+  "3d9b2632efac1ceb17cc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Photo access is off. Use Photos or Paste instead.",
+    "translation": "Доступ до фото вимкнено. Натомість використовуйте «Фотографії» або «Вставити»."
+  },
+  "3df8ab587ee1c1996b05": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "rook",
+    "translation": "тура"
+  },
+  "3e17aeb07eccf536b940": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Couldn't Read This Image",
+    "translation": "Не вдалося прочитати це зображення"
+  },
+  "3e8dcd1ff986437b7336": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The purchase didn't go through. Please try again.",
+    "translation": "Покупка не відбулася. Спробуйте ще раз."
+  },
+  "3ec6e7763f9b75742706": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Best move: %@.",
+    "translation": "Найкращий хід: %1$@."
+  },
+  "3ec8c7f6d164efab7e97": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Settings",
+    "translation": "Параметри"
+  },
+  "3f38eeffa9f8c5978844": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "month",
+    "translation": "місяць"
+  },
+  "3f4570ba899e77893c59": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Finding the board...",
+    "translation": "Пошук дошки..."
+  },
+  "3f5bd7395e779be85720": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyzes %@ to move instead. Re-running is free.",
+    "translation": "Натомість аналізує %1$@ для переміщення. Re-running is free."
+  },
+  "3fa20c3bb030ed094bad": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Keep Searching After the Answer",
+    "translation": "Продовжуйте шукати відповідь"
+  },
+  "3ff6f7858a0bb538090e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@ mates in %2$lld",
+    "translation": "%1$@ ставлять мат за %2$lld"
+  },
+  "400b9cc6fbc041c9f3f5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Copyright (C) 2004-2026 The Stockfish developers (see the list of authors).",
+    "translation": "Copyright (C) 2004-2026 Розробники Stockfish (див. список авторів)."
+  },
+  "404e8804634f813b2079": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Buy %1$lld analyses: %2$@",
+    "translation": "Купити %1$lld аналізи: %2$@"
+  },
+  "4057ebf26e77bd54e825": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Saved analysis",
+    "translation": "Збережений аналіз"
+  },
+  "40c1ba017a653b81f275": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ has no king.",
+    "translation": "%1$@ немає короля."
+  },
+  "41ceac55b63ca4436488": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": ", now shown.",
+    "translation": ", зараз показано."
+  },
+  "41dff48ce8c94d9b3fb4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Half a second",
+    "translation": "Пів секунди"
+  },
+  "41ffb8c66795d8e3abc0": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "few": "%1$lld дні",
+      "many": "%1$lld днів",
+      "one": "%1$lld день",
+      "other": "%1$lld днів"
+    },
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld days",
+    "translation": "%1$lld днів"
+  },
+  "420561b9014f1a323b88": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White castles kingside",
+    "translation": "Білі рокіруються в короткий бік"
+  },
+  "4225e39d48c0f9555aed": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Screenshot",
+    "translation": "знімок екрана"
+  },
+  "423b8ea192c86cc81134": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Terms of Use",
+    "translation": "Умови використання"
+  },
+  "428d3af832ea3e7cdb6a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Comes with Pro",
+    "translation": "Поставляється з Pro"
+  },
+  "4293f639c8634ec0be30": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No legal moves: checkmate or stalemate.",
+    "translation": "Немає дозволених ходів. Мат або пат."
+  },
+  "42d647f647364baa0089": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Find the best move in your latest saved screenshot",
+    "translation": "Знайдіть найкращий хід на останньому збереженому знімку екрана"
+  },
+  "4445be496451ba32af00": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Run from Control Center",
+    "translation": "Запуск із Центру керування"
+  },
+  "45926917dce5c1a0638c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Recognition is not sure which way the board faces. Check that the right color is at the bottom, and flip it if it is not.",
+    "translation": "Розпізнавання не означає, куди звернена дошка. Перевірте, чи правильний колір внизу, і переверніть його, якщо це не так."
+  },
+  "460ea97ea8d1083e044a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Pay as You Go",
+    "translation": "Платіть по ходу"
+  },
+  "463819cac0fd4e019ef6": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "few": "Залишилося %1$lld аналізи",
+      "many": "Залишилося %1$lld аналізів",
+      "one": "Залишився %1$lld аналіз",
+      "other": "Залишилося %1$lld аналізів"
+    },
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld analyses left",
+    "translation": "Залишилося %1$lld аналізів"
+  },
+  "46b806594b00fdf970d1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$lld analyses for %2$@. One-time purchase, not a subscription. They never expire.",
+    "translation": "%1$lld аналізує для %2$@. Одноразова покупка, а не підписка. Вони ніколи не закінчуються."
+  },
+  "46d04966f6850a78668b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Choose Another Image",
+    "translation": "Виберіть інше зображення"
+  },
+  "46ea13be918e93565ceb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No Analyses Remaining",
+    "translation": "Аналізів більше немає"
+  },
+  "470e089415ad7667c4b0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Moving…",
+    "translation": "Переміщення…"
+  },
+  "4751a140c214370167ed": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Remove Piece",
+    "translation": "Прибрати фігуру"
+  },
+  "48162f937f1117d89bdc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "7 days free, then %@/year",
+    "translation": "7 днів безплатно, потім %1$@ на рік"
+  },
+  "48472222ea39617f8bb3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Use Latest Screenshot",
+    "translation": "Відкрити останній знімок"
+  },
+  "4865cf2cfedfe285c1bd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyze any position from a screenshot: a game you are reviewing, a puzzle or a study.",
+    "translation": "Проаналізуйте будь-яку позицію зі скріншота: гру, яку ви переглядаєте, головоломку чи дослідження."
+  },
+  "49c1fc898a3e0c6e6dcf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "rook",
+    "translation": "тура"
+  },
+  "4a010dbebf56e69553ad": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Needs a look: ",
+    "translation": "Потрібно подивитися: "
+  },
+  "4aba6710fac685f9b5ad": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Photo access is restricted on this %@. Use Photos or Paste instead.",
+    "translation": "Доступ до фотографій на цьому %1$@ обмежено. Натомість використовуйте «Фотографії» або «Вставити»."
+  },
+  "4b114f98a06dcfff6ed6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black castling kingside",
+    "translation": "Коротке рокірування чорних"
+  },
+  "4b19fe9ee7488f769f31": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Unlimited analyses, one payment",
+    "translation": "Необмежена кількість аналізів, один платіж"
+  },
+  "4b237c36a369bb8fa1c7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Engine error",
+    "translation": "Помилка двигуна"
+  },
+  "4c395ddb1182a0fdf9e0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Unlimited",
+    "translation": "Необмежений"
+  },
+  "4c81f1da0d4cc238c00c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Importing",
+    "translation": "Імпорт"
+  },
+  "4c8f627469be3980db94": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Camera access is restricted on this device.",
+    "translation": "Доступ до камери на цьому пристрої обмежено."
+  },
+  "4c9336b5f557f3856642": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Finding the board",
+    "translation": "Знаходження дошки"
+  },
+  "4d78df0bd643416845a7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "queen",
+    "translation": "ферзь"
+  },
+  "4dda5e24d3764d8baec6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Opens the position editor",
+    "translation": "Відкриває редактор позицій"
+  },
+  "4e1660e8c6f5ede2fcf3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "For a photo, face the screen straight on and avoid glare. A screenshot also works.",
+    "translation": "Щоб зробити фотографію, дивіться прямо на екран і уникайте відблисків. знімок екрана також працює."
+  },
+  "4e172ca1303d88490e5b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ positions a second",
+    "translation": "%1$@ займає друге місце"
+  },
+  "4ecb6995c000437cba1a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Renews every %@. Cancel anytime.",
+    "translation": "Оновлюється кожні %1$@. Скасувати будь-коли."
+  },
+  "4ee240c5831f2084d505": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Pro Weekly, which renews every week until you cancel it.",
+    "translation": "Pro на тиждень, який оновлюється щотижня, доки ви не скасуєте його."
+  },
+  "4f2bad8512fe942d4add": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "With Pro",
+    "translation": "З Pro"
+  },
+  "4f56f1ce8bd4efe2ef5a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess Notation",
+    "translation": "Шахова нотація"
+  },
+  "4f6f8d95ddfee8b27edd": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "few": "%1$lld секунди",
+      "many": "%1$lld секунд",
+      "one": "%1$lld секунда",
+      "other": "%1$lld секунд"
+    },
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld seconds",
+    "translation": "%1$lld секунд"
+  },
+  "4f80b4c12caef78cd90c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ pieces",
+    "translation": "%1$@ шт"
+  },
+  "4fce6c3916cd644d1250": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Can’t Castle That Way",
+    "translation": "Так не можна рокірувати"
+  },
+  "4feb854ed01ae2bb98ca": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ added here taken back.",
+    "translation": "%1$@ додано тут взято назад."
+  },
+  "502b7eca89962c0207bb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Play Move Animation",
+    "translation": "Грати в Move Animation"
+  },
+  "5047829ca0c669a496fa": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": ", edited",
+    "translation": ", ред"
+  },
+  "505d97e045fce6daef1c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Purchased Analyses",
+    "translation": "Придбані аналізи"
+  },
+  "505fef72a1d85e5da5ae": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No free analyses left",
+    "translation": "Безкоштовних аналізів не залишилося"
+  },
+  "50b88b7d24cd26ff36b2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Could Not Reach iPhone",
+    "translation": "Не вдалося з’єднатися з iPhone"
+  },
+  "50cb2104f5e6ab9a119b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stopped",
+    "translation": "Зупинився"
+  },
+  "510a9b8e04417f86183d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Updated after more thinking: ",
+    "translation": "Оновлено після додаткових роздумів: "
+  },
+  "52a8cad2e968eab8877f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Side to move",
+    "translation": "Чий хід"
+  },
+  "52ab2dd9749c1a504fde": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Runs on your %@: works offline, screenshots are never uploaded",
+    "translation": "Працює на вашому %1$@: працює в автономному режимі, знімки екрана ніколи не завантажуються"
+  },
+  "52cf195b4cfbd0ddd891": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Best Move",
+    "translation": "Найкращий хід"
+  },
+  "534e6486895ac02d1ea8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Clear History?",
+    "translation": "Очистити історію?"
+  },
+  "549342cc819bac01d613": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyze every new screenshot and position, with no limit",
+    "translation": "Аналізуйте кожен новий знімок екрана і позицію без обмежень"
+  },
+  "54d6025515e5c164d8f9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The king or rook is not on its starting square",
+    "translation": "Король або тура не на початковому полі"
+  },
+  "54e3721c08f302df291e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Payment is charged to your Apple Account when you confirm. The subscription renews automatically at the same price %@ unless you cancel at least 24 hours before the current period ends. Manage or cancel in Settings > Apple Account > Subscriptions.",
+    "translation": "Оплата стягується з вашого облікового запису Apple після підтвердження. Підписка автоматично поновлюється за тією самою ціною %1$@ якщо ви не скасуєте її принаймні за 24 години до закінчення поточного періоду. Керуйте або скасуйте в меню «Налаштування» > «Обліковий запис Apple» > «Підписки»."
+  },
+  "5500cc5a7d89d26c4065": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "History",
+    "translation": "Історія"
+  },
+  "554a70b65bb954910299": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "This board style is unfamiliar, so pieces on it are easier to misread. Check the pieces against your screenshot.",
+    "translation": "Цей стиль дошки незнайомий, тому фігури на ній легше неправильно прочитати. Перевірте фігури на скріншоті."
+  },
+  "559f04965e6bef90840c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black bishop",
+    "translation": "Чорний слон"
+  },
+  "55d9ec5fec759f5a9368": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Your weekly subscription is still active",
+    "translation": "Ваша щотижнева підписка все ще активна"
+  },
+  "562b8b71ca2436b81f58": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White castles queenside",
+    "translation": "Білі рокіруються в довгий бік"
+  },
+  "565a2f0bd4c04f44d895": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "assumed: you are at the bottom",
+    "translation": "припустив: ти внизу"
+  },
+  "5682dfc843181d3f26e7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Originally: %@",
+    "translation": "Оригінально: %1$@"
+  },
+  "56d8a4ea9b81b17b3bac": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Allow camera access in Settings to take a photo of a chessboard.",
+    "translation": "Щоб сфотографувати шахівницю, надайте доступ до камери в налаштуваннях."
+  },
+  "57a7324faf715c561929": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Some squares need a look. Check the position in Chess Best Next Move.",
+    "translation": "Деякі квадрати потребують перегляду. Перевірте позицію в шахах. Найкращий наступний хід."
+  },
+  "57b1a1b6aad0a13ead0f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black castling queenside",
+    "translation": "Довге рокірування чорних"
+  },
+  "586abfc611fa3491df9a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White rook",
+    "translation": "Біла тура"
+  },
+  "58988684c09444e71889": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Find the best move with ${applicationName}",
+    "translation": "Знайдіть найкращий хід із ${applicationName}"
+  },
+  "5a0c146da5f59124de16": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Find the best move in ${applicationName}",
+    "translation": "Знайдіть найкращий хід у ${applicationName}"
+  },
+  "5a4c52ac958c621c955a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "every %@",
+    "translation": "кожен %1$@"
+  },
+  "5a5d27a76be0e32a14a6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Pro, weekly",
+    "translation": "Pro на тиждень"
+  },
+  "5ad93a37f8f83d6f82b4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Turns the board around.",
+    "translation": "Перевертає дошку."
+  },
+  "5ad9754cdbae5479abf0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Fix the Position",
+    "translation": "Виправити позицію"
+  },
+  "5b4d0c120adf8cbd2262": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The Change in the Published Source",
+    "translation": "Зміна опублікованого джерела"
+  },
+  "5ba4fbbe84be617cc251": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "iPhone Setup Needed",
+    "translation": "Потрібне налаштування на iPhone"
+  },
+  "5bacd811417f205a5ef3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Authors",
+    "translation": "Автори"
+  },
+  "5c17d3346a2d1b8f6a4f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black castles kingside",
+    "translation": "Чорні рокіруються в короткий бік"
+  },
+  "5c22ba1cd41609c671e7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Recognition is not sure who is to move. Check the side to move.",
+    "translation": "Визнання не впевнене, хто має рухатися. Перевірте бік руху."
+  },
+  "5c25a56fd8ec010216eb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Swaps which side is at the bottom",
+    "translation": "Поміняти місцями, яка сторона внизу"
+  },
+  "5c5275547801b67b8388": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Showing the Better Move",
+    "translation": "Показ кращого ходу"
+  },
+  "5c5fc224db6811288bcc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "week",
+    "translation": "тиждень"
+  },
+  "5d483a2a98693c68626a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "exd8=Q#",
+    "translation": "exd8=Q#"
+  },
+  "5d95c8891f389e1e9b9d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "a b c d e f g h  1.0 (1)",
+    "translation": "a b c d e f g h  1.0 (1)"
+  },
+  "5dac7363d8fb6f3b41c8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Puts that move in the badge. Nothing is spent.",
+    "translation": "Поміщає цей хід на значок. Нічого не витрачається."
+  },
+  "5db0039e2699c1162539": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Works on every device signed in to your Apple Account",
+    "translation": "Працює на кожному пристрої, на якому ви ввійшли в обліковий запис Apple"
+  },
+  "5de73f04e367b67a3d2a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Thinking",
+    "translation": "Аналізуємо"
+  },
+  "5e07f1f30c77cc99d02d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Move Format",
+    "translation": "Формат ходу"
+  },
+  "5f61dfeb93aed5c52cdc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyze Latest",
+    "translation": "Аналіз знімка"
+  },
+  "5fea4386604ca48e0509": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White",
+    "translation": "Білі"
+  },
+  "600a3470ba1043cc7509": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Equal",
+    "translation": "Рівні"
+  },
+  "603910b7d36bd24f1184": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "1 second ago",
+    "translation": "1 секунду тому"
+  },
+  "61221d47069dfa1d32d2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Recognition Isn't Available",
+    "translation": "Розпізнавання недоступне"
+  },
+  "614fe6a4430ad2779c22": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White pawn",
+    "translation": "Білий пішак"
+  },
+  "617e648e76d276ab4ee5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Move the board cursor up",
+    "translation": "Перемістіть курсор дошки вгору"
+  },
+  "619c93441f7bdaa8ffc1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The iPhone did not finish in time. Open Chess Best Next Move on iPhone once, then try again.",
+    "translation": "IPhone не закінчив вчасно. Відкрийте Chess Best Next Move на iPhone один раз, а потім повторіть спробу."
+  },
+  "6264d5b9f1930a60a77a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The complete source code of this version is published, as the license requires, with a tag for each App Store version.",
+    "translation": "Повний вихідний код цієї версії публікується, як того вимагає ліцензія, з тегом для кожної версії App Store."
+  },
+  "62fb472abbc1909f12b4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Take a screenshot of the position: press the top button and a volume button together.",
+    "translation": "Зробіть знімок екрана позиції: одночасно натисніть верхню кнопку та кнопку гучності."
+  },
+  "635a9c9198b90d714703": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "This copy of the app is missing its piece recognition model, so boards can't be read from images.",
+    "translation": "У цій копії програми відсутня модель розпізнавання частин, тому дошки не можна прочитати із зображень."
+  },
+  "639a29e00d919a30bee6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Confirming...",
+    "translation": "Підтвердження..."
+  },
+  "639b396d22536ae16edd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Camera Access Needed",
+    "translation": "Потрібен доступ до камери"
+  },
+  "63a6ac2b728cf771a5d2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "1 Square Needs a Look",
+    "translation": "1 квадрат потребує перегляду"
+  },
+  "63d75508d071e117828f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "king",
+    "translation": "король"
+  },
+  "63e2d541f4386c18b94e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Delete",
+    "translation": "Видалити"
+  },
+  "640e656d6c901c2a0a28": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stockfish Authors",
+    "translation": "Stockfish Автори"
+  },
+  "6411e8805c708baa1173": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No Chessboard Found",
+    "translation": "Шахівницю не знайдено"
+  },
+  "64e585029e8501952659": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Taken 12 seconds ago",
+    "translation": "Знято 12 секунд тому"
+  },
+  "64fae4bca4b889b23fa0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black king",
+    "translation": "Чорний король"
+  },
+  "652801d62697912e4623": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analysis not run.",
+    "translation": "Аналіз не виконано."
+  },
+  "6583067c2a2a4c9e23f9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Engine line",
+    "translation": "Варіант рушія"
+  },
+  "65cf1e2cba02164e695a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Your iPhone could not finish the analysis. Try again.",
+    "translation": "Ваш iPhone не зміг завершити аналіз. Спробуйте знову."
+  },
+  "65cfb7d46f6e0bd0a6e5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "In the Shortcuts app, create a shortcut named “Analyze my chess screenshot”. Add “Take Screenshot” as its first action.",
+    "translation": "У програмі «Ярлики» створіть ярлик під назвою «Аналізувати знімок екрана моїх шахів». Додайте «Зробити знімок екрана» як першу дію."
+  },
+  "663db260526dac9b16f8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Check the Position on iPhone",
+    "translation": "Перевірте позицію на iPhone"
+  },
+  "6733e7cb1f741b9c0bf5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "On",
+    "translation": "Увімкнено"
+  },
+  "6741733797aebfeadf42": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "a %@",
+    "translation": "a %1$@"
+  },
+  "67a58bcd5a7fc2ad3fce": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Quick answer",
+    "translation": "Швидка відповідь"
+  },
+  "67b5dc887ad7225fd214": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": ", low confidence",
+    "translation": ", низька впевненість"
+  },
+  "67d23f0c63ef05b20d50": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Your board is ready.",
+    "translation": "Ваша дошка готова."
+  },
+  "69355cb5e586d4168a6e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Opens the start screen to choose a screenshot.",
+    "translation": "Відкриває початковий екран для вибору знімка екрана."
+  },
+  "6960c25d76fb1facea60": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "New chess screenshots are recognized automatically. Tap Analyze if asked.",
+    "translation": "Нові шахові скріншоти розпізнаються автоматично. Торкніться «Аналізувати», якщо буде запропоновано."
+  },
+  "696d240e9b497feee049": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "iPhone Is Busy",
+    "translation": "iPhone зайнятий"
+  },
+  "69c15e9d2e3542c71551": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Turn off %@",
+    "translation": "Вимкніть %1$@"
+  },
+  "6a420a97ee8fd68325b5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Unlimited analyses, at every think time.",
+    "translation": "Необмежена кількість аналізів у будь-який момент часу."
+  },
+  "6a72c6479458520c732f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Neural network",
+    "translation": "Нейронна мережа"
+  },
+  "6a982379d19f4d2434a8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The think time is not valid.",
+    "translation": "Час на роздуми недійсний."
+  },
+  "6ad65af4d4cbbcb58e13": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Tap a square to check or correct the piece read there.",
+    "translation": "Торкніться квадрата, щоб перевірити або виправити прочитаний у ньому фрагмент."
+  },
+  "6afb6c18b32902446c59": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Loading the engine.",
+    "translation": "Завантаження двигуна."
+  },
+  "6b09c080f2efb0998c85": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Taken ",
+    "translation": "Взято "
+  },
+  "6b2121a9ddff472f7193": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Completed analyses appear here. Reopen a saved result without using another analysis.",
+    "translation": "Завершені аналізи відображаються тут. Повторно відкрити збережений результат без використання іншого аналізу."
+  },
+  "6b38e2d9c0ac9816c3a6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Apple's subscription settings didn't open. Manage your subscription in the Settings app, under your Apple Account.",
+    "translation": "Не відкрилися налаштування підписки Apple. Керуйте своєю підпискою в програмі «Налаштування» в обліковому записі Apple."
+  },
+  "6b8d405809f08a4d0804": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "About %@ a week. The change starts at your next renewal.",
+    "translation": "Приблизно %1$@ на тиждень. Зміни почнуть діяти після наступного поновлення."
+  },
+  "6b9bb782c7a8ee36dbc7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Marked squares were hard to read. Something may cover them in your screenshot, such as a banner, an arrow or a menu.",
+    "translation": "Розмічені квадрати було важко прочитати. На знімку екрана їх може щось закривати, наприклад банер, стрілка чи меню."
+  },
+  "6c4a73a8a4a0f439163d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The file may be damaged, too small, or in a format this app can't open.",
+    "translation": "Файл може бути пошкодженим, замалим або у такому форматі, який ця програма не може відкрити."
+  },
+  "6c4efb32ce0c9f51af9a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Switch Side to Move",
+    "translation": "Змінити чергу ходу"
+  },
+  "6cb943ee731f603b7374": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analysis",
+    "translation": "Аналіз"
+  },
+  "6cd9a061e2169392df33": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@ takes %2$@ on %3$@",
+    "translation": "%1$@ бере фігуру %2$@ на %3$@"
+  },
+  "6e2d8e266a94c5aae8ed": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Tap a square, then a piece. Or tap a piece, then squares.",
+    "translation": "Натисніть на квадрат, потім на шматок. Або натисніть шматок, а потім квадрати."
+  },
+  "6f831fc7738454a4966d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White king",
+    "translation": "Білий король"
+  },
+  "70038ea50f35c80af88c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "See Pro",
+    "translation": "Див. Pro"
+  },
+  "7026d5c8337f4a14f308": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "top",
+    "translation": "зверху"
+  },
+  "7073440d12be404f77e1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White castling kingside",
+    "translation": "Коротке рокірування білих"
+  },
+  "70ac200f3e7ab4da02eb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "A longer search that keeps running after the answer, up to 2 minutes.",
+    "translation": "Більш тривалий пошук, який триває після відповіді, до 2 хвилин."
+  },
+  "70fc9c034ee26e003b77": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Mark as Correct",
+    "translation": "Позначити як правильне"
+  },
+  "7126cbfe690ae7fcd3bc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Automatically Analyze New Screenshots",
+    "translation": "Автоматично аналізувати нові знімки"
+  },
+  "7162071d3eaa15c0019c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@, check",
+    "translation": "%1$@, шах"
+  },
+  "7213480c268ebe0bbbb5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Shows the board full screen and plays the move. Tap again to return.",
+    "translation": "Показує дошку на весь екран і виконує хід. Натисніть знову, щоб повернутися."
+  },
+  "727e45b78149119cd649": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Tap Find Best Move in Siri Suggestions to open Photos, then select a screenshot to analyze. This opens a saved image; it does not take a new screenshot. To capture the board on screen, create the shortcut below.",
+    "translation": "Торкніться «Знайти найкращий рух» у «Пропозиціях Siri», щоб відкрити «Фотографії», а потім виберіть знімок екрана для аналізу. Відкриється збережене зображення; він не робить новий знімок екрана. Щоб захопити дошку на екрані, створіть ярлик нижче."
+  },
+  "728262d94deea2888725": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess engine",
+    "translation": "Шаховий двигун"
+  },
+  "737a2cbd406241db1b05": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Flip",
+    "translation": "Обернути"
+  },
+  "73ad9327a36656ffcf9d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No analyses remaining. Open Chess Best Next Move on iPhone for Pro or more analyses.",
+    "translation": "Аналізів не залишилося. Відкрийте Chess Best Next Move на iPhone для Pro або інших аналізів."
+  },
+  "73b1e853726b33712d03": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No best move.",
+    "translation": "Немає найкращого ходу."
+  },
+  "73d4318d453d91b4f39c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "With the position on screen, take a screenshot.",
+    "translation": "За допомогою позиції на екрані зробіть знімок екрана."
+  },
+  "74607185f921c4306728": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "depth —",
+    "translation": "глибина —"
+  },
+  "752ad3721c9ca8121ac3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ has no legal moves. The game is drawn.",
+    "translation": "%1$@ не мають дозволених ходів. Нічия."
+  },
+  "75a96793c8e3929b3f6b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Version",
+    "translation": "Версія"
+  },
+  "75d8d2a5dfa765faf1bc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess Best Next Move is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.",
+    "translation": "Chess Best Next Move розповсюджується в надії, що він буде корисним, але БЕЗ ЖОДНИХ ГАРАНТІЙ; навіть без неявної гарантії ПРИДАТНОСТІ ДЛЯ ПРОДАЖУ чи ВІДПОВІДНОСТІ ДЛЯ КОНКРЕТНОЇ МЕТИ. Додаткову інформацію див. у Загальній публічній ліцензії GNU."
+  },
+  "760c54035e53d1958f63": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The person who approves purchases for your Apple Account needs to confirm it. Your board is analyzed as soon as it's approved.",
+    "translation": "Особа, яка схвалює покупки для вашого облікового запису Apple, повинна це підтвердити. Ваша дошка аналізується, щойно її затвердять."
+  },
+  "7673853074fe3a3b7be0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No free analyses left, and %@.",
+    "translation": "Безкоштовних аналізів не залишилося, і %1$@."
+  },
+  "767c675b007435223c55": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "billing period",
+    "translation": "розрахунковий період"
+  },
+  "77120fc6b5f4f2db783b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyze latest screenshot",
+    "translation": "Аналізувати останній знімок"
+  },
+  "7767a063ae62bb4146f2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Move the board cursor right",
+    "translation": "Перемістіть курсор дошки праворуч"
+  },
+  "77cdda461ea3e09357a8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Open Chess Best Next Move on iPhone and allow full Photos access to read new screenshots.",
+    "translation": "Відкрийте Chess Best Next Move на iPhone та надайте повний доступ до фотографій, щоб читати нові знімки екрана."
+  },
+  "78356393817438eac772": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Free analyses back to %1$lld of %2$lld.",
+    "translation": "Безкоштовні аналізи назад до %1$lld або %2$lld."
+  },
+  "792280911fffbd80f19b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "1 hour ago",
+    "translation": "1 годину тому"
+  },
+  "793d04740f95955874b6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Tap to return to the result.",
+    "translation": "Натисніть, щоб повернутися до результату."
+  },
+  "798e5b9d329da41834be": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Only for the Control Center path: add Wait (3 seconds) before Take Screenshot. Do not add this delay for Siri, the Action button, or Back Tap. If you use both paths, duplicate the shortcut, name the copy Chess Screenshot Control, and add Wait only to that copy. A Wait action runs every time its shortcut runs.",
+    "translation": "Лише для шляху Центру керування: додайте Зачекайте (3 секунди) перед тим, як зробити знімок екрана. Не додавайте цю затримку для Siri, кнопки Action або Back Tap. Якщо ви використовуєте обидва шляхи, скопіюйте ярлик, назвіть копію Chess Screenshot Control і додайте Wait only до цієї копії. Дія очікування виконується кожного разу, коли запускається її ярлик."
+  },
+  "7ad510ef25a7364907bc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess Notation",
+    "translation": "Шахова нотація"
+  },
+  "7bae0c65e93e04699b70": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Dismiss",
+    "translation": "Відхилити"
+  },
+  "7bb2fec23dc9d1f62cdf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "With this off, a notice offers the move instead, so the move on screen does not change while you are reading it.",
+    "translation": "Якщо цю функцію вимкнено, сповіщення пропонує хід, тому хід на екрані не змінюється, поки ви його читаєте."
+  },
+  "7bcf08061753c2eb3eb1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Board appearance",
+    "translation": "Вигляд шахівниці"
+  },
+  "7bf1ebd7a8ee3c118454": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Their likely move: %@.",
+    "translation": "Їхній ймовірний хід: %1$@."
+  },
+  "7c7ad931cc4fa0d3c303": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "An analysis is spent on a position you have not analyzed before. Re-running the same board, at any think time, is free.",
+    "translation": "Аналіз проводиться на позиції, яку ви раніше не аналізували. Повторний запуск тієї самої дошки в будь-який момент безкоштовний."
+  },
+  "7c877a90aa52826e9497": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Open Chess Best Next Move and import the screenshot from Photos.",
+    "translation": "Відкрийте Chess Best Next Move та імпортуйте знімок екрана з Photos."
+  },
+  "7c8bceb6d0d55aad7cfc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@ is ahead by %2$@ pawns",
+    "translation": "%1$@ попереду пішаками %2$@"
+  },
+  "7cbf387c84cfcbdfe369": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess Best Next Move isn't ready. Open the app, then run the shortcut again.",
+    "translation": "Шахи Найкращий наступний хід не готовий. Відкрийте програму, а потім знову запустіть ярлик."
+  },
+  "7d67ddb8ae65f954b980": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "1 analysis",
+    "translation": "1 аналіз"
+  },
+  "7e4d22971b5986575357": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Waiting for approval",
+    "translation": "Очікування затвердження"
+  },
+  "7e78fe1b484430d6c26d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Uses one analysis or Pro access. Reanalysis may be free.",
+    "translation": "Використовує один аналіз або доступ Pro. Повторний аналіз може бути безкоштовним."
+  },
+  "7eb6f52a9496dc0e0366": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Check the pieces, then analyze.",
+    "translation": "Перевірте частини, а потім проаналізуйте."
+  },
+  "7faa7019894d7b773f99": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White O-O",
+    "translation": "Білі O-O"
+  },
+  "8043a6e43f92709522c0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Saved analysis. No analysis used.",
+    "translation": "Збережений аналіз. Аналіз не використовувався."
+  },
+  "80b9afb974b45fe0a9eb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "This removes saved positions and results from this device. It does not restore spent analyses.",
+    "translation": "Це видалить збережені позиції та результати з цього пристрою. Витрачені аналізи не відновлює."
+  },
+  "81298ba6b748cae97c27": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@ is in check but it's %2$@'s move.",
+    "translation": "Шах стороні «%1$@», але хід має сторона «%2$@»."
+  },
+  "8153c63fc00b1a27b9ba": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Both",
+    "translation": "Обидва"
+  },
+  "8194473d181df1f094b1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Nothing in your screenshot says who is to move: no highlighted last move and no clock. Check the side to move.",
+    "translation": "Ніщо на вашому скріншоті не вказує, хто має рухатися: немає виділеного останнього ходу та немає годинника. Перевірте бік руху."
+  },
+  "81f73575043a79927118": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stop Move Animation",
+    "translation": "Зупинити рух анімації"
+  },
+  "820c3bc2222a7d0281d3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Clear board",
+    "translation": "Очистити дошку"
+  },
+  "8232b373b9abe3c061d7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Opens Chess Best Next Move to analyze it",
+    "translation": "Відкриває Chess Best Next Move, щоб проаналізувати його"
+  },
+  "82bae0ce69dffb1e093b": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "few": "%1$lld тижні",
+      "many": "%1$lld тижнів",
+      "one": "%1$lld тиждень",
+      "other": "%1$lld тижнів"
+    },
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld weeks",
+    "translation": "%1$lld тижнів"
+  },
+  "82cc3d6d984025195684": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No free analyses",
+    "translation": "Жодних безкоштовних аналізів"
+  },
+  "83145e8acb57c967964b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Finds the best move in a screenshot of a chess position. Pass a screenshot, or choose one from Photos when Chess Best Next Move opens.",
+    "translation": "Знаходить найкращий хід на скріншоті шахової позиції. Передайте знімок екрана або виберіть один із фотографій, коли відкриється Chess Best Next Move."
+  },
+  "831ac2523dd1535cb351": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Looks Right",
+    "translation": "Виглядає правильно"
+  },
+  "832bd01668310a53e09a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Screenshot",
+    "translation": "знімок екрана"
+  },
+  "83c681f5761337efd935": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Choose a saved screenshot",
+    "translation": "Виберіть збережений знімок екрана"
+  },
+  "83ff7f715e5a2efd38ed": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@; and so on",
+    "translation": "%1$@; і так далі"
+  },
+  "8447d13b35a04b52c36b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "day",
+    "translation": "день"
+  },
+  "849bf0c228477a5d7a2d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stockfish's neural network (nn-1a298aa575a0.nnue) is trained on data provided by the Leela Chess Zero project, which is made available under the Open Database License (ODbL).",
+    "translation": "Нейронна мережа Stockfish (nn-1a298aa575a0.nnue) навчається на даних, наданих проектом Leela Chess Zero, доступним за ліцензією Open Database License (ODbL)."
+  },
+  "85345deb4e1e542d4adf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ has more than 8 pawns.",
+    "translation": "У %1$@ більше 8 пішаків."
+  },
+  "856d2112cbf0b108cbfc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Opens in Safari.",
+    "translation": "Відкривається в Safari."
+  },
+  "857137f093e0e14ab880": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Lifetime Is Unlocked",
+    "translation": "Довічний доступ активовано"
+  },
+  "859059436ba9e962f747": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Better Move Found",
+    "translation": "Кращий хід знайдено"
+  },
+  "85a656cee46268df0615": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "On an iPad with a Home button, press the top button and the Home button at the same time.",
+    "translation": "На iPad із кнопкою «Додому» одночасно натисніть верхню кнопку та кнопку «Додому»."
+  },
+  "866adb7843d564c0c460": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$lld%2$@min ago",
+    "translation": "%1$lld %2$@ хв. тому"
+  },
+  "86a5c013902bd91b7872": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "A screenshot of a chess position. Leave empty to choose from Photos.",
+    "translation": "знімок екрана шахової позиції. Залиште пустим, щоб вибрати з фотографій."
+  },
+  "86ac161fa2e72255a7a1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No best move yet.",
+    "translation": "Найкращого ходу ще немає."
+  },
+  "8717b07025278440cf7a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Put the board cursor away",
+    "translation": "Приберіть курсор дошки"
+  },
+  "875163eff219232bd981": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Reset",
+    "translation": "Скинути"
+  },
+  "87572165e9fa7107f0e0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Steps",
+    "translation": "Кроки"
+  },
+  "87cbb7f2c7804a8fe49d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Part of the board is outside your screenshot, so pieces on the marked edge squares may be missing.",
+    "translation": "Частина дошки знаходиться за межами вашого скріншота, тому фігури на позначених краях квадратів можуть бути відсутніми."
+  },
+  "886987f7f3ec81942e11": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Open Settings > Accessibility > Touch > Back Tap. Choose Double Tap or Triple Tap, scroll to Shortcuts, and select Analyze my chess screenshot without the Wait action.",
+    "translation": "Відкрийте «Налаштування» > «Спеціальні можливості» > «Дотик» > «Назад». Виберіть «Двічі торкніться» або «Потрійне торкніться», перейдіть до «Ярликів» і виберіть «Аналізувати знімок екрана моїх шахів без дії «Зачекати»."
+  },
+  "88f3d6668540f57e4b24": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "king",
+    "translation": "король"
+  },
+  "89940af61c6f09a6b6e1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Knight takes f7, check",
+    "translation": "Кінь бере на f7, шах"
+  },
+  "89b6c21f76fb8bbca1ab": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stalemate. There are no legal moves.",
+    "translation": "Пат. Немає дозволених ходів."
+  },
+  "89c41428fcdb4ebdce7a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stealth Mode",
+    "translation": "Природні ходи"
+  },
+  "8a6d71a3398988ca9a87": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ is in check from more than two pieces.",
+    "translation": "%1$@ в чеку більше двох штук."
+  },
+  "8adab263a1ae1c73e880": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess Best Next Move couldn't analyze this position.",
+    "translation": "Chess Best Next Move не зміг проаналізувати цю позицію."
+  },
+  "8b6207c3be40244768b9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyzes again without it. Re-running is free.",
+    "translation": "Аналізи знову без нього. Повторний запуск безкоштовний."
+  },
+  "8c0e600246bb7d2aab96": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Help",
+    "translation": "Довідка"
+  },
+  "8c19d5b9fa1fb7b28925": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Neural Network",
+    "translation": "Нейронна мережа"
+  },
+  "8ca1cab617c915346c6a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Plain English",
+    "translation": "Словами"
+  },
+  "8d9709a97c374dc375f8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "knight",
+    "translation": "кінь"
+  },
+  "8e0abfe5ed0c8fd09e95": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Restore Purchases",
+    "translation": "Відновити покупки"
+  },
+  "8e2798d03ff659459b2c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ forgotten.",
+    "translation": "%1$@ забутий."
+  },
+  "8e8981c6ef9af745a2f9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Open Settings > Action Button. Swipe to Shortcut, tap Choose a Shortcut, and select Analyze my chess screenshot without the Wait action.",
+    "translation": "Відкрийте «Налаштування» > «Кнопка дії». Проведіть пальцем до пункту «Ярлик», торкніть «Вибрати ярлик» і виберіть «Аналізувати знімок екрана моїх шахів без дії «Зачекати»."
+  },
+  "8ed29140af7c8240ec11": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Unlock your device and allow any requested permissions. When Siri runs the shortcut, it takes the screenshot, saves it to Recents, and opens Chess Best Next Move to analyze it.",
+    "translation": "Розблокуйте свій пристрій і надайте всі запитувані дозволи. Коли Siri запускає ярлик, він робить знімок екрана, зберігає його в розділі «Останні» та відкриває «Шаховий найкращий наступний хід», щоб проаналізувати його."
+  },
+  "8eed1aaf22da724a1929": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "This position needs confirmation. Open the screenshot in Chess Best Next Move on iPhone.",
+    "translation": "Ця позиція потребує підтвердження. Відкрийте знімок екрана в Chess Best Next Move на iPhone."
+  },
+  "8f95380e7baa068f365e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No chessboard found in that image. This didn't use a free analysis.",
+    "translation": "На цьому зображенні не знайдено шахової дошки. Для цього не використовувався безкоштовний аналіз."
+  },
+  "8ff8022759c2586908b5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Close",
+    "translation": "Закрити"
+  },
+  "903a4800c31fe1193ae8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Open Shortcuts",
+    "translation": "Відкрийте ярлики"
+  },
+  "907fe985378fbd6c5fb6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess Best Next Move couldn't read that image. Pass a screenshot to the shortcut.",
+    "translation": "Chess Best Next Move не зміг прочитати це зображення. Передайте знімок екрана до ярлика."
+  },
+  "909fae6f5b46b2f3ac41": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Check",
+    "translation": "Шах"
+  },
+  "912113e1b96740a5a48d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Standard Board",
+    "translation": "Стандартна дошка"
+  },
+  "91abea317998f7502dd8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "depth not reported yet",
+    "translation": "глибина ще не повідомляється"
+  },
+  "91d804d27d00db4c17e1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Assumes castling is still allowed.",
+    "translation": "Вважаємо, що рокірування ще можливе."
+  },
+  "928e1d60f399462a63b1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Run with Back Tap",
+    "translation": "Бігайте з натисканням назад"
+  },
+  "92aa806b22330a936028": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black queen",
+    "translation": "Чорний ферзь"
+  },
+  "92ba91841f0db6444af8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%.1f of %@",
+    "translation": "%1$.1f з %2$@"
+  },
+  "934c1900fec600cad798": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Tap a square to fix it. You can analyze once the problems below are fixed.",
+    "translation": "Торкніться квадрата, щоб виправити це. Ви зможете проаналізувати, коли проблеми, наведені нижче, будуть усунені."
+  },
+  "939f6f75e17a4853b8fd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "If Siri offers ChatGPT instead, try saying “Siri, run the shortcut Analyze my chess screenshot”. If it still does not run your shortcut, use one of the controls above. If Siri asks for a screenshot, check that you are running your saved shortcut and that both image inputs use the Screenshot variable from Take Screenshot.",
+    "translation": "Якщо натомість Siri пропонує ChatGPT, спробуйте сказати «Siri, запусти ярлик Проаналізуй знімок екрана моїх шахів». Якщо ярлик все одно не запускається, скористайтеся одним із елементів керування вище. Якщо Siri просить зробити знімок екрана, переконайтеся, що ви використовуєте збережений ярлик і що обидва вхідні зображення використовують змінну Screenshot із пункту Take Screenshot."
+  },
+  "9421050e59edfc2bcb8b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Best value, about %@ a week",
+    "translation": "Найкраща вартість, приблизно %1$@ на тиждень"
+  },
+  "9459d472b0c5506eaad0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Unlimited Best Moves",
+    "translation": "Необмежена кількість найкращих рухів"
+  },
+  "947c52f09359a8f7cc17": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Could not reach the iPhone app. Check the connection and open Chess Best Next Move on iPhone once.",
+    "translation": "Не вдалося отримати доступ до програми iPhone. Перевірте з’єднання та відкрийте Chess Best Next Move на iPhone один раз."
+  },
+  "954a58172de86aba72f8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The chess engine did not start.",
+    "translation": "Шаховий двигун не заводився."
+  },
+  "95528a8cde698638c712": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The board is small in your screenshot, about %lld pixels a square, which makes the pieces hard to read. A screenshot with the board larger reads better.",
+    "translation": "На вашому скріншоті дошка невелика, приблизно %1$lld пікселів на квадрат, через що елементи важко читати. знімок екрана із більшою платою читається краще."
+  },
+  "95e9363ed7686175f07d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The chess engine could not start.",
+    "translation": "Шаховий двигун не міг запуститися."
+  },
+  "961c3ad0961e5ad2dc8a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Invalid position: ",
+    "translation": "Недійсна позиція: "
+  },
+  "96f42601047b145aabba": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Double tap to see the purchase options.",
+    "translation": "Двічі торкніться, щоб побачити варіанти покупки."
+  },
+  "9743cc7d960f588c0f7c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Your board",
+    "translation": "Ваша дошка"
+  },
+  "978946309bfc24b9cfca": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Purchases restored.",
+    "translation": "Покупки відновлені."
+  },
+  "97be1605c9ca6064e0ff": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Best reply",
+    "translation": "Найкраща відповідь"
+  },
+  "97ef46163e9a6bf4be42": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Open Settings",
+    "translation": "Відкрийте налаштування"
+  },
+  "981598a7f7276138c432": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "After 7 days, your Apple Account is charged %@ per year unless you cancel at least 24 hours before the trial ends. Manage or cancel in Settings > Apple Account > Subscriptions.",
+    "translation": "Через 7 днів з вашого облікового запису Apple стягуватиметься %1$@ на рік, якщо ви не скасуєте його принаймні за 24 години до закінчення пробного періоду. Керуйте або скасуйте в меню «Налаштування» > «Обліковий запис Apple» > «Підписки»."
+  },
+  "981b6537d90062639b33": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "More thinking found a better move. The quick result is still shown. Pro unlocks the improvement.",
+    "translation": "Більше мислення знайшло кращий хід. Швидкий результат все ще відображається. Pro відкриває покращення."
+  },
+  "98b4e785361ece333132": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Create the shortcut",
+    "translation": "Створіть ярлик"
+  },
+  "98ccfd32dfc9ef54626b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Get the best move from ${applicationName}",
+    "translation": "Отримайте найкращий рух від ${applicationName}"
+  },
+  "9a55ff7a921ff515efb7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Free Analyses",
+    "translation": "Безкоштовні аналізи"
+  },
+  "9b1a3c68e73fd4b17192": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The analysis is still running in Chess Best Next Move.",
+    "translation": "Аналіз все ще виконується в Chess Best Next Move."
+  },
+  "9b362ab8b1ca3fc9f8f6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@ from %2$@",
+    "translation": "%1$@ від %2$@"
+  },
+  "9b3e6a5792164172a913": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "few": "Залишилося %1$lld безплатні аналізи з %2$lld",
+      "many": "Залишилося %1$lld безплатних аналізів з %2$lld",
+      "one": "Залишився %1$lld безплатний аналіз з %2$lld",
+      "other": "Залишилося %1$lld безплатних аналізів з %2$lld"
+    },
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$lld of %2$lld free analyses left",
+    "translation": "Залишилося %1$lld безплатних аналізів з %2$lld"
+  },
+  "9b416ce17873386e99b5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "About",
+    "translation": "про"
+  },
+  "9c2646b2ed7985ee9ab9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Continue: %@ once",
+    "translation": "Продовжити: %1$@ один раз"
+  },
+  "9c3374e8eb4fa79c5ea4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Engine",
+    "translation": "Двигун"
+  },
+  "9c55c0d8512760820bf3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Longer think times find deeper moves. Re-running a board with another think time is free.",
+    "translation": "Довші роздуми знаходять глибші ходи. Повторний запуск дошки з іншим часом на роздуми безкоштовний."
+  },
+  "9c5a8dbbc95fc9d576af": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Training Data and License",
+    "translation": "Навчальні дані та ліцензія"
+  },
+  "9c8d8f9368b064f05143": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Discard changes?",
+    "translation": "Скасувати зміни?"
+  },
+  "9c96ee7b8891330a88ee": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Waiting for purchase approval. The analysis starts when it is approved.",
+    "translation": "Очікування схвалення покупки. Аналіз починається після його затвердження."
+  },
+  "9d70cda159108bfc4849": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black pawn",
+    "translation": "Чорний пішак"
+  },
+  "9da24b77ca0b41632bf2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Their move is a guess from the engine's own line. This answer holds only if they play it.",
+    "translation": "Їхній хід є припущенням із власної лінії двигуна. Ця відповідь справедлива, лише якщо вони в неї грають."
+  },
+  "9da44f04484df27ce333": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@, none left",
+    "translation": "%1$@, не залишилося жодного"
+  },
+  "9dbc0788f34f50fa78a7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Something in your screenshot covers the marked squares, such as a banner, a card or a menu.",
+    "translation": "Щось на знімку екрана закриває позначені квадрати, як-от банер, картка чи меню."
+  },
+  "9e1ebd87b738808636de": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The app reads the board and finds the best move.",
+    "translation": "Додаток читає дошку та знаходить найкращий хід."
+  },
+  "9e780715634c3939a922": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Think Longer: %@",
+    "translation": "Довший аналіз: %1$@"
+  },
+  "9eeb44a68fb0da0bdb2a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Switch to yearly: %@/year",
+    "translation": "Перейти на річний: %1$@ /рік"
+  },
+  "9efe4741cc7a1bb0a6ba": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Troubleshooting",
+    "translation": "Усунення несправностей"
+  },
+  "9f3de5998533211e1319": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "15 analyses that never expire",
+    "translation": "15 аналізів без терміну дії"
+  },
+  "a094f3ba8e223226d6ed": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Their likely move",
+    "translation": "Ймовірний їхній хід"
+  },
+  "a0c61be8e2b0c85387bc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Edit position",
+    "translation": "Редагувати позицію"
+  },
+  "a105ea1685297b8088e3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyze on Open",
+    "translation": "Аналізувати під час відкриття"
+  },
+  "a15ecb28c2864404d4cf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The chess engine stopped unexpectedly.",
+    "translation": "Шаховий двигун несподівано зупинився."
+  },
+  "a17dbcf65dc84988ad01": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Discard",
+    "translation": "Відкинути"
+  },
+  "a1b515dfdaa69b9bb5cd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Your subscriptions opened in the App Store.",
+    "translation": "Ваші підписки відкрилися в App Store."
+  },
+  "a265db5838f08c669aa4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Opens the saved result without starting a new search.",
+    "translation": "Відкриває збережений результат без початку нового пошуку."
+  },
+  "a2960b9ff94d3fe45185": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Free",
+    "translation": "Безплатно"
+  },
+  "a2c2ba0d198cc83e3a6e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": ", if they play ",
+    "translation": ", якщо вони грають "
+  },
+  "a2c3126b61c8afd29a5b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Choose from Photos",
+    "translation": "Вибрати з Фото"
+  },
+  "a39dbad0ea5e98a95cf9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Think longer: 10 s",
+    "translation": "Думайте довше: 10 с"
+  },
+  "a3eba77f151a7836f040": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Try Again",
+    "translation": "Спробувати ще раз"
+  },
+  "a5b36aede10d2667dc0f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "King",
+    "translation": "Король"
+  },
+  "a665846ee616ee6cfe46": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Two arrows. Their likely move first: %1$@. Then your best reply, which holds only if they play it: %2$@.",
+    "translation": "Дві стріли. Ймовірний їхній хід першим: %1$@. Тоді ваша найкраща відповідь, яка справедлива, лише якщо вони її відтворять: %2$@."
+  },
+  "a66fdafdb4af4ecad163": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "When you open the Watch app, analyze your latest iPhone screenshot. New positions use one analysis or Pro access. Saved results are reused without another analysis.",
+    "translation": "Відкривши програму Watch, проаналізуйте останній знімок екрана iPhone. Для нових позицій використовується один аналіз або доступ Pro. Збережені результати використовуються повторно без повторного аналізу."
+  },
+  "a72331674cc7698afc46": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Edited",
+    "translation": "Відредаговано"
+  },
+  "a73e187a0f797cb5423b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Search moves or positions",
+    "translation": "Пошук ходів або позицій"
+  },
+  "a745d75f624a87d78e2a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Longest Search",
+    "translation": "Найдовший пошук"
+  },
+  "a7eaadbcd22646ad6ffd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Keychain %1$@ failed with status %2$d (%3$@)",
+    "translation": "Збій брелока %1$@ зі статусом %2$d ( %3$@ )"
+  },
+  "a837f5e7924d9ca39ea4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "When you open the app, look for a new chess screenshot and analyze it automatically. Requires Full Access to Photos. Individual analyses are used only after you tap Analyze.",
+    "translation": "Коли ви відкриваєте програму, шукайте новий знімок екрана з шахами та аналізуйте його автоматично. Потрібен повний доступ до фотографій. Окремі аналізи використовуються лише після того, як ви торкнетеся «Аналізувати»."
+  },
+  "a8c250f71ea2c6a16434": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Nothing changed: the stored analyses could not be read.",
+    "translation": "Нічого не змінилося: збережені аналізи неможливо прочитати."
+  },
+  "a971baf40a9f840f561d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Shows fewer moves",
+    "translation": "Показує менше рухів"
+  },
+  "a9e1e0f5322889310fe7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Open screenshot analysis on your Watch.",
+    "translation": "Відкрийте аналіз скріншотів на годиннику."
+  },
+  "aa8e4d22a630fafd9a7a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Checkmate",
+    "translation": "Мат"
+  },
+  "aaead9d7cd525402b68c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Classic Green",
+    "translation": "Класичний зелений"
+  },
+  "ab3500ca75a622bd6216": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$lld%2$@days ago",
+    "translation": "%1$lld %2$@ днів тому"
+  },
+  "ab3a9011928e21529d82": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Pro, lifetime",
+    "translation": "Pro назавжди"
+  },
+  "ab3e0b7ab147a4fb75be": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "That was your last free analysis.",
+    "translation": "Це був ваш останній безкоштовний аналіз."
+  },
+  "ab78367e1fadefd53594": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@, %2$@ per %3$@. %4$@",
+    "translation": "%1$@, %2$@ на %3$@. %4$@"
+  },
+  "ab9d92769c80eccdad01": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "How to Take a Screenshot",
+    "translation": "Як зробити знімок екрана"
+  },
+  "ac188e469c563badc4b2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Not evaluated yet",
+    "translation": "Ще не оцінено"
+  },
+  "ac9f60d2888961121261": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stockfish Neural Network",
+    "translation": "Нейронна мережа Stockfish"
+  },
+  "acc13c5ed87a9cbdc06b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Evaluation",
+    "translation": "Оцінка позиції"
+  },
+  "acd23dcc21df7ecd69c7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Licenses",
+    "translation": "Ліцензії"
+  },
+  "ace1520e0d39b009e597": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Use the name reported by Get Current App, which may differ from the App Store title. To check it, temporarily add Show Result with the current app’s Name after Get Current App, then run it with the Action button while your board app is visible. Remove Show Result after checking. Test the finished shortcut with your board app visible and again in another app. Running it from the shortcut editor checks Shortcuts instead of your board app.",
+    "translation": "Використовуйте назву, яку повідомляє Get Current App, яка може відрізнятися від назви App Store. Щоб перевірити це, тимчасово додайте «Показати результат» із назвою поточної програми після «Отримати поточну програму», а потім запустіть її, натиснувши кнопку «Дія», поки ваша програма на дошці буде видимою. Видаліть Показати результат після перевірки. Перевірте готовий ярлик у видимій програмі дошки та знову в іншій програмі. Запуск із редактора ярликів перевіряє ярлики замість вашої програми дошки."
+  },
+  "ad0dca3d3ce2fa7ddfe0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld days ago",
+    "translation": "%1$lld днів тому"
+  },
+  "ad3c3e9b53e744260661": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Tap to start or stop the repeating move animation.",
+    "translation": "Торкніться, щоб почати або зупинити повторювану анімацію руху."
+  },
+  "adc598f9e585613296c1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "year",
+    "translation": "рік"
+  },
+  "adde2435cdd5eb6a0773": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Privacy Policy",
+    "translation": "Політика конфіденційності"
+  },
+  "ae2b728f8e8445ab95ee": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Rook",
+    "translation": "Тура"
+  },
+  "ae500eff6c2e9a03b7ad": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Take Photo",
+    "translation": "Зробити фото"
+  },
+  "aec9c15441247fed8fd6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The iPhone app is busy. Leave Chess Best Next Move on iPhone, then try again.",
+    "translation": "Програма для iPhone зайнята. Залиште Chess Best Next Move на iPhone, а потім повторіть спробу."
+  },
+  "af0a2f11226d747cbacf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "This didn't use a free analysis.",
+    "translation": "Для цього не використовувався безкоштовний аналіз."
+  },
+  "af972a5193874f4370ab": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Without Pro the longer search still runs, stops at %@, and says when it finds a better move. What you choose here is saved for when you get Pro.",
+    "translation": "Без Pro тривалий пошук продовжує працювати, зупиняється на %1$@ і повідомляє, коли знаходить кращий хід. Те, що ви тут виберете, зберігається, коли ви отримаєте Pro."
+  },
+  "afa06d6753ccb6cfea3c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Opens purchase options",
+    "translation": "Відкриває варіанти покупки"
+  },
+  "b00af019473cdb95c123": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The move repeats. Tap to return to the result.",
+    "translation": "Рух повторюється. Натисніть, щоб повернутися до результату."
+  },
+  "b0195811fc38ee9f929e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Changes in this app",
+    "translation": "Зміни в цьому додатку"
+  },
+  "b0336f0645d90184847a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Castles kingside",
+    "translation": "Коротке рокірування"
+  },
+  "b155a28ac6f029fb6e7c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No Screenshot Found",
+    "translation": "Знімок не знайдено"
+  },
+  "b166d382e19c6badd884": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Keep the chess position on screen, then quickly tap the back of your iPhone two or three times, matching your setting. You do not need to open Control Center or add a three-second wait.",
+    "translation": "Утримуйте шахову позицію на екрані, а потім швидко торкніться задньої панелі iPhone два або три рази відповідно до ваших налаштувань. Вам не потрібно відкривати Центр керування або додавати три секунди очікування."
+  },
+  "b1673e38ed8243d7ed5b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@, plus %2$@",
+    "translation": "%1$@, плюс %2$@"
+  },
+  "b1cabfbc0168a110e6bb": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "few": "%1$lld роки",
+      "many": "%1$lld років",
+      "one": "%1$lld рік",
+      "other": "%1$lld років"
+    },
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld years",
+    "translation": "%1$lld років"
+  },
+  "b2882b47d84f37eb1630": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Set Up the Position by Hand",
+    "translation": "Встановіть позицію вручну"
+  },
+  "b2c6ef07f853d793100a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Arms it: then every square you tap gets it",
+    "translation": "Озброює: тоді кожен квадрат, якого ви торкаєтеся, отримує його"
+  },
+  "b32b286a1187f3b038dc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@, %2$lld of %3$lld left",
+    "translation": "%1$@, %2$lld з %3$lld ліворуч"
+  },
+  "b3fc6b71331f9bb46562": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Undo",
+    "translation": "Скасувати дію"
+  },
+  "b471e33644a8abfc7a9f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No legal moves: it's checkmate.",
+    "translation": "Немає дозволених ходів. Мат."
+  },
+  "b4864aef5a4d974950ae": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "New screenshot",
+    "translation": "Новий знімок екрана"
+  },
+  "b4ceb317eeb8d6bc3df5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Pro, yearly",
+    "translation": "Pro на рік"
+  },
+  "b5f6556910a08b38ac41": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stopped when the app went to the background. Run it again for the full think time.",
+    "translation": "Зупиняється, коли програма переходить у фоновий режим. Запустіть його ще раз на повний час обдумування."
+  },
+  "b61106566308373f8ec3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "None yet",
+    "translation": "Поки немає"
+  },
+  "b62594f5b58d9b8afc6b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$lld of %2$lld free analyses left, plus %3$@.",
+    "translation": "%1$lld з %2$lld залишилися безкоштовні аналізи, плюс %3$@."
+  },
+  "b656924b03dc5f4fa78d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Back Tap lets you run a shortcut by quickly tapping the back of your iPhone with your finger two or three times. It is a gesture on the back of the phone, not a button on the screen.",
+    "translation": "Back Tap дозволяє запустити ярлик, швидко торкнувшись задньої панелі iPhone пальцем два або три рази. Це жест на задній панелі телефону, а не кнопка на екрані."
+  },
+  "b6723e8e7153f782f191": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@ takes %2$@ on %3$@ and moves to %4$@, en passant",
+    "translation": "%1$@ бере фігуру %2$@ на %3$@ і стає на %4$@, взяття на проході"
+  },
+  "b6c66c4869cf001e6066": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Shows the whole line",
+    "translation": "Показує весь рядок"
+  },
+  "b7b5eb5f9e51152440f8": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "You can still set up the position by hand and analyze it.",
+    "translation": "Ви все ще можете встановити позицію вручну та проаналізувати її."
+  },
+  "b7b93905479d667c7621": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The analysis was canceled.",
+    "translation": "Аналіз скасовано."
+  },
+  "b843d9ce8392dd9b65d0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Start Free Trial",
+    "translation": "Почніть безкоштовну пробну версію"
+  },
+  "b8c7d4197ddc1b726a76": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "each %@",
+    "translation": "кожен %1$@"
+  },
+  "b97bdedcb6d5fded120f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Show Better Move",
+    "translation": "Показати кращий рух"
+  },
+  "b994f52449076e53aedb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld seconds ago",
+    "translation": "%1$lld секунд тому"
+  },
+  "b9b3ebb2a6abcc2b3c03": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "bottom",
+    "translation": "дно"
+  },
+  "ba54df2eb5218e3a5d48": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "bishop",
+    "translation": "слон"
+  },
+  "ba5f35e98c8af991665b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Couldn't open your latest screenshot. Try Photos instead.",
+    "translation": "Не вдалося відкрити останній знімок екрана. Натомість спробуйте Фото."
+  },
+  "ba9524a075f7823ae3e2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "New chess screenshot found. Tap Analyze to continue. Individual analyses are used only after you tap.",
+    "translation": "Знайдено новий знімок екрана із шахами. Щоб продовжити, натисніть «Аналізувати». Індивідуальні аналізи використовуються лише після натискання."
+  },
+  "bc12bdfca63cb6bf4358": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Try Again",
+    "translation": "Спробувати ще раз"
+  },
+  "bc33f7c195058e337012": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Yearly",
+    "translation": "щорічно"
+  },
+  "bc74d52136e61330dc17": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld minutes ago",
+    "translation": "%1$lld хвилин тому"
+  },
+  "bc92a4b71fdf2bd27d58": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Tap squares to place %@",
+    "translation": "Натисніть на квадрати, щоб розмістити %1$@"
+  },
+  "bcb2b478013fbe0de671": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Flip board",
+    "translation": "Обернути дошку"
+  },
+  "bd27d75311ebe85fa349": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "On an iPhone with a Home button, press the side button and the Home button at the same time.",
+    "translation": "На iPhone з кнопкою «Додому» одночасно натисніть бічну кнопку та кнопку «Додому»."
+  },
+  "bd33623895d3718a6086": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Come back here.",
+    "translation": "Повертайся сюди."
+  },
+  "bd399341b1ccd0cf5342": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "15 Analyses",
+    "translation": "15 Аналізи"
+  },
+  "bddf56c6be7dbafbbacd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Add “Find Best Move” from Chess Best Next Move. Tap its Screenshot input, choose Select Variable, and select the output of Take Screenshot. It should read “Find the best move in Screenshot”, with Screenshot shown as a variable token with the screenshot icon, like the input in Save to Photo Album. A pale Screenshot placeholder is not a connected image. Do not type the word Screenshot or leave the input set to Ask Each Time. The app receives this image directly, without looking it up in Photos.",
+    "translation": "Додайте «Знайти найкращий хід» із шахового найкращого наступного ходу. Торкніться введення знімка екрана, виберіть «Вибрати змінну» та виберіть результат «Зробити знімок екрана». У ньому має бути напис «Знайти найкращий хід у знімку екрана», а знімок екрана буде показано як змінний маркер із піктограмою знімка екрана, як у введених даних у «Зберегти у фотоальбом». Блідий заповнювач знімка екрана не є підключеним зображенням. Не вводьте слово «Знімок екрана» і не залишайте параметр «Запитувати щоразу». Додаток отримує це зображення безпосередньо, не шукаючи його у Фото."
+  },
+  "bdeb37d13704a9213f4b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The pawn on %@ can't stand on the back rank.",
+    "translation": "Пішак на %1$@ не може стояти на задньому ряду."
+  },
+  "bed787f84e05bb36228a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Choose a screenshot from Photos.",
+    "translation": "Виберіть знімок екрана з фотографій."
+  },
+  "bf24a220f2beab4eca7a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Best move so far: ",
+    "translation": "Найкращий хід на даний момент: "
+  },
+  "bf4cf391452ff391634f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Lifetime",
+    "translation": "Тривалість життя"
+  },
+  "bf57ac94f3c721537f33": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The payment went through, but the analyses couldn't be added yet. They are added the next time you open the app.",
+    "translation": "Платіж пройшов, але аналізи поки додати не вдалося. Вони додаються під час наступного відкриття програми."
+  },
+  "bf62c09c51d76ad963fd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Typefaces",
+    "translation": "Шрифти"
+  },
+  "bf73ec2ed0246c725147": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The whole board must be visible.",
+    "translation": "Повинна бути видна вся дошка."
+  },
+  "c0b21a1b11bdff761d7c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Default Think Time",
+    "translation": "Типовий час аналізу"
+  },
+  "c11bdc89be60d8487b51": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No previous purchases found.",
+    "translation": "Попередніх покупок не знайдено."
+  },
+  "c15d40f71f35d8603532": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@, %2$lld left",
+    "translation": "%1$@, %2$lld ліворуч"
+  },
+  "c1ae1274933d7443b024": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "These controls are in TestFlight builds and never in an App Store build. They grant analyses, never Pro: Pro comes from a purchase, which costs nothing in the TestFlight sandbox.",
+    "translation": "Ці елементи керування є в збірках TestFlight і ніколи не в збірках App Store. Вони надають аналізи, але ніколи не Pro: Pro виходить із покупки, яка не коштує нічого в пісочниці TestFlight."
+  },
+  "c1ce37fd19571d60c7ae": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyzing on iPhone…",
+    "translation": "Аналіз на iPhone…"
+  },
+  "c35f12c4a2f33312cb50": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Your yearly subscription is still active",
+    "translation": "Ваша річна підписка все ще активна"
+  },
+  "c387cfce614b01daab24": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Open Chess Best Next Move to see the best move.",
+    "translation": "Відкрийте Chess Best Next Move, щоб побачити найкращий хід."
+  },
+  "c3f254b58f195e20f9cf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Reset to recognized",
+    "translation": "Скинути до розпізнаного"
+  },
+  "c44dab0aea47b3f177f4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Fix the problems listed above first",
+    "translation": "Спочатку вирішіть перелічені вище проблеми"
+  },
+  "c4a56e0ea8b74af1ded0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Line",
+    "translation": "Варіант"
+  },
+  "c4d55f91f28b25ac8503": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Knight to f6",
+    "translation": "Кінь на f6"
+  },
+  "c54996e63716961c3bec": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@, checkmate",
+    "translation": "%1$@, мат"
+  },
+  "c56cbd29da31e662ae11": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "pawn",
+    "translation": "пішак"
+  },
+  "c5b2aa0e828e1a3a9b90": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Restoring...",
+    "translation": "Відновлення..."
+  },
+  "c5f4a36f673c34fdd619": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Take a screenshot of the position: press the side button and the Home button together.",
+    "translation": "Зробіть знімок екрана позиції: одночасно натисніть бічну кнопку та кнопку «Додому»."
+  },
+  "c629d3d12e6b7cfec1ca": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Check Position",
+    "translation": "Перевірити позицію"
+  },
+  "c692561f04f48391ef19": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Run Again: %@",
+    "translation": "Запустити знову: %1$@"
+  },
+  "c70520fbb95d0976c4d6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Couldn't open this screenshot. Try again, or use Choose from Photos on the start screen.",
+    "translation": "Не вдалося відкрити цей знімок екрана. Повторіть спробу або скористайтеся функцією «Вибрати з фотографій» на початковому екрані."
+  },
+  "c71a21cd5495c30c8238": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Turns the board around and analyzes again.",
+    "translation": "Перевертає дошку і знову аналізує."
+  },
+  "c74f209188178832127e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "1%@day ago",
+    "translation": "1 %1$@ день тому"
+  },
+  "c7f01441a336513ef483": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The chess engine's neural network is missing from the app.",
+    "translation": "У додатку відсутня нейронна мережа шахового двигуна."
+  },
+  "c9659dffbae58ec49868": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "One-Step Shortcut",
+    "translation": "Однокроковий ярлик"
+  },
+  "c99df402a1f78bf033f0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Compare with Your Screenshot",
+    "translation": "Порівняйте зі своїм знімком екрана"
+  },
+  "ca45c5be79c65d1ec084": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess Engine",
+    "translation": "Шаховий двигун"
+  },
+  "caf47f6242e3eab33378": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stalemate",
+    "translation": "Пат"
+  },
+  "cb24b0c9a7102d9d8235": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Open Chess Best Next Move and analyze your latest saved screenshot.",
+    "translation": "Відкрийте Chess Best Next Move і проаналізуйте останній збережений знімок екрана."
+  },
+  "cb818ec90b391252d98c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess Best Next Move, Copyright (C) 2026 Motomatic LLC",
+    "translation": "Chess Best Next Move, Copyright (C) 2026 Motomatic LLC"
+  },
+  "cbf240dce89ba6223c75": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Switches the side to move",
+    "translation": "Змінює сторону для руху"
+  },
+  "cc62bddd9cda7794eec7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Plan",
+    "translation": "План"
+  },
+  "cc6f7fcffaef3f0767af": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ are kept, and you can spend them if Pro ends.",
+    "translation": "%1$@ зберігаються, і ви можете витратити їх, якщо Pro закінчиться."
+  },
+  "ce0e23b6ec1c52d32846": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No screenshot was found in your iPhone photo library. Take a screenshot, then tap Analyze again.",
+    "translation": "У вашій бібліотеці фотографій iPhone не знайдено жодного знімка екрана. Зробіть знімок екрана, а потім знову натисніть «Аналізувати»."
+  },
+  "ce9976b2455cdbbf1b4b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "One-time payment. No renewal.",
+    "translation": "Одноразова оплата. Без поновлення."
+  },
+  "cf05f14d49f7c223d607": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Best move: ",
+    "translation": "Найкращий хід: "
+  },
+  "cf0998b5f5f4c68ffcbc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Take a new screenshot on iPhone first.",
+    "translation": "Спочатку зробіть новий знімок екрана на iPhone."
+  },
+  "cf119788804288753a44": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": ", not sure",
+    "translation": ", не впевнений"
+  },
+  "cf217128eb5b3fdf6b2b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Their move",
+    "translation": "Їх хід"
+  },
+  "cf2ab26f35bbea370d30": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Allow Full Access in Settings",
+    "translation": "Дозволити повний доступ у Параметрах"
+  },
+  "cf56d85cb6c1a8735408": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black to move",
+    "translation": "Хід чорних"
+  },
+  "d025bf04c27d7b110648": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Start Position",
+    "translation": "Початкова позиція"
+  },
+  "d0527405a038825ab3d4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "History could not be read. The saved file has been kept. Clear History to start again.",
+    "translation": "Історію не вдалося прочитати. Збережений файл збережено. Очистіть історію, щоб почати знову."
+  },
+  "d0d22f8f53d1d85313d4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Compare with Your Photo",
+    "translation": "Порівняйте зі своїм фото"
+  },
+  "d0df18c25448324ffe56": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Continue: %1$@ / %2$@",
+    "translation": "Продовжити: %1$@ / %2$@"
+  },
+  "d0e62292494c3da51c8f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "1 minute ago",
+    "translation": "1 хвилину тому"
+  },
+  "d0f811b988ccf3b52309": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Choose your screenshot",
+    "translation": "Виберіть знімок екрана"
+  },
+  "d1128ff2e1ec462d48b3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Take a screenshot, save it, and find the best move from Control Center, the Action button, or Back Tap.",
+    "translation": "Зробіть знімок екрана, збережіть його та знайдіть найкращий хід із Центру керування, кнопки «Дія» або «Назад»."
+  },
+  "d13aeb1fa75cf36814fa": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Add “Save to Photo Album”. Choose Recents as the album. For its input, select the Screenshot variable produced by Take Screenshot. This saves a copy to Photos; Take Screenshot alone does not save one.",
+    "translation": "Додайте «Зберегти в фотоальбом». Виберіть «Останні» як альбом. Для його введення виберіть змінну Screenshot, створену Take Screenshot. Це збереже копію у Photos; Зробити знімок екрана не врятує жодного."
+  },
+  "d2455cac5dfb201414c6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ to move",
+    "translation": "Хід: %1$@"
+  },
+  "d257928b89a64e912a3f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "New screenshot, taken %1$@. %2$@ is at the %3$@ of the screen.",
+    "translation": "Новий знімок екрана, зроблений %1$@. %2$@ знаходиться на %3$@ екрана."
+  },
+  "d28afeceb111a6cc7991": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Two arrows so far. Their likely move first: %1$@. Then your best reply, which holds only if they play it: %2$@.",
+    "translation": "Поки дві стріли. Ймовірний їхній хід першим: %1$@. Тоді ваша найкраща відповідь, яка справедлива, лише якщо вони її відтворять: %2$@."
+  },
+  "d2e2694f422e616d2610": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "You've used your first %lld analyses.",
+    "translation": "Ви використали свої перші аналізи %1$lld."
+  },
+  "d2f53d1981ac1460b08d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Think",
+    "translation": "Час"
+  },
+  "d30b0c23d181ee222997": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld Squares Need a Look",
+    "translation": "%1$lld Квадрати потребують уваги"
+  },
+  "d34b6a5e25fa6c4b8960": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Unlimited analyses, billed weekly",
+    "translation": "Необмежена кількість аналізів, оплата щотижня"
+  },
+  "d3707a2a2e1e511e4383": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Only in your board app",
+    "translation": "Тільки у вашому додатку"
+  },
+  "d391207f3e96047bbecb": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Fix %@",
+    "translation": "Виправити %1$@"
+  },
+  "d3edc7c6b17e60085c36": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ has more queens, rooks, bishops or knights than its missing pawns could have promoted to.",
+    "translation": "%1$@ має більше ферзів, тур, слонів або коней, ніж міг би підвищитися його відсутній пішак."
+  },
+  "d4c951990a067fb4f21f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "1 minute",
+    "translation": "1 хвилина"
+  },
+  "d5b98d1dcbc95b2b0002": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ is checkmated.",
+    "translation": "%1$@ отримують мат."
+  },
+  "d5d2bc1e507978500d7c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "One payment. Not a subscription.",
+    "translation": "Один платіж. Не підписка."
+  },
+  "d5f6095a4985398a57ad": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Your last 500 positions and results are saved only on this device. Original screenshots are not saved. Deleting history does not restore spent analyses.",
+    "translation": "Ваші останні 500 позицій і результати зберігаються лише на цьому пристрої. Оригінальні скріншоти не зберігаються. Видалення історії не відновлює витрачені аналізи."
+  },
+  "d6083f8052ed2dac745a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Set Up the One-Step Shortcut",
+    "translation": "Налаштуйте однокроковий ярлик"
+  },
+  "d63489f6889b742e26b7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The Action button is a physical button on the left side of supported iPhones, above the volume buttons. It replaces the Ring/Silent switch and can run a shortcut when you press and hold it. If your iPhone has a Ring/Silent switch instead, use Back Tap or another option.",
+    "translation": "Кнопка дії — це фізична кнопка зліва на підтримуваних iPhone, над кнопками гучності. Він замінює перемикач «Дзвінок/Без звуку» і може запускати ярлик, якщо натиснути й утримувати його. Якщо на вашому iPhone є перемикач «Дзвінок/Без звуку», скористайтеся натисканням «Назад» або іншим варіантом."
+  },
+  "d6495a57c7ebe72c0c1a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stop",
+    "translation": "СТІЙ"
+  },
+  "d677602289a626246a1a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "By default, the board and pieces match each screenshot. Without a screenshot, they use the Classic Green style. Choose Classic Green or Standard Board to always use that style instead.",
+    "translation": "За замовчуванням дошка та фігури відповідають кожному знімку екрана. Без знімка екрана вони використовують класичний зелений стиль. Виберіть Classic Green або Standard Board, щоб завжди використовувати цей стиль."
+  },
+  "d67eeb70cb36cb44cda7": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Latest screenshot",
+    "translation": "Останній знімок екрана"
+  },
+  "d70ac59e47e56c1addd2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Tap a marked square to fix it, or analyze as recognized.",
+    "translation": "Торкніться позначеного квадрата, щоб виправити його, або проаналізуйте як розпізнано."
+  },
+  "d79e3c4d75439386aede": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Screenshots",
+    "translation": "Скріншоти"
+  },
+  "d7e69d5fde2ffff73c27": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "This board has colored squares that do not add up to a move, so the last move could not be read. Check the side to move.",
+    "translation": "На цій дошці є кольорові квадрати, які не складаються з ходу, тому останній хід неможливо прочитати. Перевірте бік руху."
+  },
+  "d811ee014378dcf0784b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Take a chess screenshot, then open this app. Analysis starts automatically with unlimited access; otherwise, tap Analyze when asked.",
+    "translation": "Зробіть знімок екрана шахів, а потім відкрийте цю програму. Аналіз запускається автоматично з необмеженим доступом; інакше торкніться Аналізувати, коли буде запропоновано."
+  },
+  "d85037b742734e1a64a0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Checkmate",
+    "translation": "Мат"
+  },
+  "d8922d6556481e6ec2fc": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Couldn't load purchase options.",
+    "translation": "Не вдалося завантажити варіанти покупки."
+  },
+  "d8e9380a825ed6c4f8cf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Home and Lock Screen widgets",
+    "translation": "Віджети головного екрана та екрана блокування"
+  },
+  "d9a43d005864ec0190ce": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stalemate",
+    "translation": "Пат"
+  },
+  "db1660a24ce7dafda93f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analyze",
+    "translation": "Аналізувати"
+  },
+  "db4c999b99830a8e3a37": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ has more than 16 pieces.",
+    "translation": "%1$@ має більше 16 штук."
+  },
+  "dba6a7d0fda4eb0f03bd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black rook",
+    "translation": "Чорна тура"
+  },
+  "dbd7ee39720af424a22e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Swipe up or down to change the piece. Double tap to select it for the palette.",
+    "translation": "Проведіть пальцем угору або вниз, щоб змінити фрагмент. Двічі торкніться, щоб вибрати його для палітри."
+  },
+  "dd60aea6c2d9fafd5354": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stockfish — ",
+    "translation": "Stockfish — "
+  },
+  "ddc680fb1fcd987d2970": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The engine keeps searching the same board after the first move appears.",
+    "translation": "Двигун продовжує шукати ту саму дошку після появи першого ходу."
+  },
+  "dea0b9cf923466b9b590": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Ready to Analyze",
+    "translation": "Готовий до аналізу"
+  },
+  "ded9584866966b8e185a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No Saved Analyses",
+    "translation": "Немає збережених аналізів"
+  },
+  "dee3ca0f80485f21bb12": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Pawn",
+    "translation": "Пішак"
+  },
+  "df104219e21ad039f896": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Take a screenshot, save it to Photos, and analyze it with one shortcut.",
+    "translation": "Зробіть знімок екрана, збережіть його у папці «Фотографії» та проаналізуйте за допомогою одного ярлика."
+  },
+  "df1eef77e201fa39c343": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "queen",
+    "translation": "ферзь"
+  },
+  "df90399987f65b2ee2af": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ of the three that come with the app",
+    "translation": "%1$@ із трьох, які постачаються разом із додатком"
+  },
+  "e06a6a0ce46571dfbea1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Unlimited analyses, billed yearly",
+    "translation": "Необмежена кількість аналізів, плата виставляється щорічно"
+  },
+  "e0a41bca7bc6a1d87a52": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Most chess sites do not allow engine help in games you are playing.",
+    "translation": "Більшість шахових сайтів не допускають допомоги двигуна в іграх, у які ви граєте."
+  },
+  "e0f3a238e95ab51001a3": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Uses your latest iPhone screenshot.",
+    "translation": "Використовує останній знімок екрана iPhone."
+  },
+  "e1041f5bce845741990e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Move the board cursor left",
+    "translation": "Перемістіть курсор дошки вліво"
+  },
+  "e1490b8842819c4b962b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Continue",
+    "translation": "Продовжити"
+  },
+  "e15a96028995fc1bc8e9": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Run with the Action button",
+    "translation": "Запустіть за допомогою кнопки «Дія»."
+  },
+  "e17f1b855686714bc12b": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black knight",
+    "translation": "Чорний кінь"
+  },
+  "e1fc61d27ebe5899c153": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Screenshot a position, then tap Use latest screenshot.",
+    "translation": "Зробіть знімок екрана позиції, а потім натисніть «Використати останній знімок екрана»."
+  },
+  "e287382e05cb4952e8af": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": " Other marked squares were hard to read.",
+    "translation": " Інші позначені квадрати було важко прочитати."
+  },
+  "e2b757ff330302322765": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Best Move from Screenshot",
+    "translation": "Найкращий хід зі знімка"
+  },
+  "e2eb2f07795837bcbb54": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "pawn",
+    "translation": "пішак"
+  },
+  "e2f731493d190c16b57a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$lld of %2$lld",
+    "translation": "%1$lld з %2$lld"
+  },
+  "e3455804cebe1a4f0891": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "few": "%1$lld дошки",
+      "many": "%1$lld дощок",
+      "one": "%1$lld дошка",
+      "other": "%1$lld дощок"
+    },
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld boards",
+    "translation": "%1$lld дощок"
+  },
+  "e445c6f18a49f84eab6d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Moving…",
+    "translation": "Переміщення…"
+  },
+  "e4555aa78fc29ac842bd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Pro Weekly",
+    "translation": "Pro на тиждень"
+  },
+  "e4f33ab47b4141f1e610": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Chess Best Next Move uses the camera to capture a chessboard for analysis on your device.",
+    "translation": "Chess Best Next Move використовує камеру для зйомки шахової дошки для аналізу на вашому пристрої."
+  },
+  "e58646d13a80d165c919": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Run with Siri",
+    "translation": "Бігайте з Siri"
+  },
+  "e59cf4c987982efd0947": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "+2.35  −1.20  M3",
+    "translation": "+2,35 −1,20 М3"
+  },
+  "e5c21247165c39983b03": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "That isn't an image.",
+    "translation": "Це не образ."
+  },
+  "e6664b42ad9101a0cdee": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "A longer search still prefers this move.",
+    "translation": "Довший пошук все одно віддає перевагу цьому ходу."
+  },
+  "e716ab98fbe379faf996": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "A row a free user can read but not change.",
+    "translation": "Рядок, який вільний користувач може читати, але не змінювати."
+  },
+  "e795b200998876359e94": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@ added. %2$lld purchased now.",
+    "translation": "%1$@ додано. %2$lld придбано зараз."
+  },
+  "e7eeecc28dfdc97a452c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Choose Another Screenshot",
+    "translation": "Вибрати інший знімок"
+  },
+  "e9883fc5680190638e5f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "After Move",
+    "translation": "Після ходу"
+  },
+  "e99c4aa63377d0d59d54": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The shortcut uses the same free analyses as the app. Board not found never uses one.",
+    "translation": "Ярлик використовує ті самі безкоштовні аналізи, що й програма. Дошку не знайдено ніколи не використовує."
+  },
+  "ead5b1a70bc71388f873": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "You're offline. Connect to the internet to see purchase options.",
+    "translation": "Ви офлайн. Підключіться до Інтернету, щоб переглянути варіанти покупки."
+  },
+  "eb416a033d2c639d2de1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The purchase is waiting for approval. The analysis starts in Chess Best Next Move when it is approved.",
+    "translation": "Закупівля чекає на погодження. Аналіз починається в Chess Best Next Move після схвалення."
+  },
+  "eb96926e0610bc0638ae": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "After Move",
+    "translation": "Після ходу"
+  },
+  "ec4eebe8803eed5f87bf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black",
+    "translation": "Чорні"
+  },
+  "ec745537d66627b545f2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Paste",
+    "translation": "Вставити"
+  },
+  "ecc65fca178a06bdde4a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Analysis failed. ",
+    "translation": "Аналіз не вдалося. "
+  },
+  "edf1e96c2ca0f9e3c574": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": " The other marked squares were hard to read.",
+    "translation": " Інші позначені квадрати було важко прочитати."
+  },
+  "ee087cba71b09594f6bf": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Opening Chess Best Next Move",
+    "translation": "Відкриття шахів. Кращий наступний хід"
+  },
+  "ee319dc3b330501b374a": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Stealth Mode",
+    "translation": "Природні ходи"
+  },
+  "eef8340673b1d4365cc5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Manage Subscription",
+    "translation": "Керувати підпискою"
+  },
+  "ef06085810beb2d35264": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Purchases",
+    "translation": "покупки"
+  },
+  "ef61ce3e8944ecb20edd": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Unlock Unlimited",
+    "translation": "Unlock Unlimited"
+  },
+  "f0826ec96d9e44a761a2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Drop to analyze",
+    "translation": "Опустіть для аналізу"
+  },
+  "f0f0e633bd15a07013db": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Expand chessboard",
+    "translation": "Розгорнути шахівницю"
+  },
+  "f1ef1715d942f72e1abe": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Source Code of the Version in This App",
+    "translation": "Вихідний код версії в цій програмі"
+  },
+  "f2588b0ada339a1671b5": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Step %1$lld: %2$@",
+    "translation": "Крок %1$lld: %2$@"
+  },
+  "f27f1e6ed774791bc639": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Switch to the Player at the Bottom",
+    "translation": "Перейдіть до гравця внизу"
+  },
+  "f2d1a1e8e9c4f06348a0": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Shows the board full screen. Tap again to return.",
+    "translation": "Показує дошку на весь екран. Натисніть знову, щоб повернутися."
+  },
+  "f2dd0e37c1d1211e5b1d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Their likely move so far: %@.",
+    "translation": "Їхній імовірний хід поки що: %1$@."
+  },
+  "f3162f6f42f27dedba34": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Keep the chess position on screen and press and hold the Action button. You do not need to open Control Center or add a three-second wait. The button now runs this shortcut instead of its previous action.",
+    "translation": "Тримайте шахову позицію на екрані та натисніть і утримуйте кнопку дії. Вам не потрібно відкривати Центр керування або додавати три секунди очікування. Тепер кнопка виконує цей ярлик замість попередньої дії."
+  },
+  "f3885976e6de5a315666": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%1$@: read as %2$@",
+    "translation": "%1$@: читається як %2$@"
+  },
+  "f38d92940a9f54630697": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Board Style",
+    "translation": "Стиль шахівниці"
+  },
+  "f45dffd45c7cb6c39c54": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "See Options",
+    "translation": "Дивіться параметри"
+  },
+  "f4d54f15444739ad54a6": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Reset free analyses?",
+    "translation": "Скинути безкоштовні аналізи?"
+  },
+  "f4fd75173d8a7fc8311e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Evaluation bar",
+    "translation": "Панель оцінювання"
+  },
+  "f50ce373ac095a75824c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Castles queenside",
+    "translation": "Довге рокірування"
+  },
+  "f6923e9169ba2255d36f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Weekly",
+    "translation": "Щотижня"
+  },
+  "f6ef16f1bbe248dead93": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Suggestions may be weaker. Turn off for Stockfish’s strongest choice. Stealth Mode does not guarantee avoiding detection.",
+    "translation": "Пропозиції можуть бути слабшими. Вимкніть для найсильнішого вибору Stockfish. Схований режим не гарантує уникнення виявлення."
+  },
+  "f776e7e8f0a46e46c3d2": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "White queen",
+    "translation": "Білий ферзь"
+  },
+  "f780f517f4f720559ff4": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Black castles queenside",
+    "translation": "Чорні рокіруються в довгий бік"
+  },
+  "f8b99826b6ea8fdae70c": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": " Something in your screenshot covers the other marked squares.",
+    "translation": " Щось на знімку екрана закриває інші позначені квадрати."
+  },
+  "f94df632c7953eb8b752": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Checkmate.",
+    "translation": "Мат."
+  },
+  "f9b4198941d36a32d73e": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "king",
+    "translation": "король"
+  },
+  "f9ce998d7ffca752a146": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The person who approves purchases for your Apple Account needs to confirm it. Pro unlocks as soon as it's approved.",
+    "translation": "Особа, яка схвалює покупки для вашого облікового запису Apple, повинна це підтвердити. Pro розблоковується, щойно його буде схвалено."
+  },
+  "fa42cc05fdb500ea4cb1": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "The light and dark squares are the other way round on this board. Some board themes look like that; so does a mirrored screenshot, and then the pieces sit on mirrored squares.",
+    "translation": "Світлі та темні квадрати на цій дошці розташовані навпаки. Деякі теми дошки виглядають так; так само і дзеркальний знімок екрана, а потім фігури сидять на дзеркальних квадратах."
+  },
+  "fa45f0288e119657242d": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "This text is missing from the app. It is available at %@.",
+    "translation": "Цей текст відсутній у програмі. Він доступний на %1$@."
+  },
+  "fab1dcd2d1af3e7e9e56": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "a b c d e f g h",
+    "translation": "a b c d e f g h"
+  },
+  "fb4c0d1a1e65bb8821c2": {
+    "origin": "Editorial pass on the locale draft",
+    "plural": {
+      "few": "%1$lld аналізи",
+      "many": "%1$lld аналізів",
+      "one": "%1$lld аналіз",
+      "other": "%1$lld аналізів"
+    },
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%lld analyses",
+    "translation": "%1$lld аналізів"
+  },
+  "fb924016c86869523093": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Boards Already Paid For",
+    "translation": "Дошки вже оплачені"
+  },
+  "fbd268a25bdae97a2076": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "No legal moves: it's stalemate.",
+    "translation": "Немає дозволених ходів. Пат."
+  },
+  "fc2642b22ec645a68b49": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Replaces the board on this screen.",
+    "translation": "Замінює дошку на цьому екрані."
+  },
+  "fd0b77ff1a4781e67c30": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "%@ is ahead by 1 pawn",
+    "translation": "%1$@ попереду на 1 пішака"
+  },
+  "fdceecdbf50d36eabb35": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "New positions use one analysis or Pro access.",
+    "translation": "Для нових позицій використовується один аналіз або доступ Pro."
+  },
+  "fe5dec5d30fb5fe59c33": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Pieces",
+    "translation": "Фігури"
+  },
+  "ff58679170268d0c0c5f": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Ready to analyze",
+    "translation": "Готовий аналізувати"
+  },
+  "ffb44cbb1aee1f3ea122": {
+    "origin": "Editorial pass on the locale draft",
+    "reviewedAt": "2026-12-16T21:47:43.623003+00:00",
+    "source": "Included",
+    "translation": "В комплекті"
+  }
+}
