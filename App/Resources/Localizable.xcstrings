@@ -10914,7 +10914,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld jours"
+            "value": "il y a %1$lld jours"
           }
         },
         "he": {
@@ -12123,7 +12123,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld heures"
+            "value": "il y a %1$lld heures"
           }
         },
         "he": {
@@ -12469,7 +12469,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld minutes"
+            "value": "il y a %1$lld minutes"
           }
         },
         "he": {
@@ -15579,7 +15579,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld secondes"
+            "value": "il y a %1$lld secondes"
           }
         },
         "he": {
@@ -16937,7 +16937,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld %2$@ jours"
+            "value": "il y a %1$lld%2$@jours"
           }
         },
         "he": {
@@ -17133,7 +17133,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld %2$@ h il y a"
+            "value": "il y a %1$lld%2$@h"
           }
         },
         "he": {
@@ -17329,7 +17329,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld %2$@ min il y a"
+            "value": "il y a %1$lld%2$@min"
           }
         },
         "he": {
@@ -17525,7 +17525,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld %2$@ il y a"
+            "value": "il y a %1$lld%2$@s"
           }
         },
         "he": {
@@ -19618,7 +19618,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il y a 1 jour"
+            "value": "il y a 1 jour"
           }
         },
         "he": {
@@ -19808,7 +19808,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il y a 1 heure"
+            "value": "il y a 1 heure"
           }
         },
         "he": {
@@ -20188,7 +20188,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il y a 1 minute"
+            "value": "il y a 1 minute"
           }
         },
         "he": {
@@ -20568,7 +20568,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il y a 1 seconde"
+            "value": "il y a 1 seconde"
           }
         },
         "he": {
@@ -20758,7 +20758,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il y a 1 %1$@jour"
+            "value": "il y a 1%1$@jour"
           }
         },
         "he": {
@@ -97899,7 +97899,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pris "
+            "value": "Prise "
           }
         },
         "he": {
@@ -98089,7 +98089,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pris %1$@"
+            "value": "Prise %1$@"
           }
         },
         "he": {
@@ -98279,7 +98279,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capturé il y a 12 secondes"
+            "value": "Prise il y a 12 secondes"
           }
         },
         "he": {
@@ -98469,7 +98469,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capturé il y a 59 min"
+            "value": "Prise il y a 59 minutes"
           }
         },
         "he": {

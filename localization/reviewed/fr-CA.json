@@ -222,10 +222,11 @@
     "translation": "Annuler"
   },
   "0dd968779af61a2e559a": {
-    "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "origin": "French screenshot age with il y a before the duration, shared by France and Canada",
+    "reason": "Read against the English source; corrected chess, Apple, and analysis wording where needed.",
+    "reviewedAt": "2026-12-17T22:14:21.467558+00:00",
     "source": "Taken 59 min ago",
-    "translation": "Capturé il y a 59 min"
+    "translation": "Prise il y a 59 minutes"
   },
   "0eb2df13db53236ced00": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -270,10 +271,11 @@
     "translation": "Réflexion."
   },
   "100c2557c667df48e598": {
-    "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "origin": "French screenshot age with il y a before the duration, shared by France and Canada",
+    "reason": "Read against the English source; corrected chess, Apple, and analysis wording where needed.",
+    "reviewedAt": "2026-12-17T22:14:21.467558+00:00",
     "source": "1 day ago",
-    "translation": "Il y a 1 jour"
+    "translation": "il y a 1 jour"
   },
   "10d1b6824baebe2ff02e": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -418,10 +420,11 @@
     "translation": "profondeur 24    3,0 s    2,3 M n/s"
   },
   "19e6c99d9f8b6cdf12f6": {
-    "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "origin": "French screenshot age with il y a before the duration, shared by France and Canada",
+    "reason": "Editorial review of the DeepL draft: chess terminology, Apple interface language, or runtime-value grammar.",
+    "reviewedAt": "2026-12-17T22:14:21.467558+00:00",
     "source": "%1$lld%2$@s ago",
-    "translation": "%1$lld %2$@ il y a"
+    "translation": "il y a %1$lld%2$@s"
   },
   "1a422bcdad2d0aaf7a6e": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -520,10 +523,11 @@
     "translation": "Aucun échiquier clair n’a été trouvé. Prenez une capture d’écran montrant l’échiquier au complet."
   },
   "1f99c6c4d889c2f64017": {
-    "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "origin": "French screenshot age with il y a before the duration, shared by France and Canada",
+    "reason": "Editorial review of the DeepL draft: chess terminology, Apple interface language, or runtime-value grammar.",
+    "reviewedAt": "2026-12-17T22:14:21.467558+00:00",
     "source": "Taken %@",
-    "translation": "Pris %1$@"
+    "translation": "Prise %1$@"
   },
   "1fa77558440a6f2b2f6e": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -764,10 +768,11 @@
     "translation": "Coup suggéré : "
   },
   "2c078b492eb43806e746": {
-    "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "origin": "French screenshot age with il y a before the duration, shared by France and Canada",
+    "reason": "Editorial review of the DeepL draft: chess terminology, Apple interface language, or runtime-value grammar.",
+    "reviewedAt": "2026-12-17T22:14:21.467558+00:00",
     "source": "%lld hours ago",
-    "translation": "%1$lld heures"
+    "translation": "il y a %1$lld heures"
   },
   "2c376f854a6c83925135": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -812,10 +817,11 @@
     "translation": "Autorisez l’accès à vos captures d’écran"
   },
   "2d1300cd8d36a3daf3f9": {
-    "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "origin": "French screenshot age with il y a before the duration, shared by France and Canada",
+    "reason": "Editorial review of the DeepL draft: chess terminology, Apple interface language, or runtime-value grammar.",
+    "reviewedAt": "2026-12-17T22:14:21.467558+00:00",
     "source": "%1$lld%2$@h ago",
-    "translation": "%1$lld %2$@ h il y a"
+    "translation": "il y a %1$lld%2$@h"
   },
   "2dcfdb8c6e9baa6ac6c0": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -1728,10 +1734,11 @@
     "translation": "Égal"
   },
   "603910b7d36bd24f1184": {
-    "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "origin": "French screenshot age with il y a before the duration, shared by France and Canada",
+    "reason": "Read against the English source; corrected chess, Apple terminology, preserved access, and action descriptions.",
+    "reviewedAt": "2026-12-17T22:14:21.467558+00:00",
     "source": "1 second ago",
-    "translation": "Il y a 1 seconde"
+    "translation": "il y a 1 seconde"
   },
   "61221d47069dfa1d32d2": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -1818,10 +1825,11 @@
     "translation": "Aucun échiquier trouvé"
   },
   "64e585029e8501952659": {
-    "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "origin": "French screenshot age with il y a before the duration, shared by France and Canada",
+    "reason": "Read against the English source; corrected chess, Apple terminology, preserved access, and action descriptions.",
+    "reviewedAt": "2026-12-17T22:14:21.467558+00:00",
     "source": "Taken 12 seconds ago",
-    "translation": "Capturé il y a 12 secondes"
+    "translation": "Prise il y a 12 secondes"
   },
   "64fae4bca4b889b23fa0": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -1944,10 +1952,11 @@
     "translation": "Chargement du moteur."
   },
   "6b09c080f2efb0998c85": {
-    "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "origin": "French screenshot age with il y a before the duration, shared by France and Canada",
+    "reason": "Read against the English source; corrected chess, Apple terminology, preserved access, and action descriptions.",
+    "reviewedAt": "2026-12-17T22:14:21.467558+00:00",
     "source": "Taken ",
-    "translation": "Pris "
+    "translation": "Prise "
   },
   "6b2121a9ddff472f7193": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2160,10 +2169,11 @@
     "translation": "Analyses gratuites rétablies : %1$lld sur %2$lld."
   },
   "792280911fffbd80f19b": {
-    "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "origin": "French screenshot age with il y a before the duration, shared by France and Canada",
+    "reason": "Read against the English source; corrected chess, Apple terminology, preserved access, and action descriptions.",
+    "reviewedAt": "2026-12-17T22:14:21.467558+00:00",
     "source": "1 hour ago",
-    "translation": "Il y a 1 heure"
+    "translation": "il y a 1 heure"
   },
   "793d04740f95955874b6": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2394,10 +2404,11 @@
     "translation": "Sur un iPad doté d’un bouton d’accueil, appuyez simultanément sur le bouton du haut et sur le bouton d’accueil."
   },
   "866adb7843d564c0c460": {
-    "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "origin": "French screenshot age with il y a before the duration, shared by France and Canada",
+    "reason": "Editorial review of the DeepL draft: chess terminology, Apple interface language, or runtime-value grammar.",
+    "reviewedAt": "2026-12-17T22:14:21.467558+00:00",
     "source": "%1$lld%2$@min ago",
-    "translation": "%1$lld %2$@ min il y a"
+    "translation": "il y a %1$lld%2$@min"
   },
   "86a5c013902bd91b7872": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2986,10 +2997,11 @@
     "translation": "Vert classique"
   },
   "ab3500ca75a622bd6216": {
-    "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "origin": "French screenshot age with il y a before the duration, shared by France and Canada",
+    "reason": "Editorial review of the DeepL draft: chess terminology, Apple interface language, or runtime-value grammar.",
+    "reviewedAt": "2026-12-17T22:14:21.467558+00:00",
     "source": "%1$lld%2$@days ago",
-    "translation": "%1$lld %2$@ jours"
+    "translation": "il y a %1$lld%2$@jours"
   },
   "ab3a9011928e21529d82": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -3046,10 +3058,11 @@
     "translation": "Utilisez le nom indiqué par la fonction « Obtenir l’application actuelle », qui peut différer du titre de l’App Store. Pour le vérifier, ajoutez temporairement « Afficher le résultat avec le nom de l’application actuelle » après « Obtenir l’application actuelle », puis exécutez-le à l’aide du bouton « Action » pendant que votre application d’échiquier est visible. Supprimez « Afficher le résultat » après avoir vérifié. Testez le raccourci terminé avec votre application d’échiquier affichée, puis à nouveau dans une autre application. L’exécuter à partir de l’éditeur de raccourcis lance « Shortcuts » plutôt que votre application d’échiquier."
   },
   "ad0dca3d3ce2fa7ddfe0": {
-    "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "origin": "French screenshot age with il y a before the duration, shared by France and Canada",
+    "reason": "Editorial review of the DeepL draft: chess terminology, Apple interface language, or runtime-value grammar.",
+    "reviewedAt": "2026-12-17T22:14:21.467558+00:00",
     "source": "%lld days ago",
-    "translation": "%1$lld jours"
+    "translation": "il y a %1$lld jours"
   },
   "ad3c3e9b53e744260661": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -3260,10 +3273,11 @@
     "translation": "Afficher le meilleur coup"
   },
   "b994f52449076e53aedb": {
-    "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "origin": "French screenshot age with il y a before the duration, shared by France and Canada",
+    "reason": "Editorial review of the DeepL draft: chess terminology, Apple interface language, or runtime-value grammar.",
+    "reviewedAt": "2026-12-17T22:14:21.467558+00:00",
     "source": "%lld seconds ago",
-    "translation": "%1$lld secondes"
+    "translation": "il y a %1$lld secondes"
   },
   "b9b3ebb2a6abcc2b3c03": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -3302,10 +3316,11 @@
     "translation": "Annuelle"
   },
   "bc74d52136e61330dc17": {
-    "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "origin": "French screenshot age with il y a before the duration, shared by France and Canada",
+    "reason": "Editorial review of the DeepL draft: chess terminology, Apple interface language, or runtime-value grammar.",
+    "reviewedAt": "2026-12-17T22:14:21.467558+00:00",
     "source": "%lld minutes ago",
-    "translation": "%1$lld minutes"
+    "translation": "il y a %1$lld minutes"
   },
   "bc92a4b71fdf2bd27d58": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -3500,10 +3515,11 @@
     "translation": "Retourne l’échiquier et effectue une nouvelle analyse."
   },
   "c74f209188178832127e": {
-    "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "origin": "French screenshot age with il y a before the duration, shared by France and Canada",
+    "reason": "Editorial review of the DeepL draft: chess terminology, Apple interface language, or runtime-value grammar.",
+    "reviewedAt": "2026-12-17T22:14:21.467558+00:00",
     "source": "1%@day ago",
-    "translation": "Il y a 1 %1$@jour"
+    "translation": "il y a 1%1$@jour"
   },
   "c7f01441a336513ef483": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -3638,10 +3654,11 @@
     "translation": "Continuer : %1$@ / %2$@"
   },
   "d0e62292494c3da51c8f": {
-    "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "origin": "French screenshot age with il y a before the duration, shared by France and Canada",
+    "reason": "Read against the English source; corrected chess, Apple terminology, preserved access, and action descriptions.",
+    "reviewedAt": "2026-12-17T22:14:21.467558+00:00",
     "source": "1 minute ago",
-    "translation": "Il y a 1 minute"
+    "translation": "il y a 1 minute"
   },
   "d0f811b988ccf3b52309": {
     "origin": "Localized copy with chess and interface terminology review",
