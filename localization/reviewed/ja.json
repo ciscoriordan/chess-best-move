@@ -373,9 +373,9 @@
   },
   "15f2b82c40088322ef56": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%1$lld of %2$lld analyses left.",
-    "translation": "%1$lldの%2$lldの分析が残っています。"
+    "translation": "解析は全%2$lld回のうち残り%1$lld回です。"
   },
   "1601660955debed8f960": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -1249,9 +1249,9 @@
   },
   "46b806594b00fdf970d1": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%1$lld analyses for %2$@. One-time purchase, not a subscription. They never expire.",
-    "translation": "%1$lldは%2$@を分析します。1回限りの購入であり、定期購読ではありません。有効期限はありません。"
+    "translation": "解析%1$lld回分を%2$@で購入できます。サブスクリプションではなく、買い切りです。有効期限はありません。"
   },
   "46d04966f6850a78668b": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -1375,9 +1375,9 @@
   },
   "4e172ca1303d88490e5b": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%@ positions a second",
-    "translation": "%1$@は2番目の位置に配置します"
+    "translation": "毎秒%1$@局面"
   },
   "4ecb6995c000437cba1a": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2143,9 +2143,9 @@
   },
   "78356393817438eac772": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "Free analyses back to %1$lld of %2$lld.",
-    "translation": "%2$lldの%1$lldまで遡って無料で分析します。"
+    "translation": "無料解析の残り回数を全%2$lld回のうち%1$lld回に戻しました。"
   },
   "792280911fffbd80f19b": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2353,9 +2353,9 @@
   },
   "85345deb4e1e542d4adf": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%@ has more than 8 pawns.",
-    "translation": "%1$@は8個以上のポーンを持っています。"
+    "translation": "%1$@のポーンが8個を超えています。"
   },
   "856d2112cbf0b108cbfc": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2455,9 +2455,9 @@
   },
   "8a6d71a3398988ca9a87": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%@ is in check from more than two pieces.",
-    "translation": "%1$@は、2つ以上の駒からチェックを受けています。"
+    "translation": "%1$@のキングが3個以上の駒からチェックを受けています。"
   },
   "8adab263a1ae1c73e880": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2587,9 +2587,9 @@
   },
   "92ba91841f0db6444af8": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%.1f of %@",
-    "translation": "%1$.1fの%2$@"
+    "translation": "%2$@のうち%1$.1f秒経過"
   },
   "934c1900fec600cad798": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2713,9 +2713,9 @@
   },
   "9b362ab8b1ca3fc9f8f6": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%1$@ from %2$@",
-    "translation": "%1$@ からの %2$@"
+    "translation": "%2$@の%1$@"
   },
   "9b3e6a5792164172a913": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2731,9 +2731,9 @@
   },
   "9c2646b2ed7985ee9ab9": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "Continue: %@ once",
-    "translation": "続行：%1$@を1回実行"
+    "translation": "続ける：%1$@の一括払い"
   },
   "9c3374e8eb4fa79c5ea4": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2989,9 +2989,9 @@
   },
   "ab78367e1fadefd53594": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%1$@, %2$@ per %3$@. %4$@",
-    "translation": "%1$@、%2$@ あたり %3$@。%4$@"
+    "translation": "%1$@、%3$@あたり%2$@。%4$@"
   },
   "ab9d92769c80eccdad01": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -3145,9 +3145,9 @@
   },
   "b32b286a1187f3b038dc": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%1$@, %2$lld of %3$lld left",
-    "translation": "%1$@、%2$lldの%3$lldが残っています"
+    "translation": "%1$@、全%3$lld回のうち残り%2$lld回"
   },
   "b3fc6b71331f9bb46562": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -3187,9 +3187,9 @@
   },
   "b62594f5b58d9b8afc6b": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%1$lld of %2$lld free analyses left, plus %3$@.",
-    "translation": "%1$lldの%2$lld無料分析が残っており、さらに%3$@があります。"
+    "translation": "無料解析は全%2$lld回のうち残り%1$lld回です。さらに%3$@があります。"
   },
   "b656924b03dc5f4fa78d": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -3811,9 +3811,9 @@
   },
   "db4c999b99830a8e3a37": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%@ has more than 16 pieces.",
-    "translation": "%1$@は16個以上の駒を持っています。"
+    "translation": "%1$@の駒が16個を超えています。"
   },
   "dba6a7d0fda4eb0f03bd": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -3943,9 +3943,9 @@
   },
   "e2f731493d190c16b57a": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%1$lld of %2$lld",
-    "translation": "%1$lld の %2$lld"
+    "translation": "全%2$lld件中%1$lld件目"
   },
   "e3455804cebe1a4f0891": {
     "origin": "Localized copy with chess and interface terminology review",

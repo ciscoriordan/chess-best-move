@@ -1279,9 +1279,9 @@
   },
   "46b806594b00fdf970d1": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%1$lld analyses for %2$@. One-time purchase, not a subscription. They never expire.",
-    "translation": "%1$lld анализирует %2$@. Разовое приобретение, а не подписка. Срок действия не истекает."
+    "translation": "%1$lld анализов за %2$@. Разовая покупка без подписки. Срок действия не ограничен."
   },
   "46d04966f6850a78668b": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2179,9 +2179,9 @@
   },
   "78356393817438eac772": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "Free analyses back to %1$lld of %2$lld.",
-    "translation": "Бесплатные анализы до %1$lld из %2$lld."
+    "translation": "Бесплатные анализы восстановлены: %1$lld из %2$lld."
   },
   "792280911fffbd80f19b": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2395,9 +2395,9 @@
   },
   "85345deb4e1e542d4adf": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%@ has more than 8 pawns.",
-    "translation": "У %1$@ более 8 пешек."
+    "translation": "У %1$@ больше 8 пешек."
   },
   "856d2112cbf0b108cbfc": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2497,9 +2497,9 @@
   },
   "8a6d71a3398988ca9a87": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%@ is in check from more than two pieces.",
-    "translation": "%1$@ находится под шахом со стороны более чем двух фигур."
+    "translation": "Король %1$@ под шахом более чем двух фигур."
   },
   "8adab263a1ae1c73e880": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2755,9 +2755,9 @@
   },
   "9b362ab8b1ca3fc9f8f6": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%1$@ from %2$@",
-    "translation": "%1$@ из %2$@"
+    "translation": "%1$@ с поля %2$@"
   },
   "9b3e6a5792164172a913": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2779,9 +2779,9 @@
   },
   "9c2646b2ed7985ee9ab9": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "Continue: %@ once",
-    "translation": "Продолжить: %1$@ один раз"
+    "translation": "Продолжить: разовая оплата %1$@"
   },
   "9c3374e8eb4fa79c5ea4": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -3037,9 +3037,9 @@
   },
   "ab78367e1fadefd53594": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%1$@, %2$@ per %3$@. %4$@",
-    "translation": "%1$@, %2$@ на %3$@. %4$@"
+    "translation": "%1$@, %2$@ за %3$@. %4$@"
   },
   "ab9d92769c80eccdad01": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -3883,9 +3883,9 @@
   },
   "db4c999b99830a8e3a37": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%@ has more than 16 pieces.",
-    "translation": "У %1$@ более 16 фигур."
+    "translation": "У %1$@ больше 16 фигур."
   },
   "dba6a7d0fda4eb0f03bd": {
     "origin": "Localized copy with chess and interface terminology review",

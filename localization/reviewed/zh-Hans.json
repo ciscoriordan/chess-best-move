@@ -373,9 +373,9 @@
   },
   "15f2b82c40088322ef56": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%1$lld of %2$lld analyses left.",
-    "translation": "剩余 %1$lld 次分析，总计 %2$lld 次。"
+    "translation": "共%2$lld次分析，剩余%1$lld次。"
   },
   "1601660955debed8f960": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -1249,9 +1249,9 @@
   },
   "46b806594b00fdf970d1": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%1$lld analyses for %2$@. One-time purchase, not a subscription. They never expire.",
-    "translation": "%1$lld 针对 %2$@ 进行分析。一次性购买，非订阅制。永久有效。"
+    "translation": "%1$lld次分析，价格为%2$@。一次性购买，无需订阅，永久有效。"
   },
   "46d04966f6850a78668b": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -1375,9 +1375,9 @@
   },
   "4e172ca1303d88490e5b": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%@ positions a second",
-    "translation": "%1$@ 每秒定位一次"
+    "translation": "每秒分析%1$@个局面"
   },
   "4ecb6995c000437cba1a": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2143,9 +2143,9 @@
   },
   "78356393817438eac772": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "Free analyses back to %1$lld of %2$lld.",
-    "translation": "免费分析回溯至%1$lld的%2$lld。"
+    "translation": "免费分析次数已恢复至%1$lld次，共%2$lld次。"
   },
   "792280911fffbd80f19b": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2353,9 +2353,9 @@
   },
   "85345deb4e1e542d4adf": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%@ has more than 8 pawns.",
-    "translation": "%1$@拥有超过8个兵。"
+    "translation": "%1$@有超过8个兵。"
   },
   "856d2112cbf0b108cbfc": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2455,9 +2455,9 @@
   },
   "8a6d71a3398988ca9a87": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%@ is in check from more than two pieces.",
-    "translation": "%1$@正被两个以上的棋子将。"
+    "translation": "%1$@的王同时受到至少三枚棋子的攻击。"
   },
   "8adab263a1ae1c73e880": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2587,9 +2587,9 @@
   },
   "92ba91841f0db6444af8": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%.1f of %@",
-    "translation": "%1$.1f 的 %2$@"
+    "translation": "共%2$@，已用%1$.1f秒"
   },
   "934c1900fec600cad798": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2713,9 +2713,9 @@
   },
   "9b362ab8b1ca3fc9f8f6": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%1$@ from %2$@",
-    "translation": "%1$@ 来自 %2$@"
+    "translation": "%2$@上的%1$@"
   },
   "9b3e6a5792164172a913": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2731,9 +2731,9 @@
   },
   "9c2646b2ed7985ee9ab9": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "Continue: %@ once",
-    "translation": "继续：%1$@一次"
+    "translation": "继续：一次性支付%1$@"
   },
   "9c3374e8eb4fa79c5ea4": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2989,9 +2989,9 @@
   },
   "ab78367e1fadefd53594": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%1$@, %2$@ per %3$@. %4$@",
-    "translation": "%1$@，%2$@ 每 %3$@。%4$@"
+    "translation": "%1$@，每%3$@%2$@。%4$@"
   },
   "ab9d92769c80eccdad01": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -3145,9 +3145,9 @@
   },
   "b32b286a1187f3b038dc": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%1$@, %2$lld of %3$lld left",
-    "translation": "%1$@，%2$lld 剩余 %3$lld"
+    "translation": "%1$@，共%3$lld次，剩余%2$lld次"
   },
   "b3fc6b71331f9bb46562": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -3187,9 +3187,9 @@
   },
   "b62594f5b58d9b8afc6b": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%1$lld of %2$lld free analyses left, plus %3$@.",
-    "translation": "还剩 %1$lld 次免费分析（总计 %2$lld 次），外加 %3$@。"
+    "translation": "免费分析共%2$lld次，剩余%1$lld次。另有%3$@。"
   },
   "b656924b03dc5f4fa78d": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -3811,9 +3811,9 @@
   },
   "db4c999b99830a8e3a37": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%@ has more than 16 pieces.",
-    "translation": "%1$@的棋子数量超过16个。"
+    "translation": "%1$@有超过16枚棋子。"
   },
   "dba6a7d0fda4eb0f03bd": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -3943,9 +3943,9 @@
   },
   "e2f731493d190c16b57a": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%1$lld of %2$lld",
-    "translation": "%1$lld 中的 %2$lld"
+    "translation": "第%1$lld项，共%2$lld项"
   },
   "e3455804cebe1a4f0891": {
     "origin": "Localized copy with chess and interface terminology review",

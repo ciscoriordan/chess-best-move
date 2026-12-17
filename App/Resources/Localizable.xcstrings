@@ -646,7 +646,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$.1f de %2$@"
+            "value": "%1$.1f sur %2$@"
           }
         },
         "he": {
@@ -676,13 +676,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$.1fの%2$@"
+            "value": "%2$@のうち%1$.1f秒経過"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$.1f의 %2$@"
+            "value": "%2$@ 중 %1$.1f초 경과"
           }
         },
         "ms": {
@@ -742,7 +742,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$.1f ของ %2$@"
+            "value": "%1$.1f จาก %2$@"
           }
         },
         "tr": {
@@ -766,7 +766,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$.1f 的 %2$@"
+            "value": "共%2$@，已用%1$.1f秒"
           }
         }
       }
@@ -1688,7 +1688,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@ de %2$@"
+            "value": "%1$@ en %2$@"
           }
         },
         "he": {
@@ -1718,19 +1718,19 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@ からの %2$@"
+            "value": "%2$@の%1$@"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@에서 %2$@"
+            "value": "%2$@의 %1$@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@ daripada %2$@"
+            "value": "%1$@ dari %2$@"
           }
         },
         "nb": {
@@ -1766,7 +1766,7 @@
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@ из %2$@"
+            "value": "%1$@ с поля %2$@"
           }
         },
         "sk": {
@@ -1784,7 +1784,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@ จาก %2$@"
+            "value": "%1$@จาก %2$@"
           }
         },
         "tr": {
@@ -1808,7 +1808,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@ 来自 %2$@"
+            "value": "%2$@上的%1$@"
           }
         }
       }
@@ -2098,13 +2098,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@は16個以上の駒を持っています。"
+            "value": "%1$@の駒が16個を超えています。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@는 16개 이상의 말을 가지고 있습니다."
+            "value": "%1$@의 기물이 16개를 초과합니다."
           }
         },
         "ms": {
@@ -2146,7 +2146,7 @@
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "У %1$@ более 16 фигур."
+            "value": "У %1$@ больше 16 фигур."
           }
         },
         "sk": {
@@ -2164,7 +2164,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@ มีตัวหมากมากกว่า 16 ชิ้น"
+            "value": "%1$@มีหมากมากกว่า 16 ตัว"
           }
         },
         "tr": {
@@ -2188,7 +2188,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@的棋子数量超过16个。"
+            "value": "%1$@有超过16枚棋子。"
           }
         }
       }
@@ -2258,7 +2258,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@ a plus de 8 pions."
+            "value": "Les %1$@ ont plus de 8 pions."
           }
         },
         "he": {
@@ -2288,13 +2288,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@は8個以上のポーンを持っています。"
+            "value": "%1$@のポーンが8個を超えています。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@는 폰이 8개 이상입니다."
+            "value": "%1$@의 폰이 8개를 초과합니다."
           }
         },
         "ms": {
@@ -2336,7 +2336,7 @@
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "У %1$@ более 8 пешек."
+            "value": "У %1$@ больше 8 пешек."
           }
         },
         "sk": {
@@ -2354,7 +2354,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@ มีเบี้ยมากกว่า 8 ตัว"
+            "value": "%1$@มีเบี้ยมากกว่า 8 ตัว"
           }
         },
         "tr": {
@@ -2378,7 +2378,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@拥有超过8个兵。"
+            "value": "%1$@有超过8个兵。"
           }
         }
       }
@@ -3980,7 +3980,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@ est en échec par plus de deux pièces."
+            "value": "Le roi des %1$@ est en échec par plus de deux pièces."
           }
         },
         "he": {
@@ -4010,19 +4010,19 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@は、2つ以上の駒からチェックを受けています。"
+            "value": "%1$@のキングが3個以上の駒からチェックを受けています。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@는 두 개 이상의 말로부터 체크를 받고 있습니다."
+            "value": "세 개 이상의 기물이 %1$@의 킹을 공격하고 있습니다."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@ sedang diancam oleh lebih daripada dua bidak."
+            "value": "Raja %1$@ disyah oleh lebih daripada dua buah catur."
           }
         },
         "nb": {
@@ -4058,7 +4058,7 @@
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@ находится под шахом со стороны более чем двух фигур."
+            "value": "Король %1$@ под шахом более чем двух фигур."
           }
         },
         "sk": {
@@ -4076,7 +4076,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@ ถูกเช็กโดยชิ้นหมากมากกว่าสองชิ้น"
+            "value": "คิงของ%1$@ถูกรุกโดยหมากมากกว่าสองตัว"
           }
         },
         "tr": {
@@ -4100,7 +4100,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@正被两个以上的棋子将。"
+            "value": "%1$@的王同时受到至少三枚棋子的攻击。"
           }
         }
       }
@@ -4746,7 +4746,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@ positionne une seconde"
+            "value": "%1$@ positions par seconde"
           }
         },
         "he": {
@@ -4776,19 +4776,19 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@は2番目の位置に配置します"
+            "value": "毎秒%1$@局面"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@는 1초 간격으로 배치합니다."
+            "value": "초당 %1$@개 포지션"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@ meletakkan yang kedua"
+            "value": "%1$@ kedudukan sesaat"
           }
         },
         "nb": {
@@ -4842,7 +4842,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@ กำหนดตำแหน่งที่สอง"
+            "value": "%1$@ ตำแหน่งต่อวินาที"
           }
         },
         "tr": {
@@ -4866,7 +4866,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@ 每秒定位一次"
+            "value": "每秒分析%1$@个局面"
           }
         }
       }
@@ -6344,13 +6344,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@、%2$@ あたり %3$@。%4$@"
+            "value": "%1$@、%3$@あたり%2$@。%4$@"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@, %2$@ 당 %3$@. %4$@"
+            "value": "%1$@, %3$@당 %2$@. %4$@"
           }
         },
         "ms": {
@@ -6392,7 +6392,7 @@
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@, %2$@ на %3$@. %4$@"
+            "value": "%1$@, %2$@ за %3$@. %4$@"
           }
         },
         "sk": {
@@ -6434,7 +6434,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@，%2$@ 每 %3$@。%4$@"
+            "value": "%1$@，每%3$@%2$@。%4$@"
           }
         }
       }
@@ -6717,7 +6717,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@, %2$lld de %3$lld restants"
+            "value": "%1$@, il reste %2$lld sur %3$lld"
           }
         },
         "he": {
@@ -6747,19 +6747,19 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@、%2$lldの%3$lldが残っています"
+            "value": "%1$@、全%3$lld回のうち残り%2$lld回"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@, %2$lld 중 %3$lld 남음"
+            "value": "%1$@, 총 %3$lld회 중 %2$lld회 남음"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@, %2$lld daripada %3$lld baki"
+            "value": "%1$@, baki %2$lld daripada %3$lld"
           }
         },
         "nb": {
@@ -6813,7 +6813,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@, %2$lld จาก %3$lld ที่เหลือ"
+            "value": "%1$@ เหลือ %2$lld จาก %3$lld ครั้ง"
           }
         },
         "tr": {
@@ -6837,7 +6837,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@，%2$lld 剩余 %3$lld"
+            "value": "%1$@，共%3$lld次，剩余%2$lld次"
           }
         }
       }
@@ -9072,7 +9072,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld analyses pour %2$@. Achat unique, pas d’abonnement. Elles n’expirent jamais."
+            "value": "%1$lld analyses pour %2$@. Achat unique, sans abonnement ni date d’expiration."
           }
         },
         "he": {
@@ -9102,19 +9102,19 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lldは%2$@を分析します。1回限りの購入であり、定期購読ではありません。有効期限はありません。"
+            "value": "解析%1$lld回分を%2$@で購入できます。サブスクリプションではなく、買い切りです。有効期限はありません。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld는 %2$@를 분석합니다. 일회성 구매이며, 구독 방식이 아닙니다. 유효 기간이 없습니다."
+            "value": "분석 %1$lld회 가격은 %2$@입니다. 구독 없이 한 번만 결제하며 유효 기간이 없습니다."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld menganalisis untuk %2$@. Pembelian sekali sahaja, bukan langganan. Ia tidak pernah tamat tempoh."
+            "value": "%1$lld analisis pada harga %2$@. Pembelian sekali sahaja tanpa langganan. Tiada tarikh luput."
           }
         },
         "nb": {
@@ -9150,7 +9150,7 @@
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld анализирует %2$@. Разовое приобретение, а не подписка. Срок действия не истекает."
+            "value": "%1$lld анализов за %2$@. Разовая покупка без подписки. Срок действия не ограничен."
           }
         },
         "sk": {
@@ -9168,7 +9168,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld วิเคราะห์สำหรับ %2$@ การซื้อครั้งเดียว ไม่ใช่การสมัครสมาชิก ไม่มีวันหมดอายุ"
+            "value": "วิเคราะห์ %1$lld ครั้งในราคา %2$@ ซื้อครั้งเดียว ไม่ใช่การสมัครสมาชิก ใช้ได้ไม่จำกัดเวลา"
           }
         },
         "tr": {
@@ -9192,7 +9192,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld 针对 %2$@ 进行分析。一次性购买，非订阅制。永久有效。"
+            "value": "%1$lld次分析，价格为%2$@。一次性购买，无需订阅，永久有效。"
           }
         }
       }
@@ -13343,13 +13343,13 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld の %2$lld"
+            "value": "全%2$lld件中%1$lld件目"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld 중 %2$lld"
+            "value": "%2$lld개 중 %1$lld개"
           }
         },
         "ms": {
@@ -13409,7 +13409,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld ของ %2$lld"
+            "value": "%1$lld จาก %2$lld"
           }
         },
         "tr": {
@@ -13433,7 +13433,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld 中的 %2$lld"
+            "value": "第%1$lld项，共%2$lld项"
           }
         }
       }
@@ -13671,19 +13671,19 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lldの%2$lldの分析が残っています。"
+            "value": "解析は全%2$lld回のうち残り%1$lld回です。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld개의 분석 중 %2$lld개가 남았습니다."
+            "value": "분석 총 %2$lld회 중 %1$lld회 남음"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld daripada %2$lld analisis yang tinggal."
+            "value": "Baki analisis: %1$lld daripada %2$lld."
           }
         },
         "nb": {
@@ -13759,7 +13759,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld จาก %2$lld การวิเคราะห์ยังเหลืออยู่"
+            "value": "เหลือการวิเคราะห์ %1$lld จาก %2$lld ครั้ง"
           }
         },
         "tr": {
@@ -13783,7 +13783,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "剩余 %1$lld 次分析，总计 %2$lld 次。"
+            "value": "共%2$lld次分析，剩余%1$lld次。"
           }
         }
       }
@@ -14595,19 +14595,19 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lldの%2$lld無料分析が残っており、さらに%3$@があります。"
+            "value": "無料解析は全%2$lld回のうち残り%1$lld回です。さらに%3$@があります。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld개의 %2$lld 무료 분석이 남아 있으며, %3$@가 추가됩니다."
+            "value": "무료 분석 총 %2$lld회 중 %1$lld회 남음. 추가로 %3$@."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld daripada %2$lld analisis percuma yang tinggal, ditambah %3$@."
+            "value": "Baki analisis percuma: %1$lld daripada %2$lld, serta %3$@."
           }
         },
         "nb": {
@@ -14683,7 +14683,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "เหลือการวิเคราะห์ฟรี %1$lld จาก %2$lld ครั้ง พร้อมทั้ง %3$@"
+            "value": "เหลือการวิเคราะห์ฟรี %1$lld จาก %2$lld ครั้ง และ%3$@"
           }
         },
         "tr": {
@@ -14707,7 +14707,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "还剩 %1$lld 次免费分析（总计 %2$lld 次），外加 %3$@。"
+            "value": "免费分析共%2$lld次，剩余%1$lld次。另有%3$@。"
           }
         }
       }
@@ -45349,7 +45349,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Continuer : %1$@ une fois"
+            "value": "Continuer : paiement unique de %1$@"
           }
         },
         "he": {
@@ -45379,19 +45379,19 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "続行：%1$@を1回実行"
+            "value": "続ける：%1$@の一括払い"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "계속: %1$@ 한 번"
+            "value": "계속: %1$@ 한 번 결제"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Teruskan: %1$@ sekali"
+            "value": "Teruskan: bayaran sekali %1$@"
           }
         },
         "nb": {
@@ -45427,7 +45427,7 @@
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Продолжить: %1$@ один раз"
+            "value": "Продолжить: разовая оплата %1$@"
           }
         },
         "sk": {
@@ -45445,7 +45445,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "ดำเนินการต่อ: %1$@ ครั้งเดียว"
+            "value": "ดำเนินการต่อ: จ่ายครั้งเดียว %1$@"
           }
         },
         "tr": {
@@ -45469,7 +45469,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "继续：%1$@一次"
+            "value": "继续：一次性支付%1$@"
           }
         }
       }
@@ -53718,7 +53718,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Analyses gratuites remontant à %1$lld de %2$lld."
+            "value": "Analyses gratuites rétablies : %1$lld sur %2$lld."
           }
         },
         "he": {
@@ -53748,19 +53748,19 @@
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "%2$lldの%1$lldまで遡って無料で分析します。"
+            "value": "無料解析の残り回数を全%2$lld回のうち%1$lld回に戻しました。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "%2$lld 중 %1$lld까지의 무료 분석."
+            "value": "무료 분석 횟수가 총 %2$lld회 중 %1$lld회로 복원되었습니다."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Analisis percuma sehingga %1$lld %2$lld."
+            "value": "Baki analisis percuma dipulihkan kepada %1$lld daripada %2$lld."
           }
         },
         "nb": {
@@ -53796,7 +53796,7 @@
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Бесплатные анализы до %1$lld из %2$lld."
+            "value": "Бесплатные анализы восстановлены: %1$lld из %2$lld."
           }
         },
         "sk": {
@@ -53814,7 +53814,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "วิเคราะห์ฟรีตั้งแต่%1$lld ถึง%2$lld"
+            "value": "คืนสิทธิ์วิเคราะห์ฟรีเป็น %1$lld จาก %2$lld ครั้งแล้ว"
           }
         },
         "tr": {
@@ -53838,7 +53838,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "免费分析回溯至%1$lld的%2$lld。"
+            "value": "免费分析次数已恢复至%1$lld次，共%2$lld次。"
           }
         }
       }

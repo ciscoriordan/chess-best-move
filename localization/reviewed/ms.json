@@ -373,9 +373,9 @@
   },
   "15f2b82c40088322ef56": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%1$lld of %2$lld analyses left.",
-    "translation": "%1$lld daripada %2$lld analisis yang tinggal."
+    "translation": "Baki analisis: %1$lld daripada %2$lld."
   },
   "1601660955debed8f960": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -1249,9 +1249,9 @@
   },
   "46b806594b00fdf970d1": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%1$lld analyses for %2$@. One-time purchase, not a subscription. They never expire.",
-    "translation": "%1$lld menganalisis untuk %2$@. Pembelian sekali sahaja, bukan langganan. Ia tidak pernah tamat tempoh."
+    "translation": "%1$lld analisis pada harga %2$@. Pembelian sekali sahaja tanpa langganan. Tiada tarikh luput."
   },
   "46d04966f6850a78668b": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -1375,9 +1375,9 @@
   },
   "4e172ca1303d88490e5b": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%@ positions a second",
-    "translation": "%1$@ meletakkan yang kedua"
+    "translation": "%1$@ kedudukan sesaat"
   },
   "4ecb6995c000437cba1a": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2143,9 +2143,9 @@
   },
   "78356393817438eac772": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "Free analyses back to %1$lld of %2$lld.",
-    "translation": "Analisis percuma sehingga %1$lld %2$lld."
+    "translation": "Baki analisis percuma dipulihkan kepada %1$lld daripada %2$lld."
   },
   "792280911fffbd80f19b": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2455,9 +2455,9 @@
   },
   "8a6d71a3398988ca9a87": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%@ is in check from more than two pieces.",
-    "translation": "%1$@ sedang diancam oleh lebih daripada dua bidak."
+    "translation": "Raja %1$@ disyah oleh lebih daripada dua buah catur."
   },
   "8adab263a1ae1c73e880": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2713,9 +2713,9 @@
   },
   "9b362ab8b1ca3fc9f8f6": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%1$@ from %2$@",
-    "translation": "%1$@ daripada %2$@"
+    "translation": "%1$@ dari %2$@"
   },
   "9b3e6a5792164172a913": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2731,9 +2731,9 @@
   },
   "9c2646b2ed7985ee9ab9": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "Continue: %@ once",
-    "translation": "Teruskan: %1$@ sekali"
+    "translation": "Teruskan: bayaran sekali %1$@"
   },
   "9c3374e8eb4fa79c5ea4": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -3145,9 +3145,9 @@
   },
   "b32b286a1187f3b038dc": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%1$@, %2$lld of %3$lld left",
-    "translation": "%1$@, %2$lld daripada %3$lld baki"
+    "translation": "%1$@, baki %2$lld daripada %3$lld"
   },
   "b3fc6b71331f9bb46562": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -3187,9 +3187,9 @@
   },
   "b62594f5b58d9b8afc6b": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%1$lld of %2$lld free analyses left, plus %3$@.",
-    "translation": "%1$lld daripada %2$lld analisis percuma yang tinggal, ditambah %3$@."
+    "translation": "Baki analisis percuma: %1$lld daripada %2$lld, serta %3$@."
   },
   "b656924b03dc5f4fa78d": {
     "origin": "Localized copy with chess and interface terminology review",

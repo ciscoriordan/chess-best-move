@@ -373,9 +373,9 @@
   },
   "15f2b82c40088322ef56": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%1$lld of %2$lld analyses left.",
-    "translation": "%1$lld จาก %2$lld การวิเคราะห์ยังเหลืออยู่"
+    "translation": "เหลือการวิเคราะห์ %1$lld จาก %2$lld ครั้ง"
   },
   "1601660955debed8f960": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -1249,9 +1249,9 @@
   },
   "46b806594b00fdf970d1": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%1$lld analyses for %2$@. One-time purchase, not a subscription. They never expire.",
-    "translation": "%1$lld วิเคราะห์สำหรับ %2$@ การซื้อครั้งเดียว ไม่ใช่การสมัครสมาชิก ไม่มีวันหมดอายุ"
+    "translation": "วิเคราะห์ %1$lld ครั้งในราคา %2$@ ซื้อครั้งเดียว ไม่ใช่การสมัครสมาชิก ใช้ได้ไม่จำกัดเวลา"
   },
   "46d04966f6850a78668b": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -1375,9 +1375,9 @@
   },
   "4e172ca1303d88490e5b": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%@ positions a second",
-    "translation": "%1$@ กำหนดตำแหน่งที่สอง"
+    "translation": "%1$@ ตำแหน่งต่อวินาที"
   },
   "4ecb6995c000437cba1a": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2143,9 +2143,9 @@
   },
   "78356393817438eac772": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "Free analyses back to %1$lld of %2$lld.",
-    "translation": "วิเคราะห์ฟรีตั้งแต่%1$lld ถึง%2$lld"
+    "translation": "คืนสิทธิ์วิเคราะห์ฟรีเป็น %1$lld จาก %2$lld ครั้งแล้ว"
   },
   "792280911fffbd80f19b": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2353,9 +2353,9 @@
   },
   "85345deb4e1e542d4adf": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%@ has more than 8 pawns.",
-    "translation": "%1$@ มีเบี้ยมากกว่า 8 ตัว"
+    "translation": "%1$@มีเบี้ยมากกว่า 8 ตัว"
   },
   "856d2112cbf0b108cbfc": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2455,9 +2455,9 @@
   },
   "8a6d71a3398988ca9a87": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%@ is in check from more than two pieces.",
-    "translation": "%1$@ ถูกเช็กโดยชิ้นหมากมากกว่าสองชิ้น"
+    "translation": "คิงของ%1$@ถูกรุกโดยหมากมากกว่าสองตัว"
   },
   "8adab263a1ae1c73e880": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2587,9 +2587,9 @@
   },
   "92ba91841f0db6444af8": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%.1f of %@",
-    "translation": "%1$.1f ของ %2$@"
+    "translation": "%1$.1f จาก %2$@"
   },
   "934c1900fec600cad798": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2713,9 +2713,9 @@
   },
   "9b362ab8b1ca3fc9f8f6": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%1$@ from %2$@",
-    "translation": "%1$@ จาก %2$@"
+    "translation": "%1$@จาก %2$@"
   },
   "9b3e6a5792164172a913": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2731,9 +2731,9 @@
   },
   "9c2646b2ed7985ee9ab9": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "Continue: %@ once",
-    "translation": "ดำเนินการต่อ: %1$@ ครั้งเดียว"
+    "translation": "ดำเนินการต่อ: จ่ายครั้งเดียว %1$@"
   },
   "9c3374e8eb4fa79c5ea4": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -3145,9 +3145,9 @@
   },
   "b32b286a1187f3b038dc": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%1$@, %2$lld of %3$lld left",
-    "translation": "%1$@, %2$lld จาก %3$lld ที่เหลือ"
+    "translation": "%1$@ เหลือ %2$lld จาก %3$lld ครั้ง"
   },
   "b3fc6b71331f9bb46562": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -3187,9 +3187,9 @@
   },
   "b62594f5b58d9b8afc6b": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%1$lld of %2$lld free analyses left, plus %3$@.",
-    "translation": "เหลือการวิเคราะห์ฟรี %1$lld จาก %2$lld ครั้ง พร้อมทั้ง %3$@"
+    "translation": "เหลือการวิเคราะห์ฟรี %1$lld จาก %2$lld ครั้ง และ%3$@"
   },
   "b656924b03dc5f4fa78d": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -3811,9 +3811,9 @@
   },
   "db4c999b99830a8e3a37": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T14:12:59.569757+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%@ has more than 16 pieces.",
-    "translation": "%1$@ มีตัวหมากมากกว่า 16 ชิ้น"
+    "translation": "%1$@มีหมากมากกว่า 16 ตัว"
   },
   "dba6a7d0fda4eb0f03bd": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -3943,9 +3943,9 @@
   },
   "e2f731493d190c16b57a": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%1$lld of %2$lld",
-    "translation": "%1$lld ของ %2$lld"
+    "translation": "%1$lld จาก %2$lld"
   },
   "e3455804cebe1a4f0891": {
     "origin": "Localized copy with chess and interface terminology review",

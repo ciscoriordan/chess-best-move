@@ -373,9 +373,9 @@
   },
   "15f2b82c40088322ef56": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%1$lld of %2$lld analyses left.",
-    "translation": "%1$lld개의 분석 중 %2$lld개가 남았습니다."
+    "translation": "분석 총 %2$lld회 중 %1$lld회 남음"
   },
   "1601660955debed8f960": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -1249,9 +1249,9 @@
   },
   "46b806594b00fdf970d1": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%1$lld analyses for %2$@. One-time purchase, not a subscription. They never expire.",
-    "translation": "%1$lld는 %2$@를 분석합니다. 일회성 구매이며, 구독 방식이 아닙니다. 유효 기간이 없습니다."
+    "translation": "분석 %1$lld회 가격은 %2$@입니다. 구독 없이 한 번만 결제하며 유효 기간이 없습니다."
   },
   "46d04966f6850a78668b": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -1375,9 +1375,9 @@
   },
   "4e172ca1303d88490e5b": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%@ positions a second",
-    "translation": "%1$@는 1초 간격으로 배치합니다."
+    "translation": "초당 %1$@개 포지션"
   },
   "4ecb6995c000437cba1a": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2143,9 +2143,9 @@
   },
   "78356393817438eac772": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "Free analyses back to %1$lld of %2$lld.",
-    "translation": "%2$lld 중 %1$lld까지의 무료 분석."
+    "translation": "무료 분석 횟수가 총 %2$lld회 중 %1$lld회로 복원되었습니다."
   },
   "792280911fffbd80f19b": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2353,9 +2353,9 @@
   },
   "85345deb4e1e542d4adf": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%@ has more than 8 pawns.",
-    "translation": "%1$@는 폰이 8개 이상입니다."
+    "translation": "%1$@의 폰이 8개를 초과합니다."
   },
   "856d2112cbf0b108cbfc": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2455,9 +2455,9 @@
   },
   "8a6d71a3398988ca9a87": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%@ is in check from more than two pieces.",
-    "translation": "%1$@는 두 개 이상의 말로부터 체크를 받고 있습니다."
+    "translation": "세 개 이상의 기물이 %1$@의 킹을 공격하고 있습니다."
   },
   "8adab263a1ae1c73e880": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2587,9 +2587,9 @@
   },
   "92ba91841f0db6444af8": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%.1f of %@",
-    "translation": "%1$.1f의 %2$@"
+    "translation": "%2$@ 중 %1$.1f초 경과"
   },
   "934c1900fec600cad798": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2713,9 +2713,9 @@
   },
   "9b362ab8b1ca3fc9f8f6": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%1$@ from %2$@",
-    "translation": "%1$@에서 %2$@"
+    "translation": "%2$@의 %1$@"
   },
   "9b3e6a5792164172a913": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2731,9 +2731,9 @@
   },
   "9c2646b2ed7985ee9ab9": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "Continue: %@ once",
-    "translation": "계속: %1$@ 한 번"
+    "translation": "계속: %1$@ 한 번 결제"
   },
   "9c3374e8eb4fa79c5ea4": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -2989,9 +2989,9 @@
   },
   "ab78367e1fadefd53594": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%1$@, %2$@ per %3$@. %4$@",
-    "translation": "%1$@, %2$@ 당 %3$@. %4$@"
+    "translation": "%1$@, %3$@당 %2$@. %4$@"
   },
   "ab9d92769c80eccdad01": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -3145,9 +3145,9 @@
   },
   "b32b286a1187f3b038dc": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%1$@, %2$lld of %3$lld left",
-    "translation": "%1$@, %2$lld 중 %3$lld 남음"
+    "translation": "%1$@, 총 %3$lld회 중 %2$lld회 남음"
   },
   "b3fc6b71331f9bb46562": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -3187,9 +3187,9 @@
   },
   "b62594f5b58d9b8afc6b": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%1$lld of %2$lld free analyses left, plus %3$@.",
-    "translation": "%1$lld개의 %2$lld 무료 분석이 남아 있으며, %3$@가 추가됩니다."
+    "translation": "무료 분석 총 %2$lld회 중 %1$lld회 남음. 추가로 %3$@."
   },
   "b656924b03dc5f4fa78d": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -3811,9 +3811,9 @@
   },
   "db4c999b99830a8e3a37": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%@ has more than 16 pieces.",
-    "translation": "%1$@는 16개 이상의 말을 가지고 있습니다."
+    "translation": "%1$@의 기물이 16개를 초과합니다."
   },
   "dba6a7d0fda4eb0f03bd": {
     "origin": "Localized copy with chess and interface terminology review",
@@ -3943,9 +3943,9 @@
   },
   "e2f731493d190c16b57a": {
     "origin": "Localized copy with chess and interface terminology review",
-    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "reviewedAt": "2026-12-17T14:23:15.811553+00:00",
     "source": "%1$lld of %2$lld",
-    "translation": "%1$lld 중 %2$lld"
+    "translation": "%2$lld개 중 %1$lld개"
   },
   "e3455804cebe1a4f0891": {
     "origin": "Localized copy with chess and interface terminology review",
