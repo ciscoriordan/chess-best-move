@@ -70,6 +70,12 @@
             "value": "Chess Best Next Move utilise l’appareil photo pour photographier un échiquier et l’analyser sur votre appareil."
           }
         },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chess Best Next Move utilise l’appareil photo pour photographier un échiquier et l’analyser sur votre appareil."
+          }
+        },
         "he": {
           "stringUnit": {
             "state": "translated",
@@ -92,6 +98,24 @@
           "stringUnit": {
             "state": "translated",
             "value": "Chess Best Next Move usa la fotocamera per fotografare una scacchiera e analizzarla sul tuo dispositivo."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「Chess Best Next Move」は、カメラを使用してチェス盤を撮影し、お使いのデバイス上で分析を行います。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "'Chess Best Next Move'는 카메라를 사용하여 체스판을 촬영하고, 기기에서 분석합니다."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chess Best Next Move menggunakan kamera untuk menangkap papan catur bagi analisis pada peranti anda."
           }
         },
         "nb": {
@@ -124,6 +148,12 @@
             "value": "Chess Best Next Move folosește camera pentru a captura o tablă de șah pentru analiză pe dispozitiv."
           }
         },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Приложение «Chess Best Next Move» использует камеру для съёмки шахматной доски с целью её анализа на вашем устройстве."
+          }
+        },
         "sk": {
           "stringUnit": {
             "state": "translated",
@@ -134,6 +164,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Chess Best Next Move använder kameran för att fotografera ett schackbräde och analysera det på din enhet."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chess Best Next Move ใช้กล้องเพื่อถ่ายภาพกระดานหมากรุกเพื่อวิเคราะห์บนอุปกรณ์ของคุณ"
           }
         },
         "tr": {
@@ -152,6 +188,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Chess Best Next Move dùng camera để chụp ảnh bàn cờ và phân tích ngay trên thiết bị."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“Chess Best Next Move” 通过摄像头拍摄棋盘，以便在您的设备上进行分析。"
           }
         }
       }
@@ -225,6 +267,12 @@
             "value": "Chess Best Next Move lit votre dernière capture pour y repérer l’échiquier. L’analyse s’effectue sur votre appareil. Si vous la demandez depuis votre Apple Watch, un résultat recadré est envoyé à votre Watch jumelée."
           }
         },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chess Best Next Move analyse votre capture d’écran la plus récente pour y repérer l’échiquier. L’analyse s’effectue sur votre appareil. Si vous lancez la requête depuis votre Apple Watch, un résultat recadré est envoyé à votre montre appairée."
+          }
+        },
         "he": {
           "stringUnit": {
             "state": "translated",
@@ -247,6 +295,24 @@
           "stringUnit": {
             "state": "translated",
             "value": "Chess Best Next Move legge il tuo screenshot più recente per individuare la scacchiera. L’analisi avviene sul dispositivo. Se la richiedi da Apple Watch, un risultato ritagliato viene inviato al Watch abbinato."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「Chess Best Next Move」は、最新のスクリーンショットを読み取り、その中からチェス盤を検出します。分析はデバイス上で実行されます。Apple Watchからリクエストした場合、トリミングされた結果がペアリングされたWatchに送信されます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "‘Chess Best Next Move’는 가장 최근의 스크린샷을 읽어 그 안에서 체스판을 찾아냅니다. 분석은 사용자의 기기에서 실행됩니다. Apple Watch에서 요청할 경우, 잘린 결과가 페어링된 Watch로 전송됩니다."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chess Best Next Move membaca tangkapan skrin terkini anda untuk mencari papan catur di dalamnya. Analisis dijalankan pada peranti anda. Jika anda memintanya dari Apple Watch anda, hasil yang dipangkas akan dihantar ke Watch yang dipadankan."
           }
         },
         "nb": {
@@ -279,6 +345,12 @@
             "value": "Chess Best Next Move citește cea mai recentă captură de ecran pentru a găsi tabla de șah în ea. Analiza rulează pe dispozitivul dvs. Dacă îl solicitați de la Apple Watch, un rezultat decupat este trimis către ceasul asociat."
           }
         },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Приложение «Chess Best Next Move» считывает ваш последний скриншот, чтобы найти на нём шахматную доску. Анализ выполняется на вашем устройстве. Если вы запрашиваете его с Apple Watch, на сопряжённые часы отправляется обрезанный результат."
+          }
+        },
         "sk": {
           "stringUnit": {
             "state": "translated",
@@ -289,6 +361,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Chess Best Next Move läser din senaste skärmbild för att hitta schackbrädet. Analysen körs på din enhet. Om du startar analysen från Apple Watch skickas ett beskuret resultat till din parkopplade klocka."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chess Best Next Move จะอ่านภาพหน้าจอล่าสุดของคุณเพื่อค้นหาบอร์ดหมากรุกในนั้น การวิเคราะห์จะดำเนินการบนอุปกรณ์ของคุณ หากคุณร้องขอจาก Apple Watch ของคุณ ผลลัพธ์ที่ถูกตัดส่วนจะถูกส่งไปยัง Apple Watch ที่จับคู่กับอุปกรณ์ของคุณ"
           }
         },
         "tr": {
@@ -307,6 +385,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Chess Best Next Move đọc ảnh chụp màn hình mới nhất để tìm bàn cờ. Phân tích chạy trên thiết bị. Khi bạn yêu cầu từ Apple Watch, ứng dụng gửi phần ảnh kết quả đã cắt đến đồng hồ đã ghép đôi."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“Chess Best Next Move”会读取您最近的屏幕截图，从中识别棋盘。分析在您的设备上进行。如果您通过 Apple Watch 发起请求，系统会将裁剪后的分析结果发送至已配对的 Apple Watch。"
           }
         }
       }

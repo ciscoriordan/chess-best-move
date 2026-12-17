@@ -1,0 +1,4304 @@
+{
+  "007974afac170444eacf": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "No Board Found",
+    "translation": "未找到棋盘"
+  },
+  "007c61ca2efa377fe6e1": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Stalemate.",
+    "translation": "逼和。"
+  },
+  "00986616ee2a1e0d5e55": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Match Screenshot",
+    "translation": "匹配截图"
+  },
+  "009c6524a33736da0fda": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Opens purchase options.",
+    "translation": "打开购买选项。"
+  },
+  "00e6391d64001dfe0cd5": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Off",
+    "translation": "关闭"
+  },
+  "0187a339e5ca6ddd774c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Tap Use latest screenshot.",
+    "translation": "点击“使用最新截图”。"
+  },
+  "027181fddd448e651a00": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T14:12:59.569757+00:00",
+    "source": "1 analysis left",
+    "translation": "剩余1次分析"
+  },
+  "02ae84b85ede5fa01a13": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Stockfish is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.",
+    "translation": "Stockfish 的发布旨在提供帮助，但不作任何保证；甚至不包含对“适销性”或“特定用途适用性”的默示保证。更多详情请参阅 GNU 通用公共许可证。"
+  },
+  "02eb0cb6873c203b8652": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "No analyses left.",
+    "translation": "没有分析内容了。"
+  },
+  "032e5a15d90e7646611b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Keep Editing",
+    "translation": "继续编辑"
+  },
+  "03b0f6bbda9b26e2d5ee": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Tap squares to clear them",
+    "translation": "点击格子将其清除"
+  },
+  "03ecf4f51a7ef23b8090": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Couldn't read that image",
+    "translation": "无法读取该图片"
+  },
+  "0403b09f47d667370194": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Leela Chess Zero Training Data",
+    "translation": "Leela Chess Zero 训练数据"
+  },
+  "0424f00c92c6850d0074": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "on %@",
+    "translation": "在 %1$@ 上"
+  },
+  "054616e04fd8e84ede0c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Add %lld analyses?",
+    "translation": "添加%1$lld分析？"
+  },
+  "0549a3a0adf16be325b6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "This app contains a modified version of Stockfish 19 (release tag sf_19). On September 13, 2026, src/shm.h was changed so that an app embedding Stockfish can turn off its cross-process shared-memory store for the neural network. That store creates files in /tmp, a socket server thread and an exit handler, which do not belong in an app. With the store turned off, the network is kept in ordinary app memory, which is Stockfish's existing fallback. Without the switch, the source behaves exactly like the release.",
+    "translation": "本应用包含 Stockfish 19 的修改版（发布标签 sf_19）。2026 年 9 月 13 日，src/shm.h 文件进行了修改，使得嵌入 Stockfish 的应用可以关闭其用于神经网络的跨进程共享内存存储。 该存储会在 /tmp 目录下创建文件、一个套接字服务器线程以及一个退出处理程序，这些内容不应出现在应用程序中。关闭该存储后，神经网络将保存在普通应用程序内存中，这正是 Stockfish 现有的备用方案。若未启用此开关，源代码的行为将与正式版完全一致。"
+  },
+  "058ef25c75bc92d1e49c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Take a screenshot of the position.",
+    "translation": "对当前棋局状态进行截图。"
+  },
+  "0677621edf693ea299fb": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "How it works",
+    "translation": "工作原理"
+  },
+  "06a44a7a62b13832a255": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Start position",
+    "translation": "起始局面"
+  },
+  "06ece4c42faf8985aa64": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Keep the chess position you want to analyze on screen. Say “Siri, analyze my chess screenshot”, using the exact name of the shortcut you created.",
+    "translation": "将您想要分析的棋局状态保留在屏幕上。说“Siri，分析我的国际象棋截图”，并使用您创建的快捷方式的准确名称。"
+  },
+  "074b3292bd81b2cefcbd": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Take a screenshot of the position: press the top button and the Home button together.",
+    "translation": "截取当前棋局截图：同时按下顶部按钮和“主页”按钮。"
+  },
+  "07cd9a7dacd8e221c7c0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "no pieces",
+    "translation": "无棋子"
+  },
+  "07f6b2aedf3ea8ea1626": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "rook",
+    "translation": "车"
+  },
+  "08228bed0e2d0e56cb83": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "No legal moves",
+    "translation": "无合法走法"
+  },
+  "0892b10b8d3de4c7cd39": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Switch to a Better Move Automatically",
+    "translation": "自动切换至更佳走法"
+  },
+  "09779c722155ed14295b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "the app transaction named an environment this build does not know",
+    "translation": "名为“an environment”的应用事务，此构建版本不认识"
+  },
+  "0a04aae9ba0156694e01": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "More",
+    "translation": "更多"
+  },
+  "0a92bbd282da82546251": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Save a screenshot first. Touch and hold the Home Screen, then choose Edit > Add Widget > Chess Best Next Move. On the Lock Screen, touch and hold, choose Customize, then Add Widgets. Tap the widget to open the app and analyze your latest saved screenshot. With limited Photos access, choose the screenshot when prompted.",
+    "translation": "请先保存屏幕截图。长按主屏幕，然后选择“编辑” > “添加小部件” > “Chess Best Next Move”。在锁屏界面，长按屏幕，选择“自定义”，然后选择“添加小部件”。轻点该小部件以打开应用并分析您最新保存的屏幕截图。若“照片”访问权限受限，请在系统提示时选择该屏幕截图。"
+  },
+  "0acc1ec9328d9d08b986": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "knight",
+    "translation": "马"
+  },
+  "0ad4ed023ca426403778": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "For the best result",
+    "translation": "为获得最佳效果"
+  },
+  "0b6254ff69bc66a58cb3": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Stopped before the think time was up. Run it again for the full think time.",
+    "translation": "在思考时间结束前停止了。请重新运行以获得完整的思考时间。"
+  },
+  "0b8016d4fa1ef6bb760b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Check the pieces, then tap Analyze when you’re ready.",
+    "translation": "检查棋子后，准备就绪时点击“分析”。"
+  },
+  "0bae0bf9808958bcded1": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Support",
+    "translation": "支持"
+  },
+  "0bfe023410db144139fc": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Castling",
+    "translation": "王车易位"
+  },
+  "0c53f61082949683b25e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Stockfish is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.",
+    "translation": "Stockfish 是自由软件：您可以根据自由软件基金会发布的 GNU 通用公共许可证（无论是第 3 版，还是（由您选择）任何后续版本）的条款，对其进行再分发和/或修改。"
+  },
+  "0cdb35f6b90c84ee81ba": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "the player at the top",
+    "translation": "位于顶部的玩家"
+  },
+  "0dac740991ff133beb2b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Cancel",
+    "translation": "取消"
+  },
+  "0dd968779af61a2e559a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Taken 59 min ago",
+    "translation": "59分钟前生成"
+  },
+  "0eb2df13db53236ced00": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Apple doesn't cancel it for you. Cancel it in your subscriptions to stop the renewals.",
+    "translation": "Apple 不会为您取消订阅。请在您的订阅设置中取消订阅以停止自动续订。"
+  },
+  "0ef34df19fe1d577969b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Your current plan.",
+    "translation": "您的当前计划。"
+  },
+  "0f01a1a8cc6f6a349c54": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Black O-O-O",
+    "translation": "黑方 O-O-O"
+  },
+  "0f12bc70d61b3ec39146": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Nxf7+",
+    "translation": "Nxf7+"
+  },
+  "0f504c4081aa0f2e6344": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Their likely move: %1$@. Best reply: %2$@.",
+    "translation": "对方可能的走法：%1$@。最佳应对：%2$@。"
+  },
+  "0fe851a09430612d485d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Analyze New Screenshot",
+    "translation": "分析新截图"
+  },
+  "0ffbb7b15649bbf3aa9a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Thinking.",
+    "translation": "思考中。"
+  },
+  "100c2557c667df48e598": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "1 day ago",
+    "translation": "1天前"
+  },
+  "10d1b6824baebe2ff02e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "1 board",
+    "translation": "1 个棋盘"
+  },
+  "10deaa84b331ee980dd9": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Analyze screenshot",
+    "translation": "分析截图"
+  },
+  "11947776992fd53831f3": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "2 minutes",
+    "translation": "2 分钟"
+  },
+  "12677ab516e8275a1897": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "the player at the bottom",
+    "translation": "底部的玩家"
+  },
+  "129d5b8591cda5a1d3fd": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Apple Watch uses up to 3 seconds of think time.",
+    "translation": "Apple Watch 的思考时间最长为 3 秒。"
+  },
+  "129e71a42eae5c12fb18": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "bishop",
+    "translation": "象"
+  },
+  "12b23b0ffc1ba0ad7662": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "You've used your free analyses. Open Chess Best Next Move to continue.",
+    "translation": "您已用完免费分析次数。请打开 Chess Best Next Move 继续。"
+  },
+  "12d45490d397e45d5332": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The camera is unavailable on this device.",
+    "translation": "此设备不支持摄像头功能。"
+  },
+  "13645bf6138ae0040355": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "GNU General Public License v3 (Full Text)",
+    "translation": "GNU 通用公共许可证 v3（全文）"
+  },
+  "13f64ede233d78bcaf52": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Expanded chessboard",
+    "translation": "扩展棋盘"
+  },
+  "14639c911d27a09a6459": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Reconnect",
+    "translation": "重新连接"
+  },
+  "146661ba8a518347b3df": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Couldn't open that image.",
+    "translation": "无法打开该图片。"
+  },
+  "1468beeaf6d0def04c93": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "the app transaction could not be read",
+    "translation": "无法读取应用事务"
+  },
+  "14b55054c36bcc34a181": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "queen",
+    "translation": "后"
+  },
+  "1580aaef1ca173a0b74b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Clear History",
+    "translation": "清除历史记录"
+  },
+  "15b1e164872f801468d5": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Swaps the side to move and analyzes again.",
+    "translation": "交换行棋方并重新分析。"
+  },
+  "15f2b82c40088322ef56": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$lld of %2$lld analyses left.",
+    "translation": "剩余 %1$lld 次分析，总计 %2$lld 次。"
+  },
+  "1601660955debed8f960": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Move the board cursor down",
+    "translation": "将棋盘光标向下移动"
+  },
+  "16fadb9bb33ccc894531": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The engine keeps searching the same board after the first move appears, and stops at this time at the latest. It stops earlier once the move has held for several depths, and right away when the device is saving power or has warmed up.",
+    "translation": "引擎在出现第一步棋后会继续搜索同一棋盘，并最迟在此时停止。一旦该步棋在多个深度内成立，引擎便会提前停止；当设备进入省电模式或已预热完成时，引擎会立即停止。"
+  },
+  "1773a59b5cb9ef4ddfb2": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$@ promotes to %2$@",
+    "translation": "%1$@升变为%2$@"
+  },
+  "17781e0a5e7c8cdc64ef": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Think longer: 10 s",
+    "translation": "思考时间更长：10 秒"
+  },
+  "17dab9c4590cedb406e0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Check the pieces and whose turn it is, then tap Analyze.",
+    "translation": "检查棋子及当前轮次，然后点击“分析”。"
+  },
+  "18546381211cd8783844": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "depth 24    3.0 s    2.3 M n/s",
+    "translation": "深度 24    3.0 秒    2.3 M n/s"
+  },
+  "19e6c99d9f8b6cdf12f6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$lld%2$@s ago",
+    "translation": "%1$lld %2$@ 秒前"
+  },
+  "1a422bcdad2d0aaf7a6e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Take a new iPhone screenshot, then tap Analyze within 30 seconds.",
+    "translation": "拍摄一张新的 iPhone 屏幕截图，然后在 30 秒内点击“分析”。"
+  },
+  "1abdcf413b6aa956817b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "1. Nxf7+ Kxf7 2. Qh5+ g6 3. Qxe5",
+    "translation": "1. Nxf7+ Kxf7 2. Qh5+ g6 3. Qxe5"
+  },
+  "1b3dd144a38b1fe23be5": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Best value",
+    "translation": "最佳价值"
+  },
+  "1b96ad3e5c5f393a8572": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "More thinking found a better move: ",
+    "translation": "经过进一步思考，找到了更好的走法： "
+  },
+  "1be398e115ff7bfb69a2": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "bishop",
+    "translation": "象"
+  },
+  "1c97a7a5bb4d26281b12": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The chess engine can't analyze this position. Use Edit to check the pieces.",
+    "translation": "该国际象棋引擎无法分析此局面。请使用“编辑”功能检查棋子。"
+  },
+  "1cab76b1d361166d2bd4": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "History could not be saved. Your current results are still available while the app is open.",
+    "translation": "历史记录无法保存。只要应用保持打开状态，您当前的结果仍可查看。"
+  },
+  "1d9c01efb003924f425a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Connecting to iPhone…",
+    "translation": "正在连接 iPhone……"
+  },
+  "1dcb2a12854f0e750611": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "${applicationName} find best move",
+    "translation": "${applicationName}查找最佳走法"
+  },
+  "1dfb3aeac731011a1347": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Show the Recognized Board",
+    "translation": "显示已识别的棋盘"
+  },
+  "1e457ffc8d678b8b888f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Your screenshot shows %lld boards. If this is not the one you want, crop the screenshot to that board and import it again.",
+    "translation": "您的截图显示了 %1$lld 个棋盘。如果这不是您想要的，请裁剪截图以仅保留该棋盘，然后重新导入。"
+  },
+  "1e5eec716b6e4aee5049": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$@ takes %2$@",
+    "translation": "%1$@在%2$@吃子"
+  },
+  "1ee52f5482efacf123d6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Limited access can't see new screenshots. Pick it yourself, or use Photos or Paste.",
+    "translation": "受限访问用户无法查看新截图。请自行选择，或使用“照片”或“粘贴”功能。"
+  },
+  "1f14d2fa33e4ebd48483": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@ you bought",
+    "translation": "%1$@您购买了"
+  },
+  "1f3283b3953812c24142": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Black O-O",
+    "translation": "黑方 O-O"
+  },
+  "1f982027eb8954fce4a0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "No clear chessboard found. Take a screenshot showing the whole board.",
+    "translation": "未找到清晰的棋盘。请截取显示整个棋盘的屏幕截图。"
+  },
+  "1f99c6c4d889c2f64017": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Taken %@",
+    "translation": "已捕获 %1$@"
+  },
+  "1fa77558440a6f2b2f6e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "A Pro subscription, which renews until you cancel it.",
+    "translation": "Pro 订阅将自动续订，直至您取消订阅。"
+  },
+  "1fc6cc648dcac64cdd3f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Edit",
+    "translation": "编辑"
+  },
+  "2077cf00f9bc50a43c74": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Open Control Center, tap +, and choose Add a Control > Shortcut. Tap Choose and select the version of your shortcut with the wait. With a chess position on screen, open Control Center and tap your shortcut control. Immediately dismiss Control Center so the board is visible before the wait ends. Take Screenshot captures whatever is visible, including Control Center if it is still open. Increase the wait if you need more time.",
+    "translation": "打开控制中心，轻点“+”，然后选择“添加控制”>“快捷指令”。轻点“选择”，并选定包含等待时间的快捷指令版本。当屏幕上显示国际象棋棋局时，打开控制中心并轻点您的快捷指令控件。立即关闭控制中心，以便在等待时间结束前显示棋盘。 “截屏”功能会捕获屏幕上所有可见内容，包括仍处于打开状态的“控制中心”。如需更多时间，请延长等待时间。"
+  },
+  "209729a584d8ed19c09e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Just Need a Few?",
+    "translation": "只需要几个吗？"
+  },
+  "20e87725ecd425978477": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "empty",
+    "translation": "空"
+  },
+  "211995faf032a8d34134": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T14:12:59.569757+00:00",
+    "source": "Checkmate. There are no legal moves.",
+    "translation": "将死。没有合法走法。"
+  },
+  "212a2552ea7bcab0a375": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Reset Free Analyses",
+    "translation": "重置免费分析"
+  },
+  "2159efbd15d68244e187": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Best move",
+    "translation": "最佳走法"
+  },
+  "22aa50cb345272a4ec12": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Full Text",
+    "translation": "全文"
+  },
+  "22cb803d6d8ef79c4aa6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Board, %@ at bottom",
+    "translation": "棋盘，底部显示%1$@"
+  },
+  "233b0a28a2eaaf6096fd": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Widget layouts",
+    "translation": "小部件布局"
+  },
+  "233f8f0c4becc60ba5fe": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Source Code of This Version",
+    "translation": "本版本的源代码"
+  },
+  "241c4f144e363a91eaee": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "knight",
+    "translation": "马"
+  },
+  "2482418fee77ecbc2dcf": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Source code",
+    "translation": "源代码"
+  },
+  "24992166253cec8f9001": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "ODbL Data",
+    "translation": "ODbL 数据"
+  },
+  "24b02dbe58fef218ce5c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Take a screenshot of the position: press the side button and volume up together.",
+    "translation": "截取当前棋局截图：同时按下侧边按钮和音量加键。"
+  },
+  "25352df419001705be32": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Think time",
+    "translation": "思考时间"
+  },
+  "256c8d374fc4c10397a6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Loading purchase options",
+    "translation": "正在加载购买选项"
+  },
+  "25864b10dfa3882bef09": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Queen",
+    "translation": "后"
+  },
+  "25acdbba03e74422a3c3": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Chess Best Next Move reads your most recent screenshot to find the chessboard in it. Analysis runs on your device. If you request it from your Apple Watch, a cropped result is sent to your paired Watch.",
+    "translation": "“Chess Best Next Move”会读取您最近的屏幕截图，从中识别棋盘。分析在您的设备上进行。如果您通过 Apple Watch 发起请求，系统会将裁剪后的分析结果发送至已配对的 Apple Watch。"
+  },
+  "261a382bd2ca0ea10bfb": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Previous result",
+    "translation": "上一条结果"
+  },
+  "26336eb38bf024047a48": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Couldn't restore purchases. Please try again.",
+    "translation": "无法恢复购买记录。请重试。"
+  },
+  "2678f09a1d196035c32a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Testing",
+    "translation": "测试"
+  },
+  "27341b226accc0e0e4bf": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Start Position",
+    "translation": "起始局面"
+  },
+  "273a5d99c600ab4c0fa6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "depth %lld",
+    "translation": "深度 %1$lld"
+  },
+  "27a630cfeab731824158": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Chess Best Next Move analyzes positions with Stockfish, a free and open-source chess engine by the Stockfish developers. It runs on your %@; screenshots and positions are never uploaded.",
+    "translation": "“Chess Best Next Move”使用 Stockfish 分析棋局，该引擎由 Stockfish 开发团队提供，是一款免费的开源国际象棋引擎。它运行在您的 %1$@ 上；截图和棋局位置绝不会被上传。"
+  },
+  "27da7b0048ff3dc508e3": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Chess Best Next Move is free software: you can use it, study how it works, change it and share it, changed or unchanged, under the terms of version 3 of the GNU General Public License as published by the Free Software Foundation. The app includes Stockfish, which is under the same license, so the app as a whole is distributed under it.",
+    "translation": "“Chess Best Next Move”是一款自由软件：您可以根据自由软件基金会发布的 GNU 通用公共许可证第 3 版条款，使用、研究其工作原理、修改并分享该软件（无论是否经过修改）。该应用包含 Stockfish，后者采用相同的许可证，因此整个应用均在此许可证下分发。"
+  },
+  "27fb6bdff5c34fc4de32": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%lld free remaining",
+    "translation": "剩余%1$lld次免费分析"
+  },
+  "28710ad8ab38f2e871ba": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Adds the same %1$lld analyses the pack grants, without a purchase. \"%2$@\" takes them back.",
+    "translation": "无需购买即可添加该套装提供的相同 %1$lld 分析。“%2$@” 可将其撤回。"
+  },
+  "28d5401157ece996fff2": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Analysis failed.",
+    "translation": "分析失败。"
+  },
+  "28f856758613e727b1d0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Pro Lifetime",
+    "translation": "Pro 终身版"
+  },
+  "2910133281bab79b32de": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Analysis Timed Out",
+    "translation": "分析超时"
+  },
+  "291cfbdc85c10d3c9545": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Clears %@",
+    "translation": "清除%1$@"
+  },
+  "29efc36d1d312129bec1": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "30 seconds",
+    "translation": "30 秒"
+  },
+  "2a15c3f80976cb703227": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Keeps %@ as recognized",
+    "translation": "保留被识别的%1$@"
+  },
+  "2a4ec2b732f672fa9a87": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "That isn't an image",
+    "translation": "那不是一张图片"
+  },
+  "2a82d963622cbe51143d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Free analyses go back to 3, the boards already paid for are forgotten, and analyses added here are taken back. Bought analyses and Pro are not touched.",
+    "translation": "免费分析回溯至第3步，已付费的棋盘将被忽略，此处添加的分析将被撤回。已购买的分析和Pro版本不受影响。"
+  },
+  "2b2055913ff4f2294155": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Only used to find your newest screenshot.",
+    "translation": "仅用于查找您的最新截图。"
+  },
+  "2b99aabc04b50c7d5355": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Suggested move: ",
+    "translation": "建议走法： "
+  },
+  "2c078b492eb43806e746": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%lld hours ago",
+    "translation": "%1$lld小时前"
+  },
+  "2c376f854a6c83925135": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Add",
+    "translation": "添加"
+  },
+  "2c4071921346a6476f99": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Edit Position",
+    "translation": "编辑棋局"
+  },
+  "2c44292c1b932a8f01e0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "1 second",
+    "translation": "1 秒"
+  },
+  "2c62caca8fddb27bab57": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Preview",
+    "translation": "预览"
+  },
+  "2ca92ea6fc826b79bd73": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Knight",
+    "translation": "马"
+  },
+  "2cc4c08985ce6edd7438": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Screenshots saved in Photos work best.",
+    "translation": "保存在“照片”应用中的截图效果最佳。"
+  },
+  "2cd5885585eede5e7b87": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Allow access to your screenshots",
+    "translation": "允许访问您的屏幕截图"
+  },
+  "2d1300cd8d36a3daf3f9": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$lld%2$@h ago",
+    "translation": "%1$lld %2$@ 小时前"
+  },
+  "2dcfdb8c6e9baa6ac6c0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Find the best move in ${screenshot}",
+    "translation": "在 ${screenshot} 中找出最佳走法"
+  },
+  "2e30b66c15a10b7113cb": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Share a screenshot that shows a chessboard.",
+    "translation": "分享一张显示棋盘的屏幕截图。"
+  },
+  "2e39af28e8c942e9815f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "No screenshots yet",
+    "translation": "暂无截图"
+  },
+  "2e3f4c9b95150ceff0f8": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "pawn",
+    "translation": "兵"
+  },
+  "2e9c90b8cc8b518ba0de": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "White O-O-O",
+    "translation": "白方 O-O-O"
+  },
+  "2ed7924c9766abc3d727": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Plain English",
+    "translation": "文字说明"
+  },
+  "2f1ba14a0b52a16ce1a4": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Pro Yearly",
+    "translation": "Pro 年订阅"
+  },
+  "2f369c1b8ae0c0d289be": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Pro Yearly, which renews every year until you cancel it.",
+    "translation": "Pro Yearly 套餐，该套餐将每年自动续订，直至您取消订阅。"
+  },
+  "2f4ce54c19a6034b7297": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Empty",
+    "translation": "空"
+  },
+  "2f616b622eaaef1e545b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Every analysis is unlimited, at no cost. Restore purchases is here for anything you bought on another device.",
+    "translation": "所有分析均无限制且完全免费。“恢复购买”功能可恢复您在其他设备上购买的任何内容。"
+  },
+  "2fdba261a29a0419c058": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@ has more than one king.",
+    "translation": "%1$@中有多个国王。"
+  },
+  "2ffc8adfbeb26dc9ef3d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%lld months",
+    "translation": "%1$lld个月"
+  },
+  "3049b08e5c73229eb355": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Pro Lifetime, bought once. It does not renew and it does not expire.",
+    "translation": "Pro 终身版，只需购买一次。该版本不会自动续订，且无过期期限。"
+  },
+  "3091e21e96a9aa07dd8a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Places it on %@",
+    "translation": "将其放置在 %1$@"
+  },
+  "30d6c00b714cdc4e5bb9": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Bishop",
+    "translation": "象"
+  },
+  "315a5e30427b741ec2f2": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Apple Watch",
+    "translation": "Apple Watch"
+  },
+  "316ba0c132f86044c59a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Use the square the board cursor is on",
+    "translation": "使用棋盘光标所在的格子"
+  },
+  "31e13ba25287077eeea1": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Could Not Analyze",
+    "translation": "无法分析"
+  },
+  "31fa484caf119329073e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "White knight",
+    "translation": "白马"
+  },
+  "32e8183686cc90e55b3a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The iPhone did not finish in time. Open it once, then try again with a new screenshot.",
+    "translation": "iPhone 未能及时完成操作。请先打开一次，然后使用新的屏幕截图重试。"
+  },
+  "33698b9ed1e411a48093": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Find Best Move",
+    "translation": "查找最佳走法"
+  },
+  "339039870fce22c89b05": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "For puzzles, study, and reviewing games.",
+    "translation": "适用于解题、研究和复盘棋局。"
+  },
+  "3428bcc46141d84ee515": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "White bishop",
+    "translation": "白象"
+  },
+  "346b741e88e3f4d397a0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@ is checkmated",
+    "translation": "%1$@被将死"
+  },
+  "34a6dd2a4b64246452c4": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Restoring…",
+    "translation": "正在恢复……"
+  },
+  "34e6bece1a4cda8858e4": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Recognition wasn't sure it read the right board. Press and hold the board to compare it with your screenshot, then analyze.",
+    "translation": "识别系统无法确定是否读取了正确的棋盘。请长按棋盘将其与您的截图进行对比，然后进行分析。"
+  },
+  "3506dfd2c29dbb66a96d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Both",
+    "translation": "两者"
+  },
+  "354a9df0257659c20a7e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The move on screen switches to a better one by itself, if you ask it to.",
+    "translation": "若您要求，屏幕上的走法会自动切换为更优的走法。"
+  },
+  "372edd9bb965f3f5f81b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Open Chess Best Next Move. With automatic analysis and Full Access to Photos enabled, the app recognizes your new chess screenshot. Tap Analyze if asked. Otherwise, tap Use latest screenshot.",
+    "translation": "打开 Open Chess Best Next Move 应用。在启用自动分析和“完全访问照片”功能后，应用会识别您的新国际象棋截图。若系统提示，请点击“分析”；否则，请点击“使用最新截图”。"
+  },
+  "3743137866cea1acab93": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "15 seconds",
+    "translation": "15 秒"
+  },
+  "379903159723d70e240b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "With the position on screen, press the top button and either volume button at the same time.",
+    "translation": "在屏幕显示棋局局面时，同时按下顶部按钮和任意一个音量按钮。"
+  },
+  "384eb19d6aaf9b0e9633": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Board themes with textures may not be recognized yet.",
+    "translation": "带有纹理的棋盘主题可能尚未被识别。"
+  },
+  "38b52056774d59d7a63f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Allow access in Settings",
+    "translation": "允许在“设置”中访问"
+  },
+  "38f3a0fe4819d9ddedab": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Optional: create a separate shortcut named Chess Action Button. Add Get Current App, then an If action that compares the current app’s Name with the name of your board app. Inside If, add Run Shortcut and choose Analyze my chess screenshot without the Wait action. Leave Otherwise empty. Assign Chess Action Button to the Action button. It will do nothing in other apps, rather than return to the button’s previous function.",
+    "translation": "可选：创建一个名为“国际象棋操作按钮”的独立快捷方式。添加“获取当前应用”，然后添加一个“如果”操作，将当前应用的名称与您的棋盘应用名称进行比较。在“如果”操作块内，添加“运行快捷方式”，并选择“分析我的国际象棋截图”，且不添加“等待”操作。 将“否则”部分留空。将“Chess Action Button”分配给“操作”按钮。在其他应用中，该按钮不会执行任何操作，而是保持其原有功能。"
+  },
+  "3ab788dc9efe79eaa771": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Analyze Sample Screenshot",
+    "translation": "分析示例截图"
+  },
+  "3b74d45b4ec6d3cea58e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Source Code of Stockfish",
+    "translation": "Stockfish 的源代码"
+  },
+  "3b92b4d34b06f5de8bad": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "White castling queenside",
+    "translation": "白方 长易位"
+  },
+  "3bb2f08055958d6f4312": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "You're offline. Connect to the internet and try again.",
+    "translation": "您当前处于离线状态。请连接互联网后重试。"
+  },
+  "3c0ce43317d218badeb0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The side to move has no legal moves.",
+    "translation": "该方无合法走法。"
+  },
+  "3c8fc96bf1a29921c609": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Add %lld Analyses",
+    "translation": "添加%1$lld分析"
+  },
+  "3c95790657e7889c3dd3": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$@ to %2$@",
+    "translation": "%1$@走到%2$@"
+  },
+  "3cb7995d982cddcd11f5": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "White to move",
+    "translation": "白方走棋"
+  },
+  "3d1d4bc28319adea88c9": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Check the Position",
+    "translation": "检查局面"
+  },
+  "3d2416eec10357fca8e4": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "With the position on screen, press the side button and the volume up button at the same time.",
+    "translation": "在屏幕显示棋局局面时，同时按下侧边按钮和音量增大按钮。"
+  },
+  "3d3dabafab4bba34d619": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Analyze latest screenshot",
+    "translation": "分析最新截图"
+  },
+  "3d9b2632efac1ceb17cc": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Photo access is off. Use Photos or Paste instead.",
+    "translation": "已禁用“照片”访问权限。请改用“照片”应用或“粘贴”功能。"
+  },
+  "3df8ab587ee1c1996b05": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "rook",
+    "translation": "车"
+  },
+  "3e17aeb07eccf536b940": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Couldn't Read This Image",
+    "translation": "无法读取此图片"
+  },
+  "3e8dcd1ff986437b7336": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The purchase didn't go through. Please try again.",
+    "translation": "购买未成功。请重试。"
+  },
+  "3ec6e7763f9b75742706": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Best move: %@.",
+    "translation": "最佳走法：%1$@。"
+  },
+  "3ec8c7f6d164efab7e97": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Settings",
+    "translation": "设置"
+  },
+  "3f38eeffa9f8c5978844": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "month",
+    "translation": "month"
+  },
+  "3f4570ba899e77893c59": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Finding the board...",
+    "translation": "正在查找棋盘……"
+  },
+  "3f5bd7395e779be85720": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Analyzes %@ to move instead. Re-running is free.",
+    "translation": "分析%1$@以执行走法。重新运行是免费的。"
+  },
+  "3fa20c3bb030ed094bad": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Keep Searching After the Answer",
+    "translation": "在答案之后继续搜索"
+  },
+  "3ff6f7858a0bb538090e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$@ mates in %2$lld",
+    "translation": "%1$@可在%2$lld步内将死对手"
+  },
+  "400b9cc6fbc041c9f3f5": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Copyright (C) 2004-2026 The Stockfish developers (see the list of authors).",
+    "translation": "版权所有 (C) 2004-2026 Stockfish 开发者（参见作者列表）。"
+  },
+  "404e8804634f813b2079": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Buy %1$lld analyses: %2$@",
+    "translation": "购买%1$lld分析：%2$@"
+  },
+  "4057ebf26e77bd54e825": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Saved analysis",
+    "translation": "已保存的分析"
+  },
+  "40c1ba017a653b81f275": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@ has no king.",
+    "translation": "%1$@方已无国王。"
+  },
+  "41ceac55b63ca4436488": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": ", now shown.",
+    "translation": "，现已显示。"
+  },
+  "41dff48ce8c94d9b3fb4": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Half a second",
+    "translation": "半秒"
+  },
+  "41ffb8c66795d8e3abc0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%lld days",
+    "translation": "%1$lld天"
+  },
+  "420561b9014f1a323b88": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "White castles kingside",
+    "translation": "白方 短易位"
+  },
+  "4225e39d48c0f9555aed": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Screenshot",
+    "translation": "屏幕截图"
+  },
+  "423b8ea192c86cc81134": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Terms of Use",
+    "translation": "使用条款"
+  },
+  "428d3af832ea3e7cdb6a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Comes with Pro",
+    "translation": "随 Pro 版本提供"
+  },
+  "4293f639c8634ec0be30": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T14:12:59.569757+00:00",
+    "source": "No legal moves: checkmate or stalemate.",
+    "translation": "没有合法走法。将死或逼和。"
+  },
+  "42d647f647364baa0089": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Find the best move in your latest saved screenshot",
+    "translation": "在您最近保存的截图中查找最佳走法"
+  },
+  "4445be496451ba32af00": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Run from Control Center",
+    "translation": "从控制中心运行"
+  },
+  "45926917dce5c1a0638c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Recognition is not sure which way the board faces. Check that the right color is at the bottom, and flip it if it is not.",
+    "translation": "识别系统无法确定棋盘的朝向。请检查底部是否为正确颜色，若非如此，请将其翻转。"
+  },
+  "460ea97ea8d1083e044a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Pay as You Go",
+    "translation": "按需付费"
+  },
+  "463819cac0fd4e019ef6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%lld analyses left",
+    "translation": "剩余%1$lld次分析"
+  },
+  "46b806594b00fdf970d1": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$lld analyses for %2$@. One-time purchase, not a subscription. They never expire.",
+    "translation": "%1$lld 针对 %2$@ 进行分析。一次性购买，非订阅制。永久有效。"
+  },
+  "46d04966f6850a78668b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Choose Another Image",
+    "translation": "选择另一张图片"
+  },
+  "46ea13be918e93565ceb": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "No Analyses Remaining",
+    "translation": "无剩余分析"
+  },
+  "470e089415ad7667c4b0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Moving…",
+    "translation": "正在移动……"
+  },
+  "4751a140c214370167ed": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Remove Piece",
+    "translation": "移除棋子"
+  },
+  "48162f937f1117d89bdc": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "7 days free, then %@/year",
+    "translation": "7天免费，之后%1$@/年"
+  },
+  "48472222ea39617f8bb3": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Use Latest Screenshot",
+    "translation": "使用最新截图"
+  },
+  "4865cf2cfedfe285c1bd": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Analyze any position from a screenshot: a game you are reviewing, a puzzle or a study.",
+    "translation": "可分析截图中的任何局面：无论是您正在复盘的对局、棋谜还是研究题。"
+  },
+  "49c1fc898a3e0c6e6dcf": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "rook",
+    "translation": "车"
+  },
+  "4a010dbebf56e69553ad": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Needs a look: ",
+    "translation": "需要检查： "
+  },
+  "4aba6710fac685f9b5ad": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Photo access is restricted on this %@. Use Photos or Paste instead.",
+    "translation": "此 %1$@ 设备限制访问“照片”功能。请改用“照片”或“粘贴”功能。"
+  },
+  "4b114f98a06dcfff6ed6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Black castling kingside",
+    "translation": "黑方 短易位"
+  },
+  "4b19fe9ee7488f769f31": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Unlimited analyses, one payment",
+    "translation": "无限次分析，一次付费"
+  },
+  "4b237c36a369bb8fa1c7": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Engine error",
+    "translation": "引擎错误"
+  },
+  "4c395ddb1182a0fdf9e0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Unlimited",
+    "translation": "无限制"
+  },
+  "4c81f1da0d4cc238c00c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Importing",
+    "translation": "导入"
+  },
+  "4c8f627469be3980db94": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Camera access is restricted on this device.",
+    "translation": "此设备限制了相机访问权限。"
+  },
+  "4c9336b5f557f3856642": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Finding the board",
+    "translation": "查找棋盘"
+  },
+  "4d78df0bd643416845a7": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "queen",
+    "translation": "后"
+  },
+  "4dda5e24d3764d8baec6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Opens the position editor",
+    "translation": "打开棋局编辑器"
+  },
+  "4e1660e8c6f5ede2fcf3": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "For a photo, face the screen straight on and avoid glare. A screenshot also works.",
+    "translation": "拍摄照片时，请正对屏幕，避免反光。截图同样有效。"
+  },
+  "4e172ca1303d88490e5b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@ positions a second",
+    "translation": "%1$@ 每秒定位一次"
+  },
+  "4ecb6995c000437cba1a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Renews every %@. Cancel anytime.",
+    "translation": "每%1$@自动续订。可随时取消。"
+  },
+  "4ee240c5831f2084d505": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Pro Weekly, which renews every week until you cancel it.",
+    "translation": "《Pro Weekly》订阅服务每周自动续订，直至您取消订阅。"
+  },
+  "4f2bad8512fe942d4add": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "With Pro",
+    "translation": "使用 Pro 版"
+  },
+  "4f56f1ce8bd4efe2ef5a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Chess Notation",
+    "translation": "国际象棋记谱法"
+  },
+  "4f6f8d95ddfee8b27edd": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%lld seconds",
+    "translation": "%1$lld秒"
+  },
+  "4f80b4c12caef78cd90c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@ pieces",
+    "translation": "%1$@个棋子"
+  },
+  "4fce6c3916cd644d1250": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Can’t Castle That Way",
+    "translation": "无法向该侧易位"
+  },
+  "4feb854ed01ae2bb98ca": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@ added here taken back.",
+    "translation": "此处添加的 %1$@ 已被撤回。"
+  },
+  "502b7eca89962c0207bb": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Play Move Animation",
+    "translation": "播放走棋动画"
+  },
+  "5047829ca0c669a496fa": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": ", edited",
+    "translation": "，已编辑"
+  },
+  "505d97e045fce6daef1c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Purchased Analyses",
+    "translation": "已购买的分析"
+  },
+  "505fef72a1d85e5da5ae": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "No free analyses left",
+    "translation": "已无免费分析可用"
+  },
+  "50b88b7d24cd26ff36b2": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T14:12:59.569757+00:00",
+    "source": "Could Not Reach iPhone",
+    "translation": "无法连接 iPhone"
+  },
+  "50cb2104f5e6ab9a119b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Stopped",
+    "translation": "已停止"
+  },
+  "510a9b8e04417f86183d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Updated after more thinking: ",
+    "translation": "经过进一步思考后更新： "
+  },
+  "52a8cad2e968eab8877f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Side to move",
+    "translation": "行棋方"
+  },
+  "52ab2dd9749c1a504fde": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Runs on your %@: works offline, screenshots are never uploaded",
+    "translation": "可在您的 %1$@ 上运行：支持离线使用，截图绝不会被上传"
+  },
+  "52cf195b4cfbd0ddd891": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Best Move",
+    "translation": "最佳着法"
+  },
+  "534e6486895ac02d1ea8": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Clear History?",
+    "translation": "清除历史记录？"
+  },
+  "549342cc819bac01d613": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Analyze every new screenshot and position, with no limit",
+    "translation": "对每张新截图和棋局位置进行分析，次数不限"
+  },
+  "54d6025515e5c164d8f9": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The king or rook is not on its starting square",
+    "translation": "国王或车不在其起始格上"
+  },
+  "54e3721c08f302df291e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Payment is charged to your Apple Account when you confirm. The subscription renews automatically at the same price %@ unless you cancel at least 24 hours before the current period ends. Manage or cancel in Settings > Apple Account > Subscriptions.",
+    "translation": "确认后，款项将从您的 Apple 账户中扣除。除非您在当前订阅期结束前至少 24 小时取消，否则订阅将以相同价格 %1$@ 自动续订。请在“设置”>“Apple 账户”>“订阅”中进行管理或取消。"
+  },
+  "5500cc5a7d89d26c4065": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "History",
+    "translation": "历史记录"
+  },
+  "554a70b65bb954910299": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "This board style is unfamiliar, so pieces on it are easier to misread. Check the pieces against your screenshot.",
+    "translation": "此棋盘样式较为陌生，因此棋盘上的棋子更容易被误读。请对照您的截图核对棋子。"
+  },
+  "559f04965e6bef90840c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Black bishop",
+    "translation": "黑象"
+  },
+  "55d9ec5fec759f5a9368": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Your weekly subscription is still active",
+    "translation": "您的周订阅仍然有效"
+  },
+  "562b8b71ca2436b81f58": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "White castles queenside",
+    "translation": "白方 长易位"
+  },
+  "565a2f0bd4c04f44d895": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "assumed: you are at the bottom",
+    "translation": "假设：您位于页面底部"
+  },
+  "5682dfc843181d3f26e7": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Originally: %@",
+    "translation": "原文：%1$@"
+  },
+  "56d8a4ea9b81b17b3bac": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Allow camera access in Settings to take a photo of a chessboard.",
+    "translation": "在“设置”中允许访问相机，以便拍摄棋盘照片。"
+  },
+  "57a7324faf715c561929": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Some squares need a look. Check the position in Chess Best Next Move.",
+    "translation": "某些格子需要仔细查看。请在“Chess Best Next Move”中检查该局面。"
+  },
+  "57b1a1b6aad0a13ead0f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Black castling queenside",
+    "translation": "黑方 长易位"
+  },
+  "586abfc611fa3491df9a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "White rook",
+    "translation": "白车"
+  },
+  "58988684c09444e71889": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Find the best move with ${applicationName}",
+    "translation": "使用 ${applicationName} 寻找最佳走法"
+  },
+  "5a0c146da5f59124de16": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Find the best move in ${applicationName}",
+    "translation": "在 ${applicationName} 中寻找最佳走法"
+  },
+  "5a4c52ac958c621c955a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "every %@",
+    "translation": "每个 %1$@"
+  },
+  "5a5d27a76be0e32a14a6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Pro, weekly",
+    "translation": "Pro 周订阅"
+  },
+  "5ad93a37f8f83d6f82b4": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Turns the board around.",
+    "translation": "将棋盘旋转。"
+  },
+  "5ad9754cdbae5479abf0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Fix the Position",
+    "translation": "修正棋局位置"
+  },
+  "5b4d0c120adf8cbd2262": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The Change in the Published Source",
+    "translation": "已发布源代码中的变更"
+  },
+  "5ba4fbbe84be617cc251": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "iPhone Setup Needed",
+    "translation": "需要进行 iPhone 设置"
+  },
+  "5bacd811417f205a5ef3": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Authors",
+    "translation": "作者"
+  },
+  "5c17d3346a2d1b8f6a4f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Black castles kingside",
+    "translation": "黑方 短易位"
+  },
+  "5c22ba1cd41609c671e7": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Recognition is not sure who is to move. Check the side to move.",
+    "translation": "系统无法确定由哪一方走棋。请确认应走棋的一方。"
+  },
+  "5c25a56fd8ec010216eb": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Swaps which side is at the bottom",
+    "translation": "交换底部显示的棋方"
+  },
+  "5c5275547801b67b8388": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Showing the Better Move",
+    "translation": "显示更优走法"
+  },
+  "5c5fc224db6811288bcc": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "week",
+    "translation": "周"
+  },
+  "5d483a2a98693c68626a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "exd8=Q#",
+    "translation": "exd8=Q#"
+  },
+  "5d95c8891f389e1e9b9d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "a b c d e f g h  1.0 (1)",
+    "translation": "a b c d e f g h  1.0 (1)"
+  },
+  "5dac7363d8fb6f3b41c8": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Puts that move in the badge. Nothing is spent.",
+    "translation": "将该走法放入徽章中。不消耗任何资源。"
+  },
+  "5db0039e2699c1162539": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Works on every device signed in to your Apple Account",
+    "translation": "可在登录您 Apple 账户的任何设备上使用"
+  },
+  "5de73f04e367b67a3d2a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Thinking",
+    "translation": "思考中"
+  },
+  "5e07f1f30c77cc99d02d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Move Format",
+    "translation": "着法格式"
+  },
+  "5f61dfeb93aed5c52cdc": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Analyze Latest",
+    "translation": "分析最新截图"
+  },
+  "5fea4386604ca48e0509": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "White",
+    "translation": "白方"
+  },
+  "600a3470ba1043cc7509": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Equal",
+    "translation": "等号"
+  },
+  "603910b7d36bd24f1184": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "1 second ago",
+    "translation": "1 秒前"
+  },
+  "61221d47069dfa1d32d2": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Recognition Isn't Available",
+    "translation": "无法识别"
+  },
+  "614fe6a4430ad2779c22": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "White pawn",
+    "translation": "白兵"
+  },
+  "617e648e76d276ab4ee5": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Move the board cursor up",
+    "translation": "将棋盘光标向上移动"
+  },
+  "619c93441f7bdaa8ffc1": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The iPhone did not finish in time. Open Chess Best Next Move on iPhone once, then try again.",
+    "translation": "iPhone 未能及时完成操作。请在 iPhone 上先打开一次 Open Chess Best Next Move 应用，然后重试。"
+  },
+  "6264d5b9f1930a60a77a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The complete source code of this version is published, as the license requires, with a tag for each App Store version.",
+    "translation": "根据许可要求，本版本的完整源代码已发布，并为每个 App Store 版本添加了标签。"
+  },
+  "62fb472abbc1909f12b4": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Take a screenshot of the position: press the top button and a volume button together.",
+    "translation": "截取棋局截图：同时按下顶部按钮和音量按钮。"
+  },
+  "635a9c9198b90d714703": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "This copy of the app is missing its piece recognition model, so boards can't be read from images.",
+    "translation": "此应用版本缺少棋子识别模型，因此无法从图片中读取棋盘。"
+  },
+  "639a29e00d919a30bee6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Confirming...",
+    "translation": "正在确认..."
+  },
+  "639b396d22536ae16edd": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Camera Access Needed",
+    "translation": "需要访问摄像头"
+  },
+  "63a6ac2b728cf771a5d2": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T14:12:59.569757+00:00",
+    "source": "1 Square Needs a Look",
+    "translation": "请检查1个方格"
+  },
+  "63d75508d071e117828f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "king",
+    "translation": "王"
+  },
+  "63e2d541f4386c18b94e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Delete",
+    "translation": "删除"
+  },
+  "640e656d6c901c2a0a28": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Stockfish Authors",
+    "translation": "Stockfish 作者"
+  },
+  "6411e8805c708baa1173": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "No Chessboard Found",
+    "translation": "未找到棋盘"
+  },
+  "64e585029e8501952659": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Taken 12 seconds ago",
+    "translation": "12秒前截取"
+  },
+  "64fae4bca4b889b23fa0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Black king",
+    "translation": "黑王"
+  },
+  "652801d62697912e4623": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Analysis not run.",
+    "translation": "未进行分析。"
+  },
+  "6583067c2a2a4c9e23f9": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Engine line",
+    "translation": "引擎变化"
+  },
+  "65cf1e2cba02164e695a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Your iPhone could not finish the analysis. Try again.",
+    "translation": "您的 iPhone 无法完成分析。请重试。"
+  },
+  "65cfb7d46f6e0bd0a6e5": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "In the Shortcuts app, create a shortcut named “Analyze my chess screenshot”. Add “Take Screenshot” as its first action.",
+    "translation": "在“快捷方式”应用中，创建一个名为“分析我的国际象棋截图”的快捷方式。将其第一个操作设置为“截屏”。"
+  },
+  "663db260526dac9b16f8": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T14:12:59.569757+00:00",
+    "source": "Check the Position on iPhone",
+    "translation": "在 iPhone 上检查局面"
+  },
+  "6733e7cb1f741b9c0bf5": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "On",
+    "translation": "在"
+  },
+  "6741733797aebfeadf42": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "a %@",
+    "translation": "a %1$@"
+  },
+  "67a58bcd5a7fc2ad3fce": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Quick answer",
+    "translation": "快速回答"
+  },
+  "67b5dc887ad7225fd214": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": ", low confidence",
+    "translation": "，信心度低"
+  },
+  "67d23f0c63ef05b20d50": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Your board is ready.",
+    "translation": "您的棋盘已准备就绪。"
+  },
+  "69355cb5e586d4168a6e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Opens the start screen to choose a screenshot.",
+    "translation": "打开起始屏幕以选择屏幕截图。"
+  },
+  "6960c25d76fb1facea60": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "New chess screenshots are recognized automatically. Tap Analyze if asked.",
+    "translation": "新的国际象棋截图会被自动识别。若系统提示，请点击“分析”。"
+  },
+  "696d240e9b497feee049": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T14:12:59.569757+00:00",
+    "source": "iPhone Is Busy",
+    "translation": "iPhone 正忙"
+  },
+  "69c15e9d2e3542c71551": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Turn off %@",
+    "translation": "关闭%1$@"
+  },
+  "6a420a97ee8fd68325b5": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Unlimited analyses, at every think time.",
+    "translation": "每次思考时间均可进行无限次分析。"
+  },
+  "6a72c6479458520c732f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Neural network",
+    "translation": "神经网络"
+  },
+  "6a982379d19f4d2434a8": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The think time is not valid.",
+    "translation": "思考时间无效。"
+  },
+  "6ad65af4d4cbbcb58e13": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Tap a square to check or correct the piece read there.",
+    "translation": "点击一个格子以检查或更正该处读取的棋子。"
+  },
+  "6afb6c18b32902446c59": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Loading the engine.",
+    "translation": "正在加载引擎。"
+  },
+  "6b09c080f2efb0998c85": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Taken ",
+    "translation": "已采用 "
+  },
+  "6b2121a9ddff472f7193": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Completed analyses appear here. Reopen a saved result without using another analysis.",
+    "translation": "已完成的分析结果显示在此处。无需进行另一次分析即可重新打开已保存的结果。"
+  },
+  "6b38e2d9c0ac9816c3a6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Apple's subscription settings didn't open. Manage your subscription in the Settings app, under your Apple Account.",
+    "translation": "Apple 的订阅设置无法打开。请在“设置”应用中的 Apple 账户下管理您的订阅。"
+  },
+  "6b8d405809f08a4d0804": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "About %@ a week. The change starts at your next renewal.",
+    "translation": "每周约%1$@。变更将于您下次续订时生效。"
+  },
+  "6b9bb782c7a8ee36dbc7": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Marked squares were hard to read. Something may cover them in your screenshot, such as a banner, an arrow or a menu.",
+    "translation": "标记的格子难以辨认。您的截图中可能会有横幅、箭头或菜单等元素遮挡这些格子。"
+  },
+  "6c4a73a8a4a0f439163d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The file may be damaged, too small, or in a format this app can't open.",
+    "translation": "该文件可能已损坏、大小过小，或处于本应用无法打开的格式。"
+  },
+  "6c4efb32ce0c9f51af9a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Switch Side to Move",
+    "translation": "切换行棋方"
+  },
+  "6cb943ee731f603b7374": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Analysis",
+    "translation": "分析"
+  },
+  "6cd9a061e2169392df33": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$@ takes %2$@ on %3$@",
+    "translation": "%1$@吃掉%3$@的%2$@"
+  },
+  "6e2d8e266a94c5aae8ed": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Tap a square, then a piece. Or tap a piece, then squares.",
+    "translation": "先点击一个格子，再点击一枚棋子。或者先点击一枚棋子，再点击格子。"
+  },
+  "6f831fc7738454a4966d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "White king",
+    "translation": "白王"
+  },
+  "70038ea50f35c80af88c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "See Pro",
+    "translation": "参见“专业版”"
+  },
+  "7026d5c8337f4a14f308": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "top",
+    "translation": "顶部"
+  },
+  "7073440d12be404f77e1": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "White castling kingside",
+    "translation": "白方 短易位"
+  },
+  "70ac200f3e7ab4da02eb": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "A longer search that keeps running after the answer, up to 2 minutes.",
+    "translation": "更长的搜索过程会在给出答案后继续运行，最长可达2分钟。"
+  },
+  "70fc9c034ee26e003b77": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Mark as Correct",
+    "translation": "标记为正确"
+  },
+  "7126cbfe690ae7fcd3bc": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Automatically Analyze New Screenshots",
+    "translation": "自动分析新截图"
+  },
+  "7162071d3eaa15c0019c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@, check",
+    "translation": "%1$@，将军"
+  },
+  "7213480c268ebe0bbbb5": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Shows the board full screen and plays the move. Tap again to return.",
+    "translation": "以全屏模式显示棋盘并执行该步棋。再次点击返回。"
+  },
+  "727e45b78149119cd649": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Tap Find Best Move in Siri Suggestions to open Photos, then select a screenshot to analyze. This opens a saved image; it does not take a new screenshot. To capture the board on screen, create the shortcut below.",
+    "translation": "在 Siri 建议中轻点“查找最佳走法”以打开“照片”应用，然后选择一张截图进行分析。这将打开已保存的图片，不会拍摄新的截图。若要捕获屏幕上的棋盘，请创建以下快捷方式。"
+  },
+  "728262d94deea2888725": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Chess engine",
+    "translation": "国际象棋引擎"
+  },
+  "737a2cbd406241db1b05": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Flip",
+    "translation": "翻转"
+  },
+  "73ad9327a36656ffcf9d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "No analyses remaining. Open Chess Best Next Move on iPhone for Pro or more analyses.",
+    "translation": "已无更多分析。如需专业版或更高版本的分析，请在 iPhone 上打开 Chess Best Next Move 应用。"
+  },
+  "73b1e853726b33712d03": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "No best move.",
+    "translation": "不存在最佳走法。"
+  },
+  "73d4318d453d91b4f39c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "With the position on screen, take a screenshot.",
+    "translation": "在屏幕上显示棋局位置时，请截取屏幕截图。"
+  },
+  "74607185f921c4306728": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "depth —",
+    "translation": "depth —"
+  },
+  "752ad3721c9ca8121ac3": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T14:12:59.569757+00:00",
+    "source": "%@ has no legal moves. The game is drawn.",
+    "translation": "%1$@没有合法走法，和棋。"
+  },
+  "75a96793c8e3929b3f6b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Version",
+    "translation": "版本"
+  },
+  "75d8d2a5dfa765faf1bc": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Chess Best Next Move is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.",
+    "translation": "《Chess Best Next Move》的发布旨在提供帮助，但不作任何保证；甚至不包含对“适销性”或“适用于特定目的”的默示保证。更多详情请参阅 GNU 通用公共许可证。"
+  },
+  "760c54035e53d1958f63": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The person who approves purchases for your Apple Account needs to confirm it. Your board is analyzed as soon as it's approved.",
+    "translation": "您 Apple 账户的购买审批人需要对此进行确认。一旦获得批准，您的棋局将立即被分析。"
+  },
+  "7673853074fe3a3b7be0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "No free analyses left, and %@.",
+    "translation": "已无免费分析，%1$@。"
+  },
+  "767c675b007435223c55": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "billing period",
+    "translation": "计费周期"
+  },
+  "77120fc6b5f4f2db783b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Analyze latest screenshot",
+    "translation": "分析最新截图"
+  },
+  "7767a063ae62bb4146f2": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Move the board cursor right",
+    "translation": "将棋盘光标向右移动"
+  },
+  "77cdda461ea3e09357a8": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Open Chess Best Next Move on iPhone and allow full Photos access to read new screenshots.",
+    "translation": "在 iPhone 上打开“Open Chess Best Next Move”应用，并授予“照片”应用完全访问权限以读取新截图。"
+  },
+  "78356393817438eac772": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Free analyses back to %1$lld of %2$lld.",
+    "translation": "免费分析回溯至%1$lld的%2$lld。"
+  },
+  "792280911fffbd80f19b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "1 hour ago",
+    "translation": "1 小时前"
+  },
+  "793d04740f95955874b6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Tap to return to the result.",
+    "translation": "点击返回结果。"
+  },
+  "798e5b9d329da41834be": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Only for the Control Center path: add Wait (3 seconds) before Take Screenshot. Do not add this delay for Siri, the Action button, or Back Tap. If you use both paths, duplicate the shortcut, name the copy Chess Screenshot Control, and add Wait only to that copy. A Wait action runs every time its shortcut runs.",
+    "translation": "仅适用于“控制中心”路径：在“截屏”前添加“等待（3 秒）”。对于 Siri、操作按钮或“后击”操作，请勿添加此延迟。若同时使用两种路径，请复制该快捷方式，将副本命名为“国际象棋截屏控制”，并仅在该副本中添加“等待”操作。每次运行该快捷方式时，“等待”操作都会执行一次。"
+  },
+  "7ad510ef25a7364907bc": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Chess Notation",
+    "translation": "国际象棋记谱法"
+  },
+  "7bae0c65e93e04699b70": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Dismiss",
+    "translation": "关闭"
+  },
+  "7bb2fec23dc9d1f62cdf": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "With this off, a notice offers the move instead, so the move on screen does not change while you are reading it.",
+    "translation": "若关闭此功能，系统将显示提示信息提供走法，因此您阅读时屏幕上的走法不会发生变化。"
+  },
+  "7bcf08061753c2eb3eb1": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Board appearance",
+    "translation": "棋盘外观"
+  },
+  "7bf1ebd7a8ee3c118454": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Their likely move: %@.",
+    "translation": "对方可能的走法：%1$@。"
+  },
+  "7c7ad931cc4fa0d3c303": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "An analysis is spent on a position you have not analyzed before. Re-running the same board, at any think time, is free.",
+    "translation": "分析将消耗在您之前未分析过的棋局上。无论在何种思考时间内，重新运行同一棋局均不消耗分析次数。"
+  },
+  "7c877a90aa52826e9497": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Open Chess Best Next Move and import the screenshot from Photos.",
+    "translation": "打开 Open Chess Best Next Move，并从“照片”中导入截图。"
+  },
+  "7c8bceb6d0d55aad7cfc": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$@ is ahead by %2$@ pawns",
+    "translation": "%1$@领先%2$@个兵"
+  },
+  "7cbf387c84cfcbdfe369": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Chess Best Next Move isn't ready. Open the app, then run the shortcut again.",
+    "translation": "“国际象棋最佳下一步”功能尚未就绪。请打开应用，然后再次运行该快捷方式。"
+  },
+  "7d67ddb8ae65f954b980": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T14:12:59.569757+00:00",
+    "source": "1 analysis",
+    "translation": "1次分析"
+  },
+  "7e4d22971b5986575357": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Waiting for approval",
+    "translation": "等待审批"
+  },
+  "7e78fe1b484430d6c26d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Uses one analysis or Pro access. Reanalysis may be free.",
+    "translation": "使用一次分析或专业版访问权限。重新分析可能免费。"
+  },
+  "7eb6f52a9496dc0e0366": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Check the pieces, then analyze.",
+    "translation": "先检查棋子，再进行分析。"
+  },
+  "7faa7019894d7b773f99": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "White O-O",
+    "translation": "白方 O-O"
+  },
+  "8043a6e43f92709522c0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Saved analysis. No analysis used.",
+    "translation": "已保存的分析。未使用分析。"
+  },
+  "80b9afb974b45fe0a9eb": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "This removes saved positions and results from this device. It does not restore spent analyses.",
+    "translation": "此操作将从本设备中删除已保存的棋局和结果。它不会恢复已用完的分析。"
+  },
+  "81298ba6b748cae97c27": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T14:12:59.569757+00:00",
+    "source": "%1$@ is in check but it's %2$@'s move.",
+    "translation": "%1$@被将军，但轮到%2$@行棋。"
+  },
+  "8153c63fc00b1a27b9ba": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Both",
+    "translation": "两者"
+  },
+  "8194473d181df1f094b1": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Nothing in your screenshot says who is to move: no highlighted last move and no clock. Check the side to move.",
+    "translation": "您的截图中没有任何信息表明该轮由哪一方走棋：既没有高亮显示的上一着，也没有计时器。请确认该轮由哪一方走棋。"
+  },
+  "81f73575043a79927118": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Stop Move Animation",
+    "translation": "停止走棋动画"
+  },
+  "820c3bc2222a7d0281d3": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Clear board",
+    "translation": "清空棋盘"
+  },
+  "8232b373b9abe3c061d7": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Opens Chess Best Next Move to analyze it",
+    "translation": "打开 Chess Best Next Move 进行分析"
+  },
+  "82bae0ce69dffb1e093b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%lld weeks",
+    "translation": "%1$lld周"
+  },
+  "82cc3d6d984025195684": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "No free analyses",
+    "translation": "不提供免费分析"
+  },
+  "83145e8acb57c967964b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Finds the best move in a screenshot of a chess position. Pass a screenshot, or choose one from Photos when Chess Best Next Move opens.",
+    "translation": "根据国际象棋局面的截图寻找最佳走法。在“Chess Best Next Move”打开时，上传一张截图，或从“照片”中选择一张。"
+  },
+  "831ac2523dd1535cb351": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Looks Right",
+    "translation": "看起来正确"
+  },
+  "832bd01668310a53e09a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Screenshot",
+    "translation": "屏幕截图"
+  },
+  "83c681f5761337efd935": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Choose a saved screenshot",
+    "translation": "选择一张已保存的屏幕截图"
+  },
+  "83ff7f715e5a2efd38ed": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@; and so on",
+    "translation": "%1$@；等等"
+  },
+  "8447d13b35a04b52c36b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "day",
+    "translation": "day"
+  },
+  "849bf0c228477a5d7a2d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Stockfish's neural network (nn-1a298aa575a0.nnue) is trained on data provided by the Leela Chess Zero project, which is made available under the Open Database License (ODbL).",
+    "translation": "Stockfish的神经网络（nn-1a298aa575a0.nnue）基于Leela Chess Zero项目提供的数据进行训练，该项目数据遵循开放数据库许可证（ODbL）发布。"
+  },
+  "85345deb4e1e542d4adf": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@ has more than 8 pawns.",
+    "translation": "%1$@拥有超过8个兵。"
+  },
+  "856d2112cbf0b108cbfc": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Opens in Safari.",
+    "translation": "在 Safari 中打开。"
+  },
+  "857137f093e0e14ab880": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T14:12:59.569757+00:00",
+    "source": "Lifetime Is Unlocked",
+    "translation": "已解锁终身版"
+  },
+  "859059436ba9e962f747": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Better Move Found",
+    "translation": "找到更好的走法"
+  },
+  "85a656cee46268df0615": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "On an iPad with a Home button, press the top button and the Home button at the same time.",
+    "translation": "在带有“主页”按钮的 iPad 上，请同时按下顶部按钮和“主页”按钮。"
+  },
+  "866adb7843d564c0c460": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$lld%2$@min ago",
+    "translation": "%1$lld %2$@ 分钟前"
+  },
+  "86a5c013902bd91b7872": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "A screenshot of a chess position. Leave empty to choose from Photos.",
+    "translation": "国际象棋局面的截图。留空则从“照片”中选择。"
+  },
+  "86ac161fa2e72255a7a1": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "No best move yet.",
+    "translation": "目前尚无最佳走法。"
+  },
+  "8717b07025278440cf7a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Put the board cursor away",
+    "translation": "移除棋盘光标"
+  },
+  "875163eff219232bd981": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Reset",
+    "translation": "重置"
+  },
+  "87572165e9fa7107f0e0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Steps",
+    "translation": "步骤"
+  },
+  "87cbb7f2c7804a8fe49d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Part of the board is outside your screenshot, so pieces on the marked edge squares may be missing.",
+    "translation": "棋盘的一部分超出了截图范围，因此标记边缘格子上的棋子可能会缺失。"
+  },
+  "886987f7f3ec81942e11": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Open Settings > Accessibility > Touch > Back Tap. Choose Double Tap or Triple Tap, scroll to Shortcuts, and select Analyze my chess screenshot without the Wait action.",
+    "translation": "打开“设置” > “辅助功能” > “触控” > “后退轻点”。选择“双击”或“三击”，滚动至“快捷方式”，并选择“分析我的国际象棋截图”（不包含“等待”操作）。"
+  },
+  "88f3d6668540f57e4b24": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "king",
+    "translation": "王"
+  },
+  "89940af61c6f09a6b6e1": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Knight takes f7, check",
+    "translation": "马在f7吃子，将军"
+  },
+  "89b6c21f76fb8bbca1ab": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T14:12:59.569757+00:00",
+    "source": "Stalemate. There are no legal moves.",
+    "translation": "逼和。没有合法走法。"
+  },
+  "89c41428fcdb4ebdce7a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Stealth Mode",
+    "translation": "拟人模式"
+  },
+  "8a6d71a3398988ca9a87": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@ is in check from more than two pieces.",
+    "translation": "%1$@正被两个以上的棋子将。"
+  },
+  "8adab263a1ae1c73e880": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Chess Best Next Move couldn't analyze this position.",
+    "translation": "“Chess Best Next Move”无法分析此局面。"
+  },
+  "8b6207c3be40244768b9": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Analyzes again without it. Re-running is free.",
+    "translation": "若未包含上述内容，系统将重新进行分析。重新运行是免费的。"
+  },
+  "8c0e600246bb7d2aab96": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Help",
+    "translation": "帮助"
+  },
+  "8c19d5b9fa1fb7b28925": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Neural Network",
+    "translation": "神经网络"
+  },
+  "8ca1cab617c915346c6a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Plain English",
+    "translation": "文字说明"
+  },
+  "8d9709a97c374dc375f8": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "knight",
+    "translation": "马"
+  },
+  "8e0abfe5ed0c8fd09e95": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Restore Purchases",
+    "translation": "恢复购买"
+  },
+  "8e2798d03ff659459b2c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@ forgotten.",
+    "translation": "遗漏了 %1$@。"
+  },
+  "8e8981c6ef9af745a2f9": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Open Settings > Action Button. Swipe to Shortcut, tap Choose a Shortcut, and select Analyze my chess screenshot without the Wait action.",
+    "translation": "打开“设置” > “操作按钮”。滑动至“快捷方式”，点击“选择快捷方式”，然后选择“分析我的国际象棋截图”（不包含“等待”操作）。"
+  },
+  "8ed29140af7c8240ec11": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Unlock your device and allow any requested permissions. When Siri runs the shortcut, it takes the screenshot, saves it to Recents, and opens Chess Best Next Move to analyze it.",
+    "translation": "解锁设备并授予所有请求的权限。当 Siri 运行该快捷方式时，它会截取屏幕截图，将其保存到“最近使用”中，并打开 Chess Best Next Move 进行分析。"
+  },
+  "8eed1aaf22da724a1929": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "This position needs confirmation. Open the screenshot in Chess Best Next Move on iPhone.",
+    "translation": "该棋局需要确认。请在 iPhone 上的“Chess Best Next Move”应用中打开该截图。"
+  },
+  "8f95380e7baa068f365e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "No chessboard found in that image. This didn't use a free analysis.",
+    "translation": "该图像中未发现棋盘。此处未使用免费分析功能。"
+  },
+  "8ff8022759c2586908b5": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Close",
+    "translation": "关闭"
+  },
+  "903a4800c31fe1193ae8": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Open Shortcuts",
+    "translation": "打开快捷方式"
+  },
+  "907fe985378fbd6c5fb6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Chess Best Next Move couldn't read that image. Pass a screenshot to the shortcut.",
+    "translation": "“Chess Best Next Move”无法读取该图片。请将截图传递给该快捷方式。"
+  },
+  "909fae6f5b46b2f3ac41": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Check",
+    "translation": "将军"
+  },
+  "912113e1b96740a5a48d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Standard Board",
+    "translation": "标准棋盘"
+  },
+  "91abea317998f7502dd8": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "depth not reported yet",
+    "translation": "深度尚未报告"
+  },
+  "91d804d27d00db4c17e1": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Assumes castling is still allowed.",
+    "translation": "假设王车易位仍然被允许。"
+  },
+  "928e1d60f399462a63b1": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Run with Back Tap",
+    "translation": "使用“Back Tap”运行"
+  },
+  "92aa806b22330a936028": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Black queen",
+    "translation": "黑后"
+  },
+  "92ba91841f0db6444af8": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%.1f of %@",
+    "translation": "%1$.1f 的 %2$@"
+  },
+  "934c1900fec600cad798": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Tap a square to fix it. You can analyze once the problems below are fixed.",
+    "translation": "点击一个格子以修正它。在修复以下问题后，即可进行分析。"
+  },
+  "939f6f75e17a4853b8fd": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "If Siri offers ChatGPT instead, try saying “Siri, run the shortcut Analyze my chess screenshot”. If it still does not run your shortcut, use one of the controls above. If Siri asks for a screenshot, check that you are running your saved shortcut and that both image inputs use the Screenshot variable from Take Screenshot.",
+    "translation": "如果 Siri 建议使用 ChatGPT 代替，请尝试说：“Siri，运行‘分析我的国际象棋截图’快捷方式”。如果它仍然无法运行您的快捷方式，请使用上述控制方法之一。如果 Siri 要求您提供截图，请确认您正在运行已保存的快捷方式，并且两个图像输入都使用了“截屏”操作中的“截图”变量。"
+  },
+  "9421050e59edfc2bcb8b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Best value, about %@ a week",
+    "translation": "超值，每周约%1$@"
+  },
+  "9459d472b0c5506eaad0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Unlimited Best Moves",
+    "translation": "无限最佳走法"
+  },
+  "947c52f09359a8f7cc17": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Could not reach the iPhone app. Check the connection and open Chess Best Next Move on iPhone once.",
+    "translation": "无法连接到 iPhone 应用。请检查网络连接，并在 iPhone 上打开一次“Chess Best Next Move”应用。"
+  },
+  "954a58172de86aba72f8": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The chess engine did not start.",
+    "translation": "国际象棋引擎未启动。"
+  },
+  "95528a8cde698638c712": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The board is small in your screenshot, about %lld pixels a square, which makes the pieces hard to read. A screenshot with the board larger reads better.",
+    "translation": "您的截图中棋盘较小，每个格子约为 %1$lld 像素，导致棋子难以辨认。若截图中棋盘更大，可读性会更好。"
+  },
+  "95e9363ed7686175f07d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The chess engine could not start.",
+    "translation": "国际象棋引擎无法启动。"
+  },
+  "961c3ad0961e5ad2dc8a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Invalid position: ",
+    "translation": "无效棋局： "
+  },
+  "96f42601047b145aabba": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Double tap to see the purchase options.",
+    "translation": "双击查看购买选项。"
+  },
+  "9743cc7d960f588c0f7c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Your board",
+    "translation": "您的棋盘"
+  },
+  "978946309bfc24b9cfca": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Purchases restored.",
+    "translation": "已恢复购买记录。"
+  },
+  "97be1605c9ca6064e0ff": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Best reply",
+    "translation": "最佳回复"
+  },
+  "97ef46163e9a6bf4be42": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Open Settings",
+    "translation": "打开设置"
+  },
+  "981598a7f7276138c432": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "After 7 days, your Apple Account is charged %@ per year unless you cancel at least 24 hours before the trial ends. Manage or cancel in Settings > Apple Account > Subscriptions.",
+    "translation": "7天后，您的Apple账户将被收取每年%1$@的费用，除非您在试用期结束前至少24小时取消订阅。请在“设置”>“Apple账户”>“订阅”中进行管理或取消。"
+  },
+  "981b6537d90062639b33": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "More thinking found a better move. The quick result is still shown. Pro unlocks the improvement.",
+    "translation": "经过进一步思考，找到了更好的走法。快速结果仍会显示。专业版可解锁改进后的走法。"
+  },
+  "98b4e785361ece333132": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Create the shortcut",
+    "translation": "创建快捷方式"
+  },
+  "98ccfd32dfc9ef54626b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Get the best move from ${applicationName}",
+    "translation": "从 ${applicationName} 获取最佳走法"
+  },
+  "9a55ff7a921ff515efb7": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Free Analyses",
+    "translation": "免费分析"
+  },
+  "9b1a3c68e73fd4b17192": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The analysis is still running in Chess Best Next Move.",
+    "translation": "“Chess Best Next Move”中的分析仍在进行中。"
+  },
+  "9b362ab8b1ca3fc9f8f6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$@ from %2$@",
+    "translation": "%1$@ 来自 %2$@"
+  },
+  "9b3e6a5792164172a913": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$lld of %2$lld free analyses left",
+    "translation": "免费分析还剩%1$lld次，共%2$lld次"
+  },
+  "9b416ce17873386e99b5": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "About",
+    "translation": "关于"
+  },
+  "9c2646b2ed7985ee9ab9": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Continue: %@ once",
+    "translation": "继续：%1$@一次"
+  },
+  "9c3374e8eb4fa79c5ea4": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Engine",
+    "translation": "引擎"
+  },
+  "9c55c0d8512760820bf3": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Longer think times find deeper moves. Re-running a board with another think time is free.",
+    "translation": "更长的思考时间能找到更深层的走法。使用不同的思考时间重新运行同一棋局是免费的。"
+  },
+  "9c5a8dbbc95fc9d576af": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Training Data and License",
+    "translation": "训练数据与许可"
+  },
+  "9c8d8f9368b064f05143": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Discard changes?",
+    "translation": "取消更改？"
+  },
+  "9c96ee7b8891330a88ee": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Waiting for purchase approval. The analysis starts when it is approved.",
+    "translation": "正在等待购买审批。审批通过后，分析将开始。"
+  },
+  "9d70cda159108bfc4849": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Black pawn",
+    "translation": "黑兵"
+  },
+  "9da24b77ca0b41632bf2": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Their move is a guess from the engine's own line. This answer holds only if they play it.",
+    "translation": "他们的走法是引擎根据自身走法线路推测出的。此答案仅在他们实际走该步棋时成立。"
+  },
+  "9da44f04484df27ce333": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@, none left",
+    "translation": "%1$@，已无剩余"
+  },
+  "9dbc0788f34f50fa78a7": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Something in your screenshot covers the marked squares, such as a banner, a card or a menu.",
+    "translation": "您的截图中有某些内容遮挡了标记的格子，例如横幅、卡片或菜单。"
+  },
+  "9e1ebd87b738808636de": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The app reads the board and finds the best move.",
+    "translation": "该应用会读取棋盘并找出最佳走法。"
+  },
+  "9e780715634c3939a922": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Think Longer: %@",
+    "translation": "深入思考：%1$@"
+  },
+  "9eeb44a68fb0da0bdb2a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Switch to yearly: %@/year",
+    "translation": "切换为按年付费：%1$@/年"
+  },
+  "9efe4741cc7a1bb0a6ba": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Troubleshooting",
+    "translation": "故障排除"
+  },
+  "9f3de5998533211e1319": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "15 analyses that never expire",
+    "translation": "15 项永久有效的分析"
+  },
+  "a094f3ba8e223226d6ed": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Their likely move",
+    "translation": "对方可能的走法"
+  },
+  "a0c61be8e2b0c85387bc": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Edit position",
+    "translation": "编辑棋局"
+  },
+  "a105ea1685297b8088e3": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Analyze on Open",
+    "translation": "打开时分析"
+  },
+  "a15ecb28c2864404d4cf": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The chess engine stopped unexpectedly.",
+    "translation": "国际象棋引擎意外停止运行。"
+  },
+  "a17dbcf65dc84988ad01": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Discard",
+    "translation": "丢弃"
+  },
+  "a1b515dfdaa69b9bb5cd": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Your subscriptions opened in the App Store.",
+    "translation": "您的订阅在 App Store 中已开通。"
+  },
+  "a265db5838f08c669aa4": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Opens the saved result without starting a new search.",
+    "translation": "打开已保存的结果，而不启动新的搜索。"
+  },
+  "a2960b9ff94d3fe45185": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Free",
+    "translation": "免费"
+  },
+  "a2c2ba0d198cc83e3a6e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": ", if they play ",
+    "translation": "，如果他们下棋的话 "
+  },
+  "a2c3126b61c8afd29a5b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Choose from Photos",
+    "translation": "从照片中选取"
+  },
+  "a39dbad0ea5e98a95cf9": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Think longer: 10 s",
+    "translation": "思考时间更长：10 秒"
+  },
+  "a3eba77f151a7836f040": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Try Again",
+    "translation": "重试"
+  },
+  "a5b36aede10d2667dc0f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "King",
+    "translation": "王"
+  },
+  "a665846ee616ee6cfe46": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Two arrows. Their likely move first: %1$@. Then your best reply, which holds only if they play it: %2$@.",
+    "translation": "两个箭头。对方可能先走的一步：%1$@。然后是你的最佳应对，但该应对仅在对方走这步时成立：%2$@。"
+  },
+  "a66fdafdb4af4ecad163": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "When you open the Watch app, analyze your latest iPhone screenshot. New positions use one analysis or Pro access. Saved results are reused without another analysis.",
+    "translation": "打开“Watch”应用时，将分析您最新的 iPhone 屏幕截图。新棋局需进行一次分析或使用 Pro 权限。已保存的结果将直接复用，无需再次分析。"
+  },
+  "a72331674cc7698afc46": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Edited",
+    "translation": "已编辑"
+  },
+  "a73e187a0f797cb5423b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Search moves or positions",
+    "translation": "搜索棋步或棋局"
+  },
+  "a745d75f624a87d78e2a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Longest Search",
+    "translation": "最长搜索"
+  },
+  "a7eaadbcd22646ad6ffd": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Keychain %1$@ failed with status %2$d (%3$@)",
+    "translation": "钥匙串 %1$@ 操作失败，状态为 %2$d（%3$@）"
+  },
+  "a837f5e7924d9ca39ea4": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "When you open the app, look for a new chess screenshot and analyze it automatically. Requires Full Access to Photos. Individual analyses are used only after you tap Analyze.",
+    "translation": "打开应用时，系统会自动查找新的国际象棋截图并进行分析。此功能需要“完全访问照片”权限。只有在您点击“分析”后，系统才会对单个截图进行分析。"
+  },
+  "a8c250f71ea2c6a16434": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Nothing changed: the stored analyses could not be read.",
+    "translation": "没有任何更改：无法读取存储的分析结果。"
+  },
+  "a971baf40a9f840f561d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Shows fewer moves",
+    "translation": "显示较少步数"
+  },
+  "a9e1e0f5322889310fe7": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Open screenshot analysis on your Watch.",
+    "translation": "在您的 Watch 上打开截图分析。"
+  },
+  "aa8e4d22a630fafd9a7a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Checkmate",
+    "translation": "将死"
+  },
+  "aaead9d7cd525402b68c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Classic Green",
+    "translation": "经典绿色"
+  },
+  "ab3500ca75a622bd6216": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$lld%2$@days ago",
+    "translation": "%1$lld %2$@天前"
+  },
+  "ab3a9011928e21529d82": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Pro, lifetime",
+    "translation": "Pro 终身版"
+  },
+  "ab3e0b7ab147a4fb75be": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "That was your last free analysis.",
+    "translation": "这是您最后一次免费分析。"
+  },
+  "ab78367e1fadefd53594": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$@, %2$@ per %3$@. %4$@",
+    "translation": "%1$@，%2$@ 每 %3$@。%4$@"
+  },
+  "ab9d92769c80eccdad01": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "How to Take a Screenshot",
+    "translation": "如何截屏"
+  },
+  "ac188e469c563badc4b2": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Not evaluated yet",
+    "translation": "尚未评估"
+  },
+  "ac9f60d2888961121261": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Stockfish Neural Network",
+    "translation": "Stockfish 神经网络"
+  },
+  "acc13c5ed87a9cbdc06b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Evaluation",
+    "translation": "评估"
+  },
+  "acd23dcc21df7ecd69c7": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Licenses",
+    "translation": "许可协议"
+  },
+  "ace1520e0d39b009e597": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Use the name reported by Get Current App, which may differ from the App Store title. To check it, temporarily add Show Result with the current app’s Name after Get Current App, then run it with the Action button while your board app is visible. Remove Show Result after checking. Test the finished shortcut with your board app visible and again in another app. Running it from the shortcut editor checks Shortcuts instead of your board app.",
+    "translation": "使用“获取当前应用”返回的名称，该名称可能与 App Store 中的标题不同。要验证此名称，请在“获取当前应用”后临时添加“显示结果（包含当前应用的名称）”，然后在棋盘应用可见时点击“操作”按钮运行该快捷方式。验证完成后删除“显示结果”。 在棋盘应用可见时测试完成的快捷方式，然后在另一个应用中再次测试。若从快捷方式编辑器运行，将测试“快捷方式”应用而非您的棋盘应用。"
+  },
+  "ad0dca3d3ce2fa7ddfe0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%lld days ago",
+    "translation": "%1$lld天前"
+  },
+  "ad3c3e9b53e744260661": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Tap to start or stop the repeating move animation.",
+    "translation": "点击以开始或停止重复走棋动画。"
+  },
+  "adc598f9e585613296c1": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "year",
+    "translation": "年"
+  },
+  "adde2435cdd5eb6a0773": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Privacy Policy",
+    "translation": "隐私政策"
+  },
+  "ae2b728f8e8445ab95ee": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Rook",
+    "translation": "车"
+  },
+  "ae500eff6c2e9a03b7ad": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Take Photo",
+    "translation": "拍照"
+  },
+  "aec9c15441247fed8fd6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The iPhone app is busy. Leave Chess Best Next Move on iPhone, then try again.",
+    "translation": "iPhone 应用正在处理请求。请稍后在 iPhone 上重新打开“Chess Best Next Move”应用，然后重试。"
+  },
+  "af0a2f11226d747cbacf": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "This didn't use a free analysis.",
+    "translation": "此处未使用免费分析功能。"
+  },
+  "af972a5193874f4370ab": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Without Pro the longer search still runs, stops at %@, and says when it finds a better move. What you choose here is saved for when you get Pro.",
+    "translation": "若未订阅 Pro 版，长搜索仍会运行，但在 %1$@ 处停止，并在找到更佳走法时提示。您在此处的选择将保存下来，待您订阅 Pro 版时生效。"
+  },
+  "afa06d6753ccb6cfea3c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Opens purchase options",
+    "translation": "打开购买选项"
+  },
+  "b00af019473cdb95c123": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The move repeats. Tap to return to the result.",
+    "translation": "该步棋重复。点击返回结果。"
+  },
+  "b0195811fc38ee9f929e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Changes in this app",
+    "translation": "本应用的更新内容"
+  },
+  "b0336f0645d90184847a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Castles kingside",
+    "translation": "短易位"
+  },
+  "b155a28ac6f029fb6e7c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "No Screenshot Found",
+    "translation": "未找到截图"
+  },
+  "b166d382e19c6badd884": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Keep the chess position on screen, then quickly tap the back of your iPhone two or three times, matching your setting. You do not need to open Control Center or add a three-second wait.",
+    "translation": "保持屏幕上的棋局状态，然后根据您的设置，快速轻敲 iPhone 背面两到三次。您无需打开“控制中心”或添加三秒钟的等待时间。"
+  },
+  "b1673e38ed8243d7ed5b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$@, plus %2$@",
+    "translation": "%1$@，加上 %2$@"
+  },
+  "b1cabfbc0168a110e6bb": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%lld years",
+    "translation": "%1$lld年"
+  },
+  "b2882b47d84f37eb1630": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Set Up the Position by Hand",
+    "translation": "手动设置棋局"
+  },
+  "b2c6ef07f853d793100a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Arms it: then every square you tap gets it",
+    "translation": "“武装它”：这样一来，你点击的每个格子都会被它占领"
+  },
+  "b32b286a1187f3b038dc": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$@, %2$lld of %3$lld left",
+    "translation": "%1$@，%2$lld 剩余 %3$lld"
+  },
+  "b3fc6b71331f9bb46562": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Undo",
+    "translation": "撤销"
+  },
+  "b471e33644a8abfc7a9f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T14:12:59.569757+00:00",
+    "source": "No legal moves: it's checkmate.",
+    "translation": "没有合法走法。将死。"
+  },
+  "b4864aef5a4d974950ae": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "New screenshot",
+    "translation": "新截图"
+  },
+  "b4ceb317eeb8d6bc3df5": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Pro, yearly",
+    "translation": "Pro 年订阅"
+  },
+  "b5f6556910a08b38ac41": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Stopped when the app went to the background. Run it again for the full think time.",
+    "translation": "当应用进入后台时会暂停。请重新运行以获得完整的思考时间。"
+  },
+  "b61106566308373f8ec3": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "None yet",
+    "translation": "暂无"
+  },
+  "b62594f5b58d9b8afc6b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$lld of %2$lld free analyses left, plus %3$@.",
+    "translation": "还剩 %1$lld 次免费分析（总计 %2$lld 次），外加 %3$@。"
+  },
+  "b656924b03dc5f4fa78d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Back Tap lets you run a shortcut by quickly tapping the back of your iPhone with your finger two or three times. It is a gesture on the back of the phone, not a button on the screen.",
+    "translation": "“后盖轻点”功能允许您通过用手指快速轻点 iPhone 背面两到三次来运行快捷方式。这是一种针对手机背面的手势操作，而非屏幕上的按钮。"
+  },
+  "b6723e8e7153f782f191": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$@ takes %2$@ on %3$@ and moves to %4$@, en passant",
+    "translation": "%1$@吃过路兵，吃掉%3$@的%2$@并走到%4$@"
+  },
+  "b6c66c4869cf001e6066": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Shows the whole line",
+    "translation": "显示整行内容"
+  },
+  "b7b5eb5f9e51152440f8": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "You can still set up the position by hand and analyze it.",
+    "translation": "您仍可手动设置棋局并进行分析。"
+  },
+  "b7b93905479d667c7621": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The analysis was canceled.",
+    "translation": "分析已被取消。"
+  },
+  "b843d9ce8392dd9b65d0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Start Free Trial",
+    "translation": "开始免费试用"
+  },
+  "b8c7d4197ddc1b726a76": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "each %@",
+    "translation": "每个 %1$@"
+  },
+  "b97bdedcb6d5fded120f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Show Better Move",
+    "translation": "显示“更好的一步”"
+  },
+  "b994f52449076e53aedb": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%lld seconds ago",
+    "translation": "%1$lld秒前"
+  },
+  "b9b3ebb2a6abcc2b3c03": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "bottom",
+    "translation": "底部"
+  },
+  "ba54df2eb5218e3a5d48": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "bishop",
+    "translation": "象"
+  },
+  "ba5f35e98c8af991665b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Couldn't open your latest screenshot. Try Photos instead.",
+    "translation": "无法打开您的最新截图。请改用“照片”应用。"
+  },
+  "ba9524a075f7823ae3e2": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "New chess screenshot found. Tap Analyze to continue. Individual analyses are used only after you tap.",
+    "translation": "发现新的国际象棋截图。点击“分析”继续。单独的分析仅在您点击后才会使用。"
+  },
+  "bc12bdfca63cb6bf4358": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Try Again",
+    "translation": "重试"
+  },
+  "bc33f7c195058e337012": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Yearly",
+    "translation": "每年"
+  },
+  "bc74d52136e61330dc17": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%lld minutes ago",
+    "translation": "%1$lld分钟前"
+  },
+  "bc92a4b71fdf2bd27d58": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Tap squares to place %@",
+    "translation": "点击格子放置%1$@"
+  },
+  "bcb2b478013fbe0de671": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Flip board",
+    "translation": "翻转棋盘"
+  },
+  "bd27d75311ebe85fa349": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "On an iPhone with a Home button, press the side button and the Home button at the same time.",
+    "translation": "在带有“主页”按钮的 iPhone 上，请同时按下侧边按钮和“主页”按钮。"
+  },
+  "bd33623895d3718a6086": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Come back here.",
+    "translation": "请返回此处。"
+  },
+  "bd399341b1ccd0cf5342": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "15 Analyses",
+    "translation": "15 项分析"
+  },
+  "bddf56c6be7dbafbbacd": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Add “Find Best Move” from Chess Best Next Move. Tap its Screenshot input, choose Select Variable, and select the output of Take Screenshot. It should read “Find the best move in Screenshot”, with Screenshot shown as a variable token with the screenshot icon, like the input in Save to Photo Album. A pale Screenshot placeholder is not a connected image. Do not type the word Screenshot or leave the input set to Ask Each Time. The app receives this image directly, without looking it up in Photos.",
+    "translation": "从“Chess Best Next Move”中添加“Find Best Move”。点击其“Screenshot”输入框，选择“Select Variable”，然后选择“Take Screenshot”的输出。此时应显示为“Find the best move in Screenshot”，其中“Screenshot”以带有截图图标的变量标记形式呈现，类似于“Save to Photo Album”中的输入。 浅色的“截图”占位符并非已连接的图片。请勿输入“截图”一词，也请勿将输入设置为“每次询问”。该应用会直接接收此图片，无需在“照片”应用中进行查找。"
+  },
+  "bdeb37d13704a9213f4b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The pawn on %@ can't stand on the back rank.",
+    "translation": "位于%1$@的兵不能停在最后横排上。"
+  },
+  "bed787f84e05bb36228a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Choose a screenshot from Photos.",
+    "translation": "从“照片”中选择一张屏幕截图。"
+  },
+  "bf24a220f2beab4eca7a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Best move so far: ",
+    "translation": "迄今为止的最佳走法： "
+  },
+  "bf4cf391452ff391634f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Lifetime",
+    "translation": "有效期"
+  },
+  "bf57ac94f3c721537f33": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The payment went through, but the analyses couldn't be added yet. They are added the next time you open the app.",
+    "translation": "付款已成功，但分析内容尚未添加。下次您打开应用时，这些内容将被添加。"
+  },
+  "bf62c09c51d76ad963fd": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Typefaces",
+    "translation": "字体"
+  },
+  "bf73ec2ed0246c725147": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The whole board must be visible.",
+    "translation": "整个棋盘必须完整显示。"
+  },
+  "c0b21a1b11bdff761d7c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Default Think Time",
+    "translation": "默认思考时间"
+  },
+  "c11bdc89be60d8487b51": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "No previous purchases found.",
+    "translation": "未找到之前的购买记录。"
+  },
+  "c15d40f71f35d8603532": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$@, %2$lld left",
+    "translation": "%1$@，剩余 %2$lld"
+  },
+  "c1ae1274933d7443b024": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "These controls are in TestFlight builds and never in an App Store build. They grant analyses, never Pro: Pro comes from a purchase, which costs nothing in the TestFlight sandbox.",
+    "translation": "这些控制项仅存在于 TestFlight 版本中，绝不会出现在 App Store 版本中。它们提供分析功能，但绝非“Pro”功能：“Pro”功能需通过购买获得，而在 TestFlight 沙盒环境中无需付费。"
+  },
+  "c1ce37fd19571d60c7ae": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Analyzing on iPhone…",
+    "translation": "正在 iPhone 上分析……"
+  },
+  "c35f12c4a2f33312cb50": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Your yearly subscription is still active",
+    "translation": "您的年度订阅仍然有效"
+  },
+  "c387cfce614b01daab24": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Open Chess Best Next Move to see the best move.",
+    "translation": "打开“Open Chess 最佳下一步”以查看最佳走法。"
+  },
+  "c3f254b58f195e20f9cf": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Reset to recognized",
+    "translation": "重置为已识别"
+  },
+  "c44dab0aea47b3f177f4": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Fix the problems listed above first",
+    "translation": "请先修复上述问题"
+  },
+  "c4a56e0ea8b74af1ded0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Line",
+    "translation": "变化"
+  },
+  "c4d55f91f28b25ac8503": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Knight to f6",
+    "translation": "马走到f6"
+  },
+  "c54996e63716961c3bec": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@, checkmate",
+    "translation": "%1$@，将死"
+  },
+  "c56cbd29da31e662ae11": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "pawn",
+    "translation": "兵"
+  },
+  "c5b2aa0e828e1a3a9b90": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Restoring...",
+    "translation": "正在恢复..."
+  },
+  "c5f4a36f673c34fdd619": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Take a screenshot of the position: press the side button and the Home button together.",
+    "translation": "截取棋局截图：同时按下侧边按钮和主页按钮。"
+  },
+  "c629d3d12e6b7cfec1ca": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Check Position",
+    "translation": "检查局面"
+  },
+  "c692561f04f48391ef19": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Run Again: %@",
+    "translation": "重新运行：%1$@"
+  },
+  "c70520fbb95d0976c4d6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Couldn't open this screenshot. Try again, or use Choose from Photos on the start screen.",
+    "translation": "无法打开此屏幕截图。请重试，或使用开始屏幕上的“从照片中选择”功能。"
+  },
+  "c71a21cd5495c30c8238": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Turns the board around and analyzes again.",
+    "translation": "将棋盘翻转并重新分析。"
+  },
+  "c74f209188178832127e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "1%@day ago",
+    "translation": "1%1$@天前"
+  },
+  "c7f01441a336513ef483": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The chess engine's neural network is missing from the app.",
+    "translation": "该应用中缺少国际象棋引擎的神经网络。"
+  },
+  "c9659dffbae58ec49868": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "One-Step Shortcut",
+    "translation": "一步快捷方式"
+  },
+  "c99df402a1f78bf033f0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Compare with Your Screenshot",
+    "translation": "与您的截图进行对比"
+  },
+  "ca45c5be79c65d1ec084": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Chess Engine",
+    "translation": "国际象棋引擎"
+  },
+  "caf47f6242e3eab33378": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Stalemate",
+    "translation": "逼和"
+  },
+  "cb24b0c9a7102d9d8235": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Open Chess Best Next Move and analyze your latest saved screenshot.",
+    "translation": "打开 Open Chess Best Next Move，并分析您最近保存的屏幕截图。"
+  },
+  "cb818ec90b391252d98c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Chess Best Next Move, Copyright (C) 2026 Motomatic LLC",
+    "translation": "Chess Best Next Move，版权所有 (C) 2026 Motomatic LLC"
+  },
+  "cbf240dce89ba6223c75": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Switches the side to move",
+    "translation": "切换走棋方"
+  },
+  "cc62bddd9cda7794eec7": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Plan",
+    "translation": "计划"
+  },
+  "cc6f7fcffaef3f0767af": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@ are kept, and you can spend them if Pro ends.",
+    "translation": "%1$@将被保留，若 Pro 订阅到期，您可以使用这些积分。"
+  },
+  "ce0e23b6ec1c52d32846": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "No screenshot was found in your iPhone photo library. Take a screenshot, then tap Analyze again.",
+    "translation": "在您的 iPhone 照片库中未找到截图。请截取一张屏幕截图，然后再次点击“分析”。"
+  },
+  "ce9976b2455cdbbf1b4b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "One-time payment. No renewal.",
+    "translation": "一次性付款。无需续费。"
+  },
+  "cf05f14d49f7c223d607": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Best move: ",
+    "translation": "最佳走法： "
+  },
+  "cf0998b5f5f4c68ffcbc": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Take a new screenshot on iPhone first.",
+    "translation": "请先在 iPhone 上拍摄一张新的屏幕截图。"
+  },
+  "cf119788804288753a44": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": ", not sure",
+    "translation": "，不确定"
+  },
+  "cf217128eb5b3fdf6b2b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Their move",
+    "translation": "对方的走法"
+  },
+  "cf2ab26f35bbea370d30": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Allow Full Access in Settings",
+    "translation": "在“设置”中授予“完全访问权限”"
+  },
+  "cf56d85cb6c1a8735408": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Black to move",
+    "translation": "黑方走棋"
+  },
+  "d025bf04c27d7b110648": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Start Position",
+    "translation": "起始局面"
+  },
+  "d0527405a038825ab3d4": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "History could not be read. The saved file has been kept. Clear History to start again.",
+    "translation": "无法读取历史记录。已保存的文件已保留。清除历史记录以重新开始。"
+  },
+  "d0d22f8f53d1d85313d4": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Compare with Your Photo",
+    "translation": "与您的照片对比"
+  },
+  "d0df18c25448324ffe56": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Continue: %1$@ / %2$@",
+    "translation": "继续：%1$@ / %2$@"
+  },
+  "d0e62292494c3da51c8f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "1 minute ago",
+    "translation": "1分钟前"
+  },
+  "d0f811b988ccf3b52309": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Choose your screenshot",
+    "translation": "选择您的屏幕截图"
+  },
+  "d1128ff2e1ec462d48b3": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Take a screenshot, save it, and find the best move from Control Center, the Action button, or Back Tap.",
+    "translation": "截取屏幕截图并保存，然后通过“控制中心”、操作按钮或“后退轻点”功能查找最佳走法。"
+  },
+  "d13aeb1fa75cf36814fa": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Add “Save to Photo Album”. Choose Recents as the album. For its input, select the Screenshot variable produced by Take Screenshot. This saves a copy to Photos; Take Screenshot alone does not save one.",
+    "translation": "添加“保存到相册”。选择“最近”作为相册。在输入项中，选择由“截屏”生成的“截屏”变量。这会将副本保存到“照片”应用中；仅执行“截屏”操作并不会保存副本。"
+  },
+  "d2455cac5dfb201414c6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@ to move",
+    "translation": "%1$@走棋"
+  },
+  "d257928b89a64e912a3f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "New screenshot, taken %1$@. %2$@ is at the %3$@ of the screen.",
+    "translation": "新截图，拍摄于 %1$@。%2$@ 位于屏幕的 %3$@ 处。"
+  },
+  "d28afeceb111a6cc7991": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Two arrows so far. Their likely move first: %1$@. Then your best reply, which holds only if they play it: %2$@.",
+    "translation": "目前双方各走了一步。对方可能先走：%1$@。然后是你的最佳应着，但该应着仅在对方走该步时才成立：%2$@。"
+  },
+  "d2e2694f422e616d2610": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "You've used your first %lld analyses.",
+    "translation": "您已使用了前%1$lld次分析。"
+  },
+  "d2f53d1981ac1460b08d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Think",
+    "translation": "思考时间"
+  },
+  "d30b0c23d181ee222997": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T14:12:59.569757+00:00",
+    "source": "%lld Squares Need a Look",
+    "translation": "请检查%1$lld个方格"
+  },
+  "d34b6a5e25fa6c4b8960": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Unlimited analyses, billed weekly",
+    "translation": "分析次数不限，按周计费"
+  },
+  "d3707a2a2e1e511e4383": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Only in your board app",
+    "translation": "仅限您的棋盘应用中"
+  },
+  "d391207f3e96047bbecb": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Fix %@",
+    "translation": "修正 %1$@"
+  },
+  "d3edc7c6b17e60085c36": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@ has more queens, rooks, bishops or knights than its missing pawns could have promoted to.",
+    "translation": "%1$@拥有的后、车、象或马的数量，超过了其缺失的兵可能升变而成的数量。"
+  },
+  "d4c951990a067fb4f21f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "1 minute",
+    "translation": "1分钟"
+  },
+  "d5b98d1dcbc95b2b0002": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@ is checkmated.",
+    "translation": "%1$@被将死。"
+  },
+  "d5d2bc1e507978500d7c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "One payment. Not a subscription.",
+    "translation": "一次性付款。非订阅制。"
+  },
+  "d5f6095a4985398a57ad": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Your last 500 positions and results are saved only on this device. Original screenshots are not saved. Deleting history does not restore spent analyses.",
+    "translation": "您最近的 500 个棋局位置和结果仅保存在本设备上。原始截图不会被保存。删除历史记录不会恢复已结束的分析。"
+  },
+  "d6083f8052ed2dac745a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T14:12:59.569757+00:00",
+    "source": "Set Up the One-Step Shortcut",
+    "translation": "设置一键快捷指令"
+  },
+  "d63489f6889b742e26b7": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The Action button is a physical button on the left side of supported iPhones, above the volume buttons. It replaces the Ring/Silent switch and can run a shortcut when you press and hold it. If your iPhone has a Ring/Silent switch instead, use Back Tap or another option.",
+    "translation": "“操作”按钮是支持该功能的 iPhone 左侧、音量按钮上方的一个实体按钮。它取代了“响铃/静音”开关，长按时可执行快捷操作。如果您的 iPhone 仍配备“响铃/静音”开关，请使用“后盖轻点”或其他选项。"
+  },
+  "d6495a57c7ebe72c0c1a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Stop",
+    "translation": "停止"
+  },
+  "d677602289a626246a1a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "By default, the board and pieces match each screenshot. Without a screenshot, they use the Classic Green style. Choose Classic Green or Standard Board to always use that style instead.",
+    "translation": "默认情况下，棋盘和棋子与每张截图相匹配。若无截图，则采用“经典绿色”样式。若要始终使用该样式，请选择“经典绿色”或“标准棋盘”。"
+  },
+  "d67eeb70cb36cb44cda7": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Latest screenshot",
+    "translation": "最新屏幕截图"
+  },
+  "d70ac59e47e56c1addd2": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Tap a marked square to fix it, or analyze as recognized.",
+    "translation": "点击标记的格子以将其固定，或按识别结果进行分析。"
+  },
+  "d79e3c4d75439386aede": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Screenshots",
+    "translation": "屏幕截图"
+  },
+  "d7e69d5fde2ffff73c27": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "This board has colored squares that do not add up to a move, so the last move could not be read. Check the side to move.",
+    "translation": "该棋盘上有一些彩色格子，其组合无法构成一步棋，因此无法读取最后一步棋。请检查应走棋的一方。"
+  },
+  "d811ee014378dcf0784b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Take a chess screenshot, then open this app. Analysis starts automatically with unlimited access; otherwise, tap Analyze when asked.",
+    "translation": "拍摄国际象棋截图，然后打开本应用。分析将自动开始且无使用限制；否则，在提示时点击“分析”。"
+  },
+  "d85037b742734e1a64a0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Checkmate",
+    "translation": "将死"
+  },
+  "d8922d6556481e6ec2fc": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Couldn't load purchase options.",
+    "translation": "无法加载购买选项。"
+  },
+  "d8e9380a825ed6c4f8cf": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Home and Lock Screen widgets",
+    "translation": "主屏幕和锁屏小部件"
+  },
+  "d9a43d005864ec0190ce": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Stalemate",
+    "translation": "逼和"
+  },
+  "db1660a24ce7dafda93f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Analyze",
+    "translation": "分析"
+  },
+  "db4c999b99830a8e3a37": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@ has more than 16 pieces.",
+    "translation": "%1$@的棋子数量超过16个。"
+  },
+  "dba6a7d0fda4eb0f03bd": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Black rook",
+    "translation": "黑车"
+  },
+  "dbd7ee39720af424a22e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Swipe up or down to change the piece. Double tap to select it for the palette.",
+    "translation": "向上或向下滑动以更换棋子。双击将其选中并添加到调色板中。"
+  },
+  "dd60aea6c2d9fafd5354": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Stockfish — ",
+    "translation": "Stockfish — "
+  },
+  "ddc680fb1fcd987d2970": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The engine keeps searching the same board after the first move appears.",
+    "translation": "在出现第一步棋后，引擎会继续对同一棋盘进行搜索。"
+  },
+  "dea0b9cf923466b9b590": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Ready to Analyze",
+    "translation": "准备分析"
+  },
+  "ded9584866966b8e185a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "No Saved Analyses",
+    "translation": "无已保存的分析"
+  },
+  "dee3ca0f80485f21bb12": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Pawn",
+    "translation": "兵"
+  },
+  "df104219e21ad039f896": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Take a screenshot, save it to Photos, and analyze it with one shortcut.",
+    "translation": "只需一个快捷键，即可截屏、将其保存到“照片”应用，并进行分析。"
+  },
+  "df1eef77e201fa39c343": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "queen",
+    "translation": "后"
+  },
+  "df90399987f65b2ee2af": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@ of the three that come with the app",
+    "translation": "应用自带的三款中的%1$@"
+  },
+  "e06a6a0ce46571dfbea1": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Unlimited analyses, billed yearly",
+    "translation": "无限次分析，按年计费"
+  },
+  "e0a41bca7bc6a1d87a52": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Most chess sites do not allow engine help in games you are playing.",
+    "translation": "大多数国际象棋网站不允许在进行中的对局中使用引擎辅助。"
+  },
+  "e0f3a238e95ab51001a3": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Uses your latest iPhone screenshot.",
+    "translation": "使用您最新的 iPhone 屏幕截图。"
+  },
+  "e1041f5bce845741990e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Move the board cursor left",
+    "translation": "将棋盘光标向左移动"
+  },
+  "e1490b8842819c4b962b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Continue",
+    "translation": "继续"
+  },
+  "e15a96028995fc1bc8e9": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Run with the Action button",
+    "translation": "点击“操作”按钮运行"
+  },
+  "e17f1b855686714bc12b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Black knight",
+    "translation": "黑马"
+  },
+  "e1fc61d27ebe5899c153": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Screenshot a position, then tap Use latest screenshot.",
+    "translation": "截取棋局画面，然后点击“使用最新截图”。"
+  },
+  "e287382e05cb4952e8af": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": " Other marked squares were hard to read.",
+    "translation": " 其他标记的格子难以辨认。"
+  },
+  "e2b757ff330302322765": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Best Move from Screenshot",
+    "translation": "截图中的最佳走法"
+  },
+  "e2eb2f07795837bcbb54": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "pawn",
+    "translation": "兵"
+  },
+  "e2f731493d190c16b57a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$lld of %2$lld",
+    "translation": "%1$lld 中的 %2$lld"
+  },
+  "e3455804cebe1a4f0891": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%lld boards",
+    "translation": "%1$lld个棋盘"
+  },
+  "e445c6f18a49f84eab6d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Moving…",
+    "translation": "正在移动……"
+  },
+  "e4555aa78fc29ac842bd": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Pro Weekly",
+    "translation": "Pro 周订阅"
+  },
+  "e4f33ab47b4141f1e610": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Chess Best Next Move uses the camera to capture a chessboard for analysis on your device.",
+    "translation": "“Chess Best Next Move” 通过摄像头拍摄棋盘，以便在您的设备上进行分析。"
+  },
+  "e58646d13a80d165c919": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Run with Siri",
+    "translation": "通过 Siri 运行"
+  },
+  "e59cf4c987982efd0947": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "+2.35  −1.20  M3",
+    "translation": "+2.35  −1.20  M3"
+  },
+  "e5c21247165c39983b03": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "That isn't an image.",
+    "translation": "那不是一张图片。"
+  },
+  "e6664b42ad9101a0cdee": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "A longer search still prefers this move.",
+    "translation": "即使进行更长时间的搜索，系统仍会优先选择这一步棋。"
+  },
+  "e716ab98fbe379faf996": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "A row a free user can read but not change.",
+    "translation": "免费用户可以阅读但无法修改的行。"
+  },
+  "e795b200998876359e94": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$@ added. %2$lld purchased now.",
+    "translation": "已添加 %1$@。现已购买 %2$lld。"
+  },
+  "e7eeecc28dfdc97a452c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Choose Another Screenshot",
+    "translation": "选择另一张截图"
+  },
+  "e9883fc5680190638e5f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "After Move",
+    "translation": "走棋后"
+  },
+  "e99c4aa63377d0d59d54": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The shortcut uses the same free analyses as the app. Board not found never uses one.",
+    "translation": "该快捷方式使用与应用程序相同的免费分析功能。“未找到棋盘”时则从不使用分析。"
+  },
+  "ead5b1a70bc71388f873": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "You're offline. Connect to the internet to see purchase options.",
+    "translation": "您当前处于离线状态。请连接互联网以查看购买选项。"
+  },
+  "eb416a033d2c639d2de1": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The purchase is waiting for approval. The analysis starts in Chess Best Next Move when it is approved.",
+    "translation": "该购买请求正在等待审批。一旦获批，分析将在“Chess Best Next Move”中开始。"
+  },
+  "eb96926e0610bc0638ae": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "After Move",
+    "translation": "走棋后"
+  },
+  "ec4eebe8803eed5f87bf": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Black",
+    "translation": "黑方"
+  },
+  "ec745537d66627b545f2": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Paste",
+    "translation": "粘贴"
+  },
+  "ecc65fca178a06bdde4a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Analysis failed. ",
+    "translation": "分析失败。 "
+  },
+  "edf1e96c2ca0f9e3c574": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": " The other marked squares were hard to read.",
+    "translation": " 其他标有标记的格子难以辨认。"
+  },
+  "ee087cba71b09594f6bf": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Opening Chess Best Next Move",
+    "translation": "开局 最佳下一步"
+  },
+  "ee319dc3b330501b374a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Stealth Mode",
+    "translation": "拟人模式"
+  },
+  "eef8340673b1d4365cc5": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Manage Subscription",
+    "translation": "管理订阅"
+  },
+  "ef06085810beb2d35264": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Purchases",
+    "translation": "购买"
+  },
+  "ef61ce3e8944ecb20edd": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Unlock Unlimited",
+    "translation": "解锁无限功能"
+  },
+  "f0826ec96d9e44a761a2": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Drop to analyze",
+    "translation": "下文供分析"
+  },
+  "f0f0e633bd15a07013db": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Expand chessboard",
+    "translation": "展开棋盘"
+  },
+  "f1ef1715d942f72e1abe": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Source Code of the Version in This App",
+    "translation": "本应用所用版本的源代码"
+  },
+  "f2588b0ada339a1671b5": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Step %1$lld: %2$@",
+    "translation": "步骤 %1$lld：%2$@"
+  },
+  "f27f1e6ed774791bc639": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Switch to the Player at the Bottom",
+    "translation": "切换至底部播放器"
+  },
+  "f2d1a1e8e9c4f06348a0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Shows the board full screen. Tap again to return.",
+    "translation": "全屏显示棋盘。再次点击返回。"
+  },
+  "f2dd0e37c1d1211e5b1d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Their likely move so far: %@.",
+    "translation": "他们迄今为止可能的走法：%1$@。"
+  },
+  "f3162f6f42f27dedba34": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Keep the chess position on screen and press and hold the Action button. You do not need to open Control Center or add a three-second wait. The button now runs this shortcut instead of its previous action.",
+    "translation": "保持屏幕上的棋局状态，并长按“操作”按钮。无需打开“控制中心”或添加三秒等待时间。该按钮现将执行此快捷方式，而非其之前的操作。"
+  },
+  "f3885976e6de5a315666": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$@: read as %2$@",
+    "translation": "%1$@：读作 %2$@"
+  },
+  "f38d92940a9f54630697": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Board Style",
+    "translation": "棋盘样式"
+  },
+  "f45dffd45c7cb6c39c54": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "See Options",
+    "translation": "参见“选项”"
+  },
+  "f4d54f15444739ad54a6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Reset free analyses?",
+    "translation": "重置免费分析？"
+  },
+  "f4fd75173d8a7fc8311e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Evaluation bar",
+    "translation": "评估条"
+  },
+  "f50ce373ac095a75824c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Castles queenside",
+    "translation": "长易位"
+  },
+  "f6923e9169ba2255d36f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Weekly",
+    "translation": "每周"
+  },
+  "f6ef16f1bbe248dead93": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Suggestions may be weaker. Turn off for Stockfish’s strongest choice. Stealth Mode does not guarantee avoiding detection.",
+    "translation": "建议的走法可能较弱。若需 Stockfish 的最强走法，请关闭此功能。“拟人模式”不能保证完全避免被检测到。"
+  },
+  "f776e7e8f0a46e46c3d2": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "White queen",
+    "translation": "白后"
+  },
+  "f780f517f4f720559ff4": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Black castles queenside",
+    "translation": "黑方 长易位"
+  },
+  "f8b99826b6ea8fdae70c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": " Something in your screenshot covers the other marked squares.",
+    "translation": " 您的截图中有某些内容遮挡了其他标记的格子。"
+  },
+  "f94df632c7953eb8b752": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Checkmate.",
+    "translation": "将死。"
+  },
+  "f9b4198941d36a32d73e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "king",
+    "translation": "王"
+  },
+  "f9ce998d7ffca752a146": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The person who approves purchases for your Apple Account needs to confirm it. Pro unlocks as soon as it's approved.",
+    "translation": "您 Apple 账户的购买审批人需要确认此操作。一旦获批，Pro 版将立即解锁。"
+  },
+  "fa42cc05fdb500ea4cb1": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The light and dark squares are the other way round on this board. Some board themes look like that; so does a mirrored screenshot, and then the pieces sit on mirrored squares.",
+    "translation": "此棋盘上的浅色格和深色格位置相反。某些棋盘主题呈现这种效果；镜像截图也是如此，此时棋子便位于镜像格上。"
+  },
+  "fa45f0288e119657242d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "This text is missing from the app. It is available at %@.",
+    "translation": "该文本在应用中缺失。可在 %1$@ 处查看。"
+  },
+  "fab1dcd2d1af3e7e9e56": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "a b c d e f g h",
+    "translation": "a b c d e f g h"
+  },
+  "fb4c0d1a1e65bb8821c2": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%lld analyses",
+    "translation": "%1$lld分析"
+  },
+  "fb924016c86869523093": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Boards Already Paid For",
+    "translation": "已付费棋盘"
+  },
+  "fbd268a25bdae97a2076": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T14:12:59.569757+00:00",
+    "source": "No legal moves: it's stalemate.",
+    "translation": "没有合法走法。逼和。"
+  },
+  "fc2642b22ec645a68b49": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Replaces the board on this screen.",
+    "translation": "替换此屏幕上的棋盘。"
+  },
+  "fd0b77ff1a4781e67c30": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@ is ahead by 1 pawn",
+    "translation": "%1$@领先1个兵"
+  },
+  "fdceecdbf50d36eabb35": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "New positions use one analysis or Pro access.",
+    "translation": "新棋局需使用一次分析或专业版权限。"
+  },
+  "fe5dec5d30fb5fe59c33": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Pieces",
+    "translation": "棋子"
+  },
+  "ff58679170268d0c0c5f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Ready to analyze",
+    "translation": "准备好进行分析"
+  },
+  "ffb44cbb1aee1f3ea122": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Included",
+    "translation": "包含内容"
+  }
+}

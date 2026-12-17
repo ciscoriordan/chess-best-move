@@ -125,6 +125,17 @@
             ]
           }
         },
+        "fr-CA": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Trouve le meilleur coup avec ${applicationName}",
+              "Trouve le meilleur coup dans ${applicationName}",
+              "Donne-moi le meilleur coup avec ${applicationName}",
+              "${applicationName}, trouve le meilleur coup"
+            ]
+          }
+        },
         "he": {
           "stringSet": {
             "state": "translated",
@@ -166,6 +177,39 @@
               "Trova la mossa migliore in ${applicationName}",
               "Chiedi la mossa migliore a ${applicationName}",
               "${applicationName} trova la mossa migliore"
+            ]
+          }
+        },
+        "ja": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "${applicationName} を使って最善の手を見つけましょう",
+              "${applicationName} で最善の手を見つけましょう",
+              "${applicationName}から最善の手を導き出してください",
+              "${applicationName}で最善の手を探す"
+            ]
+          }
+        },
+        "ko": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "${applicationName}으로 최선의 수를 찾아보세요.",
+              "${applicationName}에서 최선의 수를 찾으세요.",
+              "${applicationName}에서 최선의 수를 찾아보세요.",
+              "${applicationName}이 최선의 수를 찾습니다"
+            ]
+          }
+        },
+        "ms": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Temui langkah terbaik dengan ${applicationName}",
+              "Temui langkah terbaik dalam ${applicationName}",
+              "Dapatkan langkah terbaik daripada ${applicationName}",
+              "${applicationName} mencari gerakan terbaik"
             ]
           }
         },
@@ -224,6 +268,17 @@
             ]
           }
         },
+        "ru": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Найдите лучший ход с помощью ${applicationName}",
+              "Найдите лучший ход в ${applicationName}",
+              "Получите лучший ход от ${applicationName}",
+              "${applicationName}: найти лучший ход"
+            ]
+          }
+        },
         "sk": {
           "stringSet": {
             "state": "translated",
@@ -243,6 +298,17 @@
               "Hitta bästa draget i ${applicationName}",
               "Få bästa draget från ${applicationName}",
               "${applicationName}, hitta bästa draget"
+            ]
+          }
+        },
+        "th": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "ค้นหาการเดินที่ดีที่สุดด้วย ${applicationName}",
+              "ค้นหาการเดินที่ดีที่สุดใน${applicationName}",
+              "รับการเดินที่ดีที่สุดจาก ${applicationName}",
+              "${applicationName} ค้นหาการเดินที่ดีที่สุด"
             ]
           }
         },
@@ -276,6 +342,17 @@
               "Tìm nước đi tốt nhất trong ${applicationName}",
               "Tận dụng nước đi tốt nhất từ ${applicationName}",
               "${applicationName} tìm nước đi tốt nhất"
+            ]
+          }
+        },
+        "zh-Hans": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "使用 ${applicationName} 寻找最佳走法",
+              "在 ${applicationName} 中寻找最佳走法",
+              "从 ${applicationName} 获取最佳走法",
+              "${applicationName}查找最佳走法"
             ]
           }
         }

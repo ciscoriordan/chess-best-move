@@ -1,0 +1,4304 @@
+{
+  "007974afac170444eacf": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "No Board Found",
+    "translation": "盤面が見つかりません"
+  },
+  "007c61ca2efa377fe6e1": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Stalemate.",
+    "translation": "ステイルメイト。"
+  },
+  "00986616ee2a1e0d5e55": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Match Screenshot",
+    "translation": "スクリーンショットを照合"
+  },
+  "009c6524a33736da0fda": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Opens purchase options.",
+    "translation": "購入オプションを表示します。"
+  },
+  "00e6391d64001dfe0cd5": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Off",
+    "translation": "オフ"
+  },
+  "0187a339e5ca6ddd774c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Tap Use latest screenshot.",
+    "translation": "「最新のスクリーンショットを使用」をタップしてください。"
+  },
+  "027181fddd448e651a00": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T14:12:59.569757+00:00",
+    "source": "1 analysis left",
+    "translation": "残り1回"
+  },
+  "02ae84b85ede5fa01a13": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Stockfish is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.",
+    "translation": "Stockfishは、有用であることを期待して配布されていますが、いかなる保証も伴わず、商品性または特定目的への適合性に関する黙示の保証すら一切ありません。詳細については、GNU General Public Licenseを参照してください。"
+  },
+  "02eb0cb6873c203b8652": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "No analyses left.",
+    "translation": "分析は残っていません。"
+  },
+  "032e5a15d90e7646611b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Keep Editing",
+    "translation": "編集を続ける"
+  },
+  "03b0f6bbda9b26e2d5ee": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Tap squares to clear them",
+    "translation": "マスをタップしてクリアしてください"
+  },
+  "03ecf4f51a7ef23b8090": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Couldn't read that image",
+    "translation": "その画像を読み取れませんでした"
+  },
+  "0403b09f47d667370194": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Leela Chess Zero Training Data",
+    "translation": "Leela Chess Zero トレーニングデータ"
+  },
+  "0424f00c92c6850d0074": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "on %@",
+    "translation": "%1$@ にて"
+  },
+  "054616e04fd8e84ede0c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Add %lld analyses?",
+    "translation": "%1$lldの分析を追加しますか？"
+  },
+  "0549a3a0adf16be325b6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "This app contains a modified version of Stockfish 19 (release tag sf_19). On September 13, 2026, src/shm.h was changed so that an app embedding Stockfish can turn off its cross-process shared-memory store for the neural network. That store creates files in /tmp, a socket server thread and an exit handler, which do not belong in an app. With the store turned off, the network is kept in ordinary app memory, which is Stockfish's existing fallback. Without the switch, the source behaves exactly like the release.",
+    "translation": "このアプリには、Stockfish 19（リリースタグ sf_19）の修正版が含まれています。2026年9月13日、src/shm.h が変更され、Stockfish を組み込んだアプリが、ニューラルネットワーク用のプロセス間共有メモリストアを無効にできるようになりました。 このストアは、/tmp ディレクトリにファイルを作成し、ソケットサーバースレッドおよび終了ハンドラを生成しますが、これらはアプリに本来含まれるべきものではありません。ストアを無効にすると、ネットワークは通常のアプリメモリ内に保持されます。これは Stockfish の既存のフォールバック動作です。この設定を切り替えない場合、ソースコードの動作はリリース版と全く同じになります。"
+  },
+  "058ef25c75bc92d1e49c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Take a screenshot of the position.",
+    "translation": "その局面のスクリーンショットを撮影してください。"
+  },
+  "0677621edf693ea299fb": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "How it works",
+    "translation": "仕組み"
+  },
+  "06a44a7a62b13832a255": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Start position",
+    "translation": "開始局面"
+  },
+  "06ece4c42faf8985aa64": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Keep the chess position you want to analyze on screen. Say “Siri, analyze my chess screenshot”, using the exact name of the shortcut you created.",
+    "translation": "分析したいチェスの局面を画面上に表示したままにしてください。「Siri、私のチェスのスクリーンショットを分析して」と、作成したショートカットの正確な名前を使って指示してください。"
+  },
+  "074b3292bd81b2cefcbd": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Take a screenshot of the position: press the top button and the Home button together.",
+    "translation": "局面のスクリーンショットを撮影するには、上部のボタンとホームボタンを同時に押してください。"
+  },
+  "07cd9a7dacd8e221c7c0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "no pieces",
+    "translation": "駒なし"
+  },
+  "07f6b2aedf3ea8ea1626": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "rook",
+    "translation": "ルーク"
+  },
+  "08228bed0e2d0e56cb83": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "No legal moves",
+    "translation": "合法手なし"
+  },
+  "0892b10b8d3de4c7cd39": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Switch to a Better Move Automatically",
+    "translation": "自動的に「より良い手」に切り替える"
+  },
+  "09779c722155ed14295b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "the app transaction named an environment this build does not know",
+    "translation": "このビルドでは認識できない「an environment」という名前のアプリトランザクション"
+  },
+  "0a04aae9ba0156694e01": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "More",
+    "translation": "詳細"
+  },
+  "0a92bbd282da82546251": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Save a screenshot first. Touch and hold the Home Screen, then choose Edit > Add Widget > Chess Best Next Move. On the Lock Screen, touch and hold, choose Customize, then Add Widgets. Tap the widget to open the app and analyze your latest saved screenshot. With limited Photos access, choose the screenshot when prompted.",
+    "translation": "まずスクリーンショットを保存してください。ホーム画面を長押しし、「編集」＞「ウィジェットの追加」＞「Chess Best Next Move」を選択します。ロック画面では、長押しして「カスタマイズ」を選択し、次に「ウィジェットの追加」を選択します。ウィジェットをタップしてアプリを開き、最後に保存したスクリーンショットを分析します。「写真」へのアクセスが制限されている場合は、プロンプトが表示されたらスクリーンショットを選択してください。"
+  },
+  "0acc1ec9328d9d08b986": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "knight",
+    "translation": "ナイト"
+  },
+  "0ad4ed023ca426403778": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "For the best result",
+    "translation": "最良の結果を得るために"
+  },
+  "0b6254ff69bc66a58cb3": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Stopped before the think time was up. Run it again for the full think time.",
+    "translation": "思考時間が終了する前に停止しました。完全な思考時間を確保するために、もう一度実行してください。"
+  },
+  "0b8016d4fa1ef6bb760b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Check the pieces, then tap Analyze when you’re ready.",
+    "translation": "駒を確認し、準備ができたら「分析」をタップしてください。"
+  },
+  "0bae0bf9808958bcded1": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Support",
+    "translation": "サポート"
+  },
+  "0bfe023410db144139fc": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Castling",
+    "translation": "キャスリング"
+  },
+  "0c53f61082949683b25e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Stockfish is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.",
+    "translation": "Stockfishはフリーソフトウェアです。フリーソフトウェア財団が公表したGNU一般公衆利用許諾契約書（GNU General Public License）のバージョン3、または（任意で）それ以降のバージョンの条件に基づき、再配布および／または改変を行うことができます。"
+  },
+  "0cdb35f6b90c84ee81ba": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "the player at the top",
+    "translation": "上段のプレイヤー"
+  },
+  "0dac740991ff133beb2b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Cancel",
+    "translation": "キャンセル"
+  },
+  "0dd968779af61a2e559a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Taken 59 min ago",
+    "translation": "59分前に取得"
+  },
+  "0eb2df13db53236ced00": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Apple doesn't cancel it for you. Cancel it in your subscriptions to stop the renewals.",
+    "translation": "Appleは自動的に解約してくれません。自動更新を停止するには、ご自身のサブスクリプション設定から解約を行ってください。"
+  },
+  "0ef34df19fe1d577969b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Your current plan.",
+    "translation": "現在のプラン。"
+  },
+  "0f01a1a8cc6f6a349c54": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Black O-O-O",
+    "translation": "黒 O-O-O"
+  },
+  "0f12bc70d61b3ec39146": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Nxf7+",
+    "translation": "Nxf7+"
+  },
+  "0f504c4081aa0f2e6344": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Their likely move: %1$@. Best reply: %2$@.",
+    "translation": "相手の予想される手：%1$@。最善の応手：%2$@。"
+  },
+  "0fe851a09430612d485d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Analyze New Screenshot",
+    "translation": "新しいスクリーンショットを解析"
+  },
+  "0ffbb7b15649bbf3aa9a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Thinking.",
+    "translation": "思考中。"
+  },
+  "100c2557c667df48e598": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "1 day ago",
+    "translation": "1日前"
+  },
+  "10d1b6824baebe2ff02e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "1 board",
+    "translation": "1 ボード"
+  },
+  "10deaa84b331ee980dd9": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Analyze screenshot",
+    "translation": "スクリーンショットを解析"
+  },
+  "11947776992fd53831f3": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "2 minutes",
+    "translation": "2分"
+  },
+  "12677ab516e8275a1897": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "the player at the bottom",
+    "translation": "下段のプレイヤー"
+  },
+  "129d5b8591cda5a1d3fd": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Apple Watch uses up to 3 seconds of think time.",
+    "translation": "Apple Watchは最大3秒の思考時間を消費します。"
+  },
+  "129e71a42eae5c12fb18": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "bishop",
+    "translation": "ビショップ"
+  },
+  "12b23b0ffc1ba0ad7662": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "You've used your free analyses. Open Chess Best Next Move to continue.",
+    "translation": "無料の分析回数は使い切りました。「Chess Best Next Move」を開いて続行してください。"
+  },
+  "12d45490d397e45d5332": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The camera is unavailable on this device.",
+    "translation": "このデバイスではカメラは利用できません。"
+  },
+  "13645bf6138ae0040355": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "GNU General Public License v3 (Full Text)",
+    "translation": "GNU General Public License v3 (全文)"
+  },
+  "13f64ede233d78bcaf52": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Expanded chessboard",
+    "translation": "拡大されたチェス盤"
+  },
+  "14639c911d27a09a6459": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Reconnect",
+    "translation": "再接続"
+  },
+  "146661ba8a518347b3df": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Couldn't open that image.",
+    "translation": "その画像を開くことができませんでした。"
+  },
+  "1468beeaf6d0def04c93": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "the app transaction could not be read",
+    "translation": "アプリのトランザクションを読み取ることができませんでした"
+  },
+  "14b55054c36bcc34a181": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "queen",
+    "translation": "クイーン"
+  },
+  "1580aaef1ca173a0b74b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Clear History",
+    "translation": "履歴を消去"
+  },
+  "15b1e164872f801468d5": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Swaps the side to move and analyzes again.",
+    "translation": "手番を交換し、再度分析を行います。"
+  },
+  "15f2b82c40088322ef56": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$lld of %2$lld analyses left.",
+    "translation": "%1$lldの%2$lldの分析が残っています。"
+  },
+  "1601660955debed8f960": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Move the board cursor down",
+    "translation": "ボード上のカーソルを下に移動する"
+  },
+  "16fadb9bb33ccc894531": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The engine keeps searching the same board after the first move appears, and stops at this time at the latest. It stops earlier once the move has held for several depths, and right away when the device is saving power or has warmed up.",
+    "translation": "エンジンは最初の手が提示された後も同一の盤面を検索し続け、遅くともこの時点で検索を停止します。手が数手先まで成立していることが確認されればそれより早く検索を停止し、デバイスが省電力モードに入ったり、ウォームアップが完了したりした場合は直ちに検索を停止します。"
+  },
+  "1773a59b5cb9ef4ddfb2": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$@ promotes to %2$@",
+    "translation": "%1$@を%2$@に昇格"
+  },
+  "17781e0a5e7c8cdc64ef": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Think longer: 10 s",
+    "translation": "思考時間を長くする：10秒"
+  },
+  "17dab9c4590cedb406e0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Check the pieces and whose turn it is, then tap Analyze.",
+    "translation": "駒と現在の手番を確認してから、「分析」をタップしてください。"
+  },
+  "18546381211cd8783844": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "depth 24    3.0 s    2.3 M n/s",
+    "translation": "深度 24    3.0 秒    2.3 M n/s"
+  },
+  "19e6c99d9f8b6cdf12f6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$lld%2$@s ago",
+    "translation": "%1$lld%2$@秒前"
+  },
+  "1a422bcdad2d0aaf7a6e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Take a new iPhone screenshot, then tap Analyze within 30 seconds.",
+    "translation": "新しいiPhoneのスクリーンショットを撮影し、30秒以内に「分析」をタップしてください。"
+  },
+  "1abdcf413b6aa956817b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "1. Nxf7+ Kxf7 2. Qh5+ g6 3. Qxe5",
+    "translation": "1. Nxf7+ Kxf7 2. Qh5+ g6 3. Qxe5"
+  },
+  "1b3dd144a38b1fe23be5": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Best value",
+    "translation": "最高の価値"
+  },
+  "1b96ad3e5c5f393a8572": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "More thinking found a better move: ",
+    "translation": "さらに考え抜いた結果、より良い手が見つかりました： "
+  },
+  "1be398e115ff7bfb69a2": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "bishop",
+    "translation": "ビショップ"
+  },
+  "1c97a7a5bb4d26281b12": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The chess engine can't analyze this position. Use Edit to check the pieces.",
+    "translation": "この局面はチェスエンジンでは分析できません。「編集」を使用して駒を確認してください。"
+  },
+  "1cab76b1d361166d2bd4": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "History could not be saved. Your current results are still available while the app is open.",
+    "translation": "履歴を保存できませんでした。アプリが開いている間は、現在の結果を引き続き確認できます。"
+  },
+  "1d9c01efb003924f425a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Connecting to iPhone…",
+    "translation": "iPhoneに接続中…"
+  },
+  "1dcb2a12854f0e750611": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "${applicationName} find best move",
+    "translation": "${applicationName}で最善の手を探す"
+  },
+  "1dfb3aeac731011a1347": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Show the Recognized Board",
+    "translation": "認識された盤面を表示する"
+  },
+  "1e457ffc8d678b8b888f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Your screenshot shows %lld boards. If this is not the one you want, crop the screenshot to that board and import it again.",
+    "translation": "スクリーンショットには%1$lldの盤面が表示されています。これが希望のものとは異なる場合は、その盤面に合わせてスクリーンショットを切り取り、再度インポートしてください。"
+  },
+  "1e5eec716b6e4aee5049": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$@ takes %2$@",
+    "translation": "%1$@で%2$@の駒を取る"
+  },
+  "1ee52f5482efacf123d6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Limited access can't see new screenshots. Pick it yourself, or use Photos or Paste.",
+    "translation": "「限定アクセス」権限では新しいスクリーンショットは表示されません。自分で選択するか、「写真」や「貼り付け」機能を使用してください。"
+  },
+  "1f14d2fa33e4ebd48483": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@ you bought",
+    "translation": "%1$@を購入しました"
+  },
+  "1f3283b3953812c24142": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Black O-O",
+    "translation": "黒 O-O"
+  },
+  "1f982027eb8954fce4a0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "No clear chessboard found. Take a screenshot showing the whole board.",
+    "translation": "明確なチェス盤が見つかりませんでした。盤全体が写ったスクリーンショットを撮影してください。"
+  },
+  "1f99c6c4d889c2f64017": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Taken %@",
+    "translation": "%1$@ を取得"
+  },
+  "1fa77558440a6f2b2f6e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "A Pro subscription, which renews until you cancel it.",
+    "translation": "Proサブスクリプションは、解約するまで自動更新されます。"
+  },
+  "1fc6cc648dcac64cdd3f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Edit",
+    "translation": "編集"
+  },
+  "2077cf00f9bc50a43c74": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Open Control Center, tap +, and choose Add a Control > Shortcut. Tap Choose and select the version of your shortcut with the wait. With a chess position on screen, open Control Center and tap your shortcut control. Immediately dismiss Control Center so the board is visible before the wait ends. Take Screenshot captures whatever is visible, including Control Center if it is still open. Increase the wait if you need more time.",
+    "translation": "コントロールセンターを開き、「+」をタップして、「コントロールを追加」＞「ショートカット」を選択します。「選択」をタップし、待機時間が設定されたショートカットのバージョンを選択します。画面にチェスの局面が表示されている状態で、コントロールセンターを開き、ショートカットコントロールをタップします。待機時間が終了する前に盤面が表示されるよう、すぐにコントロールセンターを閉じます。 「スクリーンショット」をタップすると、画面に表示されているすべて（コントロールセンターがまだ開いている場合はそれも含む）がキャプチャされます。もっと時間が必要な場合は、待機時間を長くしてください。"
+  },
+  "209729a584d8ed19c09e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Just Need a Few?",
+    "translation": "少しだけ必要ですか？"
+  },
+  "20e87725ecd425978477": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "empty",
+    "translation": "空"
+  },
+  "211995faf032a8d34134": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T14:12:59.569757+00:00",
+    "source": "Checkmate. There are no legal moves.",
+    "translation": "チェックメイトです。合法手はありません。"
+  },
+  "212a2552ea7bcab0a375": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Reset Free Analyses",
+    "translation": "無料分析をリセット"
+  },
+  "2159efbd15d68244e187": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Best move",
+    "translation": "最善の手"
+  },
+  "22aa50cb345272a4ec12": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Full Text",
+    "translation": "全文"
+  },
+  "22cb803d6d8ef79c4aa6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Board, %@ at bottom",
+    "translation": "ボード、下部に%1$@"
+  },
+  "233b0a28a2eaaf6096fd": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Widget layouts",
+    "translation": "ウィジェットのレイアウト"
+  },
+  "233f8f0c4becc60ba5fe": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Source Code of This Version",
+    "translation": "このバージョンのソースコード"
+  },
+  "241c4f144e363a91eaee": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "knight",
+    "translation": "ナイト"
+  },
+  "2482418fee77ecbc2dcf": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Source code",
+    "translation": "ソースコード"
+  },
+  "24992166253cec8f9001": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "ODbL Data",
+    "translation": "ODbLデータ"
+  },
+  "24b02dbe58fef218ce5c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Take a screenshot of the position: press the side button and volume up together.",
+    "translation": "局面のスクリーンショットを撮影するには、サイドボタンと音量アップボタンを同時に押してください。"
+  },
+  "25352df419001705be32": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Think time",
+    "translation": "思考時間"
+  },
+  "256c8d374fc4c10397a6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Loading purchase options",
+    "translation": "購入オプションを読み込み中"
+  },
+  "25864b10dfa3882bef09": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Queen",
+    "translation": "クイーン"
+  },
+  "25acdbba03e74422a3c3": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Chess Best Next Move reads your most recent screenshot to find the chessboard in it. Analysis runs on your device. If you request it from your Apple Watch, a cropped result is sent to your paired Watch.",
+    "translation": "「Chess Best Next Move」は、最新のスクリーンショットを読み取り、その中からチェス盤を検出します。分析はデバイス上で実行されます。Apple Watchからリクエストした場合、トリミングされた結果がペアリングされたWatchに送信されます。"
+  },
+  "261a382bd2ca0ea10bfb": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Previous result",
+    "translation": "前回の結果"
+  },
+  "26336eb38bf024047a48": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Couldn't restore purchases. Please try again.",
+    "translation": "購入履歴を復元できませんでした。もう一度お試しください。"
+  },
+  "2678f09a1d196035c32a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Testing",
+    "translation": "テスト"
+  },
+  "27341b226accc0e0e4bf": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Start Position",
+    "translation": "開始局面"
+  },
+  "273a5d99c600ab4c0fa6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "depth %lld",
+    "translation": "深度 %1$lld"
+  },
+  "27a630cfeab731824158": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Chess Best Next Move analyzes positions with Stockfish, a free and open-source chess engine by the Stockfish developers. It runs on your %@; screenshots and positions are never uploaded.",
+    "translation": "「Chess Best Next Move」は、Stockfish開発者による無料のオープンソースチェスエンジン「Stockfish」を使用して局面を分析します。本アプリは%1$@上で動作し、スクリーンショットや局面データがアップロードされることはありません。"
+  },
+  "27da7b0048ff3dc508e3": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Chess Best Next Move is free software: you can use it, study how it works, change it and share it, changed or unchanged, under the terms of version 3 of the GNU General Public License as published by the Free Software Foundation. The app includes Stockfish, which is under the same license, so the app as a whole is distributed under it.",
+    "translation": "「Chess Best Next Move」はフリーソフトウェアです。フリーソフトウェア財団が公表したGNU一般公衆利用許諾契約書（GPL）バージョン3の条件に基づき、本ソフトウェアを使用、その仕組みを研究、変更、および変更の有無にかかわらず共有することができます。本アプリには、同じライセンスの下にあるStockfishが含まれているため、アプリ全体も同ライセンスの下で配布されます。"
+  },
+  "27fb6bdff5c34fc4de32": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%lld free remaining",
+    "translation": "無料あと%1$lld回"
+  },
+  "28710ad8ab38f2e871ba": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Adds the same %1$lld analyses the pack grants, without a purchase. \"%2$@\" takes them back.",
+    "translation": "購入せずに、このパックが提供するのと同じ%1$lld個の分析を追加します。「%2$@」と入力すると、それらを元に戻します。"
+  },
+  "28d5401157ece996fff2": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Analysis failed.",
+    "translation": "分析に失敗しました。"
+  },
+  "28f856758613e727b1d0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Pro Lifetime",
+    "translation": "Pro 買い切り"
+  },
+  "2910133281bab79b32de": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T14:12:59.569757+00:00",
+    "source": "Analysis Timed Out",
+    "translation": "解析がタイムアウトしました"
+  },
+  "291cfbdc85c10d3c9545": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Clears %@",
+    "translation": "%1$@をクリアします"
+  },
+  "29efc36d1d312129bec1": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "30 seconds",
+    "translation": "30秒"
+  },
+  "2a15c3f80976cb703227": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Keeps %@ as recognized",
+    "translation": "%1$@を認識されたまま保持します"
+  },
+  "2a4ec2b732f672fa9a87": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "That isn't an image",
+    "translation": "それは画像ではありません"
+  },
+  "2a82d963622cbe51143d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Free analyses go back to 3, the boards already paid for are forgotten, and analyses added here are taken back. Bought analyses and Pro are not touched.",
+    "translation": "無料の分析は3つまで遡り、すでに購入済みの盤面は破棄され、ここに追加された分析は取り消されます。購入した分析およびPro版には影響しません。"
+  },
+  "2b2055913ff4f2294155": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Only used to find your newest screenshot.",
+    "translation": "最新のスクリーンショットを検索するためにのみ使用されます。"
+  },
+  "2b99aabc04b50c7d5355": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Suggested move: ",
+    "translation": "推奨される手： "
+  },
+  "2c078b492eb43806e746": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%lld hours ago",
+    "translation": "%1$lld時間前"
+  },
+  "2c376f854a6c83925135": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Add",
+    "translation": "追加"
+  },
+  "2c4071921346a6476f99": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Edit Position",
+    "translation": "ポジションの編集"
+  },
+  "2c44292c1b932a8f01e0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "1 second",
+    "translation": "1秒"
+  },
+  "2c62caca8fddb27bab57": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Preview",
+    "translation": "プレビュー"
+  },
+  "2ca92ea6fc826b79bd73": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Knight",
+    "translation": "ナイト"
+  },
+  "2cc4c08985ce6edd7438": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Screenshots saved in Photos work best.",
+    "translation": "「写真」アプリに保存されたスクリーンショットが最適です。"
+  },
+  "2cd5885585eede5e7b87": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Allow access to your screenshots",
+    "translation": "スクリーンショットへのアクセスを許可してください"
+  },
+  "2d1300cd8d36a3daf3f9": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$lld%2$@h ago",
+    "translation": "%1$lld%2$@時間前"
+  },
+  "2dcfdb8c6e9baa6ac6c0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Find the best move in ${screenshot}",
+    "translation": "${screenshot} から最善の手を見つけ出してください。"
+  },
+  "2e30b66c15a10b7113cb": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Share a screenshot that shows a chessboard.",
+    "translation": "チェス盤が表示されたスクリーンショットを共有してください。"
+  },
+  "2e39af28e8c942e9815f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "No screenshots yet",
+    "translation": "スクリーンショットはまだありません"
+  },
+  "2e3f4c9b95150ceff0f8": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "pawn",
+    "translation": "ポーン"
+  },
+  "2e9c90b8cc8b518ba0de": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "White O-O-O",
+    "translation": "白 O-O-O"
+  },
+  "2ed7924c9766abc3d727": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Plain English",
+    "translation": "言葉で説明"
+  },
+  "2f1ba14a0b52a16ce1a4": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Pro Yearly",
+    "translation": "Pro 年間"
+  },
+  "2f369c1b8ae0c0d289be": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Pro Yearly, which renews every year until you cancel it.",
+    "translation": "「Pro Yearly」プランは、解約するまで毎年自動更新されます。"
+  },
+  "2f4ce54c19a6034b7297": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Empty",
+    "translation": "空"
+  },
+  "2f616b622eaaef1e545b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Every analysis is unlimited, at no cost. Restore purchases is here for anything you bought on another device.",
+    "translation": "すべての分析は無制限で、無料で利用できます。「購入履歴の復元」機能により、別のデバイスで購入したアイテムを復元できます。"
+  },
+  "2fdba261a29a0419c058": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@ has more than one king.",
+    "translation": "%1$@にはキングが複数います。"
+  },
+  "2ffc8adfbeb26dc9ef3d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%lld months",
+    "translation": "%1$lldヶ月"
+  },
+  "3049b08e5c73229eb355": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Pro Lifetime, bought once. It does not renew and it does not expire.",
+    "translation": "「Pro Lifetime」は一度購入すれば、更新も有効期限もありません。"
+  },
+  "3091e21e96a9aa07dd8a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Places it on %@",
+    "translation": "%1$@に配置します"
+  },
+  "30d6c00b714cdc4e5bb9": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Bishop",
+    "translation": "ビショップ"
+  },
+  "315a5e30427b741ec2f2": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Apple Watch",
+    "translation": "Apple Watch"
+  },
+  "316ba0c132f86044c59a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Use the square the board cursor is on",
+    "translation": "ボード上のカーソルが置かれているマスを指定してください"
+  },
+  "31e13ba25287077eeea1": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T14:12:59.569757+00:00",
+    "source": "Could Not Analyze",
+    "translation": "解析できません"
+  },
+  "31fa484caf119329073e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "White knight",
+    "translation": "白のナイト"
+  },
+  "32e8183686cc90e55b3a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The iPhone did not finish in time. Open it once, then try again with a new screenshot.",
+    "translation": "iPhoneは時間内に完了しませんでした。一度開いてから、新しいスクリーンショットで再試行してください。"
+  },
+  "33698b9ed1e411a48093": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Find Best Move",
+    "translation": "最善の手を探す"
+  },
+  "339039870fce22c89b05": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "For puzzles, study, and reviewing games.",
+    "translation": "パズル、学習、および対局の振り返りにご利用ください。"
+  },
+  "3428bcc46141d84ee515": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "White bishop",
+    "translation": "白のビショップ"
+  },
+  "346b741e88e3f4d397a0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@ is checkmated",
+    "translation": "%1$@がチェックメイトされました"
+  },
+  "34a6dd2a4b64246452c4": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Restoring…",
+    "translation": "復元中…"
+  },
+  "34e6bece1a4cda8858e4": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Recognition wasn't sure it read the right board. Press and hold the board to compare it with your screenshot, then analyze.",
+    "translation": "認識結果が正しい盤面を読み取ったかどうか確信が持てませんでした。盤面を長押ししてスクリーンショットと比較し、その後分析を行ってください。"
+  },
+  "3506dfd2c29dbb66a96d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Both",
+    "translation": "両方"
+  },
+  "354a9df0257659c20a7e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The move on screen switches to a better one by itself, if you ask it to.",
+    "translation": "画面上の手は、指示すれば自動的により良い手に切り替わります。"
+  },
+  "372edd9bb965f3f5f81b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Open Chess Best Next Move. With automatic analysis and Full Access to Photos enabled, the app recognizes your new chess screenshot. Tap Analyze if asked. Otherwise, tap Use latest screenshot.",
+    "translation": "「Open Chess Best Next Move」を起動します。「自動分析」と「写真へのフルアクセス」が有効になっている場合、アプリは新しいチェスのスクリーンショットを認識します。指示があれば「分析」をタップしてください。そうでない場合は、「最新のスクリーンショットを使用」をタップしてください。"
+  },
+  "3743137866cea1acab93": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "15 seconds",
+    "translation": "15秒"
+  },
+  "379903159723d70e240b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "With the position on screen, press the top button and either volume button at the same time.",
+    "translation": "画面に局面が表示されている状態で、上部のボタンと音量ボタンのいずれかを同時に押してください。"
+  },
+  "384eb19d6aaf9b0e9633": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Board themes with textures may not be recognized yet.",
+    "translation": "テクスチャが適用されたボードのテーマは、現時点では認識されない場合があります。"
+  },
+  "38b52056774d59d7a63f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Allow access in Settings",
+    "translation": "「設定」でのアクセスを許可する"
+  },
+  "38f3a0fe4819d9ddedab": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Optional: create a separate shortcut named Chess Action Button. Add Get Current App, then an If action that compares the current app’s Name with the name of your board app. Inside If, add Run Shortcut and choose Analyze my chess screenshot without the Wait action. Leave Otherwise empty. Assign Chess Action Button to the Action button. It will do nothing in other apps, rather than return to the button’s previous function.",
+    "translation": "オプション：「Chess Action Button」という名前の別のショートカットを作成します。「現在のアプリを取得」を追加し、次に現在のアプリの「名前」とボードアプリの名前を比較する「If」アクションを追加します。「If」ブロック内で、「ショートカットを実行」を追加し、「Wait」アクションを指定せずに「チェスのスクリーンショットを分析」を選択します。 「Otherwise」は空のままにします。「Chess Action Button」をアクションボタンに割り当てます。これにより、他のアプリでは何も行われず、ボタンの以前の機能に戻ることもありません。"
+  },
+  "3ab788dc9efe79eaa771": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Analyze Sample Screenshot",
+    "translation": "サンプルスクリーンショットの分析"
+  },
+  "3b74d45b4ec6d3cea58e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Source Code of Stockfish",
+    "translation": "Stockfishのソースコード"
+  },
+  "3b92b4d34b06f5de8bad": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "White castling queenside",
+    "translation": "白 クイーンサイドにキャスリング"
+  },
+  "3bb2f08055958d6f4312": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "You're offline. Connect to the internet and try again.",
+    "translation": "現在オフラインです。インターネットに接続して、もう一度お試しください。"
+  },
+  "3c0ce43317d218badeb0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The side to move has no legal moves.",
+    "translation": "手番の側には有効な手がありません。"
+  },
+  "3c8fc96bf1a29921c609": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Add %lld Analyses",
+    "translation": "%1$lldの分析を追加する"
+  },
+  "3c95790657e7889c3dd3": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$@ to %2$@",
+    "translation": "%1$@を%2$@へ"
+  },
+  "3cb7995d982cddcd11f5": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "White to move",
+    "translation": "白番"
+  },
+  "3d1d4bc28319adea88c9": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Check the Position",
+    "translation": "局面を確認"
+  },
+  "3d2416eec10357fca8e4": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "With the position on screen, press the side button and the volume up button at the same time.",
+    "translation": "画面に局面が表示されている状態で、サイドボタンと音量アップボタンを同時に押してください。"
+  },
+  "3d3dabafab4bba34d619": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Analyze latest screenshot",
+    "translation": "最新のスクリーンショットを解析"
+  },
+  "3d9b2632efac1ceb17cc": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Photo access is off. Use Photos or Paste instead.",
+    "translation": "「写真」へのアクセスは無効です。代わりに「写真」アプリまたは「貼り付け」機能を使用してください。"
+  },
+  "3df8ab587ee1c1996b05": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "rook",
+    "translation": "ルーク"
+  },
+  "3e17aeb07eccf536b940": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Couldn't Read This Image",
+    "translation": "この画像を読み取れませんでした"
+  },
+  "3e8dcd1ff986437b7336": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The purchase didn't go through. Please try again.",
+    "translation": "購入は完了しませんでした。もう一度お試しください。"
+  },
+  "3ec6e7763f9b75742706": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Best move: %@.",
+    "translation": "最善の手：%1$@。"
+  },
+  "3ec8c7f6d164efab7e97": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Settings",
+    "translation": "設定"
+  },
+  "3f38eeffa9f8c5978844": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "month",
+    "translation": "月"
+  },
+  "3f4570ba899e77893c59": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Finding the board...",
+    "translation": "盤面を検索中..."
+  },
+  "3f5bd7395e779be85720": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Analyzes %@ to move instead. Re-running is free.",
+    "translation": "代わりに%1$@を分析して手を指します。再実行は無料です。"
+  },
+  "3fa20c3bb030ed094bad": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Keep Searching After the Answer",
+    "translation": "回答の後も検索を継続する"
+  },
+  "3ff6f7858a0bb538090e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$@ mates in %2$lld",
+    "translation": "%1$@があと%2$lld手でメイト"
+  },
+  "400b9cc6fbc041c9f3f5": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Copyright (C) 2004-2026 The Stockfish developers (see the list of authors).",
+    "translation": "Copyright (C) 2004-2026 The Stockfish developers（著者のリストを参照）。"
+  },
+  "404e8804634f813b2079": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Buy %1$lld analyses: %2$@",
+    "translation": "%1$lldの分析を購入：%2$@"
+  },
+  "4057ebf26e77bd54e825": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Saved analysis",
+    "translation": "保存された分析"
+  },
+  "40c1ba017a653b81f275": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@ has no king.",
+    "translation": "%1$@にはキングがいません。"
+  },
+  "41ceac55b63ca4436488": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": ", now shown.",
+    "translation": "、現在表示されています。"
+  },
+  "41dff48ce8c94d9b3fb4": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Half a second",
+    "translation": "0.5秒"
+  },
+  "41ffb8c66795d8e3abc0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%lld days",
+    "translation": "%1$lld日間"
+  },
+  "420561b9014f1a323b88": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "White castles kingside",
+    "translation": "白 キングサイドにキャスリング"
+  },
+  "4225e39d48c0f9555aed": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Screenshot",
+    "translation": "スクリーンショット"
+  },
+  "423b8ea192c86cc81134": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Terms of Use",
+    "translation": "利用規約"
+  },
+  "428d3af832ea3e7cdb6a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Comes with Pro",
+    "translation": "Pro版に付属"
+  },
+  "4293f639c8634ec0be30": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T14:12:59.569757+00:00",
+    "source": "No legal moves: checkmate or stalemate.",
+    "translation": "合法手なし。チェックメイトまたはステイルメイトです。"
+  },
+  "42d647f647364baa0089": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Find the best move in your latest saved screenshot",
+    "translation": "最後に保存したスクリーンショットから最善の手を見つけ出してください"
+  },
+  "4445be496451ba32af00": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Run from Control Center",
+    "translation": "コントロールセンターから実行してください"
+  },
+  "45926917dce5c1a0638c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Recognition is not sure which way the board faces. Check that the right color is at the bottom, and flip it if it is not.",
+    "translation": "認識システムは、盤面の向きを正確に判別できません。正しい色が下にあるか確認し、そうでない場合は反転させてください。"
+  },
+  "460ea97ea8d1083e044a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Pay as You Go",
+    "translation": "従量課金制"
+  },
+  "463819cac0fd4e019ef6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%lld analyses left",
+    "translation": "残り%1$lld回"
+  },
+  "46b806594b00fdf970d1": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$lld analyses for %2$@. One-time purchase, not a subscription. They never expire.",
+    "translation": "%1$lldは%2$@を分析します。1回限りの購入であり、定期購読ではありません。有効期限はありません。"
+  },
+  "46d04966f6850a78668b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Choose Another Image",
+    "translation": "別の画像を選択"
+  },
+  "46ea13be918e93565ceb": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "No Analyses Remaining",
+    "translation": "分析は残っていません"
+  },
+  "470e089415ad7667c4b0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Moving…",
+    "translation": "移動中…"
+  },
+  "4751a140c214370167ed": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Remove Piece",
+    "translation": "駒を取り除く"
+  },
+  "48162f937f1117d89bdc": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "7 days free, then %@/year",
+    "translation": "7日間無料、その後は%1$@/年"
+  },
+  "48472222ea39617f8bb3": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T14:12:59.569757+00:00",
+    "source": "Use Latest Screenshot",
+    "translation": "最新のスクリーンショットを使用"
+  },
+  "4865cf2cfedfe285c1bd": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Analyze any position from a screenshot: a game you are reviewing, a puzzle or a study.",
+    "translation": "スクリーンショットから、レビュー中の対局、パズル、あるいは研究課題など、あらゆる局面を分析できます。"
+  },
+  "49c1fc898a3e0c6e6dcf": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "rook",
+    "translation": "ルーク"
+  },
+  "4a010dbebf56e69553ad": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Needs a look: ",
+    "translation": "確認が必要： "
+  },
+  "4aba6710fac685f9b5ad": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Photo access is restricted on this %@. Use Photos or Paste instead.",
+    "translation": "この%1$@では写真へのアクセスが制限されています。代わりに「写真」または「貼り付け」を使用してください。"
+  },
+  "4b114f98a06dcfff6ed6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Black castling kingside",
+    "translation": "黒 キングサイドにキャスリング"
+  },
+  "4b19fe9ee7488f769f31": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Unlimited analyses, one payment",
+    "translation": "無制限の分析、1回の支払い"
+  },
+  "4b237c36a369bb8fa1c7": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Engine error",
+    "translation": "エンジンのエラー"
+  },
+  "4c395ddb1182a0fdf9e0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Unlimited",
+    "translation": "無制限"
+  },
+  "4c81f1da0d4cc238c00c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Importing",
+    "translation": "インポート"
+  },
+  "4c8f627469be3980db94": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Camera access is restricted on this device.",
+    "translation": "このデバイスでは、カメラへのアクセスが制限されています。"
+  },
+  "4c9336b5f557f3856642": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Finding the board",
+    "translation": "盤面を見つける"
+  },
+  "4d78df0bd643416845a7": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "queen",
+    "translation": "クイーン"
+  },
+  "4dda5e24d3764d8baec6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Opens the position editor",
+    "translation": "ポジションエディタを開きます"
+  },
+  "4e1660e8c6f5ede2fcf3": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "For a photo, face the screen straight on and avoid glare. A screenshot also works.",
+    "translation": "写真を撮る際は、画面を正面から向き、反射を避けてください。スクリーンショットでも構いません。"
+  },
+  "4e172ca1303d88490e5b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@ positions a second",
+    "translation": "%1$@は2番目の位置に配置します"
+  },
+  "4ecb6995c000437cba1a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Renews every %@. Cancel anytime.",
+    "translation": "%1$@ごとに更新されます。いつでもキャンセル可能です。"
+  },
+  "4ee240c5831f2084d505": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Pro Weekly, which renews every week until you cancel it.",
+    "translation": "『Pro Weekly』は、解約するまで毎週更新されます。"
+  },
+  "4f2bad8512fe942d4add": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "With Pro",
+    "translation": "Pro版では"
+  },
+  "4f56f1ce8bd4efe2ef5a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Chess Notation",
+    "translation": "チェスの棋譜"
+  },
+  "4f6f8d95ddfee8b27edd": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%lld seconds",
+    "translation": "%1$lld秒"
+  },
+  "4f80b4c12caef78cd90c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@ pieces",
+    "translation": "%1$@駒"
+  },
+  "4fce6c3916cd644d1250": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Can’t Castle That Way",
+    "translation": "こちら側にはキャスリングできません"
+  },
+  "4feb854ed01ae2bb98ca": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@ added here taken back.",
+    "translation": "ここに追加された%1$@は取り消されました。"
+  },
+  "502b7eca89962c0207bb": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Play Move Animation",
+    "translation": "手のアニメーションを再生"
+  },
+  "5047829ca0c669a496fa": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": ", edited",
+    "translation": "、編集済み"
+  },
+  "505d97e045fce6daef1c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Purchased Analyses",
+    "translation": "購入した分析"
+  },
+  "505fef72a1d85e5da5ae": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "No free analyses left",
+    "translation": "無料の分析は残っていません"
+  },
+  "50b88b7d24cd26ff36b2": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T14:12:59.569757+00:00",
+    "source": "Could Not Reach iPhone",
+    "translation": "iPhone に接続できません"
+  },
+  "50cb2104f5e6ab9a119b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Stopped",
+    "translation": "停止しました"
+  },
+  "510a9b8e04417f86183d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Updated after more thinking: ",
+    "translation": "さらに検討した結果、更新しました： "
+  },
+  "52a8cad2e968eab8877f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Side to move",
+    "translation": "手番"
+  },
+  "52ab2dd9749c1a504fde": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Runs on your %@: works offline, screenshots are never uploaded",
+    "translation": "お使いの%1$@で動作します：オフラインで動作し、スクリーンショットがアップロードされることはありません"
+  },
+  "52cf195b4cfbd0ddd891": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Best Move",
+    "translation": "最善手"
+  },
+  "534e6486895ac02d1ea8": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Clear History?",
+    "translation": "履歴を消去しますか？"
+  },
+  "549342cc819bac01d613": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Analyze every new screenshot and position, with no limit",
+    "translation": "新しいスクリーンショットや局面をすべて分析し、その数に制限はありません。"
+  },
+  "54d6025515e5c164d8f9": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The king or rook is not on its starting square",
+    "translation": "キングまたはルークが開始位置にいない"
+  },
+  "54e3721c08f302df291e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Payment is charged to your Apple Account when you confirm. The subscription renews automatically at the same price %@ unless you cancel at least 24 hours before the current period ends. Manage or cancel in Settings > Apple Account > Subscriptions.",
+    "translation": "確認時に、Appleアカウントへ課金されます。現在の期間が終了する少なくとも24時間前にキャンセルしない限り、サブスクリプションは同じ価格%1$@で自動的に更新されます。「設定」＞「Appleアカウント」＞「サブスクリプション」で管理またはキャンセルできます。"
+  },
+  "5500cc5a7d89d26c4065": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "History",
+    "translation": "履歴"
+  },
+  "554a70b65bb954910299": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "This board style is unfamiliar, so pieces on it are easier to misread. Check the pieces against your screenshot.",
+    "translation": "この盤面スタイルは馴染みが薄いため、盤上の駒を読み間違えやすくなります。スクリーンショットと照らし合わせて駒を確認してください。"
+  },
+  "559f04965e6bef90840c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Black bishop",
+    "translation": "黒のビショップ"
+  },
+  "55d9ec5fec759f5a9368": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Your weekly subscription is still active",
+    "translation": "週単位のサブスクリプションは引き続き有効です"
+  },
+  "562b8b71ca2436b81f58": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "White castles queenside",
+    "translation": "白 クイーンサイドにキャスリング"
+  },
+  "565a2f0bd4c04f44d895": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "assumed: you are at the bottom",
+    "translation": "前提：現在、ページの一番下にいる"
+  },
+  "5682dfc843181d3f26e7": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Originally: %@",
+    "translation": "原文：%1$@"
+  },
+  "56d8a4ea9b81b17b3bac": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Allow camera access in Settings to take a photo of a chessboard.",
+    "translation": "設定でカメラへのアクセスを許可し、チェス盤の写真を撮影できるようにしてください。"
+  },
+  "57a7324faf715c561929": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Some squares need a look. Check the position in Chess Best Next Move.",
+    "translation": "一部のマスについては確認が必要です。「Chess Best Next Move」で局面を確認してください。"
+  },
+  "57b1a1b6aad0a13ead0f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Black castling queenside",
+    "translation": "黒 クイーンサイドにキャスリング"
+  },
+  "586abfc611fa3491df9a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "White rook",
+    "translation": "白のルーク"
+  },
+  "58988684c09444e71889": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Find the best move with ${applicationName}",
+    "translation": "${applicationName} を使って最善の手を見つけましょう"
+  },
+  "5a0c146da5f59124de16": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Find the best move in ${applicationName}",
+    "translation": "${applicationName} で最善の手を見つけましょう"
+  },
+  "5a4c52ac958c621c955a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "every %@",
+    "translation": "すべての %1$@"
+  },
+  "5a5d27a76be0e32a14a6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Pro, weekly",
+    "translation": "Pro 週間"
+  },
+  "5ad93a37f8f83d6f82b4": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Turns the board around.",
+    "translation": "盤面を反転させます。"
+  },
+  "5ad9754cdbae5479abf0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Fix the Position",
+    "translation": "ポジションを修正する"
+  },
+  "5b4d0c120adf8cbd2262": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The Change in the Published Source",
+    "translation": "公開されたソースコードの変更点"
+  },
+  "5ba4fbbe84be617cc251": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "iPhone Setup Needed",
+    "translation": "iPhoneの設定が必要です"
+  },
+  "5bacd811417f205a5ef3": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Authors",
+    "translation": "著者"
+  },
+  "5c17d3346a2d1b8f6a4f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Black castles kingside",
+    "translation": "黒 キングサイドにキャスリング"
+  },
+  "5c22ba1cd41609c671e7": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Recognition is not sure who is to move. Check the side to move.",
+    "translation": "次に手番が誰にあるか判別できない場合があります。手番の側を確認してください。"
+  },
+  "5c25a56fd8ec010216eb": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Swaps which side is at the bottom",
+    "translation": "どちらの側が下になるかを入れ替える"
+  },
+  "5c5275547801b67b8388": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Showing the Better Move",
+    "translation": "より良い手の提示"
+  },
+  "5c5fc224db6811288bcc": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "week",
+    "translation": "週"
+  },
+  "5d483a2a98693c68626a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "exd8=Q#",
+    "translation": "exd8=Q#"
+  },
+  "5d95c8891f389e1e9b9d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "a b c d e f g h  1.0 (1)",
+    "translation": "a b c d e f g h  1.0 (1)"
+  },
+  "5dac7363d8fb6f3b41c8": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Puts that move in the badge. Nothing is spent.",
+    "translation": "その手をバッジに表示します。消費されるものはありません。"
+  },
+  "5db0039e2699c1162539": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Works on every device signed in to your Apple Account",
+    "translation": "Appleアカウントでサインインしているすべてのデバイスで動作します"
+  },
+  "5de73f04e367b67a3d2a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Thinking",
+    "translation": "思考中"
+  },
+  "5e07f1f30c77cc99d02d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Move Format",
+    "translation": "指し手の表示"
+  },
+  "5f61dfeb93aed5c52cdc": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Analyze Latest",
+    "translation": "最新の画像を解析"
+  },
+  "5fea4386604ca48e0509": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "White",
+    "translation": "白"
+  },
+  "600a3470ba1043cc7509": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Equal",
+    "translation": "等号"
+  },
+  "603910b7d36bd24f1184": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "1 second ago",
+    "translation": "1秒前"
+  },
+  "61221d47069dfa1d32d2": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Recognition Isn't Available",
+    "translation": "認識不可"
+  },
+  "614fe6a4430ad2779c22": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "White pawn",
+    "translation": "白のポーン"
+  },
+  "617e648e76d276ab4ee5": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Move the board cursor up",
+    "translation": "ボード上のカーソルを上に移動する"
+  },
+  "619c93441f7bdaa8ffc1": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The iPhone did not finish in time. Open Chess Best Next Move on iPhone once, then try again.",
+    "translation": "iPhoneでは時間内に完了しませんでした。iPhoneで「Open Chess Best Next Move」を一度起動してから、再度お試しください。"
+  },
+  "6264d5b9f1930a60a77a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The complete source code of this version is published, as the license requires, with a tag for each App Store version.",
+    "translation": "ライセンスの要件に従い、このバージョンの完全なソースコードは、App Storeの各バージョンごとにタグを付けて公開されています。"
+  },
+  "62fb472abbc1909f12b4": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Take a screenshot of the position: press the top button and a volume button together.",
+    "translation": "局面のスクリーンショットを撮影するには、上部のボタンと音量ボタンを同時に押してください。"
+  },
+  "635a9c9198b90d714703": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "This copy of the app is missing its piece recognition model, so boards can't be read from images.",
+    "translation": "このアプリのバージョンには駒認識モデルが搭載されていないため、画像から盤面を読み取ることはできません。"
+  },
+  "639a29e00d919a30bee6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Confirming...",
+    "translation": "確認中..."
+  },
+  "639b396d22536ae16edd": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Camera Access Needed",
+    "translation": "カメラへのアクセスが必要です"
+  },
+  "63a6ac2b728cf771a5d2": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T14:12:59.569757+00:00",
+    "source": "1 Square Needs a Look",
+    "translation": "1マスを確認してください"
+  },
+  "63d75508d071e117828f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "king",
+    "translation": "キング"
+  },
+  "63e2d541f4386c18b94e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Delete",
+    "translation": "削除"
+  },
+  "640e656d6c901c2a0a28": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Stockfish Authors",
+    "translation": "Stockfish 著者"
+  },
+  "6411e8805c708baa1173": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "No Chessboard Found",
+    "translation": "盤面が見つかりません"
+  },
+  "64e585029e8501952659": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Taken 12 seconds ago",
+    "translation": "12秒前に撮影"
+  },
+  "64fae4bca4b889b23fa0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Black king",
+    "translation": "黒のキング"
+  },
+  "652801d62697912e4623": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Analysis not run.",
+    "translation": "分析は実行されていません。"
+  },
+  "6583067c2a2a4c9e23f9": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Engine line",
+    "translation": "エンジンの手順"
+  },
+  "65cf1e2cba02164e695a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Your iPhone could not finish the analysis. Try again.",
+    "translation": "iPhoneで分析を完了できませんでした。もう一度お試しください。"
+  },
+  "65cfb7d46f6e0bd0a6e5": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "In the Shortcuts app, create a shortcut named “Analyze my chess screenshot”. Add “Take Screenshot” as its first action.",
+    "translation": "「ショートカット」アプリで、「チェスのスクリーンショットを分析」という名前のショートカットを作成します。最初のアクションとして「スクリーンショットを撮る」を追加します。"
+  },
+  "663db260526dac9b16f8": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T14:12:59.569757+00:00",
+    "source": "Check the Position on iPhone",
+    "translation": "iPhone で局面を確認"
+  },
+  "6733e7cb1f741b9c0bf5": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "On",
+    "translation": "オン"
+  },
+  "6741733797aebfeadf42": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "a %@",
+    "translation": "a %1$@"
+  },
+  "67a58bcd5a7fc2ad3fce": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Quick answer",
+    "translation": "クイックアンサー"
+  },
+  "67b5dc887ad7225fd214": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": ", low confidence",
+    "translation": "、信頼度が低い"
+  },
+  "67d23f0c63ef05b20d50": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Your board is ready.",
+    "translation": "盤の準備が整いました。"
+  },
+  "69355cb5e586d4168a6e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Opens the start screen to choose a screenshot.",
+    "translation": "スクリーンショットを選択するためのスタート画面が開きます。"
+  },
+  "6960c25d76fb1facea60": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "New chess screenshots are recognized automatically. Tap Analyze if asked.",
+    "translation": "新しいチェスのスクリーンショットは自動的に認識されます。指示があれば「分析」をタップしてください。"
+  },
+  "696d240e9b497feee049": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T14:12:59.569757+00:00",
+    "source": "iPhone Is Busy",
+    "translation": "iPhone は使用中です"
+  },
+  "69c15e9d2e3542c71551": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Turn off %@",
+    "translation": "%1$@を無効にする"
+  },
+  "6a420a97ee8fd68325b5": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Unlimited analyses, at every think time.",
+    "translation": "思考時間ごとに、無制限の分析が可能です。"
+  },
+  "6a72c6479458520c732f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Neural network",
+    "translation": "ニューラルネットワーク"
+  },
+  "6a982379d19f4d2434a8": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The think time is not valid.",
+    "translation": "思考時間は無効です。"
+  },
+  "6ad65af4d4cbbcb58e13": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Tap a square to check or correct the piece read there.",
+    "translation": "マスをタップして、そこに読み取られた駒を確認または修正してください。"
+  },
+  "6afb6c18b32902446c59": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Loading the engine.",
+    "translation": "エンジンを読み込んでいます。"
+  },
+  "6b09c080f2efb0998c85": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Taken ",
+    "translation": "引用 "
+  },
+  "6b2121a9ddff472f7193": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Completed analyses appear here. Reopen a saved result without using another analysis.",
+    "translation": "完了した分析結果はここに表示されます。別の分析を行わずに、保存された結果を再度開くことができます。"
+  },
+  "6b38e2d9c0ac9816c3a6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Apple's subscription settings didn't open. Manage your subscription in the Settings app, under your Apple Account.",
+    "translation": "Appleのサブスクリプション設定が開きませんでした。「設定」アプリのAppleアカウントからサブスクリプションを管理してください。"
+  },
+  "6b8d405809f08a4d0804": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "About %@ a week. The change starts at your next renewal.",
+    "translation": "週あたり%1$@程度です。変更は次回の更新時から適用されます。"
+  },
+  "6b9bb782c7a8ee36dbc7": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Marked squares were hard to read. Something may cover them in your screenshot, such as a banner, an arrow or a menu.",
+    "translation": "マークされたマスは判読しにくかったです。スクリーンショットでは、バナー、矢印、メニューなどがそれらを覆っている可能性があります。"
+  },
+  "6c4a73a8a4a0f439163d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The file may be damaged, too small, or in a format this app can't open.",
+    "translation": "ファイルが破損している、サイズが小さすぎる、またはこのアプリで開けない形式である可能性があります。"
+  },
+  "6c4efb32ce0c9f51af9a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Switch Side to Move",
+    "translation": "手番を変更"
+  },
+  "6cb943ee731f603b7374": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Analysis",
+    "translation": "解析"
+  },
+  "6cd9a061e2169392df33": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$@ takes %2$@ on %3$@",
+    "translation": "%1$@で%3$@の%2$@を取る"
+  },
+  "6e2d8e266a94c5aae8ed": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Tap a square, then a piece. Or tap a piece, then squares.",
+    "translation": "マスをタップしてから駒をタップしてください。あるいは、駒をタップしてからマスをタップしてください。"
+  },
+  "6f831fc7738454a4966d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "White king",
+    "translation": "白のキング"
+  },
+  "70038ea50f35c80af88c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "See Pro",
+    "translation": "「Pro」を参照"
+  },
+  "7026d5c8337f4a14f308": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "top",
+    "translation": "トップ"
+  },
+  "7073440d12be404f77e1": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "White castling kingside",
+    "translation": "白 キングサイドにキャスリング"
+  },
+  "70ac200f3e7ab4da02eb": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "A longer search that keeps running after the answer, up to 2 minutes.",
+    "translation": "回答後も最大2分間、検索が継続される長い検索。"
+  },
+  "70fc9c034ee26e003b77": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Mark as Correct",
+    "translation": "「正解」としてマークする"
+  },
+  "7126cbfe690ae7fcd3bc": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Automatically Analyze New Screenshots",
+    "translation": "新しいスクリーンショットを自動的に分析する"
+  },
+  "7162071d3eaa15c0019c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@, check",
+    "translation": "%1$@、チェック"
+  },
+  "7213480c268ebe0bbbb5": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Shows the board full screen and plays the move. Tap again to return.",
+    "translation": "盤面を全画面表示し、その手を指します。もう一度タップすると元の画面に戻ります。"
+  },
+  "727e45b78149119cd649": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Tap Find Best Move in Siri Suggestions to open Photos, then select a screenshot to analyze. This opens a saved image; it does not take a new screenshot. To capture the board on screen, create the shortcut below.",
+    "translation": "Siriのサジェストで「最善の手を探す」をタップして「写真」アプリを開き、分析したいスクリーンショットを選択してください。これにより保存済みの画像が開かれます。新しいスクリーンショットが撮影されるわけではありません。画面上の盤面をキャプチャするには、以下のショートカットを作成してください。"
+  },
+  "728262d94deea2888725": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Chess engine",
+    "translation": "チェスエンジン"
+  },
+  "737a2cbd406241db1b05": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Flip",
+    "translation": "反転"
+  },
+  "73ad9327a36656ffcf9d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "No analyses remaining. Open Chess Best Next Move on iPhone for Pro or more analyses.",
+    "translation": "分析は残っていません。より詳細な分析が必要な場合は、iPhoneで「Chess Best Next Move」を「Pro」版以上で開いてください。"
+  },
+  "73b1e853726b33712d03": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "No best move.",
+    "translation": "最善の手はない。"
+  },
+  "73d4318d453d91b4f39c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "With the position on screen, take a screenshot.",
+    "translation": "画面上の局面が表示されている状態で、スクリーンショットを撮影してください。"
+  },
+  "74607185f921c4306728": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "depth —",
+    "translation": "depth —"
+  },
+  "752ad3721c9ca8121ac3": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T14:12:59.569757+00:00",
+    "source": "%@ has no legal moves. The game is drawn.",
+    "translation": "%1$@に合法手がないため、引き分けです。"
+  },
+  "75a96793c8e3929b3f6b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Version",
+    "translation": "バージョン"
+  },
+  "75d8d2a5dfa765faf1bc": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Chess Best Next Move is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.",
+    "translation": "「Chess Best Next Move」は、有用であることを願って配布されていますが、いかなる保証も伴わず、商品性および特定目的への適合性に関する黙示の保証すら一切ありません。詳細については、GNU General Public License をご覧ください。"
+  },
+  "760c54035e53d1958f63": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The person who approves purchases for your Apple Account needs to confirm it. Your board is analyzed as soon as it's approved.",
+    "translation": "Appleアカウントの購入を承認する人物による確認が必要です。承認され次第、盤面が分析されます。"
+  },
+  "7673853074fe3a3b7be0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "No free analyses left, and %@.",
+    "translation": "無料の分析は残っておらず、%1$@。"
+  },
+  "767c675b007435223c55": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "billing period",
+    "translation": "請求期間"
+  },
+  "77120fc6b5f4f2db783b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Analyze latest screenshot",
+    "translation": "最新のスクリーンショットを解析"
+  },
+  "7767a063ae62bb4146f2": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Move the board cursor right",
+    "translation": "ボード上のカーソルを右に移動する"
+  },
+  "77cdda461ea3e09357a8": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Open Chess Best Next Move on iPhone and allow full Photos access to read new screenshots.",
+    "translation": "iPhoneで「Open Chess Best Next Move」を起動し、新しいスクリーンショットを読み込むために「写真」アプリへの完全なアクセスを許可してください。"
+  },
+  "78356393817438eac772": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Free analyses back to %1$lld of %2$lld.",
+    "translation": "%2$lldの%1$lldまで遡って無料で分析します。"
+  },
+  "792280911fffbd80f19b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "1 hour ago",
+    "translation": "1時間前"
+  },
+  "793d04740f95955874b6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Tap to return to the result.",
+    "translation": "タップして結果画面に戻る。"
+  },
+  "798e5b9d329da41834be": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Only for the Control Center path: add Wait (3 seconds) before Take Screenshot. Do not add this delay for Siri, the Action button, or Back Tap. If you use both paths, duplicate the shortcut, name the copy Chess Screenshot Control, and add Wait only to that copy. A Wait action runs every time its shortcut runs.",
+    "translation": "「コントロールセンター」パスに限り、「スクリーンショットを撮る」の前に「待機（3秒）」を追加してください。Siri、アクションボタン、バックタップについては、この遅延を追加しないでください。両方のパスを使用する場合は、ショートカットを複製し、コピーに「チェス・スクリーンショット・コントロール」という名前を付け、そのコピーにのみ「待機」を追加してください。「待機」アクションは、ショートカットが実行されるたびに実行されます。"
+  },
+  "7ad510ef25a7364907bc": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Chess Notation",
+    "translation": "チェスの棋譜"
+  },
+  "7bae0c65e93e04699b70": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Dismiss",
+    "translation": "閉じる"
+  },
+  "7bb2fec23dc9d1f62cdf": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "With this off, a notice offers the move instead, so the move on screen does not change while you are reading it.",
+    "translation": "この機能をオフにすると、代わりに手筋を提示する通知が表示されるため、読んでいる間、画面上の手筋は変更されません。"
+  },
+  "7bcf08061753c2eb3eb1": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Board appearance",
+    "translation": "盤面の外観"
+  },
+  "7bf1ebd7a8ee3c118454": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Their likely move: %@.",
+    "translation": "相手の予想される手：%1$@。"
+  },
+  "7c7ad931cc4fa0d3c303": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "An analysis is spent on a position you have not analyzed before. Re-running the same board, at any think time, is free.",
+    "translation": "分析は、以前に分析したことのない局面に対して行われます。どの思考時間であっても、同じ局面を再実行するのは無料です。"
+  },
+  "7c877a90aa52826e9497": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Open Chess Best Next Move and import the screenshot from Photos.",
+    "translation": "「Open Chess Best Next Move」を起動し、「写真」からスクリーンショットをインポートしてください。"
+  },
+  "7c8bceb6d0d55aad7cfc": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$@ is ahead by %2$@ pawns",
+    "translation": "%1$@は%2$@のポーンをリードしている"
+  },
+  "7cbf387c84cfcbdfe369": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Chess Best Next Move isn't ready. Open the app, then run the shortcut again.",
+    "translation": "「Chess Best Next Move」の準備が整っていません。アプリを開き、ショートカットを再度実行してください。"
+  },
+  "7d67ddb8ae65f954b980": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T14:12:59.569757+00:00",
+    "source": "1 analysis",
+    "translation": "解析1回"
+  },
+  "7e4d22971b5986575357": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Waiting for approval",
+    "translation": "承認待ち"
+  },
+  "7e78fe1b484430d6c26d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Uses one analysis or Pro access. Reanalysis may be free.",
+    "translation": "1回の分析またはProアクセスを使用します。再分析は無料の場合があります。"
+  },
+  "7eb6f52a9496dc0e0366": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Check the pieces, then analyze.",
+    "translation": "駒を確認してから分析してください。"
+  },
+  "7faa7019894d7b773f99": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "White O-O",
+    "translation": "白 O-O"
+  },
+  "8043a6e43f92709522c0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Saved analysis. No analysis used.",
+    "translation": "保存された分析。分析は使用されていません。"
+  },
+  "80b9afb974b45fe0a9eb": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "This removes saved positions and results from this device. It does not restore spent analyses.",
+    "translation": "これにより、このデバイスから保存された局面と結果が削除されます。一度終了した分析は復元されません。"
+  },
+  "81298ba6b748cae97c27": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T14:12:59.569757+00:00",
+    "source": "%1$@ is in check but it's %2$@'s move.",
+    "translation": "%1$@がチェックされていますが、%2$@の手番です。"
+  },
+  "8153c63fc00b1a27b9ba": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Both",
+    "translation": "両方"
+  },
+  "8194473d181df1f094b1": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Nothing in your screenshot says who is to move: no highlighted last move and no clock. Check the side to move.",
+    "translation": "スクリーンショットには、どちらが指す番なのかを示す情報が一切ありません。直前の手がハイライトされておらず、時計も表示されていません。どちらが指す番かを確認してください。"
+  },
+  "81f73575043a79927118": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Stop Move Animation",
+    "translation": "手のアニメーションを停止"
+  },
+  "820c3bc2222a7d0281d3": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Clear board",
+    "translation": "盤面をクリア"
+  },
+  "8232b373b9abe3c061d7": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Opens Chess Best Next Move to analyze it",
+    "translation": "「Chess Best Next Move」を開いて分析する"
+  },
+  "82bae0ce69dffb1e093b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%lld weeks",
+    "translation": "%1$lld週間"
+  },
+  "82cc3d6d984025195684": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "No free analyses",
+    "translation": "無料の分析は行わない"
+  },
+  "83145e8acb57c967964b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Finds the best move in a screenshot of a chess position. Pass a screenshot, or choose one from Photos when Chess Best Next Move opens.",
+    "translation": "チェスの局面が写ったスクリーンショットから最善の手を見つけます。『Chess Best Next Move』が起動したら、スクリーンショットを指定するか、「写真」アプリから選択してください。"
+  },
+  "831ac2523dd1535cb351": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Looks Right",
+    "translation": "見た目が適切"
+  },
+  "832bd01668310a53e09a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Screenshot",
+    "translation": "スクリーンショット"
+  },
+  "83c681f5761337efd935": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Choose a saved screenshot",
+    "translation": "保存済みのスクリーンショットを選択してください"
+  },
+  "83ff7f715e5a2efd38ed": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@; and so on",
+    "translation": "%1$@ など"
+  },
+  "8447d13b35a04b52c36b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "day",
+    "translation": "日"
+  },
+  "849bf0c228477a5d7a2d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Stockfish's neural network (nn-1a298aa575a0.nnue) is trained on data provided by the Leela Chess Zero project, which is made available under the Open Database License (ODbL).",
+    "translation": "Stockfishのニューラルネットワーク（nn-1a298aa575a0.nnue）は、Open Database License（ODbL）の下で公開されているLeela Chess Zeroプロジェクトが提供するデータを用いて学習されています。"
+  },
+  "85345deb4e1e542d4adf": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@ has more than 8 pawns.",
+    "translation": "%1$@は8個以上のポーンを持っています。"
+  },
+  "856d2112cbf0b108cbfc": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Opens in Safari.",
+    "translation": "Safariで開きます。"
+  },
+  "857137f093e0e14ab880": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T14:12:59.569757+00:00",
+    "source": "Lifetime Is Unlocked",
+    "translation": "買い切り版が有効です"
+  },
+  "859059436ba9e962f747": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Better Move Found",
+    "translation": "より良い手が見つかりました"
+  },
+  "85a656cee46268df0615": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "On an iPad with a Home button, press the top button and the Home button at the same time.",
+    "translation": "ホームボタン付きのiPadでは、上部のボタンとホームボタンを同時に押してください。"
+  },
+  "866adb7843d564c0c460": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$lld%2$@min ago",
+    "translation": "%1$lld%2$@分前"
+  },
+  "86a5c013902bd91b7872": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "A screenshot of a chess position. Leave empty to choose from Photos.",
+    "translation": "チェスの局面のスクリーンショット。空欄のままにすると、「写真」から選択できます。"
+  },
+  "86ac161fa2e72255a7a1": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "No best move yet.",
+    "translation": "まだ最善の手はありません。"
+  },
+  "8717b07025278440cf7a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Put the board cursor away",
+    "translation": "ボードカーソルを非表示にする"
+  },
+  "875163eff219232bd981": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Reset",
+    "translation": "リセット"
+  },
+  "87572165e9fa7107f0e0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Steps",
+    "translation": "手順"
+  },
+  "87cbb7f2c7804a8fe49d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Part of the board is outside your screenshot, so pieces on the marked edge squares may be missing.",
+    "translation": "盤面の一部がスクリーンショットの範囲外にあるため、マークされた端のマスにある駒が欠落している可能性があります。"
+  },
+  "886987f7f3ec81942e11": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Open Settings > Accessibility > Touch > Back Tap. Choose Double Tap or Triple Tap, scroll to Shortcuts, and select Analyze my chess screenshot without the Wait action.",
+    "translation": "[設定] > [アクセシビリティ] > [タッチ] > [バックタップ] を開きます。「ダブルタップ」または「トリプルタップ」を選択し、「ショートカット」までスクロールして、「待機」アクションなしで「チェスのスクリーンショットを分析」を選択します。"
+  },
+  "88f3d6668540f57e4b24": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "king",
+    "translation": "キング"
+  },
+  "89940af61c6f09a6b6e1": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Knight takes f7, check",
+    "translation": "ナイトでf7の駒を取ってチェック"
+  },
+  "89b6c21f76fb8bbca1ab": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T14:12:59.569757+00:00",
+    "source": "Stalemate. There are no legal moves.",
+    "translation": "ステイルメイトです。合法手はありません。"
+  },
+  "89c41428fcdb4ebdce7a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Stealth Mode",
+    "translation": "人間らしい指し手"
+  },
+  "8a6d71a3398988ca9a87": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@ is in check from more than two pieces.",
+    "translation": "%1$@は、2つ以上の駒からチェックを受けています。"
+  },
+  "8adab263a1ae1c73e880": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Chess Best Next Move couldn't analyze this position.",
+    "translation": "「Chess Best Next Move」はこの局面を分析できませんでした。"
+  },
+  "8b6207c3be40244768b9": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Analyzes again without it. Re-running is free.",
+    "translation": "それなしで再度分析します。再実行は無料です。"
+  },
+  "8c0e600246bb7d2aab96": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Help",
+    "translation": "ヘルプ"
+  },
+  "8c19d5b9fa1fb7b28925": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Neural Network",
+    "translation": "ニューラルネットワーク"
+  },
+  "8ca1cab617c915346c6a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Plain English",
+    "translation": "言葉で説明"
+  },
+  "8d9709a97c374dc375f8": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "knight",
+    "translation": "ナイト"
+  },
+  "8e0abfe5ed0c8fd09e95": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Restore Purchases",
+    "translation": "購入を復元"
+  },
+  "8e2798d03ff659459b2c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@ forgotten.",
+    "translation": "%1$@が省略されています。"
+  },
+  "8e8981c6ef9af745a2f9": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Open Settings > Action Button. Swipe to Shortcut, tap Choose a Shortcut, and select Analyze my chess screenshot without the Wait action.",
+    "translation": "「設定」＞「アクションボタン」を開きます。「スワイプでショートカット」をタップし、「ショートカットを選択」をタップして、「待機」アクションを含まない「チェスのスクリーンショットを分析」を選択します。"
+  },
+  "8ed29140af7c8240ec11": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Unlock your device and allow any requested permissions. When Siri runs the shortcut, it takes the screenshot, saves it to Recents, and opens Chess Best Next Move to analyze it.",
+    "translation": "デバイスのロックを解除し、要求される権限をすべて許可してください。Siriがショートカットを実行すると、スクリーンショットが撮影され、「最近使った項目」に保存された後、「Chess Best Next Move」アプリが起動して分析が行われます。"
+  },
+  "8eed1aaf22da724a1929": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "This position needs confirmation. Open the screenshot in Chess Best Next Move on iPhone.",
+    "translation": "この局面は確認が必要です。iPhoneの「Chess Best Next Move」アプリでスクリーンショットを開いてください。"
+  },
+  "8f95380e7baa068f365e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "No chessboard found in that image. This didn't use a free analysis.",
+    "translation": "その画像にはチェス盤が見つかりませんでした。これは無料の分析機能を使用していません。"
+  },
+  "8ff8022759c2586908b5": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Close",
+    "translation": "閉じる"
+  },
+  "903a4800c31fe1193ae8": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Open Shortcuts",
+    "translation": "ショートカットを開く"
+  },
+  "907fe985378fbd6c5fb6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Chess Best Next Move couldn't read that image. Pass a screenshot to the shortcut.",
+    "translation": "「Chess Best Next Move」はその画像を読み取ることができませんでした。スクリーンショットをショートカットに送信してください。"
+  },
+  "909fae6f5b46b2f3ac41": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Check",
+    "translation": "チェック"
+  },
+  "912113e1b96740a5a48d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Standard Board",
+    "translation": "標準の盤面"
+  },
+  "91abea317998f7502dd8": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "depth not reported yet",
+    "translation": "深さはまだ報告されていません"
+  },
+  "91d804d27d00db4c17e1": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Assumes castling is still allowed.",
+    "translation": "キャスリングは依然として許可されているものとみなします。"
+  },
+  "928e1d60f399462a63b1": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Run with Back Tap",
+    "translation": "「Back Tap」で実行"
+  },
+  "92aa806b22330a936028": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Black queen",
+    "translation": "黒のクイーン"
+  },
+  "92ba91841f0db6444af8": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%.1f of %@",
+    "translation": "%1$.1fの%2$@"
+  },
+  "934c1900fec600cad798": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Tap a square to fix it. You can analyze once the problems below are fixed.",
+    "translation": "マスをタップして修正してください。以下の問題が修正され次第、分析を行うことができます。"
+  },
+  "939f6f75e17a4853b8fd": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "If Siri offers ChatGPT instead, try saying “Siri, run the shortcut Analyze my chess screenshot”. If it still does not run your shortcut, use one of the controls above. If Siri asks for a screenshot, check that you are running your saved shortcut and that both image inputs use the Screenshot variable from Take Screenshot.",
+    "translation": "Siriが代わりにChatGPTを提案した場合は、「Siri、ショートカット『Analyze my chess screenshot』を実行して」と試してみてください。それでもショートカットが実行されない場合は、上記の操作のいずれかを行ってください。Siriがスクリーンショットを要求した場合は、保存したショートカットが実行されていること、および両方の画像入力で「スクリーンショットを撮る」の「Screenshot」変数が使用されていることを確認してください。"
+  },
+  "9421050e59edfc2bcb8b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Best value, about %@ a week",
+    "translation": "最高のコストパフォーマンス、週あたり約%1$@"
+  },
+  "9459d472b0c5506eaad0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Unlimited Best Moves",
+    "translation": "無制限の「ベストムーブ」"
+  },
+  "947c52f09359a8f7cc17": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Could not reach the iPhone app. Check the connection and open Chess Best Next Move on iPhone once.",
+    "translation": "iPhoneアプリに接続できませんでした。接続を確認し、iPhoneで「Chess Best Next Move」を一度起動してください。"
+  },
+  "954a58172de86aba72f8": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The chess engine did not start.",
+    "translation": "チェスエンジンが起動しませんでした。"
+  },
+  "95528a8cde698638c712": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The board is small in your screenshot, about %lld pixels a square, which makes the pieces hard to read. A screenshot with the board larger reads better.",
+    "translation": "スクリーンショット内の盤面は小さく、1マスあたり約%1$lldピクセルであるため、駒が判別しにくくなっています。盤面を大きくしたスクリーンショットの方が見やすくなります。"
+  },
+  "95e9363ed7686175f07d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The chess engine could not start.",
+    "translation": "チェスエンジンを起動できませんでした。"
+  },
+  "961c3ad0961e5ad2dc8a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Invalid position: ",
+    "translation": "無効な局面： "
+  },
+  "96f42601047b145aabba": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Double tap to see the purchase options.",
+    "translation": "ダブルタップすると購入オプションが表示されます。"
+  },
+  "9743cc7d960f588c0f7c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Your board",
+    "translation": "あなたの盤面"
+  },
+  "978946309bfc24b9cfca": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Purchases restored.",
+    "translation": "購入履歴が復元されました。"
+  },
+  "97be1605c9ca6064e0ff": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Best reply",
+    "translation": "最適な回答"
+  },
+  "97ef46163e9a6bf4be42": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Open Settings",
+    "translation": "設定を開く"
+  },
+  "981598a7f7276138c432": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "After 7 days, your Apple Account is charged %@ per year unless you cancel at least 24 hours before the trial ends. Manage or cancel in Settings > Apple Account > Subscriptions.",
+    "translation": "7日後、試用期間が終了する少なくとも24時間前までにキャンセルしない限り、Appleアカウントに年間%1$@が請求されます。「設定」＞「Appleアカウント」＞「サブスクリプション」で管理またはキャンセルしてください。"
+  },
+  "981b6537d90062639b33": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "More thinking found a better move. The quick result is still shown. Pro unlocks the improvement.",
+    "translation": "さらに検討を重ねた結果、より良い手が発見されました。迅速な結果も引き続き表示されます。「Pro」版では、この改善された手が解除されます。"
+  },
+  "98b4e785361ece333132": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Create the shortcut",
+    "translation": "ショートカットを作成する"
+  },
+  "98ccfd32dfc9ef54626b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Get the best move from ${applicationName}",
+    "translation": "${applicationName}から最善の手を導き出してください"
+  },
+  "9a55ff7a921ff515efb7": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Free Analyses",
+    "translation": "無料の分析"
+  },
+  "9b1a3c68e73fd4b17192": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The analysis is still running in Chess Best Next Move.",
+    "translation": "「Chess Best Next Move」では、現在も分析が実行中です。"
+  },
+  "9b362ab8b1ca3fc9f8f6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$@ from %2$@",
+    "translation": "%1$@ からの %2$@"
+  },
+  "9b3e6a5792164172a913": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$lld of %2$lld free analyses left",
+    "translation": "無料分析は全%2$lld回のうち残り%1$lld回"
+  },
+  "9b416ce17873386e99b5": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "About",
+    "translation": "概要"
+  },
+  "9c2646b2ed7985ee9ab9": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Continue: %@ once",
+    "translation": "続行：%1$@を1回実行"
+  },
+  "9c3374e8eb4fa79c5ea4": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Engine",
+    "translation": "エンジン"
+  },
+  "9c55c0d8512760820bf3": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Longer think times find deeper moves. Re-running a board with another think time is free.",
+    "translation": "思考時間が長いほど、より深い手が見つかります。別の思考時間で同じ局面を再実行するのは無料です。"
+  },
+  "9c5a8dbbc95fc9d576af": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Training Data and License",
+    "translation": "トレーニングデータとライセンス"
+  },
+  "9c8d8f9368b064f05143": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Discard changes?",
+    "translation": "変更を破棄しますか？"
+  },
+  "9c96ee7b8891330a88ee": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Waiting for purchase approval. The analysis starts when it is approved.",
+    "translation": "購入承認待ちです。承認され次第、分析が開始されます。"
+  },
+  "9d70cda159108bfc4849": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Black pawn",
+    "translation": "黒のポーン"
+  },
+  "9da24b77ca0b41632bf2": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Their move is a guess from the engine's own line. This answer holds only if they play it.",
+    "translation": "相手の指し手は、エンジン自身の指し手候補から推測されたものです。この回答は、相手が実際にその手を指した場合にのみ有効です。"
+  },
+  "9da44f04484df27ce333": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@, none left",
+    "translation": "%1$@、残なし"
+  },
+  "9dbc0788f34f50fa78a7": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Something in your screenshot covers the marked squares, such as a banner, a card or a menu.",
+    "translation": "スクリーンショット内のバナー、カード、メニューなどが、マークされたマスを覆っています。"
+  },
+  "9e1ebd87b738808636de": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The app reads the board and finds the best move.",
+    "translation": "このアプリは盤面を読み取り、最善の手を見つけます。"
+  },
+  "9e780715634c3939a922": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Think Longer: %@",
+    "translation": "もっと深く考える：%1$@"
+  },
+  "9eeb44a68fb0da0bdb2a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Switch to yearly: %@/year",
+    "translation": "年間プランに切り替える：%1$@/年"
+  },
+  "9efe4741cc7a1bb0a6ba": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Troubleshooting",
+    "translation": "トラブルシューティング"
+  },
+  "9f3de5998533211e1319": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "15 analyses that never expire",
+    "translation": "有効期限のない15の分析"
+  },
+  "a094f3ba8e223226d6ed": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Their likely move",
+    "translation": "相手の予想される手"
+  },
+  "a0c61be8e2b0c85387bc": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Edit position",
+    "translation": "局面を編集"
+  },
+  "a105ea1685297b8088e3": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Analyze on Open",
+    "translation": "起動時に解析"
+  },
+  "a15ecb28c2864404d4cf": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The chess engine stopped unexpectedly.",
+    "translation": "チェスエンジンが予期せず停止しました。"
+  },
+  "a17dbcf65dc84988ad01": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Discard",
+    "translation": "破棄"
+  },
+  "a1b515dfdaa69b9bb5cd": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Your subscriptions opened in the App Store.",
+    "translation": "App Storeで購読が開始されました。"
+  },
+  "a265db5838f08c669aa4": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Opens the saved result without starting a new search.",
+    "translation": "新しい検索を開始せずに、保存された結果を開きます。"
+  },
+  "a2960b9ff94d3fe45185": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Free",
+    "translation": "無料"
+  },
+  "a2c2ba0d198cc83e3a6e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": ", if they play ",
+    "translation": "、もし彼らが指すなら "
+  },
+  "a2c3126b61c8afd29a5b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Choose from Photos",
+    "translation": "写真から選択"
+  },
+  "a39dbad0ea5e98a95cf9": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Think longer: 10 s",
+    "translation": "思考時間を長くする：10秒"
+  },
+  "a3eba77f151a7836f040": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Try Again",
+    "translation": "再試行"
+  },
+  "a5b36aede10d2667dc0f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "King",
+    "translation": "キング"
+  },
+  "a665846ee616ee6cfe46": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Two arrows. Their likely move first: %1$@. Then your best reply, which holds only if they play it: %2$@.",
+    "translation": "2つの矢印。相手の予想される最初の指し手：%1$@。次に、相手がその手を指した場合にのみ有効となる、あなたの最善の応手：%2$@。"
+  },
+  "a66fdafdb4af4ecad163": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "When you open the Watch app, analyze your latest iPhone screenshot. New positions use one analysis or Pro access. Saved results are reused without another analysis.",
+    "translation": "Watchアプリを開いたら、最新のiPhoneスクリーンショットを分析してください。新しい局面では、1回の分析またはProアクセスが必要です。保存された結果は、再度分析することなく再利用されます。"
+  },
+  "a72331674cc7698afc46": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Edited",
+    "translation": "編集済み"
+  },
+  "a73e187a0f797cb5423b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Search moves or positions",
+    "translation": "手や局面を検索する"
+  },
+  "a745d75f624a87d78e2a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Longest Search",
+    "translation": "最長探索"
+  },
+  "a7eaadbcd22646ad6ffd": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Keychain %1$@ failed with status %2$d (%3$@)",
+    "translation": "キーチェーン %1$@ の処理がステータス %2$d (%3$@) で失敗しました"
+  },
+  "a837f5e7924d9ca39ea4": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "When you open the app, look for a new chess screenshot and analyze it automatically. Requires Full Access to Photos. Individual analyses are used only after you tap Analyze.",
+    "translation": "アプリを開いたら、新しいチェスのスクリーンショットを探し、自動的に分析してください。「写真」への完全なアクセス権が必要です。個々の分析は、「分析」をタップした後にのみ使用されます。"
+  },
+  "a8c250f71ea2c6a16434": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Nothing changed: the stored analyses could not be read.",
+    "translation": "変更点なし：保存されていた分析データを読み取ることができませんでした。"
+  },
+  "a971baf40a9f840f561d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Shows fewer moves",
+    "translation": "表示される手数が少ない"
+  },
+  "a9e1e0f5322889310fe7": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Open screenshot analysis on your Watch.",
+    "translation": "Watchでスクリーンショットの分析を開いてください。"
+  },
+  "aa8e4d22a630fafd9a7a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Checkmate",
+    "translation": "チェックメイト"
+  },
+  "aaead9d7cd525402b68c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Classic Green",
+    "translation": "クラシック・グリーン"
+  },
+  "ab3500ca75a622bd6216": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$lld%2$@days ago",
+    "translation": "%1$lld%2$@日前"
+  },
+  "ab3a9011928e21529d82": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Pro, lifetime",
+    "translation": "Pro 買い切り"
+  },
+  "ab3e0b7ab147a4fb75be": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "That was your last free analysis.",
+    "translation": "これが最後の無料分析でした。"
+  },
+  "ab78367e1fadefd53594": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$@, %2$@ per %3$@. %4$@",
+    "translation": "%1$@、%2$@ あたり %3$@。%4$@"
+  },
+  "ab9d92769c80eccdad01": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "How to Take a Screenshot",
+    "translation": "スクリーンショットの撮り方"
+  },
+  "ac188e469c563badc4b2": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Not evaluated yet",
+    "translation": "まだ評価されていません"
+  },
+  "ac9f60d2888961121261": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Stockfish Neural Network",
+    "translation": "Stockfish ニューラルネットワーク"
+  },
+  "acc13c5ed87a9cbdc06b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Evaluation",
+    "translation": "評価"
+  },
+  "acd23dcc21df7ecd69c7": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Licenses",
+    "translation": "ライセンス"
+  },
+  "ace1520e0d39b009e597": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Use the name reported by Get Current App, which may differ from the App Store title. To check it, temporarily add Show Result with the current app’s Name after Get Current App, then run it with the Action button while your board app is visible. Remove Show Result after checking. Test the finished shortcut with your board app visible and again in another app. Running it from the shortcut editor checks Shortcuts instead of your board app.",
+    "translation": "「Get Current App」によって報告される名前を使用してください。これはApp Storeのタイトルとは異なる場合があります。確認するには、「Get Current App」の後に「現在のアプリの名前で結果を表示」を一時的に追加し、ボードアプリが表示されている状態でアクションボタンを押して実行してください。確認後は「結果を表示」を削除してください。 完成したショートカットを、ボードアプリが表示されている状態でテストし、さらに別のアプリでもテストしてください。ショートカットエディタから実行すると、ボードアプリではなく「Shortcuts」アプリが起動してしまいます。"
+  },
+  "ad0dca3d3ce2fa7ddfe0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%lld days ago",
+    "translation": "%1$lld日前"
+  },
+  "ad3c3e9b53e744260661": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Tap to start or stop the repeating move animation.",
+    "translation": "タップすると、手番の繰り返しアニメーションの再生または停止が行われます。"
+  },
+  "adc598f9e585613296c1": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "year",
+    "translation": "年"
+  },
+  "adde2435cdd5eb6a0773": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Privacy Policy",
+    "translation": "プライバシーポリシー"
+  },
+  "ae2b728f8e8445ab95ee": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Rook",
+    "translation": "ルーク"
+  },
+  "ae500eff6c2e9a03b7ad": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Take Photo",
+    "translation": "写真を撮る"
+  },
+  "aec9c15441247fed8fd6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The iPhone app is busy. Leave Chess Best Next Move on iPhone, then try again.",
+    "translation": "iPhoneアプリは現在使用中です。「Chess Best Next Move」をiPhone上でそのままにして、しばらくしてから再度お試しください。"
+  },
+  "af0a2f11226d747cbacf": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "This didn't use a free analysis.",
+    "translation": "この分析には無料の分析ツールは使用されていません。"
+  },
+  "af972a5193874f4370ab": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Without Pro the longer search still runs, stops at %@, and says when it finds a better move. What you choose here is saved for when you get Pro.",
+    "translation": "Pro版がない場合でも、ロングサーチは実行され、%1$@で停止し、より良い手が見つかった際に通知されます。ここで選択した内容は、Pro版を入手した際に反映されます。"
+  },
+  "afa06d6753ccb6cfea3c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Opens purchase options",
+    "translation": "購入オプションを表示します"
+  },
+  "b00af019473cdb95c123": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The move repeats. Tap to return to the result.",
+    "translation": "同じ手が繰り返されます。タップすると結果画面に戻ります。"
+  },
+  "b0195811fc38ee9f929e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Changes in this app",
+    "translation": "このアプリの変更点"
+  },
+  "b0336f0645d90184847a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Castles kingside",
+    "translation": "キングサイドにキャスリング"
+  },
+  "b155a28ac6f029fb6e7c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "No Screenshot Found",
+    "translation": "スクリーンショットなし"
+  },
+  "b166d382e19c6badd884": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Keep the chess position on screen, then quickly tap the back of your iPhone two or three times, matching your setting. You do not need to open Control Center or add a three-second wait.",
+    "translation": "画面上のチェスの局面を表示したまま、設定に合わせてiPhoneの背面を2～3回素早くタップしてください。コントロールセンターを開いたり、3秒間の待機時間を設けたりする必要はありません。"
+  },
+  "b1673e38ed8243d7ed5b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$@, plus %2$@",
+    "translation": "%1$@、および %2$@"
+  },
+  "b1cabfbc0168a110e6bb": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%lld years",
+    "translation": "%1$lld年"
+  },
+  "b2882b47d84f37eb1630": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Set Up the Position by Hand",
+    "translation": "手動で局面を設定する"
+  },
+  "b2c6ef07f853d793100a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Arms it: then every square you tap gets it",
+    "translation": "Arms it：タップしたすべてのマスにそれが配置される"
+  },
+  "b32b286a1187f3b038dc": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$@, %2$lld of %3$lld left",
+    "translation": "%1$@、%2$lldの%3$lldが残っています"
+  },
+  "b3fc6b71331f9bb46562": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Undo",
+    "translation": "取り消す"
+  },
+  "b471e33644a8abfc7a9f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T14:12:59.569757+00:00",
+    "source": "No legal moves: it's checkmate.",
+    "translation": "合法手なし。チェックメイトです。"
+  },
+  "b4864aef5a4d974950ae": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "New screenshot",
+    "translation": "新しいスクリーンショット"
+  },
+  "b4ceb317eeb8d6bc3df5": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Pro, yearly",
+    "translation": "Pro 年間"
+  },
+  "b5f6556910a08b38ac41": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Stopped when the app went to the background. Run it again for the full think time.",
+    "translation": "アプリがバックグラウンドに移行した際に停止しました。完全な思考時間を確保するには、再度実行してください。"
+  },
+  "b61106566308373f8ec3": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "None yet",
+    "translation": "まだありません"
+  },
+  "b62594f5b58d9b8afc6b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$lld of %2$lld free analyses left, plus %3$@.",
+    "translation": "%1$lldの%2$lld無料分析が残っており、さらに%3$@があります。"
+  },
+  "b656924b03dc5f4fa78d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Back Tap lets you run a shortcut by quickly tapping the back of your iPhone with your finger two or three times. It is a gesture on the back of the phone, not a button on the screen.",
+    "translation": "「Back Tap」は、iPhoneの背面を指で2～3回素早くタップすることでショートカットを実行できる機能です。これは画面上のボタンではなく、端末の背面で行うジェスチャーです。"
+  },
+  "b6723e8e7153f782f191": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$@ takes %2$@ on %3$@ and moves to %4$@, en passant",
+    "translation": "%1$@で%3$@の%2$@をアンパッサンで取り、%4$@へ"
+  },
+  "b6c66c4869cf001e6066": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Shows the whole line",
+    "translation": "行全体を表示します"
+  },
+  "b7b5eb5f9e51152440f8": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "You can still set up the position by hand and analyze it.",
+    "translation": "手動で局面を設定して分析することも可能です。"
+  },
+  "b7b93905479d667c7621": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The analysis was canceled.",
+    "translation": "分析はキャンセルされました。"
+  },
+  "b843d9ce8392dd9b65d0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Start Free Trial",
+    "translation": "無料トライアルを開始"
+  },
+  "b8c7d4197ddc1b726a76": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "each %@",
+    "translation": "各 %1$@"
+  },
+  "b97bdedcb6d5fded120f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Show Better Move",
+    "translation": "「より良い手」を表示"
+  },
+  "b994f52449076e53aedb": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%lld seconds ago",
+    "translation": "%1$lld秒前"
+  },
+  "b9b3ebb2a6abcc2b3c03": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "bottom",
+    "translation": "下部"
+  },
+  "ba54df2eb5218e3a5d48": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "bishop",
+    "translation": "ビショップ"
+  },
+  "ba5f35e98c8af991665b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Couldn't open your latest screenshot. Try Photos instead.",
+    "translation": "最新のスクリーンショットを開くことができませんでした。「写真」アプリを試してみてください。"
+  },
+  "ba9524a075f7823ae3e2": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "New chess screenshot found. Tap Analyze to continue. Individual analyses are used only after you tap.",
+    "translation": "新しいチェスのスクリーンショットが見つかりました。「分析」をタップして続行してください。個別の分析は、タップした後にのみ使用されます。"
+  },
+  "bc12bdfca63cb6bf4358": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Try Again",
+    "translation": "再試行"
+  },
+  "bc33f7c195058e337012": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Yearly",
+    "translation": "年次"
+  },
+  "bc74d52136e61330dc17": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%lld minutes ago",
+    "translation": "%1$lld分前"
+  },
+  "bc92a4b71fdf2bd27d58": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Tap squares to place %@",
+    "translation": "マスをタップして%1$@を配置してください"
+  },
+  "bcb2b478013fbe0de671": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Flip board",
+    "translation": "盤面を反転"
+  },
+  "bd27d75311ebe85fa349": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "On an iPhone with a Home button, press the side button and the Home button at the same time.",
+    "translation": "ホームボタン付きのiPhoneでは、サイドボタンとホームボタンを同時に押してください。"
+  },
+  "bd33623895d3718a6086": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Come back here.",
+    "translation": "ここに戻ってきてください。"
+  },
+  "bd399341b1ccd0cf5342": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "15 Analyses",
+    "translation": "15の分析"
+  },
+  "bddf56c6be7dbafbbacd": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Add “Find Best Move” from Chess Best Next Move. Tap its Screenshot input, choose Select Variable, and select the output of Take Screenshot. It should read “Find the best move in Screenshot”, with Screenshot shown as a variable token with the screenshot icon, like the input in Save to Photo Album. A pale Screenshot placeholder is not a connected image. Do not type the word Screenshot or leave the input set to Ask Each Time. The app receives this image directly, without looking it up in Photos.",
+    "translation": "「Chess Best Next Move」から「Find Best Move」を追加します。その「Screenshot」入力欄をタップし、「変数を選択」を選び、「スクリーンショットを撮る」の出力を選択します。表示は「Screenshot内の最善の手を見つける」となり、「Screenshot」は「写真アルバムに保存」の入力欄と同様に、スクリーンショットのアイコンが付いた変数トークンとして表示されます。 淡い色の「スクリーンショット」プレースホルダーは、リンクされた画像ではありません。「スクリーンショット」という単語を入力したり、入力を「その都度確認」に設定したままにしたりしないでください。アプリは「写真」アプリで検索することなく、この画像を直接取得します。"
+  },
+  "bdeb37d13704a9213f4b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The pawn on %@ can't stand on the back rank.",
+    "translation": "%1$@にあるポーンは、バックランクに立つことはできません。"
+  },
+  "bed787f84e05bb36228a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Choose a screenshot from Photos.",
+    "translation": "「写真」からスクリーンショットを選択してください。"
+  },
+  "bf24a220f2beab4eca7a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Best move so far: ",
+    "translation": "これまでの最善手： "
+  },
+  "bf4cf391452ff391634f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Lifetime",
+    "translation": "有効期間"
+  },
+  "bf57ac94f3c721537f33": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The payment went through, but the analyses couldn't be added yet. They are added the next time you open the app.",
+    "translation": "支払いは完了しましたが、分析結果はまだ追加されていません。次回アプリを開いた際に追加されます。"
+  },
+  "bf62c09c51d76ad963fd": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Typefaces",
+    "translation": "書体"
+  },
+  "bf73ec2ed0246c725147": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The whole board must be visible.",
+    "translation": "盤面全体が画面に収まっている必要があります。"
+  },
+  "c0b21a1b11bdff761d7c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Default Think Time",
+    "translation": "既定の思考時間"
+  },
+  "c11bdc89be60d8487b51": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "No previous purchases found.",
+    "translation": "過去の購入履歴は見つかりませんでした。"
+  },
+  "c15d40f71f35d8603532": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$@, %2$lld left",
+    "translation": "%1$@、%2$lld 残"
+  },
+  "c1ae1274933d7443b024": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "These controls are in TestFlight builds and never in an App Store build. They grant analyses, never Pro: Pro comes from a purchase, which costs nothing in the TestFlight sandbox.",
+    "translation": "これらの制御機能はTestFlightビルドにのみ含まれており、App Storeビルドには一切含まれません。これらは分析機能を提供しますが、Pro機能は提供しません。Pro機能は購入によって利用可能になりますが、TestFlightのサンドボックス環境では無料で利用できます。"
+  },
+  "c1ce37fd19571d60c7ae": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Analyzing on iPhone…",
+    "translation": "iPhoneで分析中…"
+  },
+  "c35f12c4a2f33312cb50": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Your yearly subscription is still active",
+    "translation": "年間サブスクリプションは引き続き有効です"
+  },
+  "c387cfce614b01daab24": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Open Chess Best Next Move to see the best move.",
+    "translation": "「Open Chess Best Next Move」を開いて、最善の手を確認してください。"
+  },
+  "c3f254b58f195e20f9cf": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Reset to recognized",
+    "translation": "認識された状態にリセット"
+  },
+  "c44dab0aea47b3f177f4": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Fix the problems listed above first",
+    "translation": "まず、上記に挙げた問題を修正してください"
+  },
+  "c4a56e0ea8b74af1ded0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Line",
+    "translation": "手順"
+  },
+  "c4d55f91f28b25ac8503": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Knight to f6",
+    "translation": "ナイトをf6へ"
+  },
+  "c54996e63716961c3bec": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@, checkmate",
+    "translation": "%1$@、チェックメイト"
+  },
+  "c56cbd29da31e662ae11": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "pawn",
+    "translation": "ポーン"
+  },
+  "c5b2aa0e828e1a3a9b90": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Restoring...",
+    "translation": "復元中..."
+  },
+  "c5f4a36f673c34fdd619": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Take a screenshot of the position: press the side button and the Home button together.",
+    "translation": "局面のスクリーンショットを撮影するには、サイドボタンとホームボタンを同時に押してください。"
+  },
+  "c629d3d12e6b7cfec1ca": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Check Position",
+    "translation": "局面を確認"
+  },
+  "c692561f04f48391ef19": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Run Again: %@",
+    "translation": "再実行：%1$@"
+  },
+  "c70520fbb95d0976c4d6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Couldn't open this screenshot. Try again, or use Choose from Photos on the start screen.",
+    "translation": "このスクリーンショットを開くことができませんでした。もう一度試すか、スタート画面の「写真から選択」を使用してください。"
+  },
+  "c71a21cd5495c30c8238": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Turns the board around and analyzes again.",
+    "translation": "盤面を反転させて、再度分析を行います。"
+  },
+  "c74f209188178832127e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "1%@day ago",
+    "translation": "1%1$@日前"
+  },
+  "c7f01441a336513ef483": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The chess engine's neural network is missing from the app.",
+    "translation": "このアプリには、チェスエンジンのニューラルネットワークが搭載されていません。"
+  },
+  "c9659dffbae58ec49868": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "One-Step Shortcut",
+    "translation": "ワンステップショートカット"
+  },
+  "c99df402a1f78bf033f0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Compare with Your Screenshot",
+    "translation": "ご自身のスクリーンショットと比較してください"
+  },
+  "ca45c5be79c65d1ec084": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Chess Engine",
+    "translation": "チェスエンジン"
+  },
+  "caf47f6242e3eab33378": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Stalemate",
+    "translation": "ステイルメイト"
+  },
+  "cb24b0c9a7102d9d8235": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Open Chess Best Next Move and analyze your latest saved screenshot.",
+    "translation": "「Open Chess Best Next Move」を開き、最後に保存したスクリーンショットを分析してください。"
+  },
+  "cb818ec90b391252d98c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Chess Best Next Move, Copyright (C) 2026 Motomatic LLC",
+    "translation": "Chess Best Next Move、Copyright (C) 2026 Motomatic LLC"
+  },
+  "cbf240dce89ba6223c75": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Switches the side to move",
+    "translation": "手番の側を切り替える"
+  },
+  "cc62bddd9cda7794eec7": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Plan",
+    "translation": "計画"
+  },
+  "cc6f7fcffaef3f0767af": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@ are kept, and you can spend them if Pro ends.",
+    "translation": "%1$@は保持され、Pro版が終了した場合に使用できます。"
+  },
+  "ce0e23b6ec1c52d32846": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "No screenshot was found in your iPhone photo library. Take a screenshot, then tap Analyze again.",
+    "translation": "iPhoneの写真ライブラリにスクリーンショットが見つかりませんでした。スクリーンショットを撮影してから、もう一度「分析」をタップしてください。"
+  },
+  "ce9976b2455cdbbf1b4b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "One-time payment. No renewal.",
+    "translation": "一括払い。更新はありません。"
+  },
+  "cf05f14d49f7c223d607": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Best move: ",
+    "translation": "最善の手： "
+  },
+  "cf0998b5f5f4c68ffcbc": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Take a new screenshot on iPhone first.",
+    "translation": "まず、iPhoneで新しいスクリーンショットを撮影してください。"
+  },
+  "cf119788804288753a44": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": ", not sure",
+    "translation": "、よくわからない"
+  },
+  "cf217128eb5b3fdf6b2b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Their move",
+    "translation": "相手の指し手"
+  },
+  "cf2ab26f35bbea370d30": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Allow Full Access in Settings",
+    "translation": "設定で「フルアクセス」を許可してください"
+  },
+  "cf56d85cb6c1a8735408": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Black to move",
+    "translation": "黒番"
+  },
+  "d025bf04c27d7b110648": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Start Position",
+    "translation": "開始局面"
+  },
+  "d0527405a038825ab3d4": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "History could not be read. The saved file has been kept. Clear History to start again.",
+    "translation": "履歴を読み取ることができませんでした。保存されたファイルは保持されています。「履歴を消去」して最初からやり直してください。"
+  },
+  "d0d22f8f53d1d85313d4": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Compare with Your Photo",
+    "translation": "「Your Photo」と比較してください"
+  },
+  "d0df18c25448324ffe56": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Continue: %1$@ / %2$@",
+    "translation": "続行：%1$@ / %2$@"
+  },
+  "d0e62292494c3da51c8f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "1 minute ago",
+    "translation": "1分前"
+  },
+  "d0f811b988ccf3b52309": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Choose your screenshot",
+    "translation": "スクリーンショットを選択してください"
+  },
+  "d1128ff2e1ec462d48b3": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Take a screenshot, save it, and find the best move from Control Center, the Action button, or Back Tap.",
+    "translation": "スクリーンショットを撮影して保存し、コントロールセンター、アクションボタン、またはバックタップから最適な手を見つけましょう。"
+  },
+  "d13aeb1fa75cf36814fa": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Add “Save to Photo Album”. Choose Recents as the album. For its input, select the Screenshot variable produced by Take Screenshot. This saves a copy to Photos; Take Screenshot alone does not save one.",
+    "translation": "「フォトアルバムに保存」を追加してください。アルバムには「最近使ったもの」を選択してください。入力には、「スクリーンショットの撮影」によって生成された「スクリーンショット」変数を選択してください。これにより、「写真」アプリにコピーが保存されます。「スクリーンショットの撮影」だけでは保存されません。"
+  },
+  "d2455cac5dfb201414c6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@ to move",
+    "translation": "%1$@番"
+  },
+  "d257928b89a64e912a3f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "New screenshot, taken %1$@. %2$@ is at the %3$@ of the screen.",
+    "translation": "%1$@で新しいスクリーンショットを撮影しました。%2$@は画面の%3$@に位置しています。"
+  },
+  "d28afeceb111a6cc7991": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Two arrows so far. Their likely move first: %1$@. Then your best reply, which holds only if they play it: %2$@.",
+    "translation": "これまでのところ、2つの矢印があります。相手のまずありそうな手は：%1$@。次に、相手がその手を打った場合にのみ有効となる、あなたの最善の応手：%2$@。"
+  },
+  "d2e2694f422e616d2610": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "You've used your first %lld analyses.",
+    "translation": "最初の%1$lld回の分析を使用しました。"
+  },
+  "d2f53d1981ac1460b08d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Think",
+    "translation": "思考時間"
+  },
+  "d30b0c23d181ee222997": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T14:12:59.569757+00:00",
+    "source": "%lld Squares Need a Look",
+    "translation": "%1$lldマスを確認してください"
+  },
+  "d34b6a5e25fa6c4b8960": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Unlimited analyses, billed weekly",
+    "translation": "分析回数無制限、週単位の課金"
+  },
+  "d3707a2a2e1e511e4383": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Only in your board app",
+    "translation": "ボードアプリ内でのみ"
+  },
+  "d391207f3e96047bbecb": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Fix %@",
+    "translation": "%1$@ を修正"
+  },
+  "d3edc7c6b17e60085c36": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@ has more queens, rooks, bishops or knights than its missing pawns could have promoted to.",
+    "translation": "%1$@は、失われたポーンが昇格して得られる数よりも多くのクイーン、ルーク、ビショップ、またはナイトを保有している。"
+  },
+  "d4c951990a067fb4f21f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "1 minute",
+    "translation": "1分"
+  },
+  "d5b98d1dcbc95b2b0002": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@ is checkmated.",
+    "translation": "%1$@がチェックメイトされました。"
+  },
+  "d5d2bc1e507978500d7c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "One payment. Not a subscription.",
+    "translation": "1回限りの支払い。定期購読ではありません。"
+  },
+  "d5f6095a4985398a57ad": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Your last 500 positions and results are saved only on this device. Original screenshots are not saved. Deleting history does not restore spent analyses.",
+    "translation": "直近の500手までの局面と結果は、このデバイスにのみ保存されます。元のスクリーンショットは保存されません。履歴を削除しても、完了した分析は復元されません。"
+  },
+  "d6083f8052ed2dac745a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T14:12:59.569757+00:00",
+    "source": "Set Up the One-Step Shortcut",
+    "translation": "ワンタップのショートカットを設定"
+  },
+  "d63489f6889b742e26b7": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The Action button is a physical button on the left side of supported iPhones, above the volume buttons. It replaces the Ring/Silent switch and can run a shortcut when you press and hold it. If your iPhone has a Ring/Silent switch instead, use Back Tap or another option.",
+    "translation": "「アクション」ボタンは、対応しているiPhoneの左側、音量ボタンの上にある物理ボタンです。これは「着信/サイレント」スイッチに代わるもので、長押しするとショートカットを実行できます。お使いのiPhoneに「着信/サイレント」スイッチがある場合は、「バックタップ」または他のオプションを使用してください。"
+  },
+  "d6495a57c7ebe72c0c1a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Stop",
+    "translation": "停止"
+  },
+  "d677602289a626246a1a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "By default, the board and pieces match each screenshot. Without a screenshot, they use the Classic Green style. Choose Classic Green or Standard Board to always use that style instead.",
+    "translation": "デフォルトでは、盤面と駒は各スクリーンショットに合わせて表示されます。スクリーンショットがない場合は、「クラシック・グリーン」スタイルが使用されます。「クラシック・グリーン」または「スタンダード・ボード」を選択すると、常にそのスタイルが使用されます。"
+  },
+  "d67eeb70cb36cb44cda7": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Latest screenshot",
+    "translation": "最新のスクリーンショット"
+  },
+  "d70ac59e47e56c1addd2": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Tap a marked square to fix it, or analyze as recognized.",
+    "translation": "マークされたマスをタップして修正するか、認識されたまま分析してください。"
+  },
+  "d79e3c4d75439386aede": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Screenshots",
+    "translation": "スクリーンショット"
+  },
+  "d7e69d5fde2ffff73c27": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "This board has colored squares that do not add up to a move, so the last move could not be read. Check the side to move.",
+    "translation": "この盤面には、手としてカウントされない色のマスがあるため、最後の一手が読み取れませんでした。手番の側を確認してください。"
+  },
+  "d811ee014378dcf0784b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Take a chess screenshot, then open this app. Analysis starts automatically with unlimited access; otherwise, tap Analyze when asked.",
+    "translation": "チェスのスクリーンショットを撮影してから、このアプリを開いてください。無制限のアクセス権がある場合は、分析が自動的に開始されます。そうでない場合は、指示が表示されたら「分析」をタップしてください。"
+  },
+  "d85037b742734e1a64a0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Checkmate",
+    "translation": "チェックメイト"
+  },
+  "d8922d6556481e6ec2fc": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Couldn't load purchase options.",
+    "translation": "購入オプションを読み込めませんでした。"
+  },
+  "d8e9380a825ed6c4f8cf": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Home and Lock Screen widgets",
+    "translation": "ホーム画面およびロック画面のウィジェット"
+  },
+  "d9a43d005864ec0190ce": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Stalemate",
+    "translation": "ステイルメイト"
+  },
+  "db1660a24ce7dafda93f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Analyze",
+    "translation": "解析"
+  },
+  "db4c999b99830a8e3a37": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@ has more than 16 pieces.",
+    "translation": "%1$@は16個以上の駒を持っています。"
+  },
+  "dba6a7d0fda4eb0f03bd": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Black rook",
+    "translation": "黒のルーク"
+  },
+  "dbd7ee39720af424a22e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Swipe up or down to change the piece. Double tap to select it for the palette.",
+    "translation": "駒を変更するには、上にスワイプするか下にスワイプしてください。ダブルタップすると、パレットに選択されます。"
+  },
+  "dd60aea6c2d9fafd5354": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Stockfish — ",
+    "translation": "Stockfish — "
+  },
+  "ddc680fb1fcd987d2970": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The engine keeps searching the same board after the first move appears.",
+    "translation": "エンジンは、最初の手が指された後も、同じ盤面を検索し続けます。"
+  },
+  "dea0b9cf923466b9b590": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Ready to Analyze",
+    "translation": "分析の準備完了"
+  },
+  "ded9584866966b8e185a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "No Saved Analyses",
+    "translation": "保存された分析なし"
+  },
+  "dee3ca0f80485f21bb12": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Pawn",
+    "translation": "ポーン"
+  },
+  "df104219e21ad039f896": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Take a screenshot, save it to Photos, and analyze it with one shortcut.",
+    "translation": "スクリーンショットを撮影し、「写真」アプリに保存して、1つのショートカットで分析できます。"
+  },
+  "df1eef77e201fa39c343": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "queen",
+    "translation": "クイーン"
+  },
+  "df90399987f65b2ee2af": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@ of the three that come with the app",
+    "translation": "アプリに付属する3つのうち%1$@"
+  },
+  "e06a6a0ce46571dfbea1": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Unlimited analyses, billed yearly",
+    "translation": "分析回数無制限、年額課金"
+  },
+  "e0a41bca7bc6a1d87a52": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Most chess sites do not allow engine help in games you are playing.",
+    "translation": "ほとんどのチェスサイトでは、進行中の対局中にエンジンの支援を受けることは許可されていません。"
+  },
+  "e0f3a238e95ab51001a3": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Uses your latest iPhone screenshot.",
+    "translation": "最新のiPhoneスクリーンショットを使用します。"
+  },
+  "e1041f5bce845741990e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Move the board cursor left",
+    "translation": "ボード上のカーソルを左に移動"
+  },
+  "e1490b8842819c4b962b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Continue",
+    "translation": "続き"
+  },
+  "e15a96028995fc1bc8e9": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Run with the Action button",
+    "translation": "「アクション」ボタンをクリックして実行してください"
+  },
+  "e17f1b855686714bc12b": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Black knight",
+    "translation": "黒のナイト"
+  },
+  "e1fc61d27ebe5899c153": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Screenshot a position, then tap Use latest screenshot.",
+    "translation": "局面のスクリーンショットを撮影し、「最新のスクリーンショットを使用」をタップしてください。"
+  },
+  "e287382e05cb4952e8af": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": " Other marked squares were hard to read.",
+    "translation": " その他のマークされたマスは判読しにくかった。"
+  },
+  "e2b757ff330302322765": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Best Move from Screenshot",
+    "translation": "スクリーンショットからの最善手"
+  },
+  "e2eb2f07795837bcbb54": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "pawn",
+    "translation": "ポーン"
+  },
+  "e2f731493d190c16b57a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$lld of %2$lld",
+    "translation": "%1$lld の %2$lld"
+  },
+  "e3455804cebe1a4f0891": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%lld boards",
+    "translation": "%1$lldのボード"
+  },
+  "e445c6f18a49f84eab6d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Moving…",
+    "translation": "移動中…"
+  },
+  "e4555aa78fc29ac842bd": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Pro Weekly",
+    "translation": "Pro 週間"
+  },
+  "e4f33ab47b4141f1e610": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Chess Best Next Move uses the camera to capture a chessboard for analysis on your device.",
+    "translation": "「Chess Best Next Move」は、カメラを使用してチェス盤を撮影し、お使いのデバイス上で分析を行います。"
+  },
+  "e58646d13a80d165c919": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Run with Siri",
+    "translation": "Siriで実行"
+  },
+  "e59cf4c987982efd0947": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "+2.35  −1.20  M3",
+    "translation": "+2.35  −1.20  M3"
+  },
+  "e5c21247165c39983b03": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "That isn't an image.",
+    "translation": "それは画像ではありません。"
+  },
+  "e6664b42ad9101a0cdee": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "A longer search still prefers this move.",
+    "translation": "より長い検索を行っても、この手が依然として優先されます。"
+  },
+  "e716ab98fbe379faf996": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "A row a free user can read but not change.",
+    "translation": "無料ユーザーが閲覧はできるが変更できない行。"
+  },
+  "e795b200998876359e94": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$@ added. %2$lld purchased now.",
+    "translation": "%1$@が追加されました。%2$lldが購入されました。"
+  },
+  "e7eeecc28dfdc97a452c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Choose Another Screenshot",
+    "translation": "別のスクリーンショットを選択"
+  },
+  "e9883fc5680190638e5f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "After Move",
+    "translation": "着手後"
+  },
+  "e99c4aa63377d0d59d54": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The shortcut uses the same free analyses as the app. Board not found never uses one.",
+    "translation": "このショートカットは、アプリと同じ無料の分析機能を使用します。「ボードが見つかりません」の場合は、分析機能は一切使用されません。"
+  },
+  "ead5b1a70bc71388f873": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "You're offline. Connect to the internet to see purchase options.",
+    "translation": "現在オフラインです。購入オプションを確認するには、インターネットに接続してください。"
+  },
+  "eb416a033d2c639d2de1": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The purchase is waiting for approval. The analysis starts in Chess Best Next Move when it is approved.",
+    "translation": "購入は承認待ちの状態です。承認されると、「Chess Best Next Move」で分析が開始されます。"
+  },
+  "eb96926e0610bc0638ae": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "After Move",
+    "translation": "着手後"
+  },
+  "ec4eebe8803eed5f87bf": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Black",
+    "translation": "黒"
+  },
+  "ec745537d66627b545f2": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Paste",
+    "translation": "貼り付け"
+  },
+  "ecc65fca178a06bdde4a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Analysis failed. ",
+    "translation": "分析に失敗しました。 "
+  },
+  "edf1e96c2ca0f9e3c574": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": " The other marked squares were hard to read.",
+    "translation": " 他のマークされたマスは判読しにくかった。"
+  },
+  "ee087cba71b09594f6bf": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Opening Chess Best Next Move",
+    "translation": "チェスのオープニング　最善の手"
+  },
+  "ee319dc3b330501b374a": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Stealth Mode",
+    "translation": "人間らしい指し手"
+  },
+  "eef8340673b1d4365cc5": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Manage Subscription",
+    "translation": "購読の管理"
+  },
+  "ef06085810beb2d35264": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Purchases",
+    "translation": "購入"
+  },
+  "ef61ce3e8944ecb20edd": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Unlock Unlimited",
+    "translation": "無制限にアンロック"
+  },
+  "f0826ec96d9e44a761a2": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Drop to analyze",
+    "translation": "ドロップして分析"
+  },
+  "f0f0e633bd15a07013db": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Expand chessboard",
+    "translation": "チェス盤を展開する"
+  },
+  "f1ef1715d942f72e1abe": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Source Code of the Version in This App",
+    "translation": "本アプリに収録されているバージョンのソースコード"
+  },
+  "f2588b0ada339a1671b5": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Step %1$lld: %2$@",
+    "translation": "ステップ %1$lld：%2$@"
+  },
+  "f27f1e6ed774791bc639": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Switch to the Player at the Bottom",
+    "translation": "画面下部のプレイヤーに切り替える"
+  },
+  "f2d1a1e8e9c4f06348a0": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Shows the board full screen. Tap again to return.",
+    "translation": "盤面を全画面表示します。もう一度タップすると元の画面に戻ります。"
+  },
+  "f2dd0e37c1d1211e5b1d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Their likely move so far: %@.",
+    "translation": "これまでの相手の予想される手：%1$@。"
+  },
+  "f3162f6f42f27dedba34": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Keep the chess position on screen and press and hold the Action button. You do not need to open Control Center or add a three-second wait. The button now runs this shortcut instead of its previous action.",
+    "translation": "画面上のチェスの局面を表示したまま、アクションボタンを長押ししてください。コントロールセンターを開いたり、3秒間の待機時間を追加したりする必要はありません。このボタンは、以前のアクションの代わりに、このショートカットを実行するようになりました。"
+  },
+  "f3885976e6de5a315666": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%1$@: read as %2$@",
+    "translation": "%1$@：%2$@と読み替える"
+  },
+  "f38d92940a9f54630697": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Board Style",
+    "translation": "盤面のスタイル"
+  },
+  "f45dffd45c7cb6c39c54": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "See Options",
+    "translation": "「オプション」を参照してください。"
+  },
+  "f4d54f15444739ad54a6": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Reset free analyses?",
+    "translation": "無料の分析をリセットしますか？"
+  },
+  "f4fd75173d8a7fc8311e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Evaluation bar",
+    "translation": "評価バー"
+  },
+  "f50ce373ac095a75824c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Castles queenside",
+    "translation": "クイーンサイドにキャスリング"
+  },
+  "f6923e9169ba2255d36f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Weekly",
+    "translation": "毎週"
+  },
+  "f6ef16f1bbe248dead93": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Suggestions may be weaker. Turn off for Stockfish’s strongest choice. Stealth Mode does not guarantee avoiding detection.",
+    "translation": "提案は弱めになる場合があります。「オフ」にすると、Stockfishの最強の手が選択されます。「人間らしい指し手」でも検出を回避できるとは限りません。"
+  },
+  "f776e7e8f0a46e46c3d2": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "White queen",
+    "translation": "白のクイーン"
+  },
+  "f780f517f4f720559ff4": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Black castles queenside",
+    "translation": "黒 クイーンサイドにキャスリング"
+  },
+  "f8b99826b6ea8fdae70c": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": " Something in your screenshot covers the other marked squares.",
+    "translation": " スクリーンショットの一部が、他のマークされたマスを覆っています。"
+  },
+  "f94df632c7953eb8b752": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Checkmate.",
+    "translation": "チェックメイト。"
+  },
+  "f9b4198941d36a32d73e": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "king",
+    "translation": "キング"
+  },
+  "f9ce998d7ffca752a146": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The person who approves purchases for your Apple Account needs to confirm it. Pro unlocks as soon as it's approved.",
+    "translation": "Appleアカウントの購入を承認する方が、これを確認する必要があります。承認され次第、Pro版が利用可能になります。"
+  },
+  "fa42cc05fdb500ea4cb1": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "The light and dark squares are the other way round on this board. Some board themes look like that; so does a mirrored screenshot, and then the pieces sit on mirrored squares.",
+    "translation": "この盤面では、明るいマスと暗いマスの配置が逆になっています。一部の盤面テーマはこのようになっています。鏡像のスクリーンショットも同様で、その場合、駒は鏡像のマスに配置されます。"
+  },
+  "fa45f0288e119657242d": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "This text is missing from the app. It is available at %@.",
+    "translation": "このテキストはアプリ内にありません。%1$@ で閲覧可能です。"
+  },
+  "fab1dcd2d1af3e7e9e56": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "a b c d e f g h",
+    "translation": "a b c d e f g h"
+  },
+  "fb4c0d1a1e65bb8821c2": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%lld analyses",
+    "translation": "%1$lldの分析"
+  },
+  "fb924016c86869523093": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Boards Already Paid For",
+    "translation": "すでに支払済みのボード"
+  },
+  "fbd268a25bdae97a2076": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T14:12:59.569757+00:00",
+    "source": "No legal moves: it's stalemate.",
+    "translation": "合法手なし。ステイルメイトです。"
+  },
+  "fc2642b22ec645a68b49": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Replaces the board on this screen.",
+    "translation": "この画面上の盤面を置き換えます。"
+  },
+  "fd0b77ff1a4781e67c30": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "%@ is ahead by 1 pawn",
+    "translation": "%1$@がポーン1個リードしている"
+  },
+  "fdceecdbf50d36eabb35": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "New positions use one analysis or Pro access.",
+    "translation": "新しい局面では、1回の分析またはProアクセスを使用します。"
+  },
+  "fe5dec5d30fb5fe59c33": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Pieces",
+    "translation": "駒"
+  },
+  "ff58679170268d0c0c5f": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Ready to analyze",
+    "translation": "分析の準備完了"
+  },
+  "ffb44cbb1aee1f3ea122": {
+    "origin": "Localized copy with chess and interface terminology review",
+    "reviewedAt": "2026-12-17T13:53:25.638476+00:00",
+    "source": "Included",
+    "translation": "含まれるもの"
+  }
+}
