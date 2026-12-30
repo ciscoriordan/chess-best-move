@@ -1,8 +1,10 @@
-# Chess Best Next Move
+# Chess Best Next Move for iOS 1.0.38 (build 1)
 
-[Download the source code for iOS or Android](https://chessbestnextmove.com/source.html)
+[Source downloads for this build](https://chessbestnextmove.com/source.html#v1.0.38)
 
-Choose the version and build shown in the app. Each ZIP includes the corresponding source code and build instructions.
+[Download the source ZIP](https://github.com/ciscoriordan/chessbestnextmove.com/releases/download/source-downloads/Chess-Best-Next-Move-v1.0.38.zip)
+
+[All versions](https://chessbestnextmove.com/source.html)
 
 [Stockfish patch](https://chessbestnextmove.com/downloads/0001-optional-no-system-wide-shm.patch.txt)
 
